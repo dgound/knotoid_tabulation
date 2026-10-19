@@ -1,0 +1,24 @@
+[package]
+name = "knotoid"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rayon = "1"
+rustc-hash = "2"
+
+[lib]
+name = "knotoid"
+path = "src/lib.rs"
+
+[[bin]]
+name = "knotoid"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+# Keep release arithmetic checks enabled for exact integer operations in the
+# retained code. The unrelated zd engine is excluded from this repository.
+overflow-checks = true

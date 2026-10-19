@@ -1,0 +1,8 @@
+/target/
+.DS_Store
+__pycache__/
+*.py[cod]
+*.checkpoint
+*.checkpoint.*
+*.classified.tsv
+*.classified.tsv.*

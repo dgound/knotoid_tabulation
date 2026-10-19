@@ -1,0 +1,75 @@
+# Knotoid tabulation and bounded classification
+
+This repository contains the Rust knotoid diagram generator and bounded
+classification tools. The generator emits planar extended Gauss-code rows;
+the classifier searches for smaller representatives and separates some
+candidate pairs. A stopped or exhausted bounded search does not prove
+equivalence, inequivalence, mathematical primeness, or a complete
+classification.
+
+## Build and generate diagrams
+
+Install Rust with Cargo, then run from the repository root:
+
+```sh
+cargo build --release --locked
+target/release/knotoid_gen 5 plane > candidates.gc3.tsv
+```
+
+The generator argument `N` emits the cumulative crossing levels 1 through
+`N`; it omits the zero-crossing diagram. `plane` emits visits, crossing signs,
+and one row for each exterior-region arc set. `sphere` (or `signs`) emits visits
+and signs without planar exterior data. `arr` emits the realizable signed
+over/under visit words without crossing-sign assignments. Add `unique` to retain only the lexicographically selected
+orientation representative before exterior-region fan-out; this only filters
+orientation reversal and does not quotient all eight permitted
+transformations. Generation is exhaustive for its implemented constraints,
+and output volume grows quickly with `N`.
+
+The generator writes raw three-column rows in `plane` mode. Classification needs a partition
+column containing precomputed invariant values or partition labels and a
+status column. This crate does not calculate the loop-arrow polynomial or DBC
+Jones invariant; prepare those fields separately. The classifier trusts the
+supplied partition values, so matching values are candidate grouping data and
+do not prove equivalence.
+
+## Classify candidates
+
+See [CLASSIFICATION.md](CLASSIFICATION.md) for the complete options, checkpoint
+format, sidecars, and report details. The main commands are `classify` for
+bounded random search and `classifydet` for bounded deterministic search.
+Both use one component classifier and accept the same row format.
+
+The public report labels are `prime`, `candidate_prime`, `not_prime`, and
+`composite`. A reduction-selected-away row is `not_prime` in the operational
+representative sense; that label does not assert the diagram is composite.
+The composite screen is an operational filter, and bounded-search exhaustion
+does not certify primeness. To report `prime`, supply and document complete
+candidate inventory coverage with `--complete-through N`, and ensure all
+other classification conditions described in `CLASSIFICATION.md` hold.
+
+By default the search includes identity, mirror, reversal, and their
+composition. `--involution` includes all eight permitted transformations.
+Polynomial equality never connects rows: components are joined only by exact
+diagram matches under the selected transformations or saved connections.
+
+## Tests
+
+Run `cargo test --locked`. The affine regression fixture can be regenerated
+with `python3 tests/fixtures/build_affine_fixture.py`; its independent
+standard-library solver and published input records are in
+`tests/reference/affine_reference.py`.
+
+## Provenance and licensing
+
+The code was copied from the `rust/` crate in
+`dgound/knotoid_classification_code` at source commit
+`c1c870c57ecd3be4d52d019fadd886796e5c1d56`. The unrelated `src/bin/zd.rs`,
+build artifacts, research outputs, corpora, and checkpoints were excluded.
+The original crate had no license file or per-file license headers; this
+repository does not add a license grant. The generator's source comments
+describe its approach as replacing the permutation-and-filter approach used
+by Knoto-ID; this note records provenance and does not make a licensing claim.
+
+The affine proof note in `docs/` cites the public sources it invokes and
+identifies which planar-knotoid extension is supplied in the note itself.
