@@ -1,0 +1,444 @@
+{
+  "schemaVersion": 1,
+  "scope": "All six candidate pairs are proven distinct under eight permitted transformations. Combined with the user-accepted complete <=5 catalog, these pairwise proofs close its six stated unresolved comparisons.",
+  "catalogueSha256": "4b71a6985dced62aec558ef7bc37c172c080e950fc86baaed8347683d33ad823",
+  "entries": [
+    {
+      "id": "5_7",
+      "space": "planar",
+      "gauss": {
+        "visits": [
+          -1,
+          -2,
+          3,
+          4,
+          -3,
+          2,
+          -5,
+          1,
+          5,
+          -4
+        ],
+        "signs": "---++",
+        "exterior": [
+          0,
+          7,
+          8
+        ]
+      },
+      "previousStatus": "candidate_prime",
+      "status": "prime",
+      "pair": [
+        "5_7",
+        "5_421"
+      ],
+      "result": "inequivalent for all eight permitted transformations",
+      "references": [
+        "tmp/independent_equivalence/AFFINE_COLORING_PROOF.md",
+        "tmp/independent_equivalence/PAIR_5_7_SIGNED_HEIGHT_PROOF.md"
+      ]
+    },
+    {
+      "id": "5_421",
+      "space": "planar",
+      "gauss": {
+        "visits": [
+          -1,
+          -2,
+          3,
+          4,
+          -3,
+          2,
+          -5,
+          1,
+          5,
+          -4
+        ],
+        "signs": "---++",
+        "exterior": [
+          3,
+          4,
+          10
+        ]
+      },
+      "previousStatus": "candidate_prime",
+      "status": "prime",
+      "pair": [
+        "5_7",
+        "5_421"
+      ],
+      "result": "inequivalent for all eight permitted transformations",
+      "references": [
+        "tmp/independent_equivalence/AFFINE_COLORING_PROOF.md",
+        "tmp/independent_equivalence/PAIR_5_7_SIGNED_HEIGHT_PROOF.md"
+      ]
+    },
+    {
+      "id": "5_9",
+      "space": "planar",
+      "gauss": {
+        "visits": [
+          -1,
+          2,
+          -3,
+          1,
+          -4,
+          5,
+          -2,
+          3,
+          4,
+          -5
+        ],
+        "signs": "---++",
+        "exterior": [
+          0,
+          3,
+          4,
+          8
+        ]
+      },
+      "previousStatus": "candidate_prime",
+      "status": "prime",
+      "pair": [
+        "5_9",
+        "5_561"
+      ],
+      "result": "inequivalent for all eight permitted transformations",
+      "references": [
+        "tmp/independent_equivalence/AFFINE_COLORING_PROOF.md",
+        "https://arxiv.org/abs/2207.04894 (Theorem 5.1)"
+      ]
+    },
+    {
+      "id": "5_561",
+      "space": "planar",
+      "gauss": {
+        "visits": [
+          -1,
+          2,
+          -3,
+          1,
+          -4,
+          5,
+          -2,
+          3,
+          4,
+          -5
+        ],
+        "signs": "---++",
+        "exterior": [
+          2,
+          5,
+          6,
+          8,
+          10
+        ]
+      },
+      "previousStatus": "candidate_prime",
+      "status": "prime",
+      "pair": [
+        "5_9",
+        "5_561"
+      ],
+      "result": "inequivalent for all eight permitted transformations",
+      "references": [
+        "tmp/independent_equivalence/AFFINE_COLORING_PROOF.md",
+        "https://arxiv.org/abs/2207.04894 (Theorem 5.1)"
+      ]
+    },
+    {
+      "id": "5_12",
+      "space": "planar",
+      "gauss": {
+        "visits": [
+          -1,
+          2,
+          -3,
+          1,
+          4,
+          -5,
+          -2,
+          3,
+          -4,
+          5
+        ],
+        "signs": "-----",
+        "exterior": [
+          0,
+          3,
+          4,
+          8
+        ]
+      },
+      "previousStatus": "candidate_prime",
+      "status": "prime",
+      "pair": [
+        "5_12",
+        "5_593"
+      ],
+      "result": "inequivalent for all eight permitted transformations",
+      "references": [
+        "tmp/independent_equivalence/AFFINE_COLORING_PROOF.md",
+        "https://arxiv.org/abs/2207.04894 (Theorem 5.1)"
+      ]
+    },
+    {
+      "id": "5_593",
+      "space": "planar",
+      "gauss": {
+        "visits": [
+          -1,
+          2,
+          -3,
+          1,
+          4,
+          -5,
+          -2,
+          3,
+          -4,
+          5
+        ],
+        "signs": "-----",
+        "exterior": [
+          2,
+          5,
+          6,
+          8,
+          10
+        ]
+      },
+      "previousStatus": "candidate_prime",
+      "status": "prime",
+      "pair": [
+        "5_12",
+        "5_593"
+      ],
+      "result": "inequivalent for all eight permitted transformations",
+      "references": [
+        "tmp/independent_equivalence/AFFINE_COLORING_PROOF.md",
+        "https://arxiv.org/abs/2207.04894 (Theorem 5.1)"
+      ]
+    },
+    {
+      "id": "5_19",
+      "space": "planar",
+      "gauss": {
+        "visits": [
+          -1,
+          2,
+          -3,
+          4,
+          -5,
+          1,
+          -2,
+          3,
+          5,
+          -4
+        ],
+        "signs": "---++",
+        "exterior": [
+          3,
+          4,
+          8,
+          10
+        ]
+      },
+      "previousStatus": "candidate_prime",
+      "status": "prime",
+      "pair": [
+        "5_19",
+        "5_796"
+      ],
+      "result": "inequivalent for all eight permitted transformations",
+      "references": [
+        "tmp/independent_equivalence/AFFINE_COLORING_PROOF.md",
+        "tmp/independent_equivalence/INVOLUTION_RESTRICTIONS.md",
+        "tmp/independent_equivalence/HEIGHT_ONE_THEORETICAL_ARGUMENT.md"
+      ]
+    },
+    {
+      "id": "5_796",
+      "space": "planar",
+      "gauss": {
+        "visits": [
+          -1,
+          2,
+          -3,
+          4,
+          -5,
+          1,
+          -2,
+          3,
+          5,
+          -4
+        ],
+        "signs": "---++",
+        "exterior": [
+          0,
+          2,
+          5,
+          6,
+          8
+        ]
+      },
+      "previousStatus": "candidate_prime",
+      "status": "prime",
+      "pair": [
+        "5_19",
+        "5_796"
+      ],
+      "result": "inequivalent for all eight permitted transformations",
+      "references": [
+        "tmp/independent_equivalence/AFFINE_COLORING_PROOF.md",
+        "tmp/independent_equivalence/INVOLUTION_RESTRICTIONS.md",
+        "tmp/independent_equivalence/HEIGHT_ONE_THEORETICAL_ARGUMENT.md"
+      ]
+    },
+    {
+      "id": "5_21",
+      "space": "planar",
+      "gauss": {
+        "visits": [
+          -1,
+          2,
+          -3,
+          4,
+          -5,
+          1,
+          5,
+          -2,
+          -4,
+          3
+        ],
+        "signs": "-+--+",
+        "exterior": [
+          0,
+          5,
+          6
+        ]
+      },
+      "previousStatus": "candidate_prime",
+      "status": "prime",
+      "pair": [
+        "5_21",
+        "5_814"
+      ],
+      "result": "inequivalent for all eight permitted transformations",
+      "references": [
+        "tmp/independent_equivalence/AFFINE_COLORING_PROOF.md",
+        "tmp/independent_equivalence/VERTEX_SUBGROUP_INVARIANT.md",
+        "tmp/independent_equivalence/PAIR_5_21_HAND_PROOF.md"
+      ]
+    },
+    {
+      "id": "5_814",
+      "space": "planar",
+      "gauss": {
+        "visits": [
+          -1,
+          2,
+          -3,
+          4,
+          -5,
+          1,
+          5,
+          -2,
+          -4,
+          3
+        ],
+        "signs": "-+--+",
+        "exterior": [
+          2,
+          3,
+          8,
+          10
+        ]
+      },
+      "previousStatus": "candidate_prime",
+      "status": "prime",
+      "pair": [
+        "5_21",
+        "5_814"
+      ],
+      "result": "inequivalent for all eight permitted transformations",
+      "references": [
+        "tmp/independent_equivalence/AFFINE_COLORING_PROOF.md",
+        "tmp/independent_equivalence/VERTEX_SUBGROUP_INVARIANT.md",
+        "tmp/independent_equivalence/PAIR_5_21_HAND_PROOF.md"
+      ]
+    },
+    {
+      "id": "5_24",
+      "space": "planar",
+      "gauss": {
+        "visits": [
+          -1,
+          2,
+          -3,
+          4,
+          5,
+          -4,
+          -2,
+          1,
+          3,
+          -5
+        ],
+        "signs": "----+",
+        "exterior": [
+          4,
+          5,
+          10
+        ]
+      },
+      "previousStatus": "candidate_prime",
+      "status": "prime",
+      "pair": [
+        "5_24",
+        "5_891"
+      ],
+      "result": "inequivalent for all eight permitted transformations",
+      "references": [
+        "tmp/independent_equivalence/AFFINE_COLORING_PROOF.md",
+        "tmp/independent_equivalence/VERTEX_SUBGROUP_INVARIANT.md",
+        "tmp/independent_equivalence/PAIR_5_24_HAND_PROOF.md"
+      ]
+    },
+    {
+      "id": "5_891",
+      "space": "planar",
+      "gauss": {
+        "visits": [
+          -1,
+          2,
+          -3,
+          4,
+          5,
+          -4,
+          -2,
+          1,
+          3,
+          -5
+        ],
+        "signs": "----+",
+        "exterior": [
+          0,
+          2,
+          7,
+          8
+        ]
+      },
+      "previousStatus": "candidate_prime",
+      "status": "prime",
+      "pair": [
+        "5_24",
+        "5_891"
+      ],
+      "result": "inequivalent for all eight permitted transformations",
+      "references": [
+        "tmp/independent_equivalence/AFFINE_COLORING_PROOF.md",
+        "tmp/independent_equivalence/VERTEX_SUBGROUP_INVARIANT.md",
+        "tmp/independent_equivalence/PAIR_5_24_HAND_PROOF.md"
+      ]
+    }
+  ]
+}

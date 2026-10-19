@@ -1,0 +1,43 @@
+{
+  "created_utc": "2026-10-19T16:52:51Z",
+  "elapsed_seconds": 156.52181433304213,
+  "record_count": 1293,
+  "schema": "knotoid-invariants-batch-v1",
+  "settings": {
+    "exact_word_sign_cache_only": true,
+    "limited_records": null,
+    "max_nodes": 2000000,
+    "seconds_per_group_count": 30.0
+  },
+  "sources": {
+    "adapter": {
+      "path": "knotoid_invariants_batch.py",
+      "sha256": "5cd091c456e32aa6fe678559f692002379bb89892f5b149784768fcd994f7788"
+    },
+    "affine_solver": "fa8c2c1a6ed920628ff7c5ed0e42aa072fdd03a7c1219598bc4f1a0bf9942183",
+    "catalogues": [
+      {
+        "id": "planar-through-5",
+        "path": "planar-through-5.json",
+        "sha256": "2c5998a4c9b33e0011ede7fa439094dd8417b9b96aa984bfd0aafc57c4df3ee2",
+        "space": "planar"
+      },
+      {
+        "id": "spherical-through-6",
+        "path": "spherical-through-6.json",
+        "sha256": "6fe590588693332cd3a3c4148184e0f6f109e8415867c1ec17f76283263703bc",
+        "space": "spherical"
+      }
+    ],
+    "closure_diagnostic": "6cb3cf8e0697213fa0582195e280e8451e147031e80e6acc85ba624f299843e4",
+    "conversion_audit": "fc40c6a38a4cedf7b95e851fdc76c607e951c7596c98d5cb43db96683d194e55",
+    "manifest": "manifest.json",
+    "manifest_sha256": "283e52cc6988cb6bb2849a119f57d62f086f2702adfacf205a657bca675353ec",
+    "signed_height": "ca1b5b2fc654a7e846373992771095a5d68fadfa35dad72ab60b219eb7150dd5",
+    "theta_diagrams": "ab4d0b7c1d59c9f4a3e20af00dfbc608338cfbc1b80c6a283d1450f146b85437",
+    "theta_groups": "45c1486ad3e224efc17378727a2e0d46dc2e706927dca8fc82f7fdb56d4a7b40"
+  },
+  "unique_exact_oriented_codes": 1069,
+  "resultsSha256": "68ab189118a7b1b2b714ff98883dbf9b1dd8ea366f577643ae24d2bd1819543c",
+  "scope": "Exact displayed orientation; reversal counts explicitly labelled. No classification statuses changed. Planar affine signatures are inapplicable to spherical records without an exterior choice. Height intervals are bounds, not exact invariants."
+}

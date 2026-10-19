@@ -77,5 +77,13 @@
     "note": "The Switchdrive source and repository snapshot both contain 12 candidate_prime entries; do not promote them to prime.",
     "sphere_authoritative_and_repo_snapshot_byte_identical": true,
     "all_four_planar_catalogue_copies_byte_identical": true
+  },
+  "proofOverlay": {
+    "file": "resolved-pairs.json",
+    "resolvedEntries": 12,
+    "displayedPlanarStatusCounts": {
+      "prime": 1137
+    },
+    "scope": "Accepted complete planar catalogue through five crossings; historical source counts above are retained."
   }
 }

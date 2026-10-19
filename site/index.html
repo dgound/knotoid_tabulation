@@ -5,16 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f4f3ed">
   <title>Knotoid Atlas</title>
-  <link rel="stylesheet" href="styles.css">
-  <script src="app.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261019-invariants">
+  <link rel="stylesheet" href="vendor/katex/katex.min.css">
+  <script src="vendor/katex/katex.min.js" defer></script>
+  <script src="math.js" defer></script>
+  <script src="app.js?v=20261019-labels" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#catalogue">Skip to catalogue</a>
   <header class="site-header">
     <a class="brand" href="#" aria-label="Knotoid Atlas home">
-      <span class="brand-mark" aria-hidden="true"><span></span><span></span></span>
+      <img src="assets/brand-knotoid.svg" alt="" width="28" height="28" aria-hidden="true">
       <span>Knotoid <em>Atlas</em></span>
     </a>
+    <nav class="page-nav" aria-label="Pages">
+      <a href="index.html" aria-current="page">Atlas</a>
+      <a href="overview.html">Overview</a>
+    </nav>
     <nav class="space-switch" aria-label="Diagram space">
       <button class="space-option is-active" type="button" data-space="planar" aria-pressed="true">Planar</button>
       <button class="space-option" type="button" data-space="spherical" aria-pressed="false">Spherical</button>
@@ -44,9 +51,7 @@
           <select id="status-filter">
             <option value="">All statuses</option>
             <option value="prime">Prime</option>
-            <option value="candidate_prime">Candidate prime</option>
             <option value="composite">Composite</option>
-            <option value="not_prime">Not prime</option>
           </select>
         </label>
         <label class="select-wrap sort-wrap"><span class="sr-only">Sort diagrams</span>

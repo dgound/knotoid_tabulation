@@ -24,7 +24,11 @@
     return image.origin === assetRoot.origin && image.pathname.startsWith(assetRoot.pathname) ? image.href : '';
   };
   const prettyId = id => String(id).replace(/_(\d+)$/, (_, digits) => digits.replace(/\d/g, d => '₀₁₂₃₄₅₆₇₈₉'[Number(d)]));
-  const coloredId = (id, color, className, tag='span') => make(tag, `${className} label-${['black','red','blue'].includes(color) ? color : 'black'}`, prettyId(id));
+  const coloredId = (id, color, className, tag='span') => {
+    const node=make(tag, `${className} label-${['black','red','blue'].includes(color) ? color : 'black'}`, prettyId(id));
+    if (/^\d+_\d+$/.test(id) && window.KnotoidMath) window.KnotoidMath.render(node,id,id.replace(/_(\d+)$/, '_{$1}'));
+    return node;
+  };
   const kindLabel = record => record.knotType ? 'Knot type' : 'Proper knotoid';
   const descriptorsForSpace = space => state.descriptors.filter(d => d.space === space);
 
@@ -127,8 +131,10 @@
     const body=make('span','record-body'); const heading=make('span','record-heading');
     heading.append(make('span',`label-mark ${record.labelColor || 'black'}`),coloredId(record.id,record.labelColor,'record-id'),make('span','record-label',titleCase(record.status)));
     const meta=make('span','record-meta');meta.append(make('span','',crossingLabel(record.crossings)),make('strong','',kindLabel(record)));
-    const inv=make('span','record-invariant'); const entries=Object.entries(record.invariants||{}); const first=entries.find(([,v])=>v && v.value !== null && v.value !== undefined) || entries[0];
-    inv.append(make('b','',first ? first[0].replaceAll('_',' ') : 'Invariant'),document.createTextNode(first ? safeText(first[1]?.value) : 'Not available'));
+    const inv=make('span','record-invariant'); const entries=Object.entries(record.invariants||{}); const first=entries.find(([,v])=>v && (typeof v !== 'object' || v.value !== null && v.value !== undefined)) || entries[0];
+    const value=make('span','',first ? safeText(first[1] && typeof first[1]==='object' ? first[1].value : first[1]) : 'Not available');
+    inv.append(make('b','',first ? first[0].replaceAll('_',' ') : 'Invariant'),value);
+    if(first && first[1] && typeof first[1]==='object' && window.KnotoidMath) window.KnotoidMath.render(value, first[1].value, first[1].tex);
     body.append(heading,meta,inv);button.append(frame,body);button.addEventListener('click',()=>openRecord(record,button));return button;
   }
 
@@ -141,8 +147,10 @@
     if(src){const img=make('img');img.src=src;img.alt=`Diagram ${record.id}`;img.addEventListener('error',()=>{img.remove();diagram.append(make('span','diagram-placeholder','∿'));},{once:true});diagram.append(img)}else diagram.append(make('span','diagram-placeholder','∿'));left.append(diagram);
     const actions=make('div','detail-actions');if(src){const full=make('a','button button-quiet','Open full-size SVG');full.href=src;full.target='_blank';full.rel='noopener';actions.append(full)}actions.append(actionButton('Copy invariant values',()=>copyInvariants(record)),actionButton('Copy Gauss code',()=>copyGauss(record)),actionButton('Download record JSON',()=>downloadRecord(record)));left.append(actions,make('p','copy-feedback',''));
     const right=make('div');
-    const invPanel=make('section','detail-panel');invPanel.append(make('h3','',record.space==='spherical'?'Invariants':'Planar invariants'));
-    for(const descriptor of record._descriptor?.invariants||Object.keys(record.invariants||{}).map(key=>({key,label:titleCase(key)}))){const key=descriptor.key;const item=record.invariants?.[key];const row=make('p','math-value');row.append(make('span','',`${descriptor.label||titleCase(key)}: `),document.createTextNode(item && typeof item==='object'?safeText(item.value):safeText(item)));invPanel.append(row)}
+    const invPanel=make('section','detail-panel');invPanel.append(make('h3','','Invariants'));
+    invPanel.append(make('p','invariant-description','Values refer to the displayed orientation. Reversal counts are labelled separately; equal values do not prove equivalence.'));const guide=make('a','invariant-guide','Definitions and conventions');guide.href='invariants.html';guide.target='_blank';guide.rel='noopener';invPanel.append(guide);const declared=record._descriptor?.invariants||[]; const descriptors=[...declared];
+    for(const key of Object.keys(record.invariants||{})) if(!descriptors.some(d=>d.key===key)) descriptors.push({key,label:record.invariants[key]?.label||titleCase(key)});
+    for(const descriptor of descriptors){const key=descriptor.key;const item=record.invariants?.[key];const row=make('p','math-value');const val=item && typeof item==='object'?item.value:item;const label=make('span','invariant-label',`${descriptor.label||titleCase(key)}`);const value=make('span','invariant-value',(val==null&&item?.status==='not_applicable')?'Not applicable':safeText(val));row.append(label,value);if(item&&typeof item==='object'&&item.description)row.append(make('span','invariant-description',item.description));if(val!==null&&val!==undefined&&window.KnotoidMath)window.KnotoidMath.render(value, val, item&&typeof item==='object'?item.tex:null);invPanel.append(row)}
     right.append(invPanel);
     const gauss=record.gauss||{}; const gaussPanel=make('section','detail-panel');gaussPanel.append(make('h3','', 'Gauss data'));
     addDetailRow(gaussPanel,'Visits',Array.isArray(gauss.visits)?gauss.visits.join(' '):safeText(gauss.visits));addDetailRow(gaussPanel,'Signs',safeText(gauss.signs));

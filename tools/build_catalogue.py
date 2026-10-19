@@ -24,3 +24,8 @@ for space,folder,filename,maximum,keys in [('planar','plane','primes_5_crossings
 sources={k:{'file':Path(v['path']).name,'sha256':v['sha256']} for k,v in audit['sources'].items()}
 (out/'provenance.json').write_text(json.dumps({'sources':sources,'methodNotes':audit['method_notes'],'catalogueReconciliation':audit['catalogue_reconciliation']},indent=2)+'\n')
 print('Built',[(d['id']) for d in manifest['datasets']])
+
+# Reapply accepted proof resolutions after regenerating historical catalogue data.
+from apply_proof_overlay import apply as apply_proof_overlay
+if (a.site / "data/resolved-pairs.json").exists():
+ apply_proof_overlay(a.site)

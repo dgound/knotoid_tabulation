@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f3ed">
+  <title>Knotoid Atlas · Overview</title>
+  <link rel="stylesheet" href="styles.css?v=20261019-invariants">
+  <link rel="stylesheet" href="overview.css">
+  <link rel="stylesheet" href="vendor/katex/katex.min.css">
+  <script src="vendor/katex/katex.min.js" defer></script>
+  <script src="math.js" defer></script>
+  <script src="overview.js?v=20261019-statuses" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#overview">Skip to overview</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Knotoid Atlas home">
+      <img src="assets/brand-knotoid.svg" alt="" width="28" height="28" aria-hidden="true">
+      <span>Knotoid <em>Atlas</em></span>
+    </a>
+    <nav class="page-nav" aria-label="Pages">
+      <a href="index.html">Atlas</a>
+      <a href="overview.html" aria-current="page">Overview</a>
+    </nav>
+    <nav class="space-switch" aria-label="Diagram space">
+      <button class="space-option is-active" type="button" data-space="planar" aria-pressed="true">Planar</button>
+      <button class="space-option" type="button" data-space="spherical" aria-pressed="false">Spherical</button>
+    </nav>
+  </header>
+
+  <main id="overview" class="dashboard is-loading" aria-busy="true">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">Catalogue overview</p>
+      <h1 id="page-title">Overview</h1>
+      <p class="intro-copy">Counts, crossing profiles, and shared invariant values across the loaded catalogue.</p>
+      <div class="coverage-line" id="coverage-line" aria-live="polite">Loading catalogue…</div>
+    </section>
+
+    <div class="notice" id="notice" role="status" hidden></div>
+
+    <section class="filters" aria-label="Scope">
+      <label class="select-wrap"><span class="sr-only">Limit to a crossing number</span>
+        <select id="crossing-filter"><option value="">All crossings</option></select>
+      </label>
+      <button class="button button-quiet reset-button" id="reset-filters" type="button">Reset</button>
+      <p class="scope-note" id="scope-note" aria-live="polite"></p>
+      <a class="button button-quiet atlas-link" id="atlas-link" href="index.html">Browse in Atlas</a>
+    </section>
+
+    <section class="kpi-grid" id="kpi-grid" aria-label="Headline counts"></section>
+
+    <section class="chart-grid" id="chart-grid" aria-label="Charts"></section>
+
+    <section class="panel" id="collisions" aria-labelledby="collisions-title">
+      <div class="panel-head">
+        <div>
+          <h2 id="collisions-title">Shared invariant values</h2>
+          <p class="panel-sub">Diagrams listed together store an identical polynomial string. This is a candidate grouping only. Equal invariants do not establish equivalence and change no classification status.</p>
+        </div>
+        <div class="segmented" id="invariant-mode" role="group" aria-label="Group by invariant"></div>
+      </div>
+      <dl class="stat-strip" id="collision-stats"></dl>
+      <div id="collision-body"></div>
+      <div class="panel-actions" id="collision-actions"></div>
+    </section>
+
+    <section class="panel" id="datasets" aria-labelledby="datasets-title">
+      <div class="panel-head">
+        <div>
+          <h2 id="datasets-title">Datasets</h2>
+          <p class="panel-sub">Every dataset listed in the catalogue manifest, with what actually loaded.</p>
+        </div>
+      </div>
+      <div class="table-scroll" id="datasets-body"></div>
+    </section>
+
+    <section class="panel" id="provenance" aria-labelledby="provenance-title">
+      <div class="panel-head">
+        <div>
+          <h2 id="provenance-title">Provenance</h2>
+          <p class="panel-sub">Source files, content hashes, and method notes recorded with the catalogue data.</p>
+        </div>
+      </div>
+      <div id="provenance-body"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>Knotoid Atlas · Overview</span><span id="footer-coverage">Catalogue data</span></footer>
+  <div class="chart-tooltip" id="tooltip" role="tooltip" hidden></div>
+</body>
+</html>
