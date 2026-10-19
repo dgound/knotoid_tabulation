@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f3ed">
+  <title>Knotoid Atlas</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#catalogue">Skip to catalogue</a>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Knotoid Atlas home">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span></span>
+      <span>Knotoid <em>Atlas</em></span>
+    </a>
+    <nav class="space-switch" aria-label="Diagram space">
+      <button class="space-option is-active" type="button" data-space="planar" aria-pressed="true">Planar</button>
+      <button class="space-option" type="button" data-space="spherical" aria-pressed="false">Spherical</button>
+    </nav>
+  </header>
+
+  <main id="catalogue">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">A working catalogue</p>
+      <h1 id="page-title">Knotoid Atlas</h1>
+      <p class="intro-copy">Browse diagrams and their classification invariants.</p>
+      <div class="coverage-line" id="coverage-line" aria-live="polite">Loading catalogue…</div>
+    </section>
+
+    <section class="catalogue" aria-label="Diagram catalogue">
+      <div class="toolbar">
+        <label class="search-field">
+          <span class="sr-only">Search ID, Gauss code, or polynomial</span>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+          <input id="search" type="search" placeholder="Search ID, Gauss code, polynomial…" autocomplete="off">
+          <kbd>/</kbd>
+        </label>
+        <label class="select-wrap"><span class="sr-only">Filter by crossings</span>
+          <select id="crossing-filter"><option value="">All crossings</option></select>
+        </label>
+        <label class="select-wrap"><span class="sr-only">Filter by classification status</span>
+          <select id="status-filter">
+            <option value="">All statuses</option>
+            <option value="prime">Prime</option>
+            <option value="candidate_prime">Candidate prime</option>
+            <option value="composite">Composite</option>
+            <option value="not_prime">Not prime</option>
+          </select>
+        </label>
+        <label class="select-wrap sort-wrap"><span class="sr-only">Sort diagrams</span>
+          <select id="sort-filter">
+            <option value="cross-asc">Crossings: low to high</option>
+            <option value="cross-desc">Crossings: high to low</option>
+            <option value="name">Name: A to Z</option>
+          </select>
+        </label>
+        <button class="button button-quiet reset-button" id="reset-filters" type="button">Reset</button>
+        <button class="button export-button" id="export-filtered" type="button" disabled>Export JSON</button>
+      </div>
+
+      <div class="results-bar">
+        <p id="result-count" aria-live="polite">Loading diagrams…</p>
+        <div class="legend" aria-label="Diagram label colors">
+          <span><i class="legend-dot dot-black"></i>Other diagrams</span>
+          <span><i class="legend-dot dot-red"></i>Knot type</span>
+          <span data-planar-only><i class="legend-dot dot-blue"></i>Spherical representative</span>
+        </div>
+      </div>
+
+      <div class="notice" id="notice" role="status" hidden></div>
+      <div class="card-grid" id="card-grid" aria-live="polite" aria-busy="true"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <div class="empty-symbol" aria-hidden="true">∅</div>
+        <h2>No diagrams match</h2>
+        <p>Try a different search or clear your filters.</p>
+        <button class="button" type="button" data-reset>Clear filters</button>
+      </div>
+      <div class="pagination" id="pagination" hidden>
+        <button class="button button-quiet" id="previous-page" type="button">← Previous</button>
+        <span id="page-label"></span>
+        <button class="button button-quiet" id="next-page" type="button">Next →</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>Knotoid Atlas</span><span id="footer-coverage">Catalogue data</span></footer>
+
+  <dialog id="record-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-shell">
+      <button class="dialog-close" type="button" aria-label="Close details">×</button>
+      <div id="dialog-content"></div>
+    </div>
+  </dialog>
+</body>
+</html>

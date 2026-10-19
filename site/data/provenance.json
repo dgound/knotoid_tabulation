@@ -1,0 +1,81 @@
+{
+  "sources": {
+    "planar_authoritative": {
+      "file": "primes_5_crossings_plane.txt",
+      "sha256": "4b71a6985dced62aec558ef7bc37c172c080e950fc86baaed8347683d33ad823"
+    },
+    "planar_repo_snapshot": {
+      "file": "primes_5_crossings_plane.txt",
+      "sha256": "4b71a6985dced62aec558ef7bc37c172c080e950fc86baaed8347683d33ad823"
+    },
+    "sphere_authoritative": {
+      "file": "primes_6_crossings_sphere_with_external_region.txt",
+      "sha256": "21c77d579128531816b9d20c09f4855a53af56b2ae26e415beb1f35111679850"
+    },
+    "sphere_repo_snapshot": {
+      "file": "primes_6_crossings_sphere_with_external_region.txt",
+      "sha256": "21c77d579128531816b9d20c09f4855a53af56b2ae26e415beb1f35111679850"
+    },
+    "sphere_old_gc_catalog": {
+      "file": "primes_6_crossings_sphere.txt",
+      "sha256": "5ee00e48cc06ce58be73e3b447f182b60577cbf7c0174645487c00cf696e22fb"
+    },
+    "sphere_arrow_values": {
+      "file": "knotoid_names_sphere_arrow.txt",
+      "sha256": "9d7d7c8ae827ad2aa0c00d76fe903542d26fd5852109991884b2abdc9c2ff27b"
+    },
+    "knotoid_examples_readme": {
+      "file": "README",
+      "sha256": "09dcbb695743ba0b7879922cb5038dda3cd725343503e4b5c96821239733f301"
+    },
+    "classification_article": {
+      "file": "knotoid_class.tex",
+      "sha256": "52743f07473520d66a745ac6de9f5b308d5e606b6b338428b6672f6e03e33203"
+    },
+    "planar_targets": {
+      "file": "targets.tsv",
+      "sha256": "a65ac9f87fe5f456ff71ed02e71463670c9c7936d38eff0a64a8cbba83a0e61a"
+    },
+    "planar_partitions": {
+      "file": "partitions.tsv",
+      "sha256": "b3c8d98459c4c1070ec2103acf60f7831ee1763631d30a07aa8841b03675f079"
+    },
+    "planar_preparation_metadata": {
+      "file": "preparation.json",
+      "sha256": "490a3e2da3fb477cc27489ae8fd8a198a10cd7f2ad385bf23675ad87fc779aea"
+    },
+    "planar_top_level_catalogue": {
+      "file": "primes_5_crossings_plane.txt",
+      "sha256": "4b71a6985dced62aec558ef7bc37c172c080e950fc86baaed8347683d33ad823"
+    },
+    "planar_old_final_list": {
+      "file": "primes_5_crossings_plane.txt",
+      "sha256": "4b71a6985dced62aec558ef7bc37c172c080e950fc86baaed8347683d33ad823"
+    },
+    "sphere_old_arrow_values": {
+      "file": "knotoid_names_arrow_polynomial.txt",
+      "sha256": "9d7d7c8ae827ad2aa0c00d76fe903542d26fd5852109991884b2abdc9c2ff27b"
+    },
+    "planar_raw_frontier": {
+      "file": "planar_gauss_up_to_6_loop_arrow_and_dbc_frontier.tsv",
+      "sha256": "c773cc1e714669c276bf74e06c71563b298df3716c672f7caa9ce2d68d3ca38a"
+    }
+  },
+  "methodNotes": [
+    "Direct planar invariant strings come from the unique raw frontier row matching the complete named catalogue triple (Gauss code, signs, exterior arcs); source_row is the data-row ordinal after the header.",
+    "The raw frontier has 16,568,416 data rows; all 1,137 named planar triples matched exactly once, with no unmatched triples or conflicting values.",
+    "Preparation target and partition IDs are included only as classification context. prepare.rs reduces R1/R2 then canonicalizes among permitted symmetries; partitions.tsv may repeat a partition_id for multiple polynomial pairs, and targets.tsv does not retain a target-to-original-key mapping. Those partition strings are not used as per-record invariant values.",
+    "Spherical values use the arrow polynomial, as specified in the classification article; no planar invariant was assigned to spherical records.",
+    "Polynomial strings are copied verbatim. Matching invariant values do not prove diagram equivalence."
+  ],
+  "catalogueReconciliation": {
+    "planar_authoritative_and_repo_snapshot_byte_identical": true,
+    "planar_status_counts": {
+      "candidate_prime": 12,
+      "prime": 1125
+    },
+    "note": "The Switchdrive source and repository snapshot both contain 12 candidate_prime entries; do not promote them to prime.",
+    "sphere_authoritative_and_repo_snapshot_byte_identical": true,
+    "all_four_planar_catalogue_copies_byte_identical": true
+  }
+}

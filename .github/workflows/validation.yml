@@ -1,0 +1,40 @@
+name: Validate Knotoid Atlas catalogue
+
+on:
+  pull_request:
+    paths:
+      - 'site/data/**'
+      - 'site/assets/**'
+      - 'site/app.js'
+      - 'site/index.html'
+      - 'site/styles.css'
+      - 'tools/**'
+      - '.github/workflows/validation.yml'
+  push:
+    paths:
+      - 'site/data/**'
+      - 'site/assets/**'
+      - 'site/app.js'
+      - 'site/index.html'
+      - 'site/styles.css'
+      - 'tools/**'
+      - '.github/workflows/validation.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Validate catalogue
+        run: python tools/validate_catalogue.py
+      - name: Run validator tests
+        run: python -m unittest discover -s tools/tests

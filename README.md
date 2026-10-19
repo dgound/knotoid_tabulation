@@ -73,3 +73,11 @@ by Knoto-ID; this note records provenance and does not make a licensing claim.
 
 The affine proof note in `docs/` cites the public sources it invokes and
 identifies which planar-knotoid extension is supplied in the note itself.
+
+## Catalogue dashboard
+
+The static dashboard in [site/](site/README.md) displays planar and spherical diagrams with their classification invariants. It includes 1,137 planar entries through five crossings and 156 spherical entries through six crossings, with the original catalogue statuses and diagram colors preserved.
+
+Preview with `python3 -m http.server 8000 --directory site`, then open http://localhost:8000. Validate with `python3 tools/validate_catalogue.py` and `python3 -m unittest discover -s tools/tests`. New crossing ranges are added through `site/data/manifest.json`; see the site README for the schema and provenance conventions.
+
+The Pages workflow is manual-only. No deployment is triggered by a push. Confirm the intended public audience and configure GitHub Pages before dispatching it.
