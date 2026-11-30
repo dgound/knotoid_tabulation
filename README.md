@@ -60,6 +60,25 @@ with `python3 tests/fixtures/build_affine_fixture.py`; its independent
 standard-library solver and published input records are in
 `tests/reference/affine_reference.py`.
 
+## Reproducible proof checks
+
+The portable proof packages and their verification record are in
+[`proofs/planar_up_to_five/README.md`](proofs/planar_up_to_five/README.md) and
+[`proofs/planar_up_to_five/VALIDATION.md`](proofs/planar_up_to_five/VALIDATION.md).
+Run the complete suite with:
+
+```sh
+sh proofs/planar_up_to_five/run.sh all /absolute/new-output-directory
+```
+
+The bounded suite has passed all 23 stages, including the four planar
+five-crossing pair checks and reconciliation of the 1,137-entry planar
+catalogue through five crossings. Catalogue entries are not necessarily
+distinct isotopy classes. Each stage has a hard 256 MiB address-space limit;
+see the package validation record for the observed counts and the proof notes
+for claim boundaries. These finite computations are not machine-checked formal
+proofs.
+
 ## Provenance and licensing
 
 The code was copied from the `rust/` crate in

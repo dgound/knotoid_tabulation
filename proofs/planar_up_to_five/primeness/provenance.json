@@ -1,0 +1,138 @@
+{
+  "schema": "knotoid-primeness-repro-provenance-v1",
+  "source_repositories": {
+    "classification_code": {
+      "commit": "c1c870c57ecd3be4d52d019fadd886796e5c1d56",
+      "scope": "vendored independent replay modules; generator and catalogue bytes in the fixture archive"
+    },
+    "composite_audit_20261129": {
+      "scope": "proof notes, certificates, raw finite forest/factor records, and replay scripts; archived files have per-member SHA256 records"
+    }
+  },
+  "fixture_archive": {
+    "path": "data/fixtures.tar.gz",
+    "sha256": "29f07cc6fc2d19b59f892188610dc89922dbae76b49021928f92a9fd601c442d",
+    "bytes": 11828327,
+    "uncompressed_fixture_manifest": "data/fixture_manifest.json"
+  },
+  "ported_replay_scripts": {
+    "scripts/audit/verify_products.py": {
+      "source": "verify_products.py",
+      "sha256": "99ffdb113ee46d89c7b57945edeea4711395335a9981118ae8259d6a37553e19",
+      "staged_sha256": "bcbbf46fa1883629b7bed507c93d7d9d56eb8162a2c27e87e7d1511a1f4fa30c"
+    },
+    "scripts/audit/verify_local_knots.py": {
+      "source": "verify_local_knots.py",
+      "sha256": "f2fdeb22e8370fd50a3213fad385b292a6f6085af1e58bd4ea943e0781c53e42",
+      "staged_sha256": "8e4c7170e6ef92653071534487923f2b6904248798f00c76020a1bf13a619c74"
+    },
+    "scripts/audit/height_closure/verify_closures.py": {
+      "source": "height_closure/verify_closures.py",
+      "sha256": "080f81d4f3f02998ac2596a9e1d4272bd1182dfe66c4fd9efe3c48194243dcc0",
+      "staged_sha256": "95e7d7475c4ba4a9b46f982e9857b5e243e687842c2acc0c6bec1fc9bcf461f8"
+    },
+    "scripts/audit/height_closure/height_closure_audit.py": {
+      "source": "height_closure/height_closure_audit.py",
+      "sha256": "16f411c56befebd466fa9481909c5f23f700ae74c7bada3f3a43074526e54cff",
+      "staged_sha256": "23363cb075d9e8d6b06438479c6a6866a70ccd6ce8bd23061efe6c5dbc1b7b74"
+    },
+    "scripts/audit/invariant_products/verify_divisibility.py": {
+      "source": "invariant_products/verify_divisibility.py",
+      "sha256": "3837f924fc32d8d9883cf47863cca5ec1528f3029e4de1022e217ad1b4879ec4",
+      "staged_sha256": "659b718ea31a4ad91d62acd91772f8b5c357224fe2d4ec45a4d82ea28cdcccc5"
+    },
+    "scripts/audit/invariant_products/independent_replay.py": {
+      "source": "invariant_products/independent_replay.py",
+      "sha256": "442614c8b4f92f168b889882429086dd1bdf810027a71b2d4af19847b264ca81",
+      "staged_sha256": "b3e44ebc53e878c0dd2b9d3b540131ae1460184863d1bdf551c9e43780a4894b"
+    },
+    "scripts/audit/invariant_products/check_alternating_closures.py": {
+      "source": "invariant_products/check_alternating_closures.py",
+      "sha256": "c750dbe774cd338d3491569070adfd12fc62bbc595d1944e26156b8b85a3a784",
+      "staged_sha256": "d034caf9ad507f739b1534aded12611025f1d01bdccfef89f37ae508433839fc"
+    },
+    "scripts/audit/missing_connections/verify_connections.py": {
+      "source": "missing_connections/verify_connections.py",
+      "sha256": "c17748334879665c4bd24250a16de99ae3ed51c681ce27b32a07b632267ba025",
+      "staged_sha256": "0863c27eec210f335940523844445e622591022c4278d5036f731c230d1caa17"
+    },
+    "scripts/audit/remaining_primality/check_paths.py": {
+      "source": "remaining_primality/check_paths.py",
+      "sha256": "b1a710020bc3ea61037ddc5ca76584c749bd044d80a91160284953c30f20a68c",
+      "staged_sha256": "2e4931cfc003044bf8fa32f896f2bde625371f045070e47e7f39c5b1675aa629"
+    },
+    "scripts/audit/remaining_primality/verify_new_proofs.py": {
+      "source": "remaining_primality/verify_new_proofs.py",
+      "sha256": "784ece7916feb945e9f8b1d1e2fc1279492b902dacf1253bd27939c35adbc1f2",
+      "staged_sha256": "4ded57b0a60ce96928faca615d9c237d3a9b423ca84c692db614488fed632f80"
+    },
+    "scripts/audit/remaining_primality/verify_lift_proofs.py": {
+      "source": "remaining_primality/verify_lift_proofs.py",
+      "sha256": "a83467e29d497a133412113fb639efd012aa7b8673513b3cc4a9e543fcbd9a2f",
+      "staged_sha256": "066b26d404eb218bbafa9e2b48c61109a9c4cac567e64530b122c3fda0f66ff1"
+    },
+    "scripts/audit/remaining_primality/verify_positive_alexander.py": {
+      "source": "remaining_primality/verify_positive_alexander.py",
+      "sha256": "ca3257dadd56908435703c716bcd8adfdedf8d9ec764d5a81cae1ac3fc681db4",
+      "staged_sha256": "6ddefab2e8b73eed0347123654ba63cea0f1bebc3871bfabbfb7782b6114400c"
+    },
+    "scripts/audit/remaining_primality/verify_bridge_primality.py": {
+      "source": "remaining_primality/verify_bridge_primality.py",
+      "sha256": "26f3563b718812e6b9a9cc0620633c0cd3fa8cfa78cfef8081a2c96859c94570",
+      "staged_sha256": "3e9dc6da5163144d0f5cba1a4d3b18f9f01b15f048dedd3cd0fca4f7349f3244"
+    }
+  },
+  "vendored_module_hashes": {
+    "tools/knotoid_plot/__init__.py": {
+      "source_sha256": "5f92cd170d92a8f6422cb180f2841d7e7e553598ae86553a2905485129dfa6ee",
+      "staged_sha256": "5f92cd170d92a8f6422cb180f2841d7e7e553598ae86553a2905485129dfa6ee"
+    },
+    "tools/knotoid_plot/model.py": {
+      "source_sha256": "e69d071fa70339b30228d1c9af725916bdbc89aa25dea995ad933d7edf4c96e5",
+      "staged_sha256": "e69d071fa70339b30228d1c9af725916bdbc89aa25dea995ad933d7edf4c96e5"
+    },
+    "tools/lower_crossing/__init__.py": {
+      "source_sha256": "96e90c9144586bcf64f811edb1e67d452a7ba459e2a131cb569b0be717932388",
+      "staged_sha256": "96e90c9144586bcf64f811edb1e67d452a7ba459e2a131cb569b0be717932388"
+    },
+    "tools/lower_crossing/polynomials.py": {
+      "source_sha256": "d5ae71aa1bf14dfdd926217b4a42157927983df91a00a607685a26e60308ae00",
+      "staged_sha256": "d5ae71aa1bf14dfdd926217b4a42157927983df91a00a607685a26e60308ae00"
+    },
+    "tools/gauss_rules/verify.py": {
+      "source_sha256": "ac5b265d9ce45a265c765e7a64171850de7186a7c4b3738365ab7f15111723ad",
+      "staged_sha256": "ac5b265d9ce45a265c765e7a64171850de7186a7c4b3738365ab7f15111723ad"
+    },
+    "tools/unresolved_obstructions/__init__.py": {
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "staged_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tools/unresolved_obstructions/signed_height.py": {
+      "source_sha256": "ca1b5b2fc654a7e846373992771095a5d68fadfa35dad72ab60b219eb7150dd5",
+      "staged_sha256": "ca1b5b2fc654a7e846373992771095a5d68fadfa35dad72ab60b219eb7150dd5"
+    }
+  },
+  "additional_scripts": {
+    "scripts/audit/prepare_fixtures.py": {
+      "staged_sha256": "3c8245398231c2e833293dfa5231524555e2f150af4bfe2c9b5571df4e776c8c",
+      "role": "safe archive extraction and per-member hash validation"
+    },
+    "scripts/audit/verify_baseline.py": {
+      "staged_sha256": "de1f4d09af9cfb6e52902cf03c2db9402fb53a68eb0d7742960f23d3bff173e6",
+      "role": "bounded forest path replay for baseline and endpoint refs"
+    },
+    "scripts/audit/remaining_primality/verify_seeds.py": {
+      "staged_sha256": "9e755a11ed06e42fef62b22725eff6effe92d70cc5890f85974c4061ef6342bb",
+      "role": "fresh seed certificate replay and catalog binding"
+    },
+    "scripts/audit/remaining_primality/endpoint_refs.py": {
+      "staged_sha256": "d62f659197ecec5b823a8c0fd1669b5a8c08480fd4cd988eb0f6eba8e7637426",
+      "role": "fresh baseline and connection reference mapping"
+    },
+    "scripts/audit/remaining_primality/reconcile.py": {
+      "staged_sha256": "f2b6c94b030ccc9111bc79eaf57bf181ae353c9c08ee40ae08a1f818972fd8f5",
+      "role": "exact catalogue union, certificate routes, and transfer checks"
+    }
+  },
+  "runtime_path_policy": "All execution paths are package-relative. Source-machine absolute paths are not runtime dependencies."
+}

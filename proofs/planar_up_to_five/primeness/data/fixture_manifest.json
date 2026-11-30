@@ -1,0 +1,253 @@
+{
+  "schema": "knotoid-primeness-fixture-manifest-v1",
+  "archive": "data/fixtures.tar.gz",
+  "archive_bytes": 11828327,
+  "archive_sha256": "29f07cc6fc2d19b59f892188610dc89922dbae76b49021928f92a9fd601c442d",
+  "members": [
+    {
+      "path": "component_labels.tsv",
+      "bytes": 9880405,
+      "sha256": "ed2c97eca7d9e943858903cdd4960f4983673b9d1bdbcce8312c03eb6ccc31d1"
+    },
+    {
+      "path": "sphere_trivial_components.json",
+      "bytes": 86570,
+      "sha256": "d73f4769dcf6dcec8e5b31b3c4ebb21d04f4593678510529fc19b69bab9e5bb6"
+    },
+    {
+      "path": "sphere_trivial_reps_original_invariants.jsonl",
+      "bytes": 212201,
+      "sha256": "69097844f4409bd741d803c8b0c3a304d8dfdcab97baa21e40c2a9716085d8d0"
+    },
+    {
+      "path": "verified_sphere_trivial.json",
+      "bytes": 25853,
+      "sha256": "3a9a128091a0eb023f5d3ae876823536633a8eb964693abd33291fd29726f372"
+    },
+    {
+      "path": "verified_forest.json",
+      "bytes": 1123,
+      "sha256": "c15eb7d839e7d3de50b6cd81a71dae77883139be694c7bfc9bb5cc0ade60c8cc"
+    },
+    {
+      "path": "verified_triviality.json",
+      "bytes": 148,
+      "sha256": "fa2d8f2af1f5156381179771d9a3cc971585b2dfd2a0d1d3223c9b73ce166b61"
+    },
+    {
+      "path": "verified_through5.json",
+      "bytes": 430,
+      "sha256": "7993b5e95e50e9ad083e5d3bccef83182f7b63ce17e415742adeba2b82de7054"
+    },
+    {
+      "path": "verified_local_knots.json",
+      "bytes": 252,
+      "sha256": "f5d0a9fbe74f67b3dae04b5f3b8ac4407e747cccd0566ceafa0cc4f00b5804d9"
+    },
+    {
+      "path": "inventory/manifest.json",
+      "bytes": 4048,
+      "sha256": "e3458cf952150704d0b7e65a60243ca7eb4dc48c03c8462b1a5c1d1d61c8cc7d"
+    },
+    {
+      "path": "inventory/forest_all_le5_v2_manifest.json",
+      "bytes": 934,
+      "sha256": "ba9977ba0e51e9722779497b093bf22a6300d51b6b81440af8a883f5d8575b76"
+    },
+    {
+      "path": "inventory/forest_all_le5_v2.jsonl",
+      "bytes": 85476094,
+      "sha256": "1249cb241c3bdf0440cc25ea171ee24ca7206a0ac324999071322784089c2efc"
+    },
+    {
+      "path": "inventory/factor_invariants.jsonl",
+      "bytes": 19466178,
+      "sha256": "5fd5fcf3d86762396c9daa97318dd2c7b3d232f12c4a7c50a45f69e50a4caa3d"
+    },
+    {
+      "path": "inventory/triviality_results.json",
+      "bytes": 4288386,
+      "sha256": "e37871e68c4ae3558c91349a20d0d82d5865e3ea284bec6afb1200f3581920f0"
+    },
+    {
+      "path": "cuts/products_through5.jsonl",
+      "bytes": 18715600,
+      "sha256": "b5bb2bd475bb408fc985afcdb072b8732f9aabbb57f96ffa3be0f54f46add31b"
+    },
+    {
+      "path": "cuts/local_knot_insertions_through5.jsonl",
+      "bytes": 522768,
+      "sha256": "13bb6368731f14ebdb8f72540ac644daca57b00989294cd297da74394d5267f9"
+    },
+    {
+      "path": "height_closure/certified_spherical_seeds.json",
+      "bytes": 55697,
+      "sha256": "b8df7a5e2cd5e38ae9743f433d438e32d691a226e499ca02d61e112d0de1c1b4"
+    },
+    {
+      "path": "height_closure/height_closure_summary.json",
+      "bytes": 163026,
+      "sha256": "5f225c3a4d5579e42019a981e40ae9d0974fd1a84f7e4b6574b3aced22cb4d69"
+    },
+    {
+      "path": "height_closure/unknot_closure_reductions.jsonl",
+      "bytes": 5445,
+      "sha256": "921421eaba65810758c3741c934066b8d3eb88031c0903a4f3ceb63cc252fe77"
+    },
+    {
+      "path": "height_closure/prime_alternating_closure_certificates.jsonl",
+      "bytes": 8657,
+      "sha256": "0387a136d17d86a6fd2d5c6cf30997455c5d1006df048ffc748c189f25ff288a"
+    },
+    {
+      "path": "height_closure/verified_closures.json",
+      "bytes": 370,
+      "sha256": "8fc88b95ea9d8ed1764488b136457f21e94fe35d6b87f7306afe20f7e93b474a"
+    },
+    {
+      "path": "height_closure/verified_prime_closures.json",
+      "bytes": 401,
+      "sha256": "f1173ebb73e6cffd159a8e7d498f0dc905915f98bec34c7b5c248aa2a132f530"
+    },
+    {
+      "path": "invariant_products/independent_divisibility.json",
+      "bytes": 1153498,
+      "sha256": "eee3d2ae57985bf2021270834f851f9791ee469e9e59376b9c66b9350b9a44dd"
+    },
+    {
+      "path": "invariant_products/verified_independent_divisibility.json",
+      "bytes": 58152,
+      "sha256": "ded1f9f127ebffd83d2eeab0b16a76e32da6497dd88cbc962765abfd50a31292"
+    },
+    {
+      "path": "invariant_products/alternating_closure_certificates.json",
+      "bytes": 7180,
+      "sha256": "d854ad046fc333788c472d9ff077473e02f745eb48f782a710a1f6df0a9066b5"
+    },
+    {
+      "path": "invariant_products/loop_arrow_first_product.json",
+      "bytes": 889,
+      "sha256": "dfa7e78872e89f65091b572cc66a0241f94cb8b63fff4d5fac1559afd814d3ff"
+    },
+    {
+      "path": "missing_connections/paths.json",
+      "bytes": 3524483,
+      "sha256": "d15f9520f28fefb6375577348959d15ead3450b603a4489f33197ab2938d7b74"
+    },
+    {
+      "path": "missing_connections/verified_connections.json",
+      "bytes": 4278,
+      "sha256": "60b318adb09a09e29261ac6ff5f6cb91bfde12d2e6a84f5fc7eccbdafb04f334"
+    },
+    {
+      "path": "remaining_primality/complete_prime_coverage.json",
+      "bytes": 205290,
+      "sha256": "b935baa3f2be2b064459f3c313d1be0ee3eb55938ed64dbae29d3f0f18b3709a"
+    },
+    {
+      "path": "remaining_primality/remaining_inventory.json",
+      "bytes": 390654,
+      "sha256": "19f655397129dc4193643a885ad25da56a1a1770d493bb77951d38647e8e6e7a"
+    },
+    {
+      "path": "remaining_primality/verified_new_proofs.json",
+      "bytes": 9908,
+      "sha256": "e862b6538e6aba3acc421c32ca96af81006bcf73dea5d8b32886143ff6d1ee8f"
+    },
+    {
+      "path": "remaining_primality/verified_lift_proofs.json",
+      "bytes": 2387,
+      "sha256": "56ba41d196bca1ac50b485771730896d11703f82fe7808c11edc48cef6bb9054"
+    },
+    {
+      "path": "remaining_primality/verified_positive_alexander.json",
+      "bytes": 2775,
+      "sha256": "910ac1a2aafa091ebc6c60cd2d072dac5f908685fb75230a8d630c5385849642"
+    },
+    {
+      "path": "remaining_primality/verified_bridge_primality.json",
+      "bytes": 25885,
+      "sha256": "6783a5d2c53e1f726b1cddb4020e192898a34f39aef43e4b3bc8aff8c3d86313"
+    },
+    {
+      "path": "remaining_primality/switch_paths.json",
+      "bytes": 24888,
+      "sha256": "195426e2c3b29fd5a5a09ca50ea2f261d81d64912e94ff82579ccf1df24b2abc"
+    },
+    {
+      "path": "remaining_primality/switch_path_bindings.json",
+      "bytes": 5534,
+      "sha256": "29db6bd931d60373fb92534b35e448cb71bf6d773394f56856428f71cbdde859"
+    },
+    {
+      "path": "remaining_primality/factor_paths.json",
+      "bytes": 13526,
+      "sha256": "54d516a829a9aa6acc04d5a03dd3611427100db0dc1fbf39cbdd3f39cb16eebe"
+    },
+    {
+      "path": "remaining_primality/factor_path_bindings.json",
+      "bytes": 8721,
+      "sha256": "87a57319bbf3a20897141c146d047f69d2558c84d0a417e0c490997a5529316b"
+    },
+    {
+      "path": "remaining_primality/lift_screen.json",
+      "bytes": 31894,
+      "sha256": "605402ffa31da0dce5dd0a50a6c7b43a4f7d82d2ed955a0cf302ea9bfd607dde"
+    },
+    {
+      "path": "remaining_primality/lift_prime_search.json",
+      "bytes": 32390,
+      "sha256": "a5ba3822dbe297f2a8c6927f67f3cb5b0077196e73a73bbd8a4e528216d3cb05"
+    },
+    {
+      "path": "remaining_primality/alexander_genus_screen.json",
+      "bytes": 118954,
+      "sha256": "2c3f8cd57521a7df0044c8d745aae56c53656d957c8a03c6727151c358989d75"
+    },
+    {
+      "path": "remaining_primality/wirtinger_bridge_screen.json",
+      "bytes": 17746,
+      "sha256": "82bdcea42b391652335930ab451efdcccf3aa4307d798840e688d29631843dc1"
+    },
+    {
+      "path": "remaining_primality/PROOF.md",
+      "bytes": 6721,
+      "sha256": "7bb279a09ec5f1254c79e7324393f116209a31f4341313aa432773318bf2383b"
+    },
+    {
+      "path": "remaining_primality/LIFT_PROOF.md",
+      "bytes": 6889,
+      "sha256": "c9e1bca88cf013d8c8f48e8acdcdee9bfc909fb66e626bc04528f27843762652"
+    },
+    {
+      "path": "remaining_primality/BRIDGE_PROOF.md",
+      "bytes": 5639,
+      "sha256": "2cbe9ba7eae24baddde14866f236549a070129d0a5a6d923c9a58c35251332e4"
+    },
+    {
+      "path": "remaining_primality/RESULTS.md",
+      "bytes": 2788,
+      "sha256": "55c949ee6331da612e1856fe6ea8d9d2bd9441594845d87f8b458af3865e754c"
+    },
+    {
+      "path": "output/lower_crossing_20261003/._generator_5_plane.tsv",
+      "bytes": 163,
+      "sha256": "54effb97085415d129260ad6240bcb24bd706145ded83226cdbc46c5ca35b332"
+    },
+    {
+      "path": "output/lower_crossing_20261003/generator_5_plane.tsv",
+      "bytes": 30660784,
+      "sha256": "5e1501f6f2a8df2f7b78dad62e7ccd97fd273a56dcc4a3efaa95764c4b22aa6c"
+    },
+    {
+      "path": "output/manuscript_integration_20261002/figures/plane/._primes_5_crossings_plane.txt",
+      "bytes": 671,
+      "sha256": "c4e1661a542079f30fdd8deacdee9a2074eb4c9aa54357ad8379ba5b6a1e5e46"
+    },
+    {
+      "path": "output/manuscript_integration_20261002/figures/plane/primes_5_crossings_plane.txt",
+      "bytes": 78722,
+      "sha256": "4b71a6985dced62aec558ef7bc37c172c080e950fc86baaed8347683d33ad823"
+    }
+  ]
+}

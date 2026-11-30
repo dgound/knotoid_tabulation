@@ -1,0 +1,132 @@
+{
+  "format_version": 1,
+  "purpose": "Four planar knotoid pair proof reproducibility source provenance",
+  "sources": [
+    {
+      "staged_path": "biquandle_certificates/tools/conversion_audit.py",
+      "source_path": "/Users/dimos/Documents/GitHub/knotoid_classification_code/biquandle_certificates/tools/conversion_audit.py",
+      "source_sha256": "fc40c6a38a4cedf7b95e851fdc76c607e951c7596c98d5cb43db96683d194e55",
+      "staged_sha256": "fc40c6a38a4cedf7b95e851fdc76c607e951c7596c98d5cb43db96683d194e55",
+      "byte_identical": true
+    },
+    {
+      "staged_path": "manuscript_snapshot/proofs_calculations.tex",
+      "source_path": "/Users/dimos/switchdrive/research/current research/classification/arxiv/proofs_calculations.tex",
+      "source_sha256": "0fb0a83ad83a88afa21167c202dd92ebe0b3cf04b62421a454b56ff38453ba04",
+      "staged_sha256": "0fb0a83ad83a88afa21167c202dd92ebe0b3cf04b62421a454b56ff38453ba04",
+      "byte_identical": true
+    },
+    {
+      "staged_path": "tmp/independent_equivalence/AFFINE_COLORING_PROOF.md",
+      "source_path": "/Users/dimos/Documents/GitHub/knotoid_classification_code/tmp/independent_equivalence/AFFINE_COLORING_PROOF.md",
+      "source_sha256": "417a1472383c16147533b5e70cc94a8c541edfb80317fd662e39b03060c470b7",
+      "staged_sha256": "417a1472383c16147533b5e70cc94a8c541edfb80317fd662e39b03060c470b7",
+      "byte_identical": true
+    },
+    {
+      "staged_path": "tmp/independent_equivalence/affine_orbit_audit.py",
+      "source_path": "/Users/dimos/Documents/GitHub/knotoid_classification_code/tmp/independent_equivalence/affine_orbit_audit.py",
+      "source_sha256": "fa8c2c1a6ed920628ff7c5ed0e42aa072fdd03a7c1219598bc4f1a0bf9942183",
+      "staged_sha256": "fa8c2c1a6ed920628ff7c5ed0e42aa072fdd03a7c1219598bc4f1a0bf9942183",
+      "byte_identical": true
+    },
+    {
+      "staged_path": "tmp/independent_equivalence/independent_final_audit/crosscheck.py",
+      "source_path": "/Users/dimos/Documents/GitHub/knotoid_classification_code/tmp/independent_equivalence/independent_final_audit/crosscheck.py",
+      "source_sha256": "6409b39f0cd9952eda25250324665cf4112f83f1b992f8fe5b8bc0e5efc9907c",
+      "staged_sha256": "6409b39f0cd9952eda25250324665cf4112f83f1b992f8fe5b8bc0e5efc9907c",
+      "byte_identical": true
+    },
+    {
+      "staged_path": "tmp/independent_equivalence/independent_final_audit/diagram_audit.py",
+      "source_path": "/Users/dimos/Documents/GitHub/knotoid_classification_code/tmp/independent_equivalence/independent_final_audit/diagram_audit.py",
+      "source_sha256": "a6e5dd5b1551f738f39902f629826c55861e552912680fbfb130b5752cd6e028",
+      "staged_sha256": "a6e5dd5b1551f738f39902f629826c55861e552912680fbfb130b5752cd6e028",
+      "byte_identical": true
+    },
+    {
+      "staged_path": "tmp/independent_equivalence/independent_final_audit/reduction_audit.py",
+      "source_path": "/Users/dimos/Documents/GitHub/knotoid_classification_code/tmp/independent_equivalence/independent_final_audit/reduction_audit.py",
+      "source_sha256": "b01f5bcd71129b0ad4033130bc42977b487c7945e3ac026dfa9f85b81f4969bf",
+      "staged_sha256": "b01f5bcd71129b0ad4033130bc42977b487c7945e3ac026dfa9f85b81f4969bf",
+      "byte_identical": true
+    },
+    {
+      "staged_path": "tmp/independent_equivalence/independent_final_audit/s5_independent_audit.py",
+      "source_path": "/Users/dimos/Documents/GitHub/knotoid_classification_code/tmp/independent_equivalence/independent_final_audit/s5_independent_audit.py",
+      "source_sha256": "a5cfc92c23eda8f701104152efc563c5e8aa8d402b0c6248c6bca4c9cc069a93",
+      "staged_sha256": "a5cfc92c23eda8f701104152efc563c5e8aa8d402b0c6248c6bca4c9cc069a93",
+      "byte_identical": true
+    },
+    {
+      "staged_path": "tmp/independent_equivalence/independent_final_audit/s6_independent_audit.py",
+      "source_path": "/Users/dimos/Documents/GitHub/knotoid_classification_code/tmp/independent_equivalence/independent_final_audit/s6_independent_audit.py",
+      "source_sha256": "f30f7b2b910059c6bebac2a565dc22f416250ba4a2961e0c85990ddc921b5727",
+      "staged_sha256": "f30f7b2b910059c6bebac2a565dc22f416250ba4a2961e0c85990ddc921b5727",
+      "byte_identical": true
+    },
+    {
+      "staged_path": "tmp/independent_equivalence/theta_diagrams.json",
+      "source_path": "/Users/dimos/Documents/GitHub/knotoid_classification_code/tmp/independent_equivalence/theta_diagrams.json",
+      "source_sha256": "31ae5271d0a181d5318511dd664764025ecfbdd20617ffab04548d905b341371",
+      "staged_sha256": "31ae5271d0a181d5318511dd664764025ecfbdd20617ffab04548d905b341371",
+      "byte_identical": true
+    },
+    {
+      "staged_path": "tmp/independent_equivalence/unified_theta_proof/audit_new_pairs.py",
+      "source_path": "/Users/dimos/Documents/GitHub/knotoid_classification_code/tmp/independent_equivalence/unified_theta_proof/audit_new_pairs.py",
+      "source_sha256": "1401a8151dcb60cb7eaad5b111be8bbf28a8319c84515502cbbbd9e6d3a0974f",
+      "staged_sha256": "1401a8151dcb60cb7eaad5b111be8bbf28a8319c84515502cbbbd9e6d3a0974f",
+      "byte_identical": true
+    },
+    {
+      "staged_path": "tmp/independent_equivalence/unified_theta_proof/check_manuscript.py",
+      "source_path": "/Users/dimos/Documents/GitHub/knotoid_classification_code/tmp/independent_equivalence/unified_theta_proof/check_manuscript.py",
+      "source_sha256": "99719582b18ebf3c81c88c9bfd2cc4c7db944af94a662f5e32a7ee5bba6c8917",
+      "staged_sha256": "99719582b18ebf3c81c88c9bfd2cc4c7db944af94a662f5e32a7ee5bba6c8917",
+      "byte_identical": true
+    },
+    {
+      "staged_path": "tmp/independent_equivalence/unified_theta_proof/head_certificates.py",
+      "source_path": "/Users/dimos/Documents/GitHub/knotoid_classification_code/tmp/independent_equivalence/unified_theta_proof/head_certificates.py",
+      "source_sha256": "93b2df195ac24755afa4033d0083f6fb6a9914ab21482a67a344f8559f7826e0",
+      "staged_sha256": "93b2df195ac24755afa4033d0083f6fb6a9914ab21482a67a344f8559f7826e0",
+      "byte_identical": true
+    },
+    {
+      "staged_path": "tmp/independent_equivalence/unified_theta_proof/main_theorem.tex",
+      "source_path": "/Users/dimos/Documents/GitHub/knotoid_classification_code/tmp/independent_equivalence/unified_theta_proof/main_theorem.tex",
+      "source_sha256": "7b36fb3b17ee19f7682f72a8090cf3c8977ea63262fab9c732c1d820b03f78b4",
+      "staged_sha256": "7b36fb3b17ee19f7682f72a8090cf3c8977ea63262fab9c732c1d820b03f78b4",
+      "byte_identical": true
+    },
+    {
+      "staged_path": "tmp/independent_equivalence/unified_theta_proof/proofs_calculations.tex",
+      "source_path": "/Users/dimos/Documents/GitHub/knotoid_classification_code/tmp/independent_equivalence/unified_theta_proof/proofs_calculations.tex",
+      "source_sha256": "c80ba5973841e35ba1d80e820c6ef2278bf6ef72918f272fe432cbba0da0c013",
+      "staged_sha256": "c80ba5973841e35ba1d80e820c6ef2278bf6ef72918f272fe432cbba0da0c013",
+      "byte_identical": true
+    },
+    {
+      "staged_path": "tmp/independent_equivalence/unified_theta_proof/source_geometry.py",
+      "source_path": "/Users/dimos/Documents/GitHub/knotoid_classification_code/tmp/independent_equivalence/unified_theta_proof/source_geometry.py",
+      "source_sha256": "41a7aab9becdec46725c27949c114dfcfcaa5489e58cfc2ce4f381a788b39a10",
+      "staged_sha256": "41a7aab9becdec46725c27949c114dfcfcaa5489e58cfc2ce4f381a788b39a10",
+      "byte_identical": true
+    },
+    {
+      "staged_path": "tmp/independent_equivalence/unified_theta_proof/verification/full_presentations.tex",
+      "source_path": "/Users/dimos/Documents/GitHub/knotoid_classification_code/tmp/independent_equivalence/unified_theta_proof/verification/full_presentations.tex",
+      "source_sha256": "1fd43ebe89c16d76371891c56ec8408c567b51e94fd74f885da23c48f307f0c6",
+      "staged_sha256": "1fd43ebe89c16d76371891c56ec8408c567b51e94fd74f885da23c48f307f0c6",
+      "byte_identical": true
+    },
+    {
+      "staged_path": "tmp/independent_equivalence/unresolved_pairs.txt",
+      "source_path": "/Users/dimos/Documents/GitHub/knotoid_classification_code/unresolved_pairs.txt",
+      "source_sha256": "839c583594a584847933448932bf9f880dac6f6e76e0665da506a6386342806e",
+      "staged_sha256": "839c583594a584847933448932bf9f880dac6f6e76e0665da506a6386342806e",
+      "byte_identical": true
+    }
+  ]
+}

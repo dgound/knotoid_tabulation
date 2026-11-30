@@ -1,0 +1,79 @@
+[
+  {
+    "name": "published_diagram_conversion",
+    "script": "biquandle_certificates/tools/conversion_audit.py",
+    "args": ["--data", "tmp/independent_equivalence/unresolved_pairs.txt"],
+    "cwd": ".",
+    "expected_outputs": []
+  },
+  {
+    "name": "affine_colorings_all_eight_images",
+    "script": "tmp/independent_equivalence/affine_orbit_audit.py",
+    "args": [],
+    "cwd": ".",
+    "expected_outputs": ["tmp/independent_equivalence/affine_orbit_audit.json"]
+  },
+  {
+    "name": "theta_new_pairs_reductions_and_class_counts",
+    "script": "tmp/independent_equivalence/unified_theta_proof/audit_new_pairs.py",
+    "args": [],
+    "cwd": ".",
+    "expected_outputs": ["tmp/independent_equivalence/unified_theta_proof/audit_new_pairs.json"]
+  },
+  {
+    "name": "theta_head_subgroup_certificates",
+    "script": "tmp/independent_equivalence/unified_theta_proof/head_certificates.py",
+    "args": [],
+    "cwd": ".",
+    "expected_outputs": ["tmp/independent_equivalence/unified_theta_proof/head_certificates.json"]
+  },
+  {
+    "name": "unified_theta_manuscript_consistency",
+    "script": "tmp/independent_equivalence/unified_theta_proof/check_manuscript.py",
+    "args": [],
+    "cwd": ".",
+    "expected_outputs": []
+  },
+  {
+    "name": "independent_spherical_source_to_theta_audit",
+    "script": "tmp/independent_equivalence/independent_final_audit/diagram_audit.py",
+    "args": [],
+    "cwd": ".",
+    "expected_outputs": ["tmp/independent_equivalence/independent_final_audit/diagram_audit.json"]
+  },
+  {
+    "name": "independent_free_group_reductions",
+    "script": "tmp/independent_equivalence/independent_final_audit/reduction_audit.py",
+    "args": [],
+    "cwd": ".",
+    "expected_outputs": ["tmp/independent_equivalence/independent_final_audit/reduction_audit.json"]
+  },
+  {
+    "name": "independent_S6_exhaustion",
+    "script": "tmp/independent_equivalence/independent_final_audit/s6_independent_audit.py",
+    "args": [],
+    "cwd": ".",
+    "expected_outputs": ["tmp/independent_equivalence/independent_final_audit/s6_independent_audit.json"]
+  },
+  {
+    "name": "independent_S5_exhaustion",
+    "script": "tmp/independent_equivalence/independent_final_audit/s5_independent_audit.py",
+    "args": [],
+    "cwd": ".",
+    "expected_outputs": ["tmp/independent_equivalence/independent_final_audit/s5_independent_audit.json"]
+  },
+  {
+    "name": "independent_relator_crosscheck",
+    "script": "tmp/independent_equivalence/independent_final_audit/crosscheck.py",
+    "args": [],
+    "cwd": ".",
+    "expected_outputs": ["tmp/independent_equivalence/independent_final_audit/crosscheck.json"]
+  },
+  {
+    "name": "four_pair_expected_result_validation",
+    "script": "final_validator.py",
+    "args": [],
+    "cwd": ".",
+    "expected_outputs": ["four_pairs_verified.json"]
+  }
+]

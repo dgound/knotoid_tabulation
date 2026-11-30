@@ -1,0 +1,14 @@
+[
+  {"name":"unpack_and_hash_fixtures","script":"scripts/audit/prepare_fixtures.py","args":[],"expected_outputs":["data/prepared_fixtures.json"]},
+  {"name":"replay_closure_certificates","script":"scripts/audit/height_closure/verify_closures.py","args":[],"expected_outputs":["scripts/audit/height_closure/verified_closures.json","scripts/audit/height_closure/verified_prime_closures.json"]},
+  {"name":"rebuild_four_knot_closure_certificates","script":"scripts/audit/invariant_products/check_alternating_closures.py","args":[],"expected_outputs":["scripts/audit/invariant_products/alternating_closure_certificates.json"]},
+  {"name":"verify_spherical_prime_seeds","script":"scripts/audit/remaining_primality/verify_seeds.py","args":[],"expected_outputs":["scripts/audit/height_closure/verified_seeds.json"]},
+  {"name":"replay_seed_divisibility","script":"scripts/audit/invariant_products/verify_divisibility.py","args":[],"expected_outputs":["scripts/audit/invariant_products/verified_independent_divisibility.json"]},
+  {"name":"verify_baseline_catalogue_certificates","script":"scripts/audit/verify_baseline.py","args":[],"expected_outputs":["scripts/audit/verified_baseline.json","scripts/audit/verified_sphere_trivial.json"]},
+  {"name":"replay_spherical_connections","script":"scripts/audit/missing_connections/verify_connections.py","args":[],"expected_outputs":["scripts/audit/missing_connections/verified_connections.json"]},
+  {"name":"verify_142_additions","script":"scripts/audit/remaining_primality/verify_new_proofs.py","args":[],"expected_outputs":["scripts/audit/remaining_primality/verified_new_proofs.json"]},
+  {"name":"verify_41_lift_additions","script":"scripts/audit/remaining_primality/verify_lift_proofs.py","args":[],"expected_outputs":["scripts/audit/remaining_primality/verified_lift_proofs.json"]},
+  {"name":"verify_55_alexander_additions","script":"scripts/audit/remaining_primality/verify_positive_alexander.py","args":[],"expected_outputs":["scripts/audit/remaining_primality/verified_positive_alexander.json"]},
+  {"name":"verify_24_bridge_additions","script":"scripts/audit/remaining_primality/verify_bridge_primality.py","args":[],"expected_outputs":["scripts/audit/remaining_primality/verified_bridge_primality.json"]},
+  {"name":"reconcile_all_catalogue_entries","script":"scripts/audit/remaining_primality/reconcile.py","args":[],"expected_outputs":["scripts/audit/remaining_primality/verified_coverage.json"]}
+]

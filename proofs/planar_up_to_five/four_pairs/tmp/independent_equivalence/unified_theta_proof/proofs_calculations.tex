@@ -1,0 +1,501 @@
+\section{Calculations for the classification}\label{appendproof}\label{pf:calculations}
+
+We give the calculations used in Theorem~\ref{Thm:DistinctPlanarKnotoids}.
+Each pair in Table~\ref{table:unresolved} has a common oriented spherical
+diagram obtained by forgetting the exterior region. In the theta calculations
+below, “original” and “reverse” refer to the orientations of that diagram.
+
+\subsection{Affine shadow colorings}\label{pf:algebra-checks}
+
+We specialize the shadow biquandle coloring construction of
+\cite[Definition~3.2]{oshiro2018}, taking both the arc and region color sets to be $\mathbb F_p=\mathbb Z/p\mathbb Z$,
+where $p=3$ or $5$, with region action $r*a=a-r$. The operations and
+crossing maps are:
+\begin{equation}\label{pf:crossing}
+\begin{array}{c|c|c|c}
+p&a\mathbin{\underline *}b&a\mathbin{\overline *}b&F(x,y)\\\hline
+3&a+1&1-a-b&(x+1,1-x-y)\\
+5&4a+4b&3a&(4x+3y,2y).
+\end{array}
+\end{equation}
+Both choices satisfy the shadow biquandle axioms of
+\cite[Definitions~2.1--2.3]{oshiro2018}. The diagonal and exchange
+identities follow by substitution. For fixed $b$, both operations are bijective in $a$. The switch
+$S(a,b)=(b\mathbin{\overline *}a,a\mathbin{\underline *}b)$ has linear parts
+\[
+\begin{pmatrix}-1&-1\\1&0\end{pmatrix}
+\quad\text{and}\quad
+\begin{pmatrix}0&3\\4&4\end{pmatrix}
+\]
+over $\mathbb F_3$ and $\mathbb F_5$, respectively. Their determinants are
+$1$ and $-12\equiv3\pmod5$, so both switches are bijective. The region action is involutive,
+and both sides of
+\[
+(r*a)*(b\mathbin{\overline *}a)
+=(r*b)*(a\mathbin{\underline *}b)
+\]
+equal $r+a-b+1$ over $\mathbb F_3$ and $r-a+3b$ over $\mathbb F_5$.
+
+Colors are assigned to the arcs between consecutive crossings or endpoints
+and to the complementary regions. At a positive crossing, incoming under- and over-colors $x,y$ give outgoing
+colors $F(x,y)$; at a negative crossing use $F^{-1}$. In the crossing
+convention of \cite[Definition~3.1 and Figures~4--5]{oshiro2018},
+$F(x,y)=(x\mathbin{\underline *}z,z)$, where
+$z\mathbin{\overline *}x=y$.
+A crossing is positive when its over-tangent followed by its under-tangent
+gives the orientation of the plane. Across an arc of color $a$, the
+incident region colors $r,s$ satisfy
+\begin{equation}\label{pf:region-rule}
+r+s=a.
+\end{equation}
+This becomes $2r=a$ when the same region lies on both sides, in
+particular at an endpoint.
+
+We denote by $N_p(K;\alpha,\beta,\gamma)$ the number of these colorings
+with outer, tail and head region colors $\alpha,\beta,\gamma$.
+Thus $N_p$ is the shadow biquandle coloring count for the two choices above,
+restricted to prescribed region colors, following the end-specified
+construction for quandles in \cite[Definition~3.1]{elhamdadi2024}.
+Its invariance for oriented planar knotoids follows from the local coloring
+bijections underlying \cite[Proposition~3.3]{oshiro2018}: they preserve the
+boundary colors, while Reidemeister disks avoid the endpoints and infinity.
+See also \cite[Theorem~1]{gugumcu2018} for the corresponding argument with
+prescribed endpoint arc colors.
+
+\subsection{The coloring counts}\label{pf:color-calculations}
+
+We use the signed Gauss words and outer-region arc sets in Table~\ref{table:unresolved}. An entry $c$ records an overpass at crossing $c$ and $-c$ an underpass. Number the arcs $0,\ldots,10$ in order from tail to head. At a crossing, write $o_{\rm in},o_{\rm out}$ for the incoming and outgoing over-arc ends, and $u_{\rm in},u_{\rm out}$ for the under-arc ends. Their counterclockwise order is $(o_{\rm out},u_{\rm out},o_{\rm in},u_{\rm in})$ at a positive crossing and $(o_{\rm out},u_{\rm in},o_{\rm in},u_{\rm out})$ at a negative crossing. At an endpoint there is one incident arc end. Let $\tau$ exchange the two ends of each arc, and let $\sigma$ be the indicated counterclockwise rotation at each crossing. The boundary walks of the complementary regions are the cycles of $\sigma\tau$. The outer-region arc set in Table~\ref{table:unresolved} identifies the specified face. The tail and head regions are incident to arcs 0 and 10, respectively.
+
+For each positive crossing $c$, if $p_c,q_c$ are the positions of $c,-c$ in the word (positions start at zero), impose
+\[
+(a_{q_c+1},a_{p_c+1})=F(a_{q_c},a_{p_c});
+\]
+use $F^{-1}$ for a negative crossing. For each arc $i$, if its two sides lie in faces $f(i,0),f(i,1)$, impose
+\[
+r_{f(i,0)}+r_{f(i,1)}=a_i.
+\]
+When these faces coincide the equation is retained as $2r_f=a_i$. The tail and head equations are the cases $i=0$ and $i=10$. Thus each diagram gives ten crossing equations and eleven arc-region equations over $\mathbb F_p$. Solving these equations and counting solutions with the indicated outer, tail and head colors gives Table~\ref{pf:counts}.
+
+Reversal reverses the word and replaces each outer-region arc $i$ by $10-i$; crossing signs remain attached to their labels. Crossing switch negates every visit and every crossing sign, and projection reflection negates the crossing signs only. These three commuting operations have square the identity.
+
+\begin{example}\label{pf:d19-coloring-example}
+For the pair $(5_{19},5_{796})$, the coloring rule over $\mathbb F_5$ gives the following ten arc equations:
+\begin{align*}
+a_1&=4a_0+4a_5,&a_6&=3a_5,\\
+a_2&=3a_1,&a_7&=4a_6+4a_1,\\
+a_3&=4a_2+4a_7,&a_8&=3a_7,\\
+a_4&=2a_3,&a_{10}&=4a_9+3a_3,\\
+a_5&=4a_4+3a_8,&a_9&=2a_8.
+\end{align*}
+They imply $a_5=2a_5$, so $a_5=0$, and all solutions are
+\[
+(a_0,\ldots,a_{10})=u(1,4,2,2,4,0,0,1,3,1,0),\qquad u\in\mathbb F_5.
+\]
+Number the six regions $R_0,\ldots,R_5$ in the following order of their boundary arc sets:
+\[
+\{0,2,5,6,8\},\ \{1,3,5,7,9\},\ \{1,6\},\ \{2,7\},\ \{3,4,8,10\},\ \{4,9\}.
+\]
+Writing $t=3u$, their colors are $(t,4t,4t,3t,0,3t)$. These satisfy every equation \eqref{pf:region-rule}. The tail and head regions are $R_0$ and $R_4$, and the outer region is $R_4$ for $5_{19}$ and $R_0$ for $5_{796}$. Therefore, at $(\alpha,\beta,\gamma)=(0,1,0)$, the first diagram has exactly one coloring and the second has none. \end{example}
+
+The other counts are obtained in the same way.
+For each pair $(A,B)$ in Table~\ref{pf:counts}, $A$ is the first diagram and
+$B$ the second, and we abbreviate $N_p(K;\alpha,\beta,\gamma)$ to $N_p(K)$
+using the value of $p$ and the triple specified in that row.
+The tuple $\bigl(N_p(g(B))\bigr)_g$ lists the eight counts obtained by
+applying to $B$, in order,
+\[
+ g={\rm id},\ {\rm mir},\ {\rm sym},\ {\rm mir}\,{\rm sym},\
+ {\rm rev},\ {\rm mir}\,{\rm rev},\ {\rm sym}\,{\rm rev},\
+ {\rm mir}\,{\rm sym}\,{\rm rev},
+\]
+where ${\rm id}$ leaves $B$ unchanged; the prescribed colors
+$(\alpha,\beta,\gamma)$ are held fixed in all eight counts.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{c c c c c}
+Pair & $p$ & $(\alpha,\beta,\gamma)$ & $N_p(A)$ & $\bigl(N_p(g(B))\bigr)_g$\\\hline
+$5_7/5_{421}$ & 3 & $(1,1,0)$ & 3 & $(0,0,0,0,3,0,0,0)$\\
+$5_9/5_{561}$ & 5 & $(1,1,0)$ & 1 & $(0,0,0,0,1,0,0,0)$\\
+$5_{12}/5_{593}$ & 5 & $(1,1,0)$ & 1 & $(0,0,0,0,1,0,0,0)$\\
+$5_{19}/5_{796}$ & 5 & $(0,1,0)$ & 1 & $(0,0,0,0,1,1,0,0)$\\
+$5_{21}/5_{814}$ & 5 & $(1,1,2)$ & 1 & $(0,0,0,0,1,0,0,0)$\\
+$5_{24}/5_{891}$ & 5 & $(1,0,1)$ & 1 & $(0,0,0,0,1,0,0,0)$\\
+\end{tabular}
+\caption{Coloring counts for the six pairs, with the eight transformations ordered as above.}\label{pf:counts}
+\end{table}
+
+The entries exclude all eight comparisons except reversion, with one
+additional exception, ${\rm mir}\,{\rm rev}$, for $5_{19}/5_{796}$.
+For $5_9/5_{561}$ and $5_{12}/5_{593}$, reversion is excluded by
+\cite[Theorem~5.1]{moltmaker2022}.
+The colorings thus distinguish the oriented planar diagrams in each pair, while the theta-graph argument below rules out the remaining comparisons for the other four pairs.
+
+\subsection{Representations of the theta-graph complements}\label{pf:groups}
+
+Turaev associates a labelled theta graph $\Theta$ to a spherical knotoid
+\cite[Section~6.1]{turaev2012}. Its zero edge is the knotoid arc; its
+plus and minus edges are copies of a shortcut above and below the diagram.
+Reversion exchanges the vertices and preserves the three edge labels.
+
+Choose disjoint balls $B_v$ around the vertices and tubes along the edges,
+forming a regular neighbourhood $N(\Theta)$. Set
+$E=S^3\setminus\operatorname{int}N(\Theta)$. For each vertex $v$, let
+$P_v\subset\partial E$ be the part of $\partial B_v$ outside the
+attaching disks. It is a pair of pants whose three boundary components are
+meridians of the incident edges. A meridian is a simple closed curve on
+$\partial E$ bounding a disk in $N(\Theta)$ that meets its edge
+transversely once and is otherwise disjoint from $\Theta$~\cite[p.~396]{ozawa2007}. Let $i_v:P_v\hookrightarrow E$ be the inclusion. For a finite group $G$
+and a homomorphism $\rho:\pi_1(E)\to G$, set
+\[
+ d_v(\rho)=\bigl|\operatorname{im}(\rho\circ(i_v)_*)\bigr|.
+\]
+The images of the boundary meridians generate this vertex subgroup, and
+changing base paths conjugates it without changing its order.
+
+We count representations up to simultaneous conjugation in $G$. An isotopy
+exchanging the vertices induces an automorphism $\phi$ of $\pi_1(E)$
+carrying $\operatorname{im}((i_{\rm tail})_*)$ to a conjugate of
+$\operatorname{im}((i_{\rm head})_*)$ and conversely. Precomposition
+$[\rho]\mapsto[\rho\circ\phi]$ therefore interchanges classes with tail and head image orders $(t,h)$ and $(h,t)$. It is well-defined on conjugacy
+classes, since precomposition commutes with conjugation, and is bijective,
+with inverse precomposition by $\phi^{-1}$. Unequal counts exclude such an
+isotopy.
+
+We choose orders $(18,24)$ in $S_6$ and $(4,20)$ in $S_5$ because they give
+unequal counts in the two orientations. In $S_6$ we restrict to
+representations sending zero-edge meridians to single $3$-cycles and
+plus-edge meridians to cycle type $(3,2,1)$. Reversal preserves edge labels,
+and conjugation and inversion preserve these types, so the restricted count
+is valid. In $S_5$ we impose only the vertex orders.
+
+\begin{samepage}
+The counts for these prescribed orders are as follows.
+\begin{center}
+\begin{tabular}{c c c c c}
+Pair & Group & $(t,h)$ & Original & Reversed \\\hline
+$(5_7,5_{421})$ & $S_6$ & $(18,24)$ & $0$ & $1$ \\
+$(5_{19},5_{796})$ & $S_5$ & $(4,20)$ & $2$ & $3$ \\
+$(5_{21},5_{814})$ & $S_6$ & $(18,24)$ & $1$ & $0$ \\
+$(5_{24},5_{891})$ & $S_5$ & $(4,20)$ & $1$ & $3$ \\
+\end{tabular}
+\end{center}
+\end{samepage}
+The unequal counts rule out spherical reversal and therefore planar
+equivalence of each diagram with the reverse of its partner.
+
+Mirroring preserves the $S_5$ count: reflection across the projection plane
+preserves the vertex subgroups and exchanges the unrestricted plus and
+minus edges, giving a bijection of the counted representation classes.
+Thus, for the pair $(5_{19},5_{796})$, the theta graph of the common
+spherical diagram has count $2$ in the original orientation and $3$ in
+reverse; the mirror-reverse of the diagram also has count $3$, excluding
+both remaining comparisons.
+
+\subsubsection{Computing the representations}\label{pf:finite-lists}
+
+We compute the counts from Wirtinger presentations of the four
+theta-graph groups.
+
+We write $C(p,q)=pqp^{-1}$.  At a crossing with over-meridian $o$ and sign
+$\epsilon$, the Wirtinger relation is
+$x_{\rm out}=o^{-\epsilon}x_{\rm in}o^{\epsilon}$; meridians are numbered
+in traversal order, changing at each undercrossing.  At the tail the
+counterclockwise product of outgoing meridians is $1$, and at the head the
+counterclockwise product of incoming inverses is $1$.  The vertex rotations
+are $(0,-,+)$ at the tail and $(0,+,-)$ at the head.  This convention is
+the simultaneous meridian inversion of Fleming--Mellor~\cite[Fig.~12]{fleming2007}.
+Permutations act on the rightmost factor first; the $S_5$ table uses one-line notation.
+
+The theta presentations for $(5_7,5_{421})$, $(5_{21},5_{814})$ and
+$(5_{24},5_{891})$ have twelve meridians; that for $(5_{19},5_{796})$ has
+ten. To identify the reversed presentation with the original, reverse the
+ordered meridian list on each edge and invert every generator. This carries the crossing relations to the corresponding relations and
+the vertex relations to those at the opposite vertex, up to cyclic
+permutation and inversion; it therefore exchanges the peripheral vertex
+subgroups. Thus it induces an isomorphism, and the reversed count for $(t,h)$ equals
+the original count for $(h,t)$.
+
+For the three twelve-meridian cases, number the meridians with
+$x_1,\ldots,x_8$ on the zero edge, $x_9$ on the plus edge, and
+$x_{10},x_{11},x_{12}$ on the minus edge. The original tail and head
+relations are $x_1x_{10}x_9=1$ and $x_{12}x_9x_8=1$; the reversed ones are
+$x_1x_9x_{10}=1$ and $x_9x_{12}x_8=1$. The vertex subgroups are
+$\langle x_1,x_9\rangle$ and $\langle x_8,x_9\rangle$.
+
+
+The calculations below express every meridian in terms of the tail
+meridians $a,b$ of the zero and plus edges and a further zero-edge meridian
+$u$. For fixed $a,b$, we count $u$ up to conjugation by their common
+centralizer.
+
+In $S_6$, the order-$18$ tail group has a normal Sylow $3$-subgroup with
+two three-point orbits, and the prescribed cycle types allow
+$a=(123)$ and $b=(12)(456)$, whose common centralizer is $\langle(456)\rangle$.
+The four $3$-cycles $u$ supported in either orbit cannot yield a head group
+of order $24$, since all images would lie in $S_3\times S_3$; the remaining
+$36$ form twelve free orbits under this centralizer.
+
+In $S_5$, the order-$20$ head group is the normalizer of its Sylow
+$5$-subgroup, and its involutions generate a dihedral subgroup of order $10$.
+If the order-$4$ tail group were noncyclic, conjugacy of meridians along
+each edge would force the head group to be generated by elements of order
+at most two, contradicting its order $20$. Hence the tail group is cyclic.
+A trivial tail meridian image would remain trivial at the head, where
+the vertex relation would make the head group cyclic of order dividing
+$4$, contradicting its order $20$. Thus all three incident meridian
+images are nontrivial.
+Writing $g=(1234)$, we may take
+$(a,b)=(g,g),(g,g^2),(g^2,g)$, with common centralizer $\langle g\rangle$.
+The meridian $u$, conjugate to $a$, cannot fix $5$, since then the whole
+image would fix $5$, contradicting the head order $20$; conjugation by
+$\langle g\rangle$ uniquely places its fixed point at $1$, leaving
+six $4$-cycles in each of the first two cases and three double transpositions
+in the third, hence fifteen candidate triples.
+
+In each orientation, successive elimination leaves the two displayed
+equations in $a,b,u$. The reconstruction formulas extend each solution
+uniquely to a representation of the Wirtinger presentation and recover
+every representation. This correspondence is valid over any group and
+respects simultaneous conjugation. The tail and head subgroups are
+$\langle a,b\rangle$ and $\langle h,b\rangle$, where $h$ is the final
+zero-edge meridian.
+In each orientation, direct substitution among the normalized
+candidates gives exactly the successful cases listed below; every other
+candidate in these finite lists fails at least one of the two reduced equations. The vertex-group
+orders are checked for each successful case.
+
+\subsection{The $S_6$ calculations}\label{pf:d7-calculations}\label{pf:s6-calculations}
+
+In $S_6$, normalize $a=(123)$ and $b=(12)(456)$.
+
+% BEGIN CASE D7
+\medskip\noindent\textit{The pair $(5_7,5_{421})$.}
+
+A shortcut crosses arcs $7$ and $3$, in this order, through the faces
+$\{0,7,8\}$,\linebreak[4] $\{1,3,5,7,9\}$ and $\{3,4,10\}$. It inserts
+$[7,-6]$ at arc $7$ and $[-8,9]$ at arc $3$, giving
+\begin{align*}
+ e_0 &: -1,-2,3,-8,9,4,-3,2,-5,7,-6,1,5,-4,\\
+ e_+ &: 6,8,\qquad e_-:-7,-9,\\
+ \text{signs}&:---+++--+.
+\end{align*}
+\begin{samepage}
+For the original orientation, put $a=x_1$, $b=x_9$, and retain $u=x_7$. The tail relation and crossings give
+\begin{align*}
+ x_{10}&=a^{-1}b^{-1},&x_6&=C(b,u),&x_5&=C(u,x_6),\\
+ x_2&=C(u,a),&x_3&=C(x_5,x_2),&x_4&=C(b,x_3),\\
+ h=x_8&=C(x_4^{-1},u),&x_{11}&=C(x_6,x_{10}),&k=x_{12}&=C(x_4^{-1},x_{11}).
+\end{align*}
+\end{samepage}
+Substitution leaves exactly
+\begin{equation}\label{pf:d7o}
+ x_5=C(x_3,x_4),\qquad kbh=1.
+\end{equation}
+
+\begin{samepage}
+For the reversed orientation, set $a=x_1$, $b=x_9$, and retain $u=x_5$.  Then
+\begin{align*}
+ x_{10}&=b^{-1}a^{-1},&x_2&=C(u^{-1},a),&x_3&=C(b^{-1},x_2),\\
+ x_4&=C(x_2^{-1},x_3),&x_6&=C(b,u),&x_7&=C(x_4,x_6),\\
+ h=x_8&=C(x_2,x_7),&x_{11}&=C(u^{-1},x_{10}),&k=x_{12}&=C(x_3,x_{11}).
+\end{align*}
+\end{samepage}
+The only residual equations are
+\begin{equation}\label{pf:d7r}
+ u=C(x_6,x_4),\qquad bkh=1.
+\end{equation}
+% END CASE D7
+
+% BEGIN CASE D21
+\medskip\noindent\textit{The pair $(5_{21},5_{814})$.}
+
+The shortcut crosses arcs $6$ and $8$, in this order, from left to right.
+The faces traversed are $\{0,5,6\}$,
+$\{1,4,6,8\}$, and $\{2,3,8,10\}$.  With both shortcut copies directed
+from tail to head, the plus copy on the left and the minus copy on the right,
+the inserted visits along each old arc are $[7,-6]$ and $[9,-8]$.
+The added crossing signs are $+,-,+,-$.  Thus the theta edge words and
+crossing signs are
+\begin{align*}
+ e_0 &: -1,2,-3,4,-5,1,7,-6,5,-2,9,-8,-4,3,\\
+ e_+ &: 6,8,\qquad e_-:-7,-9,\\
+ \text{signs}&:-+--++-+-.
+\end{align*}
+\begin{samepage}
+For the original graph, put $a=x_1$, $b=x_9$, $u=x_4$ and define
+\begin{align*}
+ v&=C(u,a),&w&=C(b^{-1},u),&x&=C(v^{-1},w),\\
+ y&=C(b^{-1},x),&z&=C(w,u),&h&=C(z,y),\\
+ k&=C(x,C(u,a^{-1}b^{-1})).
+\end{align*}
+\end{samepage}
+These are $x_2,x_5,x_6,x_7,x_3,x_8,x_{12}$, respectively;
+$x_{10}=a^{-1}b^{-1}$ and $x_{11}=C(u,x_{10})$.  Substitution into the
+nine crossing and two vertex relations cancels all but crossing 3 and the
+head relation.  Thus the full presentation is equivalent to
+\begin{equation}\label{pf:s6o}
+ C(h,v)=z,\qquad kbh=1.
+\end{equation}
+
+\begin{samepage}
+For the reverse, put $a=x_1$, $b=x_9$, $u=x_5$ and define
+\begin{align*}
+ v&=C(b,u),&w&=C(v^{-1},u),&x&=C(a,w),\\
+ h&=C(u,x),&y&=C(w,a),&z&=C(b^{-1},y),\\
+ k&=C(u,C(z,b^{-1}a^{-1})).
+\end{align*}
+\end{samepage}
+These are $x_4,x_6,x_7,x_8,x_2,x_3,x_{12}$, respectively;
+$x_{10}=b^{-1}a^{-1}$ and $x_{11}=C(z,x_{10})$.  The remaining relations are equivalent to
+\begin{equation}\label{pf:s6r}
+ C(x^{-1},z)=v,\qquad bkh=1.
+\end{equation}
+% END CASE D21
+
+The twelve normalized candidates in each orientation for each pair give exactly the two successful cases below.
+\[
+\begin{array}{c|c|c|c}
+\text{pair}&\text{orientation}&u&h\\\hline
+(5_7,5_{421})&\text{reverse}&(246)&(346)\\
+(5_{21},5_{814})&\text{original}&(143)&(365)
+\end{array}
+\]
+In both rows, $b^3=(12)$ and $b^4=(456)$, while $h$ and $(456)$ generate
+$A_4$ on $\{3,4,5,6\}$. Hence each head subgroup is
+$\langle h,b\rangle=C_2\times A_4$, of order $24$. Each tail subgroup
+$\langle a,b\rangle$ has order $18$. 
+
+\subsection{The $S_5$ calculations}\label{pf:d19-calculations}\label{pf:s5-calculations}
+
+For both pairs, write $a=g^i$, $b=g^j$, where $g=(1234)$; the fifteen
+normalized candidates in each orientation are those of Section~\ref{pf:finite-lists}.
+
+% BEGIN CASE D19
+\medskip\noindent\textit{The pair $(5_{19},5_{796})$.}
+
+A shortcut crosses arc $8$, from the face $\{0,2,5,6,8\}$ to
+$\{3,4,8,10\}$. Inserting visits $[7,-6]$ gives
+\begin{align*}
+ e_0 &: -1,2,-3,4,-5,1,-2,3,7,-6,5,-4,\\
+ e_+ &: 6,\qquad e_-:-7,\\
+ \text{signs}&:---+++-.
+\end{align*}
+Here $x_1,\ldots,x_7$ lie on the zero edge, $x_8$ on the plus edge,
+and $x_9,x_{10}$ on the minus edge. The tail and head relations are
+$x_1x_9x_8=1$ and $x_{10}x_8x_7=1$.
+\begin{samepage}
+For the original orientation, put $a=x_1$, $b=x_8$ and $u=x_4$. The other meridians are:
+\begin{align*}
+ x_2&=C(u,a),&x_5&=C(x_2,u),&x_3&=C(x_5,x_2),\\
+ x_6&=C(b^{-1},x_5),&h=x_7&=C(x_3^{-1},x_6),&x_9&=a^{-1}b^{-1},\\
+ k=x_{10}&=C(x_5,x_9).
+\end{align*}
+\end{samepage}
+The remaining relations are
+\begin{equation}\label{pf:d19o}
+ u=C(x_6^{-1},x_3),\qquad kbh=1.
+\end{equation}
+
+\begin{samepage}
+For the reversed graph, the vertex relations are $x_1x_8x_9=1$ and
+$x_8x_{10}x_7=1$.
+Now retain $a=x_1$, $b=x_8$, $u=x_5$, and set
+\begin{align*}
+ x_2&=C(u^{-1},a),&x_3&=C(b^{-1},x_2),&x_6&=C(x_3,u),\\
+ x_4&=C(x_6,x_3),&h=x_7&=C(x_4,x_6),&x_9&=b^{-1}a^{-1},\\
+ k=x_{10}&=C(x_3,x_9).
+\end{align*}
+\end{samepage}
+The full presentation is equivalent to
+\begin{equation}\label{pf:d19r}
+ u=C(x_2^{-1},x_4),\qquad bkh=1.
+\end{equation}
+% END CASE D19
+
+% BEGIN CASE D24
+\medskip\noindent\textit{The pair $(5_{24},5_{891})$.}
+
+The shortcut crosses arcs $2$ and $4$, each from right to left.  Place its
+plus copy to the left and its minus copy to the right, oriented from tail to
+head.  Along the two old arcs the inserted visits are $[-6,7]$ and
+$[-8,9]$, with added signs $-,+,-,+$ at crossings $6,7,8,9$ respectively.
+\begin{samepage}
+The resulting theta words are:
+\begin{align*}
+ e_0 &: -1,2,-6,7,-3,4,-8,9,5,-4,-2,1,3,-5,\\
+ e_+ &: 6,8,\qquad e_-:-7,-9,\\
+ \text{signs}&:----+-+-+.
+\end{align*}
+\end{samepage}
+\begin{samepage}
+For the original graph use $a=x_1,b=x_9,u=x_7$ and set
+\begin{align*}
+ v&=C(u,a),&w&=C(v^{-1},u),&x&=C(b,v),\\
+ y&=C(u,x),&z&=C(b,y),&h&=C(z^{-1},u),\\
+ k&=C(z^{-1},C(x^{-1},a^{-1}b^{-1})).
+\end{align*}
+\end{samepage}
+These are $(x_2,x_6,x_3,x_4,x_5,x_8,x_{12})$ in that order.
+The tail relation gives $x_{10}=a^{-1}b^{-1}$, and
+$x_{11}=C(x^{-1},x_{10})$.  The remaining relations are equivalent to
+\begin{equation}\label{pf:s5o}
+ C(y,z)=w,\qquad kbh=1.
+\end{equation}
+\begin{samepage}
+For the reversed graph use $a=x_1,b=x_9,u=x_5$ and set
+\begin{align*}
+ v&=C(b^{-1},u),&w&=C(v^{-1},a),&x&=C(u^{-1},v),\\
+ y&=C(w,u),&z&=C(b,y),&h&=C(w,z),\\
+ k&=C(y^{-1},C(v^{-1},b^{-1}a^{-1})).
+\end{align*}
+\end{samepage}
+These are $(x_4,x_2,x_3,x_6,x_7,x_8,x_{12})$.  Here
+$x_{10}=b^{-1}a^{-1}$ and $x_{11}=C(v^{-1},x_{10})$, and the remaining
+relations reduce to
+\begin{equation}\label{pf:s5r}
+ C(z,w)=x,\qquad bkh=1.
+\end{equation}
+% END CASE D24
+
+Exhaustive substitution of the fifteen normalized candidates in each orientation for each pair gives exactly the cases in this table.
+\begin{samepage}
+\[
+\begin{array}{c|c|c|c|c}
+\text{pair}&\text{orientation}&(i,j)&u&h\\\hline
+(5_{19},5_{796})&\text{original}&(1,1)&14532&42153\\
+(5_{19},5_{796})&\text{original}&(1,2)&14253&14253\\
+(5_{19},5_{796})&\text{reverse}&(1,1)&13452&51324\\
+(5_{19},5_{796})&\text{reverse}&(1,1)&14532&14532\\
+(5_{19},5_{796})&\text{reverse}&(1,2)&14253&14253\\
+(5_{24},5_{891})&\text{original}&(1,1)&14253&31542\\
+(5_{24},5_{891})&\text{reverse}&(1,1)&13452&45321\\
+(5_{24},5_{891})&\text{reverse}&(1,1)&14253&31542\\
+(5_{24},5_{891})&\text{reverse}&(1,2)&15234&35241\\
+\end{array}
+\]
+\end{samepage}
+
+For each row, put $p=hb^{-1}$ when $j=1$ and $p=h^2b$ when $j=2$.
+In every row, $h$ has order $4$, $p$ is a $5$-cycle,
+$hph^{-1}\in\{p^2,p^3\}$, and $b=p^4h^j$. Thus
+$\langle h,b\rangle=\langle p,h\rangle$, the order-$20$ normalizer
+of $\langle p\rangle$ in $S_5$.
+
+\begin{remark}\label{pf:closure-calculation}
+There are alternative exclusions for the pairs above. For $(5_7,5_{421})$,
+the common spherical diagram has index polynomial $t^{-1}-t$; a shortcut
+attains both degree bounds, so Linov's height theorem gives the unique
+minimal sign sequence $(+,-)$. Reversal changes it to $(-,+)$
+\cite[Theorems~1.5, 1.8 and Proposition~4.2]{linov2020}. For
+$(5_{19},5_{796})$, cutting at arc 8 gives a two-strand tangle whose strand
+closures are a trefoil and an unknot. An exterior half-twist gives an
+unknot closure of the whole tangle, so it has no local knot. Linov's
+correspondence identifies spherical reversal with a half-turn exchanging
+the strands, which their distinct closure types exclude
+\cite[Theorem~6.1 and Figure~12]{linov2020}. Finally, the ordered
+over- and under-closure knot types are a nontrivial knot and the unknot.
+Reversion preserves this pair, while mirroring exchanges and mirrors its
+entries, so mirror-reversal is excluded. These closure data are spherical
+knotoid invariants \cite[Section~3.3]{turaev2012}.
+\end{remark}

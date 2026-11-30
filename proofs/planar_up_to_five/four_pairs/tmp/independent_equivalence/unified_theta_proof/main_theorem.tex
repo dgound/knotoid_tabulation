@@ -1,0 +1,19 @@
+% Excerpt of the main manuscript, synchronized 2026-11-28.
+\begin{theorem}
+\label{Thm:DistinctPlanarKnotoids}
+The classification of planar knotoid diagrams with up to five crossings is complete up to all involutions.
+\end{theorem}
+
+\begin{proof}
+The classification algorithm of Section~\ref{sec:algorithm} distinguishes all pairs of candidate representatives except the six pairs in Table~\ref{table:unresolved}. Two of these, $(5_9,5_{561})$ and $(5_{12},5_{593})$, have been distinguished, including under reversion, by Moltmaker and van der Veen \cite[Theorem~5.1]{moltmaker2022}. It remains to distinguish
+\[
+ (5_7,5_{421}),\quad (5_{19},5_{796}),\quad
+ (5_{21},5_{814}),\quad (5_{24},5_{891}).
+\]
+
+We first use affine shadow biquandle colorings \cite{oshiro2018}, prescribing the colors of the outer region and the two endpoint regions as in Appendix~\ref{appendproof}. These counts are invariants of oriented planar knotoids; we compare them separately for all eight compositions of the involutions. For all six pairs, the coloring counts exclude all comparisons under the permitted involutions except reversion and, for $(5_{19},5_{796})$, mirror reflection followed by reversion. For the four remaining pairs, we exclude these comparisons using the associated theta graphs.
+
+For a pair $(A,B)$, a planar isotopy between $A$ and ${\rm rev}(B)$ would make their common oriented spherical diagram isotopic to its reverse. By Turaev's construction \cite[Section~6.1]{turaev2012}, this would induce an isotopy of the associated labelled theta graph exchanging its vertices. We rule this out by counting representations of its complement group into the symmetric group $S_n$, with the edge-meridian and vertex conditions specified in Section~\ref{pf:groups}. These counts are preserved by isotopy and distinguish the graph from its reverse in $S_6$ for pairs $(5_7,5_{421})$ and $(5_{21},5_{814})$, and in $S_5$ for pairs $(5_{19},5_{796})$ and $(5_{24},5_{891})$. The presentations and finite calculations are given in the same appendix. The $S_5$ count is unchanged by mirroring, as explained there, so it also excludes the mirror-reversal comparison for $(5_{19},5_{796})$.
+
+Thus all six pairs are distinguished under the permitted involutions. Together with the exhaustive generation and identifications of Section~\ref{sec:algorithm}, this completes the classification.
+\end{proof}
