@@ -43,8 +43,11 @@ Both use one component classifier and accept the same row format.
 The public report labels are `prime`, `candidate_prime`, `not_prime`, and
 `composite`. A reduction-selected-away row is `not_prime` in the operational
 representative sense; that label does not assert the diagram is composite.
-The composite screen is an operational filter, and bounded-search exhaustion
-does not certify primeness. To report `prime`, supply and document complete
+The legacy diagram screen can flag a possible split, but only an exact planar
+split with two nontrivial factor records from `--factor-invariants FILE` is
+reported as `composite`. Without a certificate the class remains searchable
+and cannot be promoted to `prime` from that screen alone. Bounded-search
+exhaustion does not certify primeness. To report `prime`, supply and document complete
 candidate inventory coverage with `--complete-through N`, and ensure all
 other classification conditions described in `CLASSIFICATION.md` hold.
 
@@ -100,3 +103,7 @@ The static dashboard in [site/](site/README.md) displays planar and spherical di
 Preview with `python3 -m http.server 8000 --directory site`, then open http://localhost:8000. Validate with `python3 tools/validate_catalogue.py` and `python3 -m unittest discover -s tools/tests`. New crossing ranges are added through `site/data/manifest.json`; see the site README for the schema and provenance conventions.
 
 The Pages workflow is manual-only. No deployment is triggered by a push. Confirm the intended public audience and configure GitHub Pages before dispatching it.
+
+## Spherical classification reproduction
+
+The isolated spherical workflow uses a topology-specific classifier mode and byte-pinned spherical factor certificates. See [SPHERICAL_REPRODUCTION.md](SPHERICAL_REPRODUCTION.md) for input generation, run commands, expected crossing counts, and limits.

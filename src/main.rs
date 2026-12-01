@@ -8,6 +8,7 @@ mod consolidation;
 mod prepare;
 
 use knotoid::*;
+use std::ffi::OsStr;
 use std::io::{BufRead, BufReader, Write};
 
 fn esc(s: &str) -> String {
@@ -222,16 +223,46 @@ fn parse_line(line: &str) -> Option<(String, String, String)> {
     }
 }
 
+fn configured_worker_count(value: Option<&OsStr>, available_cores: usize) -> Result<usize, String> {
+    match value {
+        None => Ok(available_cores.saturating_sub(2).max(1)),
+        Some(value) => {
+            let text = value
+                .to_str()
+                .ok_or_else(|| "RAYON_NUM_THREADS must be a positive Unicode integer".to_string())?;
+            let count = text
+                .parse::<usize>()
+                .map_err(|_| "RAYON_NUM_THREADS must be a positive integer".to_string())?;
+            if count == 0 {
+                return Err("RAYON_NUM_THREADS must be greater than zero".to_string());
+            }
+            Ok(count)
+        }
+    }
+}
+
 fn main() {
-    // Cap rayon at (available cores - 2), leaving headroom for the system.
+    // Honor an explicit Rayon worker count for bounded runs. If unset, retain
+    // the historical (available cores - 2) policy.
     let cores = std::thread::available_parallelism()
         .map(|n| n.get())
         .unwrap_or(4);
-    let threads = cores.saturating_sub(2).max(1);
-    let _ = rayon::ThreadPoolBuilder::new()
+    let threads = match configured_worker_count(std::env::var_os("RAYON_NUM_THREADS").as_deref(), cores) {
+        Ok(count) => count,
+        Err(err) => {
+            eprintln!("error: {err}");
+            std::process::exit(2);
+        }
+    };
+    if let Err(err) = rayon::ThreadPoolBuilder::new()
         .num_threads(threads)
-        .build_global();
-    eprintln!("Parallelism: {} threads ({} cores - 2)", threads, cores);
+        .build_global()
+    {
+        eprintln!("error: could not initialize Rayon with {threads} threads: {err}");
+        std::process::exit(2);
+    }
+    let actual_threads = rayon::current_num_threads();
+    eprintln!("Parallelism: {actual_threads} threads ({cores} available cores)");
 
     let args: Vec<String> = std::env::args().collect();
     match args.get(1).map(|s| s.as_str()) {
@@ -294,5 +325,19 @@ fn main() {
             eprintln!("usage: knotoid dump <corpus> | prepare <six-column-input.tsv> <output-dir> | classify <file> <depth> <crossings> [seed] [--complete-through N] [--rules-budget N] [--rules-only] | classifydet <file> <extra> <nodes> [inv] [--complete-through N] | isprime <file> <depth> <trials> | isprimedet <file> <max_extra> <max_nodes>");
             std::process::exit(2);
         }
+    }
+}
+
+#[cfg(test)]
+mod worker_count_tests {
+    use super::configured_worker_count;
+    use std::ffi::OsStr;
+
+    #[test]
+    fn explicit_rayon_thread_count_is_validated_and_default_is_preserved() {
+        assert_eq!(configured_worker_count(None, 16), Ok(14));
+        assert_eq!(configured_worker_count(Some(OsStr::new("1")), 16), Ok(1));
+        assert!(configured_worker_count(Some(OsStr::new("0")), 16).is_err());
+        assert!(configured_worker_count(Some(OsStr::new("invalid")), 16).is_err());
     }
 }

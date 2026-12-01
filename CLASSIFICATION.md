@@ -44,10 +44,10 @@ Both search strategies support `--name value` and `--name=value` for valued opti
 | `--complete-through N` | Record the asserted complete candidate inventory scope through N crossings; required for `prime` output. |
 | `--minimality FILE` | Attach a pinned lower-crossing sidecar and skip search only for certified active orbit singletons |
 | `--known-primes FILE` | Attach an exact, byte-pinned list of established prime diagrams, matched by exact Gauss-code orbit under all eight permitted transformations |
+| `--factor-invariants FILE` | Pin exact factor records used to certify planar composite splits; changing bytes requires a fresh checkpoint |
 | `--attach-known-primes` | Explicitly attach a known-prime sidecar while resuming a copied checkpoint whose other settings match exactly |
 | `--rules-budget N` | 0 (disabled); maximum local-rule applications per unresolved component before bounded search |
 | `--rules-only` | Run the component rule pass and stop before bounded search; requires positive `--rules-budget` and `classify` mode |
-| `--migrate-v2` | Explicitly migrate a legacy V2 checkpoint only when input, search settings, symmetry scope, and sidecar bytes match exactly |
 
 Without `--involution`, searches and affine signatures still include identity,
 mirror, reversal, and mirror-reversal; this is not an oriented-only mode.
@@ -88,7 +88,7 @@ distinct from it. New search results distinguish:
 The last four leave the row internally `unresolved`. Main and status report
 columns use only `prime`, `candidate_prime`, `not_prime`, and `composite`.
 Unverified legacy `prime` and active search rows report as `candidate_prime`;
-the existing diagram-composite test supplies `composite`. A discovered
+only an exact factor certificate supplies `composite`. A discovered
 reduction reports `not_prime` under the operational representative convention:
 the source row is excluded in favor of a smaller representative. This does not
 mean that the row was proved composite. Search targets are saved, but complete
@@ -131,8 +131,9 @@ increase by roughly the sidecar's size.
 component source diagrams and saved targets. Polynomial values do not transfer
 the status. The matched component's smallest `compare_gc` representative is
 reported as `prime`; its other members remain operational aliases, and other
-components in the same partition continue searching. A positive result from
-the existing composite screen rejects the import. The original checkpoint is
+components in the same partition continue searching. Only a certified factor
+witness conflicts with an imported prime; an uncertified legacy screen result
+does not reject it. The original checkpoint is
 copied byte-for-byte to `.pre_known_primes_import` before an explicit attach.
 Later resumes use `--known-primes FILE` without the attach flag and require
 identical sidecar bytes. For a round-10,000 checkpoint, `--max-rounds 10000`
@@ -143,9 +144,11 @@ Certified six-crossing minima are stored independently of `reduced` and
 `minimal_singleton`), a certified minimum becomes `minimal_singleton` only
 when its canonical `orbit_key` occurs once. That status means an active-orbit
 singleton with certified crossing minimum; it makes no primeness claim.
-Before assigning that status, exterior validation and the existing diagram
-composite screen run on each active row. Rows flagged by that screen remain
-`composite`; its meaning is unchanged.
+Before assigning that status, exterior validation and the legacy split screen
+run on each active row. A positive without a factor certificate remains an
+advisory search flag and blocks automatic `prime` promotion while it applies to
+the current representative. Only a certificate from the pinned factor data
+marks a component `composite`.
 Rows sharing an orbit key retain the bounded search, including its
 same-crossing lexicographic target checks. Affine refinement and its comparison
 summary also group by `orbit_key` when the sidecar is attached, while output
@@ -242,9 +245,19 @@ or separated component remains `candidate_prime`. With it, a non-screen-composit
 singleton or a component separated from every other supplied component in its
 input partition may report `prime`, provided its representative has at most N
 crossings. This is an operational label under the stated inventory scope, not a
-standalone proof of mathematical primeness. The existing `is_composite` screen
-still has its prior meaning: a positive screen marks the entire component
-`composite`, while a negative result does not prove non-compositeness.
+standalone proof of mathematical primeness. The legacy `is_composite` screen
+is advisory only. A positive result without factor evidence is not a composite
+classification; a negative result does not prove non-compositeness. The
+certificate sidecar records exact normalized factor codes and nontrivial
+invariant keys, and its bytes are pinned in checkpoint settings. Older
+checkpoints with the former heuristic composite marker cannot be resumed under
+the certificate-based classifier.
+
+`--factor-invariants` accepts UTF-8 TSV beginning with
+`#schema=knotoid-factor-invariants-v1`, a 64-hex `#source_sha256`,
+`#max_crossings=N`, and columns `gauss_code`, `crossing_signs`,
+`exterior_arcs`, `loop_arrow_key`, and `dbc_key`. A factor counts as
+nontrivial when either canonical invariant key differs from its trivial value.
 
 Minimality and pair-separation sidecars are optional refinements. The existing
 minimality sidecar format remains an adapter for its pinned six-crossing
@@ -253,10 +266,9 @@ symmetry scope selected by `--involution`. Saved targets remain computational
 evidence and are preserved in the V2 checkpoint diagnostics; the engine does
 not claim they are independently replayable move certificates. Resume requires
 matching input, settings, and pinned sidecar bytes. A matching legacy V2
-checkpoint may be migrated only with `--migrate-v2`; the classifier verifies
-the complete old settings and sidecar bytes, then saves an exact
-`CHECKPOINT.pre_v2_migration` backup before continuing. Search bounds, symmetry
-scope, input, and sidecars must match exactly during migration.
+checkpoint using the previous classifier settings must be restarted with a
+fresh checkpoint. Heuristic composite markers from older checkpoints are not
+certificates and are ignored.
 
 The historical Python classifier in the source repository is outside this
 portable Rust package. This crate was copied from source commit

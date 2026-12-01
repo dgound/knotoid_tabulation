@@ -1,0 +1,99 @@
+{
+  "arguments": {
+    "certificate_directory": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/spherical_reproduction_20261130/focused_sphere/arrow_audit_round3876_batch6/certs",
+    "engine": "/Users/dimos/Documents/GitHub/Knoto-ID/build-speed/src/polynomial_invariant",
+    "engine_flags": [
+      "--input-format=gauss",
+      "--arrow-polynomial",
+      "--no-diagram-simplification",
+      "--polynomial-method=frontier",
+      "--nb-moves-III=0",
+      "--nb-unsuccessfull-moves-III=0"
+    ],
+    "jobs": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/spherical_reproduction_20261130/focused_sphere/arrow_audit_round3876_batch6/jobs.tsv",
+    "verifier": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/spherical_reproduction_20261130/focused_sphere/gauss_connect",
+    "workers": 2
+  },
+  "certificates_verified": [
+    {
+      "certificate": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/spherical_reproduction_20261130/focused_sphere/arrow_audit_round3876_batch6/certs/S0504_T1426.cert",
+      "certificate_sha256": "63c84ca74a939be8285ee2315b483a66887edea6577bd07a4f83ec0c57839b9d",
+      "job": "S0504_T1426",
+      "verifier_command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/spherical_reproduction_20261130/focused_sphere/gauss_connect",
+        "--verify",
+        "--sphere",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/spherical_reproduction_20261130/focused_sphere/arrow_audit_round3876_batch6/jobs.tsv",
+        "S0504_T1426",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/spherical_reproduction_20261130/focused_sphere/arrow_audit_round3876_batch6/certs/S0504_T1426.cert"
+      ],
+      "verifier_stdout": "verified-sphere-v1\tS0504_T1426\treverse\t35"
+    },
+    {
+      "certificate": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/spherical_reproduction_20261130/focused_sphere/arrow_audit_round3876_batch6/certs/S1058_T0859.cert",
+      "certificate_sha256": "99ceeb41a971965fbc0de014f56415c50f8d8034f770add9bf1d37064349c555",
+      "job": "S1058_T0859",
+      "verifier_command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/spherical_reproduction_20261130/focused_sphere/gauss_connect",
+        "--verify",
+        "--sphere",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/spherical_reproduction_20261130/focused_sphere/arrow_audit_round3876_batch6/jobs.tsv",
+        "S1058_T0859",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/spherical_reproduction_20261130/focused_sphere/arrow_audit_round3876_batch6/certs/S1058_T0859.cert"
+      ],
+      "verifier_stdout": "verified-sphere-v1\tS1058_T0859\treverse\t43"
+    },
+    {
+      "certificate": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/spherical_reproduction_20261130/focused_sphere/arrow_audit_round3876_batch6/certs/S1318_T1261.cert",
+      "certificate_sha256": "8475be9b007072bda0dece79a3d1dea8e8fb0eeebc667ba0ce83dd368572acd2",
+      "job": "S1318_T1261",
+      "verifier_command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/spherical_reproduction_20261130/focused_sphere/gauss_connect",
+        "--verify",
+        "--sphere",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/spherical_reproduction_20261130/focused_sphere/arrow_audit_round3876_batch6/jobs.tsv",
+        "S1318_T1261",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/spherical_reproduction_20261130/focused_sphere/arrow_audit_round3876_batch6/certs/S1318_T1261.cert"
+      ],
+      "verifier_stdout": "verified-sphere-v1\tS1318_T1261\tidentity\t68"
+    }
+  ],
+  "counts": {
+    "A_inversion_orbit_mismatches": 0,
+    "exact_oriented_arrow_mismatches": 0,
+    "jobs": 3,
+    "move_edges": 146,
+    "unique_diagrams": 151
+  },
+  "engine": {
+    "sha256": "7ded7792bb039c4a96b506ea3100ad012a6c47d6413c0526b63f4eb633c6ec06",
+    "version": "1.4.0"
+  },
+  "errors": [],
+  "hashes": {
+    "arrow_polynomial_parser": "f96862248f5d86f249ea62e9ebb5f17aade0a7304b395702760498104ea07ef9",
+    "auditor": "7a5c251c72d7f572ca66c46822781f287890735ef9cdbab23e3c0ef4dc95170b",
+    "certificate_audit_tsv": "b67b5ccfdf31fd3ad0045a6a0762b60fac2db47d110dad3a0976775d1f7d36e2",
+    "certificates": {
+      "S0504_T1426": "63c84ca74a939be8285ee2315b483a66887edea6577bd07a4f83ec0c57839b9d",
+      "S1058_T0859": "99ceeb41a971965fbc0de014f56415c50f8d8034f770add9bf1d37064349c555",
+      "S1318_T1261": "8475be9b007072bda0dece79a3d1dea8e8fb0eeebc667ba0ce83dd368572acd2"
+    },
+    "diagrams_tsv": "3c82a2ff3326b74f1c95c972f5bbbae9ba8a8f13226fd9739d64f8e90611a131",
+    "edges_tsv": "0f5c49a2eee510d407a2a9e3148d404a2ac5840b32de4845edee92dbdd96ae29",
+    "jobs": "964bc4619142bd9d460a4f8933612485a01c40d2795fabcc8077d4896668673b",
+    "mismatches_json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "move_auditor": "10a76874322e0c22d1dbb446434b8299b482917a963e1bfffbcb623e88fb9333",
+    "orbit_checks_tsv": "6904f1dd3bbc7241deaae8aa2039f68226c1eb633703d4ed9cdc7a5fd5d27c94",
+    "polynomials_tsv": "dc20b2e58d0a81ae67f756df5b943697e08c169bfd53a8d75093b46d6ee5cc4d"
+  },
+  "limitations": [
+    "Rust --verify --sphere is the move-legality and path-replay authority.",
+    "Arrow equality is an independent invariant audit, not an independent geometry proof."
+  ],
+  "schema": "spherical-connection-arrow-audit-v1",
+  "status": "pass",
+  "verifier": {
+    "sha256": "f73c762d9e2f40f5dc4bb888c9a274d839661d3a68319657b13e4f40b6f992eb"
+  }
+}

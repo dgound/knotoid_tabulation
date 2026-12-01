@@ -2,6 +2,7 @@
 use crate::checkpoint::{self, Record, Snapshot};
 use crate::consolidation::{self, Class, RowEvidence};
 use knotoid::rules;
+use knotoid::sphere;
 use knotoid::{affine, *};
 use rayon::prelude::*;
 use std::collections::{BTreeMap, BTreeSet};
@@ -32,6 +33,10 @@ struct Options {
     migrate_v2: bool,
     known_primes: Option<PathBuf>,
     attach_known_primes: bool,
+    factor_invariants: Option<PathBuf>,
+    sphere_factor_invariants: Option<PathBuf>,
+    attach_sphere_factors: bool,
+    sphere: bool,
 }
 
 #[derive(Clone, Debug)]
@@ -88,6 +93,10 @@ fn options(args: &[String]) -> Result<Options, String> {
         migrate_v2: false,
         known_primes: None,
         attach_known_primes: false,
+        factor_invariants: None,
+        sphere_factor_invariants: None,
+        attach_sphere_factors: false,
+        sphere: false,
     };
     let mut i = 4;
     if let Some(a) = args.get(i).filter(|a| !a.starts_with("--")) {
@@ -116,8 +125,16 @@ fn options(args: &[String]) -> Result<Options, String> {
             o.attach_known_primes = true;
             continue;
         }
+        if a == "--attach-sphere-factors" {
+            o.attach_sphere_factors = true;
+            continue;
+        }
         if a == "--involution" {
             o.involution = true;
+            continue;
+        }
+        if a == "--sphere" {
+            o.sphere = true;
             continue;
         }
         if a == "--rules-only" {
@@ -144,6 +161,8 @@ fn options(args: &[String]) -> Result<Options, String> {
                 | "--separations"
                 | "--complete-through"
                 | "--known-primes"
+                | "--factor-invariants"
+                | "--sphere-factor-invariants"
         ) {
             return Err(format!("unknown option: {a}"));
         }
@@ -168,6 +187,8 @@ fn options(args: &[String]) -> Result<Options, String> {
             "--separations" => o.separations = Some(value.into()),
             "--complete-through" => o.complete_through = Some(number(value, key)?),
             "--known-primes" => o.known_primes = Some(value.into()),
+            "--factor-invariants" => o.factor_invariants = Some(value.into()),
+            "--sphere-factor-invariants" => o.sphere_factor_invariants = Some(value.into()),
             "--max-seconds" => {
                 let seconds: f64 = value.parse().map_err(|_| "invalid time budget")?;
                 o.max_seconds =
@@ -183,6 +204,21 @@ fn options(args: &[String]) -> Result<Options, String> {
     }
     if o.deterministic && o.rules_budget > 0 {
         return Err("--rules-budget and --rules-only are supported only by classify".into());
+    }
+    if o.sphere {
+        let explicit_affine = args.iter().any(|x| x == "--affine-max-size" || x.starts_with("--affine-max-size="));
+        if explicit_affine && o.affine_max_size > 0 { return Err("--affine-max-size is planar and must be zero in spherical mode".into()); }
+        if args.iter().any(|x| x == "--rules-budget" || x.starts_with("--rules-budget=")) { return Err("--rules-budget is planar and unavailable in spherical mode".into()); }
+        o.affine_max_size = 0;
+    }
+    if o.sphere_factor_invariants.is_some() && !o.sphere {
+        return Err("--sphere-factor-invariants requires --sphere".into());
+    }
+    if o.attach_sphere_factors && (!o.sphere || !o.resume || o.sphere_factor_invariants.is_none()) {
+        return Err("--attach-sphere-factors requires --sphere --resume and --sphere-factor-invariants PATH".into());
+    }
+    if o.sphere && (o.minimality.is_some() || o.separations.is_some() || o.known_primes.is_some() || o.factor_invariants.is_some() || o.attach_known_primes || o.rules_budget > 0 || o.rules_only) {
+        return Err("spherical mode does not support planar minimality, separation, known-prime, factor, or rule sidecars/options".into());
     }
     Ok(o)
 }
@@ -366,6 +402,16 @@ fn checked_gc(s: &str) -> Result<GaussCode, String> {
     })
 }
 
+fn checked_sphere_gc(visits: &str, signs: &str) -> Result<GaussCode, String> {
+    if (visits.trim().is_empty() || visits.trim() == "empty_diagram") && signs.trim().is_empty() {
+        return Ok(GaussCode { crossings: Vec::new(), signs: Vec::new(), endpoints: vec![0] });
+    }
+    let temporary = format!("{visits}\t{signs}\t0");
+    let gc = checked_gc(&temporary)?;
+    sphere::validate(&gc)?;
+    Ok(sphere::canonical(&gc))
+}
+
 /// Read a byte-pinned list of externally established prime diagrams. Entries
 /// are matched only by exact permitted symmetry orbit, including saved search
 /// targets; polynomial values and catalog names never act as match keys.
@@ -452,6 +498,24 @@ fn known_prime_data(path: &Path, involution: bool) -> Result<KnownPrimeData, Str
 fn records(text: &str, o: &Options) -> Result<Vec<Record>, String> {
     text.lines().enumerate().filter(|(_,s)|!s.trim().is_empty()).map(|(i,s)| {
         let c:Vec<_>=s.split('\t').collect();
+        if o.sphere {
+            if c.len() != 4 && c.len() != 5 {return Err(format!("line {}: spherical input expects visits, signs, arrow polynomial, status; a legacy exterior column may appear between signs and polynomial",i+1));}
+            let (gc, partition, old) = if c.len() == 4 {
+                (checked_sphere_gc(c[0], c[1]).map_err(|e| format!("line {}: {e}",i+1))?, c[2], c[3])
+            } else {
+                // A legacy exterior column is accepted only when it is a valid arc list for this code.
+                let planar = checked_gc(&format!("{}\t{}\t{}", c[0], c[1], c[2])).map_err(|e|format!("line {}: ambiguous/invalid legacy exterior column: {e}",i+1))?;
+                (sphere::canonical(&planar), c[3], c[4])
+            };
+            if !o.deterministic && gc.signs.len()>o.second {return Err(format!("line {}: crossing cap is below the input crossing count",i+1));}
+            let (status,diagnostic)=match old {
+                "prime" => ("unresolved","legacy_prime_not_recertified"),
+                "candidate_prime"|"unresolved" => ("unresolved","not_searched"),
+                "composite"|"not_prime"|"mirror"|"reverse"|"mirror_reverse"|"reduced" => (old,"legacy_status_not_recertified"),
+                _ => return Err(format!("line {}: unsupported status {old:?}",i+1)),
+            };
+            return Ok(Record{gc:gc.format(),partition:partition.to_owned(),status:status.into(),diagnostic:diagnostic.into(),target:String::new(),affine:String::new()});
+        }
         if c.len()!=5 && c.len()!=6 {return Err(format!("line {}: expected 5 or 6 columns; generator-only input needs partition and status columns",i+1));}
         let gc=c[..3].join("\t");
         let parsed=checked_gc(&gc).map_err(|e|format!("line {}: {e}",i+1))?;
@@ -472,13 +536,14 @@ fn expired(d: Option<Instant>) -> bool {
 }
 fn base_settings(o: &Options) -> String {
     format!(
-        "classifier-v4 mode={} first={} second={} seed={} involution={} affine={} complete_through={:?} W1W2-v1",
+        "classifier-v5 mode={} first={} second={} seed={} involution={} affine={} complete_through={:?} W1W2-v1",
         o.deterministic, o.first, o.second, o.seed, o.involution, o.affine_max_size, o.complete_through
     )
 }
 
 fn settings_without_consolidation(o: &Options, data: Option<&MinimalityData>) -> String {
     let mut base = base_settings(o);
+    if o.sphere { base.push_str("\ntopology=sphere-v1"); }
     if o.rules_budget > 0 {
         base.push_str(&format!("\nrules-v1 budget={}", o.rules_budget));
     }
@@ -498,6 +563,8 @@ fn settings(
     data: Option<&MinimalityData>,
     separation_bytes: Option<&str>,
     known_primes: Option<&KnownPrimeData>,
+    factor_data: Option<&knotoid::composite::FactorData>,
+    sphere_factor_data: Option<&knotoid::sphere_composite::SphereFactorData>,
 ) -> String {
     let mut base = settings_without_consolidation(o, data);
     if let Some(bytes) = separation_bytes {
@@ -512,6 +579,12 @@ fn settings(
             "\nknown-primes-sidecar-v1-bytes={}\n{}",
             data.bytes.len(), data.bytes
         ));
+    }
+    if let Some(data) = factor_data {
+        base.push_str(&format!("\nfactor-invariants-sidecar-v1-bytes={}\n{}", data.bytes.len(), data.bytes));
+    }
+    if let Some(data) = sphere_factor_data {
+        base.push_str(&format!("\nsphere-factor-invariants-sidecar-v1-bytes={}\n{}", data.bytes.len(), data.bytes));
     }
     base
 }
@@ -578,9 +651,10 @@ struct ConsolidatedState {
     classes: Vec<Class>,
     class_inequalities: BTreeSet<(usize, usize)>,
     statuses: Vec<String>,
-    /// Positive results of the existing operational `is_composite` screen.
-    /// These classes stay in comparison bookkeeping but are never searched.
+    /// Composite classes with a pinned factor certificate.
     composite: Vec<bool>,
+    uncertain_composite: Vec<bool>,
+    composite_witnesses: Vec<Option<String>>,
     competitor_counts: Vec<usize>,
     remaining_comparisons: usize,
     known_prime_names: Vec<Option<String>>,
@@ -593,6 +667,15 @@ fn class_needs_search(
 ) -> bool {
     if state.known_prime_names[i].is_some() {
         return false;
+    }
+    if state.statuses[i] == "not_prime" {
+        return false;
+    }
+    if state.uncertain_composite[i] {
+        return true;
+    }
+    if state.composite[i] {
+        return state.competitor_counts[i] > 0;
     }
     if state.statuses[i] == "unresolved" {
         return true;
@@ -623,20 +706,33 @@ fn dsu_join(parent: &mut [usize], a: usize, b: usize) {
     }
 }
 
-const COMPOSITE_SCREEN_MARKER: &str = "consolidated_composite_screen_v1=positive";
+const COMPOSITE_SCREEN_MARKER: &str = "certified_composite_v2=positive";
+const UNCERTAIN_COMPOSITE_MARKER: &str = "composite_screen_uncertified_positive";
+const SPHERE_COMPOSITE_SCREEN_MARKER: &str = "sphere_certified_composite_v1=positive";
+const SPHERE_COMPOSITE_WITNESS_PREFIX: &str = "sphere_composite_witness_v1=";
 
-fn has_composite_screen_marker(diagnostic: &str) -> bool {
+fn has_composite_screen_marker_in(diagnostic: &str, sphere: bool) -> bool {
+    let marker = if sphere { SPHERE_COMPOSITE_SCREEN_MARKER } else { COMPOSITE_SCREEN_MARKER };
     diagnostic
         .split(';')
         .map(str::trim)
-        .any(|token| token == COMPOSITE_SCREEN_MARKER || token == "diagram_composite_test")
+        .any(|token| token == marker)
+}
+
+fn has_composite_screen_marker(diagnostic: &str) -> bool {
+    has_composite_screen_marker_in(diagnostic, false)
+}
+
+fn composite_witness(diagnostic: &str, sphere: bool) -> Option<String> {
+    let prefix = if sphere { SPHERE_COMPOSITE_WITNESS_PREFIX } else { "composite_witness=" };
+    diagnostic.split(';').map(str::trim).find(|token| token.starts_with(prefix)).map(str::to_owned)
 }
 
 fn diagnostic_without_composite_marker(diagnostic: &str) -> String {
     diagnostic
         .split(';')
         .map(str::trim)
-        .filter(|token| *token != COMPOSITE_SCREEN_MARKER && *token != "diagram_composite_test")
+        .filter(|token| *token != COMPOSITE_SCREEN_MARKER && *token != UNCERTAIN_COMPOSITE_MARKER && *token != SPHERE_COMPOSITE_SCREEN_MARKER && !token.starts_with("composite_witness=") && !token.starts_with(SPHERE_COMPOSITE_WITNESS_PREFIX))
         .collect::<Vec<_>>()
         .join("; ")
 }
@@ -650,12 +746,36 @@ fn diagnostic_without_known_prime_note(diagnostic: &str) -> String {
         .join("; ")
 }
 
+fn update_diagnostic(record: &mut Record, annotation: &str, add: bool) -> Result<(), String> {
+    let history = consolidation::target_history_from_diagnostic(&record.diagnostic)?;
+    let base = consolidation::diagnostic_without_history(&record.diagnostic)
+        .split(';').map(str::trim)
+        .filter(|token| if annotation == UNCERTAIN_COMPOSITE_MARKER { *token != UNCERTAIN_COMPOSITE_MARKER } else { !token.starts_with("composite_witness=") && !token.starts_with(SPHERE_COMPOSITE_WITNESS_PREFIX) })
+        .collect::<Vec<_>>().join("; ");
+    let base = if add && !annotation.is_empty() {
+        if base.is_empty() { annotation.to_owned() } else { format!("{base}; {annotation}") }
+    } else { base };
+    record.diagnostic = consolidation::attach_target_history(&base, &history);
+    Ok(())
+}
+
 fn consolidated_state(
     s: &Snapshot,
     data: &MinimalityData,
     separations: &knotoid::separations::SeparationSet,
     involution: bool,
     known_primes: Option<&KnownPrimeData>,
+) -> Result<ConsolidatedState, String> {
+    consolidated_state_in(s, data, separations, involution, known_primes, consolidation::Topology::Plane)
+}
+
+fn consolidated_state_in(
+    s: &Snapshot,
+    data: &MinimalityData,
+    separations: &knotoid::separations::SeparationSet,
+    involution: bool,
+    known_primes: Option<&KnownPrimeData>,
+    topology: consolidation::Topology,
 ) -> Result<ConsolidatedState, String> {
     let mut partition_labels: Vec<String> = s.records.iter().map(|r| r.partition.clone()).collect();
     partition_labels.sort();
@@ -678,7 +798,7 @@ fn consolidated_state(
             nodes.push(checked_gc(&record.target)?);
         }
         for node in nodes {
-            let key = consolidation::orbit_key(&node, involution);
+            let key = consolidation::orbit_key_in(&node, involution, topology);
             if let Some(&other_part) = diagram_partition.get(&key) {
                 dsu_join(&mut partition_parent, part, other_part);
             } else {
@@ -695,7 +815,7 @@ fn consolidated_state(
         })
         .collect();
     let rows = s.records.iter().enumerate().map(|(i, record)| {
-        if !matches!(record.status.as_str(), "unresolved" | "reduced" | "minimal_singleton" | "composite" | "prime" | "not_prime" | "mirror" | "reverse" | "mirror_reverse"
+        if !matches!(record.status.as_str(), "unresolved" | "reduced" | "minimal_singleton" | "candidate_prime" | "composite" | "prime" | "not_prime" | "mirror" | "reverse" | "mirror_reverse"
             | "consolidated_alias" | "below_frontier" | "separated_representative") {
             return Err(format!("--consolidate-targets cannot import row {} with preexisting status {:?}; only unresolved/reduced search evidence is accepted", i + 1, record.status));
         }
@@ -750,11 +870,11 @@ fn consolidated_state(
             minimum_by_orbit.insert(row.orbit_key.as_str(), (row.minimum_crossings, row.row));
         }
     }
-    let classes = consolidation::build_classes(&rows, involution)?;
+    let classes = consolidation::build_classes_in(&rows, involution, topology)?;
     let known_orbits: BTreeMap<String, String> = known_primes
         .into_iter()
         .flat_map(|data| data.entries.iter())
-        .map(|entry| (consolidation::orbit_key(&entry.code, involution), entry.name.clone()))
+        .map(|entry| (consolidation::orbit_key_in(&entry.code, involution, topology), entry.name.clone()))
         .collect();
     let known_prime_names: Vec<Option<String>> = classes
         .iter()
@@ -767,7 +887,7 @@ fn consolidated_state(
                 })
                 .filter_map(|node| {
                     known_orbits
-                        .get(&consolidation::orbit_key(node, involution))
+                    .get(&consolidation::orbit_key_in(node, involution, topology))
                         .cloned()
                 })
                 .collect::<BTreeSet<_>>();
@@ -783,7 +903,7 @@ fn consolidated_state(
         .collect::<Result<_, String>>()?;
     for class in &classes {
         let rep = &class.representative;
-        if !rep.crossings.is_empty() && sign_outside(rep, &regions(&build_pd(rep))).is_empty() {
+        if topology == consolidation::Topology::Plane && !rep.crossings.is_empty() && sign_outside(rep, &regions(&build_pd(rep))).is_empty() {
             return Err(format!(
                 "consolidated representative from row {} has no traced designated exterior face",
                 class.representative_row + 1
@@ -802,6 +922,8 @@ fn consolidated_state(
     }
     let mut statuses = vec![String::new(); classes.len()];
     let mut composite = vec![false; classes.len()];
+    let mut uncertain_composite = vec![false; classes.len()];
+    let mut composite_witnesses = vec![None; classes.len()];
     let mut competitor_counts = vec![0; classes.len()];
     for i in 0..classes.len() {
         let class = &classes[i];
@@ -815,6 +937,10 @@ fn consolidated_state(
         competitor_counts[i] = competitors.len();
         if known_prime_names[i].is_some() {
             statuses[i] = "known_prime".into();
+            continue;
+        }
+        if topology == consolidation::Topology::Sphere && class.representative.crossings.is_empty() {
+            statuses[i] = "not_prime".into();
             continue;
         }
         if competitors.is_empty() {
@@ -859,29 +985,80 @@ fn consolidated_state(
         composite[i] = class
             .members
             .iter()
-            .any(|&member| has_composite_screen_marker(&s.records[member].diagnostic));
+            .any(|&member| has_composite_screen_marker_in(&s.records[member].diagnostic, topology == consolidation::Topology::Sphere));
+        composite_witnesses[i] = class.members.iter().find_map(|&member| composite_witness(&s.records[member].diagnostic, topology == consolidation::Topology::Sphere));
     }
     Ok(ConsolidatedState {
         classes,
         class_inequalities,
         statuses,
         composite,
+        uncertain_composite,
+        composite_witnesses,
         competitor_counts,
         remaining_comparisons,
         known_prime_names,
     })
 }
 
-/// Screen each current component representative using the legacy operational
-/// `is_composite` predicate. A positive result is a bookkeeping screen, not a
-/// proof that both factors are nontrivial. The marker is persisted in the
-/// ordinary diagnostic field so old V2 checkpoints remain readable and a
-/// later, smaller representative cannot erase a positive result.
+/// Certify positive screen results with the pinned factor-invariant sidecar.
+/// The legacy predicate only records uncertainty and never freezes a class.
 fn screen_consolidated_composites(
     s: &mut Snapshot,
     state: &mut ConsolidatedState,
+    factor_data: Option<&knotoid::composite::FactorData>,
 ) -> Result<(), String> {
+    screen_consolidated_composites_in(s, state, factor_data, None, false)
+}
+
+fn screen_consolidated_composites_in(
+    s: &mut Snapshot,
+    state: &mut ConsolidatedState,
+    factor_data: Option<&knotoid::composite::FactorData>,
+    sphere_factor_data: Option<&knotoid::sphere_composite::SphereFactorData>,
+    sphere: bool,
+) -> Result<(), String> {
+    if sphere && factor_data.is_some() { return Err("planar factor data cannot be used in spherical mode".into()); }
+    if !sphere && sphere_factor_data.is_some() { return Err("spherical factor data cannot be used in planar mode".into()); }
     for (i, class) in state.classes.iter().enumerate() {
+        state.uncertain_composite[i] = false;
+        if state.composite[i] && (if sphere { sphere_factor_data.is_none() || state.composite_witnesses[i].is_none() } else { factor_data.is_none() || state.composite_witnesses[i].is_none() }) {
+            state.composite[i] = false;
+        }
+        if sphere {
+            if !state.composite[i] {
+                if let Some(data) = sphere_factor_data {
+                    let mut nodes: BTreeMap<String, GaussCode> = class.target_history.iter().cloned().map(|g| (g.format(), g)).collect();
+                    nodes.insert(class.representative.format(), class.representative.clone());
+                    for &member in &class.members {
+                        let g = checked_gc(&s.records[member].gc)?;
+                        nodes.insert(g.format(), g);
+                    }
+                    for gc in nodes.into_values() {
+                        if let Some(w) = knotoid::sphere_composite::certified_sphere_composite(&gc, data)? {
+                            let encode = |x: &str| x.as_bytes().iter().map(|b| format!("{b:02x}")).collect::<String>();
+                            let note = format!("{SPHERE_COMPOSITE_WITNESS_PREFIX}kind={}:cut_start={}:cut_end={}:cut={}:source={}:a={}:b={}:akey={}:bkey={}",
+                                w.kind, w.cut_start, w.cut_end, w.cut, encode(&w.source_key), encode(&w.factor_a.format()), encode(&w.factor_b.format()), encode(&w.factor_a_arrow_key), encode(&w.factor_b_arrow_key));
+                            state.composite[i] = true;
+                            state.composite_witnesses[i] = Some(note.clone());
+                            for &member in &class.members { update_diagnostic(&mut s.records[member], &note, true)?; }
+                            break;
+                        }
+                    }
+                }
+            }
+            if state.composite[i] {
+                state.statuses[i] = "composite".into();
+                for &member in &class.members {
+                    let prior = consolidation::diagnostic_without_history(&s.records[member].diagnostic).to_owned();
+                    let mut diagnostic = if has_composite_screen_marker_in(&prior, true) { prior } else if prior.is_empty() { SPHERE_COMPOSITE_SCREEN_MARKER.to_owned() } else { format!("{prior}; {SPHERE_COMPOSITE_SCREEN_MARKER}") };
+                    if let Some(w) = &state.composite_witnesses[i] { if !diagnostic.split(';').any(|x| x.trim() == w) { diagnostic.push_str("; "); diagnostic.push_str(w); } }
+                    let history = consolidation::target_history_from_diagnostic(&s.records[member].diagnostic)?;
+                    s.records[member].diagnostic = consolidation::attach_target_history(&diagnostic, &history);
+                }
+            }
+            continue;
+        }
         if !state.composite[i] {
             let gc = &class.representative;
             if !gc.crossings.is_empty() {
@@ -889,7 +1066,15 @@ fn screen_consolidated_composites(
                 if sign_outside(gc, &regs).is_empty() {
                     return Err(format!("consolidated representative from row {} has no traced designated exterior face", class.representative_row + 1));
                 }
-                state.composite[i] = is_composite(gc, &regs);
+                let syntactic_positive = is_composite(gc, &regs);
+                if let Some(data) = factor_data {
+                    if let Some(witness) = knotoid::composite::certified_composite(gc, data)? {
+                        state.composite[i] = true;
+                        let note = format!("composite_witness={}:{}:{}:{}:{}:{}", escaped(&gc.format()), witness.kind, witness.cut_start, witness.cut_end, escaped(&witness.factor_a.format()), escaped(&witness.factor_b.format()));
+                        state.composite_witnesses[i] = Some(note.clone());
+                        for &member in &class.members { update_diagnostic(&mut s.records[member], &note, true)?; }
+                } else { state.uncertain_composite[i] = syntactic_positive; }
+                } else { state.uncertain_composite[i] = syntactic_positive; }
             }
         }
         if state.composite[i] {
@@ -904,18 +1089,24 @@ fn screen_consolidated_composites(
                 let prior =
                     consolidation::diagnostic_without_history(&s.records[member].diagnostic)
                         .to_owned();
-                let diagnostic = if has_composite_screen_marker(&prior) {
+                let mut diagnostic = if has_composite_screen_marker(&prior) {
                     prior
                 } else if prior.is_empty() {
                     COMPOSITE_SCREEN_MARKER.to_owned()
                 } else {
                     format!("{prior}; {COMPOSITE_SCREEN_MARKER}")
                 };
+                if let Some(witness) = &state.composite_witnesses[i] {
+                    if !diagnostic.split(';').any(|token| token.trim() == witness) { diagnostic.push_str("; "); diagnostic.push_str(witness); }
+                }
                 let history =
                     consolidation::target_history_from_diagnostic(&s.records[member].diagnostic)?;
                 s.records[member].diagnostic =
                     consolidation::attach_target_history(&diagnostic, &history);
             }
+        }
+        for &member in &class.members {
+            update_diagnostic(&mut s.records[member], UNCERTAIN_COMPOSITE_MARKER, state.uncertain_composite[i])?;
         }
     }
     Ok(())
@@ -926,6 +1117,15 @@ fn apply_consolidated_statuses(
     state: &ConsolidatedState,
     complete_through: Option<usize>,
 ) {
+    apply_consolidated_statuses_in(s, state, complete_through, false)
+}
+
+fn apply_consolidated_statuses_in(
+    s: &mut Snapshot,
+    state: &ConsolidatedState,
+    complete_through: Option<usize>,
+    sphere: bool,
+) {
     for (i, class) in state.classes.iter().enumerate() {
         for &member in &class.members {
             if state.composite[i] {
@@ -933,13 +1133,16 @@ fn apply_consolidated_statuses(
             } else if member == class.leader {
                 let complete =
                     complete_through.is_some_and(|n| class.representative.signs.len() <= n);
-                let selected = complete
+                let selected = !sphere && complete
+                    && !state.uncertain_composite[i]
                     && matches!(
                         state.statuses[i].as_str(),
                         "minimal_singleton" | "separated_representative"
                     );
                 s.records[member].status = if state.known_prime_names[i].is_some() || selected {
                     "prime".into()
+                } else if sphere && matches!(state.statuses[i].as_str(), "minimal_singleton" | "separated_representative") {
+                    "candidate_prime".into()
                 } else {
                     state.statuses[i].clone()
                 };
@@ -969,10 +1172,11 @@ fn apply_consolidated_statuses(
                     .as_ref()
                     .map(|name| format!("; known_prime_catalog_entry={}", escaped(name)))
                     .unwrap_or_default();
+                let class_status = if sphere && matches!(state.statuses[i].as_str(), "minimal_singleton" | "separated_representative") { "candidate_prime" } else { state.statuses[i].as_str() };
                 let diagnostic = format!(
                     "{}; class_status={}; leader_row={}; member_count={}; representative_row={}; representative_kind={}; representative={}; source_row={}; source_gc={}{}{}{}",
                     if state.composite[i] { "consolidated_composite_class" } else { "consolidated_class" },
-                    if state.composite[i] { "composite" } else { state.statuses[i].as_str() },
+                    if state.composite[i] { "composite" } else { class_status },
                     class.leader + 1,
                     class.members.len(),
                     class.representative_row + 1,
@@ -981,9 +1185,15 @@ fn apply_consolidated_statuses(
                     member + 1,
                     escaped(&s.records[member].gc),
                     search_note,
-                    if state.composite[i] { format!("; {COMPOSITE_SCREEN_MARKER}") } else { String::new() },
+                    String::new(),
                     known_prime_note,
                 );
+                let marker = if sphere { SPHERE_COMPOSITE_SCREEN_MARKER } else { COMPOSITE_SCREEN_MARKER };
+                let diagnostic = if state.composite[i] {
+                    format!("{diagnostic}; {marker}{}", state.composite_witnesses[i].as_ref().map(|w| format!("; {w}")).unwrap_or_default())
+                } else if state.uncertain_composite[i] {
+                    format!("{diagnostic}; {UNCERTAIN_COMPOSITE_MARKER}")
+                } else { diagnostic };
                 s.records[member].diagnostic =
                     consolidation::attach_target_history(&diagnostic, &class.target_history);
             } else {
@@ -996,6 +1206,12 @@ fn apply_consolidated_statuses(
                     member + 1,
                     escaped(&s.records[member].gc),
                 );
+                let marker = if sphere { SPHERE_COMPOSITE_SCREEN_MARKER } else { COMPOSITE_SCREEN_MARKER };
+                let diagnostic = if state.composite[i] {
+                    format!("{diagnostic}; {marker}{}", state.composite_witnesses[i].as_ref().map(|w| format!("; {w}")).unwrap_or_default())
+                } else if state.uncertain_composite[i] {
+                    format!("{diagnostic}; {UNCERTAIN_COMPOSITE_MARKER}")
+                } else { diagnostic };
                 s.records[member].diagnostic =
                     consolidation::attach_target_history(&diagnostic, &class.target_history);
             }
@@ -1008,8 +1224,27 @@ fn propagate_component_target(
     class: &Class,
     target: &GaussCode,
     involution: bool,
-) {
-    let representative = consolidation::symmetry_images(target, involution)
+) -> Result<(), String> {
+    propagate_component_target_in(s, class, target, involution, false)
+}
+
+fn propagate_component_target_in(
+    s: &mut Snapshot,
+    class: &Class,
+    target: &GaussCode,
+    involution: bool,
+    sphere: bool,
+) -> Result<(), String> {
+    let mut history: BTreeMap<String, GaussCode> = class.target_history.iter().cloned().map(|gc| (gc.format(), gc)).collect();
+    history.insert(target.format(), target.clone());
+    let reduced = if sphere { sphere::greedy_decreasing(target)? } else { knotoid::simplify::greedy_decreasing(target)? };
+    if class.minimum_crossings > 0 && reduced.signs.len() < class.minimum_crossings {
+        return Err(format!("component led by row {}: greedy reduction target contradicts its pinned minimum certificate", class.leader + 1));
+    }
+    history.insert(reduced.format(), reduced.clone());
+    let target = &reduced;
+    let topology = if sphere { consolidation::Topology::Sphere } else { consolidation::Topology::Plane };
+    let representative = consolidation::symmetry_images_in(target, involution, topology)
         .into_iter()
         .map(|(_, g)| g)
         .min_by(|a, b| match compare_gc(a, b) {
@@ -1018,24 +1253,27 @@ fn propagate_component_target(
             _ => a.format().cmp(&b.format()),
         })
         .expect("identity image exists");
-    let mut history: BTreeMap<String, GaussCode> = class
-        .target_history
-        .iter()
-        .cloned()
-        .map(|gc| (gc.format(), gc))
-        .collect();
-    history.insert(target.format(), target.clone());
     history.insert(representative.format(), representative.clone());
     let history = history.into_values().collect::<Vec<_>>();
+    let certified = class.members.iter().any(|&member| has_composite_screen_marker_in(&s.records[member].diagnostic, sphere));
+    let witness = class.members.iter().find_map(|&member| composite_witness(&s.records[member].diagnostic, sphere));
     for &member in &class.members {
         s.records[member].target = representative.format();
-        let diagnostic = format!(
+        let mut diagnostic = format!(
             "consolidated_saved_search_target; transitive_component_evidence; leader_row={}; search_target={}",
             class.leader + 1,
             escaped(&representative.format()),
         );
+        if certified {
+            let marker = if sphere { SPHERE_COMPOSITE_SCREEN_MARKER } else { COMPOSITE_SCREEN_MARKER };
+            diagnostic.push_str(&format!("; {marker}"));
+            if let Some(witness) = &witness {
+                diagnostic.push_str("; "); diagnostic.push_str(witness);
+            }
+        }
         s.records[member].diagnostic = consolidation::attach_target_history(&diagnostic, &history);
     }
+    Ok(())
 }
 
 fn apply_component_rules(
@@ -1063,7 +1301,7 @@ fn apply_component_rules(
             if class.minimum_crossings > 0 && target.signs.len() < class.minimum_crossings {
                 return Err(format!("component led by row {}: symmetry rule target contradicts its pinned minimum certificate", class.leader + 1));
             }
-            propagate_component_target(s, &class, &target, o.involution);
+            propagate_component_target(s, &class, &target, o.involution)?;
             set_component_diagnostic(
                 s,
                 &class,
@@ -1083,7 +1321,7 @@ fn apply_component_rules(
                 if class.minimum_crossings > 0 && target.signs.len() < class.minimum_crossings {
                     return Err(format!("component led by row {}: rule target contradicts its pinned minimum certificate", class.leader + 1));
                 }
-                propagate_component_target(s, &class, &target, o.involution);
+                propagate_component_target(s, &class, &target, o.involution)?;
                 set_component_diagnostic(s, &class, format!("rules_reduction_found; template={template}; target_transform={target_transform}; applications={}", result.applications))?;
                 found = true;
             }
@@ -1121,6 +1359,17 @@ fn set_component_diagnostic(
     class: &Class,
     diagnostic: String,
 ) -> Result<(), String> {
+    set_component_diagnostic_in(s, class, diagnostic, false)
+}
+
+fn set_component_diagnostic_in(
+    s: &mut Snapshot,
+    class: &Class,
+    diagnostic: String,
+    sphere: bool,
+) -> Result<(), String> {
+    let certified = class.members.iter().any(|&member| has_composite_screen_marker_in(&s.records[member].diagnostic, sphere));
+    let witness = class.members.iter().find_map(|&member| composite_witness(&s.records[member].diagnostic, sphere));
     let mut history: BTreeMap<String, GaussCode> = class
         .target_history
         .iter()
@@ -1136,6 +1385,9 @@ fn set_component_diagnostic(
             history.insert(gc.format(), gc);
         }
     }
+    let diagnostic = if certified {
+        format!("{diagnostic}; {}{}", if sphere { SPHERE_COMPOSITE_SCREEN_MARKER } else { COMPOSITE_SCREEN_MARKER }, witness.as_ref().map(|w| format!("; {w}")).unwrap_or_default())
+    } else { diagnostic };
     s.records[class.leader].diagnostic = consolidation::attach_target_history(
         &diagnostic,
         &history.into_values().collect::<Vec<_>>(),
@@ -1218,22 +1470,25 @@ fn run_consolidated(
     minimality: &MinimalityData,
     separations: &knotoid::separations::SeparationSet,
     known_primes: Option<&KnownPrimeData>,
+    factor_data: Option<&knotoid::composite::FactorData>,
+    sphere_factor_data: Option<&knotoid::sphere_composite::SphereFactorData>,
     deadline: Option<Instant>,
 ) -> Result<(), String> {
+    let topology = if o.sphere { consolidation::Topology::Sphere } else { consolidation::Topology::Plane };
     let save = |snapshot: &Snapshot| {
         checkpoint::save(&o.checkpoint, snapshot).map_err(|e| format!("checkpoint: {e}"))
     };
-    let mut state = consolidated_state(&s, minimality, separations, o.involution, known_primes)?;
-    screen_consolidated_composites(&mut s, &mut state)?;
+    let mut state = consolidated_state_in(&s, minimality, separations, o.involution, known_primes, topology)?;
+    screen_consolidated_composites_in(&mut s, &mut state, factor_data, sphere_factor_data, o.sphere)?;
     if apply_component_rules(&mut s, &state, o, deadline)? {
-        state = consolidated_state(&s, minimality, separations, o.involution, known_primes)?;
-        screen_consolidated_composites(&mut s, &mut state)?;
+        state = consolidated_state_in(&s, minimality, separations, o.involution, known_primes, topology)?;
+        screen_consolidated_composites_in(&mut s, &mut state, factor_data, sphere_factor_data, o.sphere)?;
     }
     if affine_refine_consolidated(&mut s, &state, o.affine_max_size, o.involution, deadline)? {
-        state = consolidated_state(&s, minimality, separations, o.involution, known_primes)?;
-        screen_consolidated_composites(&mut s, &mut state)?;
+        state = consolidated_state_in(&s, minimality, separations, o.involution, known_primes, topology)?;
+        screen_consolidated_composites_in(&mut s, &mut state, factor_data, sphere_factor_data, o.sphere)?;
     }
-    apply_consolidated_statuses(&mut s, &state, o.complete_through);
+    apply_consolidated_statuses_in(&mut s, &state, o.complete_through, o.sphere);
     save(&s)?;
     if o.rules_only {
         reports(&s, o, None, Some((&state, separations)))?;
@@ -1287,10 +1542,10 @@ fn run_consolidated(
                 }
                 let gc = class.representative.clone();
                 let result = if o.deterministic {
-                    search_deterministic(&gc, o.first, o.second, o.involution, deadline)
+                    if o.sphere { sphere::search_deterministic(&gc, o.first, o.second, o.involution, deadline) } else { search_deterministic(&gc, o.first, o.second, o.involution, deadline) }
                 } else {
                     let mut rng = Rng::new(round_seed.wrapping_add(row as u64));
-                    search_random(&gc, o.second, o.first, &mut rng, o.involution, deadline)
+                    if o.sphere { sphere::search_random(&gc, o.second, o.first, &mut rng, o.involution, deadline) } else { search_random(&gc, o.second, o.first, &mut rng, o.involution, deadline) }
                 };
                 (class_index, Ok(result))
             })
@@ -1301,7 +1556,7 @@ fn run_consolidated(
             let class = &state.classes[class_index];
             let leader = class.leader;
             match attempt {
-                Err(diagnostic) => set_component_diagnostic(&mut s, class, diagnostic)?,
+                Err(diagnostic) => set_component_diagnostic_in(&mut s, class, diagnostic, o.sphere)?,
                 Ok(result) => match result.outcome {
                     SearchOutcome::Reduced { target } => {
                         if class.minimum_crossings > 0
@@ -1312,47 +1567,51 @@ fn run_consolidated(
                                 leader + 1, target.signs.len(), class.minimum_crossings
                             ));
                         }
-                        propagate_component_target(&mut s, class, &target, o.involution);
+                        propagate_component_target_in(&mut s, class, &target, o.involution, o.sphere)?;
                         found_target = true;
                     }
                     SearchOutcome::RandomBudgetExhausted => {
-                        set_component_diagnostic(
+                        set_component_diagnostic_in(
                             &mut s,
                             class,
                             format!(
                                 "consolidated_search: random_budget_exhausted; nodes={}",
                                 result.nodes
                             ),
+                            o.sphere,
                         )?;
                     }
                     SearchOutcome::BoundedGraphExhausted => {
-                        set_component_diagnostic(
+                        set_component_diagnostic_in(
                             &mut s,
                             class,
                             format!(
                                 "consolidated_search: bounded_graph_exhausted; nodes={}",
                                 result.nodes
                             ),
+                            o.sphere,
                         )?;
                     }
                     SearchOutcome::NodeBudgetExceeded => {
-                        set_component_diagnostic(
+                        set_component_diagnostic_in(
                             &mut s,
                             class,
                             format!(
                                 "consolidated_search: node_budget_exceeded; nodes={}",
                                 result.nodes
                             ),
+                            o.sphere,
                         )?;
                     }
                     SearchOutcome::TimeBudgetExceeded => {
-                        set_component_diagnostic(
+                        set_component_diagnostic_in(
                             &mut s,
                             class,
                             format!(
                                 "consolidated_search: time_budget_exceeded; nodes={}",
                                 result.nodes
                             ),
+                            o.sphere,
                         )?;
                     }
                 },
@@ -1360,8 +1619,8 @@ fn run_consolidated(
         }
         s.round += 1;
         if found_target {
-            state = consolidated_state(&s, minimality, separations, o.involution, known_primes)?;
-            screen_consolidated_composites(&mut s, &mut state)?;
+            state = consolidated_state_in(&s, minimality, separations, o.involution, known_primes, topology)?;
+            screen_consolidated_composites_in(&mut s, &mut state, factor_data, sphere_factor_data, o.sphere)?;
             if affine_refine_consolidated(
                 &mut s,
                 &state,
@@ -1369,12 +1628,12 @@ fn run_consolidated(
                 o.involution,
                 deadline,
             )? {
-                state = consolidated_state(&s, minimality, separations, o.involution, known_primes)?;
-                screen_consolidated_composites(&mut s, &mut state)?;
+                state = consolidated_state_in(&s, minimality, separations, o.involution, known_primes, topology)?;
+                screen_consolidated_composites_in(&mut s, &mut state, factor_data, sphere_factor_data, o.sphere)?;
             }
-            apply_consolidated_statuses(&mut s, &state, o.complete_through);
+            apply_consolidated_statuses_in(&mut s, &state, o.complete_through, o.sphere);
         } else {
-            apply_consolidated_statuses(&mut s, &state, o.complete_through);
+            apply_consolidated_statuses_in(&mut s, &state, o.complete_through, o.sphere);
         }
         let after = (0..state.classes.len())
             .filter(|&i| class_needs_search(&state, i, o.complete_through))
@@ -1403,12 +1662,13 @@ fn run_consolidated(
         .filter(|c| reported_status(&s.records[c.leader].status) == "candidate_prime")
         .count();
     let active_classes = (0..state.classes.len())
-        .filter(|&i| class_needs_search(&state, i, o.complete_through))
+        .filter(|&i| !state.composite[i] && class_needs_search(&state, i, o.complete_through))
         .count();
     eprintln!("Stopped: {stop_reason}; completed_rounds={}; classes={}; candidate_prime_classes={}; active_candidate_prime_classes={}; remaining_comparisons={}. Saved-search component edges are computational evidence, not independently replayed move proofs.",
         s.round, state.classes.len(), candidate_classes, active_classes, state.remaining_comparisons);
     eprintln!(
-        "Output: {}\nCheckpoint: {}",
+        "Topology: {}\nOutput: {}\nCheckpoint: {}",
+        if o.sphere { "sphere" } else { "plane" },
         o.output.display(),
         o.checkpoint.display()
     );
@@ -1447,6 +1707,10 @@ fn destinations(o: &Options) -> Result<(), String> {
     if let Some(path) = &o.known_primes {
         paths.push(path.clone());
     }
+    if let Some(path) = &o.factor_invariants {
+        paths.push(path.clone());
+    }
+    if let Some(path) = &o.sphere_factor_invariants { paths.push(path.clone()); }
     let mut seen = BTreeSet::new();
     for p in paths {
         if !seen.insert(absolute(&p)?) {
@@ -1544,6 +1808,7 @@ fn reports(
     atomic_write(
         Path::new(&format!("{}.diagnostics.tsv", o.output.display())),
         |out| {
+            if o.sphere { writeln!(out, "#topology=sphere; endpoints_are_auxiliary_tail_region_arcs")?; }
             writeln!(out, "row\tstatus\toutcome\treduction_target")?;
             for (i, r) in s.records.iter().enumerate() {
                 writeln!(
@@ -1624,6 +1889,7 @@ fn reports(
         atomic_write(
             Path::new(&format!("{}.consolidation.tsv", o.output.display())),
             |out| {
+                if o.sphere { writeln!(out, "#topology=sphere; endpoints_are_auxiliary_tail_region_arcs")?; }
                 writeln!(out, "#schema=knotoid-consolidation-v1")?;
                 writeln!(out, "#meaning=operational_saved_search_equivalence; not independently replayed move proofs")?;
                 writeln!(
@@ -1639,7 +1905,7 @@ fn reports(
                     .filter(|c| reported_status(&s.records[c.leader].status) == "candidate_prime")
                     .count();
                 let active = (0..state.classes.len())
-                    .filter(|&i| class_needs_search(state, i, o.complete_through))
+                    .filter(|&i| !state.composite[i] && class_needs_search(state, i, o.complete_through))
                     .count();
                 writeln!(out, "#classes={}; source_rows={}; imported_separations={}; class_inequalities={}; candidate_prime_classes={}; active_candidate_prime_classes={}; remaining_comparisons={}", state.classes.len(), s.records.len(), separation_set.entries.len(), state.class_inequalities.len(), candidates, active, state.remaining_comparisons)?;
                 writeln!(out, "class\tleader_row\tstatus\tminimum_crossings\tpolynomial_orbit_key\tmember_rows\trepresentative_anchor_row\trepresentative_kind\trepresentative_gauss_code\tcompetitors\tcached_affine")?;
@@ -1782,6 +2048,8 @@ pub fn run(args: &[String]) -> Result<(), String> {
         .as_deref()
         .map(|path| known_prime_data(path, o.involution))
         .transpose()?;
+    let factor_data = o.factor_invariants.as_deref().map(|path| knotoid::composite::FactorData::load(path)).transpose()?;
+    let sphere_factor_data = o.sphere_factor_invariants.as_deref().map(|path| knotoid::sphere_composite::SphereFactorData::load(path)).transpose()?;
     let separation_bytes = o
         .separations
         .as_deref()
@@ -1821,41 +2089,39 @@ pub fn run(args: &[String]) -> Result<(), String> {
         symmetry_images: if o.involution { 8 } else { 4 },
         entries: Vec::new(),
     };
-    let _validated_state = consolidated_state(
+    let validation_topology = if o.sphere { consolidation::Topology::Sphere } else { consolidation::Topology::Plane };
+    let _validated_state = consolidated_state_in(
         &s,
         &evidence,
         separations.as_ref().unwrap_or(&empty_separations),
         o.involution,
         known_primes.as_ref(),
+        validation_topology,
     )?;
     let expected_settings = settings(
         &o,
         minimality.as_ref(),
         separation_bytes.as_deref(),
         known_primes.as_ref(),
+        factor_data.as_ref(),
+        sphere_factor_data.as_ref(),
     );
     if o.resume {
         if s.settings != expected_settings {
-            let migration_matches = o.migrate_v2
-                && o.complete_through.is_none()
-                && s.settings
-                    == legacy_v3_settings(&o, minimality.as_ref(), separation_bytes.as_deref());
             let known_import_matches = o.attach_known_primes
                 && known_primes.is_some()
-                && s.settings
-                    == settings(&o, minimality.as_ref(), separation_bytes.as_deref(), None);
-            if !migration_matches && !known_import_matches {
-                return Err("resume settings or pinned sidecar bytes differ; use --migrate-v2 only for an exact V2 settings match, or choose a new checkpoint".into());
+                && s.settings == settings(&o, minimality.as_ref(), separation_bytes.as_deref(), None, factor_data.as_ref(), sphere_factor_data.as_ref());
+            let sphere_factor_attach_matches = o.attach_sphere_factors
+                && sphere_factor_data.is_some()
+                && s.settings == settings(&o, minimality.as_ref(), separation_bytes.as_deref(), known_primes.as_ref(), factor_data.as_ref(), None);
+            if !known_import_matches && !sphere_factor_attach_matches {
+                return Err("resume settings or pinned sidecar bytes differ; use a new checkpoint for this classifier version or factor sidecar".into());
             }
             if known_import_matches {
                 preserve_checkpoint_as(&o.checkpoint, "pre_known_primes_import")?;
-            } else {
-                preserve_migration_checkpoint(&o.checkpoint)?;
             }
+            if sphere_factor_attach_matches { preserve_checkpoint_as(&o.checkpoint, "pre_sphere_factors_import")?; }
             s.settings = expected_settings.clone();
-            if migration_matches {
-                s.stable = 0;
-            }
         }
     } else {
         s.settings = expected_settings;
@@ -1866,6 +2132,8 @@ pub fn run(args: &[String]) -> Result<(), String> {
         &evidence,
         separations.as_ref().unwrap_or(&empty_separations),
         known_primes.as_ref(),
+        factor_data.as_ref(),
+        sphere_factor_data.as_ref(),
         deadline,
     )?;
     Ok(())
@@ -1893,6 +2161,41 @@ mod tests {
                 code: checked_gc(code).unwrap(),
             }],
         }
+    }
+
+    fn factor_data_fixture() -> knotoid::composite::FactorData {
+        knotoid::composite::FactorData::load(
+            Path::new(env!("CARGO_MANIFEST_DIR")).join("tests/fixtures/composite_factors.tsv"),
+        ).unwrap()
+    }
+
+    fn certified_composite_fixture_code() -> String {
+        let row = include_str!("../tests/fixtures/composite_cases.tsv").lines().nth(1).unwrap();
+        let f: Vec<_> = row.split('\t').collect();
+        format!("{}\t{}\t{}", f[3], f[4], f[5])
+    }
+
+    fn r1_extension(gc: &GaussCode) -> GaussCode {
+        let regs = regions(&build_pd(gc));
+        for split in 0..gc.crossings.len() as i32 {
+            for orientation in [-1, 1] {
+                for sign in [-1, 1] {
+                    for over in [0, 1] {
+                        let candidate = add_r1(gc, &regs, (split, orientation), sign, over);
+                        if greedy_decreasing_for_test(&candidate).is_some_and(|reduced| {
+                            consolidation::orbit_key(&reduced, false) == consolidation::orbit_key(gc, false)
+                        }) {
+                            return candidate;
+                        }
+                    }
+                }
+            }
+        }
+        panic!("a planar R1 extension of the certified fixture exists")
+    }
+
+    fn greedy_decreasing_for_test(gc: &GaussCode) -> Option<GaussCode> {
+        knotoid::simplify::greedy_decreasing(gc).ok()
     }
 
     fn consolidated_fixture(
@@ -1925,7 +2228,7 @@ mod tests {
             rows: codes
                 .iter()
                 .map(|_| MinimalityRow {
-                    minimum_crossings: 6,
+                    minimum_crossings: 0,
                     orbit_key: "aa".repeat(32),
                     reference_id: "bb".repeat(32),
                 })
@@ -1942,26 +2245,26 @@ mod tests {
     }
 
     #[test]
-    fn consolidated_composite_screen_marks_all_members_and_keeps_comparison() {
+    fn uncertified_positive_is_advisory_and_remains_searchable() {
         let (mut snapshot, data, separations) =
             consolidated_fixture(&[composite_fixture(), noncomposite_fixture()]);
         let mut state = consolidated_state(&snapshot, &data, &separations, true, None).unwrap();
         assert_eq!(state.competitor_counts, [1, 1]);
         assert_eq!(state.remaining_comparisons, 1);
-        screen_consolidated_composites(&mut snapshot, &mut state).unwrap();
-        assert_eq!(state.composite, [true, false]);
+        screen_consolidated_composites(&mut snapshot, &mut state, None).unwrap();
+        assert_eq!(state.composite, [false, false]);
+        assert_eq!(state.uncertain_composite, [true, false]);
+        assert!(class_needs_search(&state, 0, Some(99)));
         apply_consolidated_statuses(&mut snapshot, &state, None);
-        assert_eq!(reported_status(&snapshot.records[0].status), "composite");
+        assert_eq!(reported_status(&snapshot.records[0].status), "candidate_prime");
         assert_eq!(snapshot.records[1].status, "unresolved");
-        assert!(snapshot.records[0]
-            .diagnostic
-            .contains(COMPOSITE_SCREEN_MARKER));
+        assert!(snapshot.records[0].diagnostic.contains(UNCERTAIN_COMPOSITE_MARKER));
         assert_eq!(state.remaining_comparisons, 1);
 
         let (mut negative, data, separations) = consolidated_fixture(&[noncomposite_fixture()]);
         let mut negative_state = consolidated_state(&negative, &data, &separations, true, None).unwrap();
         assert_eq!(negative_state.statuses, ["minimal_singleton"]);
-        screen_consolidated_composites(&mut negative, &mut negative_state).unwrap();
+        screen_consolidated_composites(&mut negative, &mut negative_state, None).unwrap();
         assert_eq!(negative_state.composite, [false]);
         apply_consolidated_statuses(&mut negative, &negative_state, None);
         assert_eq!(
@@ -1979,7 +2282,7 @@ mod tests {
         let mut state = consolidated_state(&snapshot, &data, &separations, true, Some(&known)).unwrap();
         assert_eq!(state.known_prime_names, [Some("known-6".into())]);
         assert!(!class_needs_search(&state, 0, None));
-        screen_consolidated_composites(&mut snapshot, &mut state).unwrap();
+        screen_consolidated_composites(&mut snapshot, &mut state, None).unwrap();
         apply_consolidated_statuses(&mut snapshot, &state, None);
         assert_eq!(reported_status(&snapshot.records[0].status), "prime");
         assert_eq!(state.classes[0].representative, checked_gc(code).unwrap());
@@ -1997,7 +2300,7 @@ mod tests {
         let mut connected = consolidated_state(&snapshot, &data, &separations, true, Some(&known)).unwrap();
         assert_eq!(connected.classes.len(), 1);
         assert_eq!(connected.known_prime_names, [Some("known-6".into())]);
-        screen_consolidated_composites(&mut snapshot, &mut connected).unwrap();
+        screen_consolidated_composites(&mut snapshot, &mut connected, None).unwrap();
         apply_consolidated_statuses(&mut snapshot, &connected, None);
         assert_eq!(reported_status(&snapshot.records[0].status), "prime");
 
@@ -2013,12 +2316,12 @@ mod tests {
     }
 
     #[test]
-    fn known_prime_conflicting_with_composite_screen_is_rejected() {
-        let code = composite_fixture();
-        let (mut snapshot, data, separations) = consolidated_fixture(&[code]);
-        let known = known_data("contradiction", code);
+    fn known_prime_conflicting_with_certified_factor_witness_is_rejected() {
+        let code = certified_composite_fixture_code();
+        let (mut snapshot, data, separations) = consolidated_fixture(&[&code]);
+        let known = known_data("contradiction", &code);
         let mut state = consolidated_state(&snapshot, &data, &separations, true, Some(&known)).unwrap();
-        let error = screen_consolidated_composites(&mut snapshot, &mut state).unwrap_err();
+        let error = screen_consolidated_composites(&mut snapshot, &mut state, Some(&factor_data_fixture())).unwrap_err();
         assert!(error.contains("known prime catalog entry \"contradiction\""));
         assert!(error.contains("composite screen is positive"));
     }
@@ -2065,67 +2368,65 @@ mod tests {
     }
 
     #[test]
-    fn consolidated_composite_survives_target_merge_and_resume_with_new_representative() {
-        let (mut snapshot, data, separations) =
-            consolidated_fixture(&[composite_fixture(), noncomposite_fixture()]);
-        snapshot.records[0].diagnostic =
-            "consolidated_search: earlier bounded miss; prior_search=fixture".into();
-        let mut initial = consolidated_state(&snapshot, &data, &separations, true, None).unwrap();
-        screen_consolidated_composites(&mut snapshot, &mut initial).unwrap();
-        apply_consolidated_statuses(&mut snapshot, &initial, None);
-        let original_rep = initial.classes[0].representative.format();
+    fn legacy_composite_marker_is_not_trusted() {
+        let (mut snapshot, data, separations) = consolidated_fixture(&[composite_fixture()]);
+        snapshot.records[0].diagnostic = "consolidated_composite_screen_v1=positive".into();
+        let mut state = consolidated_state(&snapshot, &data, &separations, true, None).unwrap();
+        screen_consolidated_composites(&mut snapshot, &mut state, None).unwrap();
+        assert_eq!(state.composite, [false]);
+        apply_consolidated_statuses(&mut snapshot, &state, None);
+        assert_eq!(reported_status(&snapshot.records[0].status), "candidate_prime");
+    }
 
-        // A saved search target joins the second source on resume. The component
-        // representative can change, while the earlier positive screen persists.
-        snapshot.records[0].target = snapshot.records[1].gc.clone();
-        let mut resumed = consolidated_state(&snapshot, &data, &separations, true, None).unwrap();
+    #[test]
+    fn certified_witness_survives_status_rewrite_search_miss_and_resume() {
+        let code = certified_composite_fixture_code();
+        let base = checked_gc(&code).unwrap();
+        let competitor = r1_extension(&base).format();
+        let (mut snapshot, data, separations) = consolidated_fixture(&[&code, &competitor]);
+        let factors = factor_data_fixture();
+        let mut state = consolidated_state(&snapshot, &data, &separations, false, None).unwrap();
+        screen_consolidated_composites(&mut snapshot, &mut state, Some(&factors)).unwrap();
+        assert_eq!(state.classes.len(), 2);
+        let certified_index = state.composite.iter().position(|&is_composite| is_composite).unwrap();
+        assert_eq!(state.competitor_counts[certified_index], 1);
+        assert!(class_needs_search(&state, certified_index, None));
+        apply_consolidated_statuses(&mut snapshot, &state, None);
+        let witness = state.composite_witnesses[certified_index].clone().expect("certificate retained");
+        let certified_class = state.classes[certified_index].clone();
+        let certified_member = certified_class.members[0];
+        assert!(has_composite_screen_marker(&snapshot.records[certified_member].diagnostic));
+        assert!(snapshot.records[certified_member].diagnostic.contains(&witness));
+
+        set_component_diagnostic(&mut snapshot, &certified_class, "consolidated_search: bounded_graph_exhausted; nodes=9".into()).unwrap();
+        assert!(snapshot.records[certified_member].diagnostic.contains(COMPOSITE_SCREEN_MARKER));
+        assert!(snapshot.records[certified_member].diagnostic.contains(&witness));
+        consolidation::target_history_from_diagnostic(&snapshot.records[certified_member].diagnostic).unwrap();
+
+        propagate_component_target(&mut snapshot, &certified_class, &checked_gc(&competitor).unwrap(), false).unwrap();
+
+        let mut resumed = consolidated_state(&snapshot, &data, &separations, false, None).unwrap();
         assert_eq!(resumed.classes.len(), 1);
-        assert_ne!(resumed.classes[0].representative.format(), original_rep);
-        screen_consolidated_composites(&mut snapshot, &mut resumed).unwrap();
-        assert_eq!(resumed.composite, [true]);
+        screen_consolidated_composites(&mut snapshot, &mut resumed, Some(&factors)).unwrap();
         apply_consolidated_statuses(&mut snapshot, &resumed, None);
-        assert!(snapshot
-            .records
-            .iter()
-            .all(|record| reported_status(&record.status) == "composite"));
-        assert!(snapshot
-            .records
-            .iter()
-            .all(|record| has_composite_screen_marker(&record.diagnostic)));
-        for _ in 0..2 {
-            let mut again = consolidated_state(&snapshot, &data, &separations, true, None).unwrap();
-            assert_eq!(again.classes.len(), 1);
-            screen_consolidated_composites(&mut snapshot, &mut again).unwrap();
-            apply_consolidated_statuses(&mut snapshot, &again, None);
-            assert!(again.classes[0]
-                .members
-                .iter()
-                .all(|&member| snapshot.records[member].status == "composite"));
-        }
-        assert_eq!(
-            snapshot.records[0]
-                .diagnostic
-                .matches(COMPOSITE_SCREEN_MARKER)
-                .count(),
-            1
-        );
-        assert_eq!(
-            snapshot.records[1]
-                .diagnostic
-                .matches(COMPOSITE_SCREEN_MARKER)
-                .count(),
-            1
-        );
-        assert!(snapshot.records[0]
-            .diagnostic
-            .contains("prior_search=fixture"));
-        assert_eq!(
-            snapshot.records[0]
-                .diagnostic
-                .matches("prior_search=")
-                .count(),
-            1
-        );
+        assert_eq!(resumed.composite, [true]);
+        assert!(!class_needs_search(&resumed, 0, None));
+        assert_eq!(resumed.composite_witnesses[0].as_deref(), Some(witness.as_str()));
+        assert!(snapshot.records.iter().all(|r| has_composite_screen_marker(&r.diagnostic)));
+        assert!(snapshot.records.iter().all(|r| r.diagnostic.contains(&witness)));
+    }
+
+    #[test]
+    fn supplied_three_crossing_false_composite_is_not_frozen_or_promoted() {
+        let code = "-1 -2 2 3 -3 1\t-+-\t0 1 2 3 4 5 6";
+        let (mut snapshot, data, separations) = consolidated_fixture(&[code]);
+        let mut state = consolidated_state(&snapshot, &data, &separations, false, None).unwrap();
+        screen_consolidated_composites(&mut snapshot, &mut state, None).unwrap();
+        assert_eq!(state.composite, [false]);
+        assert!(state.uncertain_composite[0]);
+        assert!(class_needs_search(&state, 0, Some(3)));
+        apply_consolidated_statuses(&mut snapshot, &state, Some(3));
+        assert_eq!(reported_status(&snapshot.records[0].status), "candidate_prime");
     }
 
     #[test]

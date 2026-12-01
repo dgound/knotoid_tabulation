@@ -7,6 +7,13 @@
 use knotoid::{change_sign, compare_gc, mir_sym, mirror, reverse_direction, GaussCode};
 use std::collections::{BTreeMap, BTreeSet};
 
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub enum Topology { Plane, Sphere }
+
+fn canonical(gc: &GaussCode, topology: Topology) -> GaussCode {
+    match topology { Topology::Plane => normalized(gc), Topology::Sphere => knotoid::sphere::canonical(gc) }
+}
+
 fn normalized(gc: &GaussCode) -> GaussCode {
     use std::collections::HashMap;
     let mut labels = HashMap::new();
@@ -249,6 +256,31 @@ pub fn symmetry_images(gc: &GaussCode, involution: bool) -> Vec<(&'static str, G
     images
 }
 
+pub fn symmetry_images_in(gc: &GaussCode, involution: bool, topology: Topology) -> Vec<(&'static str, GaussCode)> {
+    if topology == Topology::Plane { return symmetry_images(gc, involution); }
+    let base = canonical(gc, topology);
+    let mirror_gc = mirror(&base);
+    let reverse_gc = reverse_direction(&base);
+    let reverse_mirror = reverse_direction(&mirror_gc);
+    let mut images = vec![
+        ("identity", canonical(&base, topology)),
+        ("mirror", canonical(&mirror_gc, topology)),
+        ("reverse", canonical(&reverse_gc, topology)),
+        ("reverse_mirror", canonical(&reverse_mirror, topology)),
+    ];
+    if involution {
+        let sign = change_sign(&base);
+        let mirsym = mir_sym(&base);
+        images.extend([
+            ("change_sign", canonical(&sign, topology)),
+            ("reverse_change_sign", canonical(&reverse_direction(&sign), topology)),
+            ("mir_sym", canonical(&mirsym, topology)),
+            ("reverse_mir_sym", canonical(&reverse_direction(&mirsym), topology)),
+        ]);
+    }
+    images
+}
+
 /// Canonical key for only the explicitly permitted symmetry images.
 pub fn orbit_key(gc: &GaussCode, involution: bool) -> String {
     symmetry_images(gc, involution)
@@ -261,6 +293,71 @@ pub fn orbit_key(gc: &GaussCode, involution: bool) -> String {
         })
         .expect("identity image exists")
         .format()
+}
+
+pub fn orbit_key_in(gc: &GaussCode, involution: bool, topology: Topology) -> String {
+    if topology == Topology::Sphere {
+        return spherical_symmetry_images(gc, involution)
+            .into_iter()
+            .map(|(_, image)| spherical_key(&image))
+            .min()
+            .expect("identity image exists");
+    }
+    symmetry_images_in(gc, involution, topology).into_iter().map(|(_,g)|g)
+        .min_by(|a,b| match compare_gc(a,b) { 1=>std::cmp::Ordering::Less, -1=>std::cmp::Ordering::Greater, _=>a.format().cmp(&b.format()) })
+        .expect("identity image exists").format()
+}
+
+/// Raw sphere symmetries need normalized labels but no chosen face. The face
+/// is auxiliary on the sphere, so constructing regions here is unnecessary.
+fn spherical_symmetry_images(
+    gc: &GaussCode,
+    involution: bool,
+) -> Vec<(&'static str, GaussCode)> {
+    let gc = normalized(gc);
+    let mirror_gc = mirror(&gc);
+    let reverse_gc = reverse_direction(&gc);
+    let reverse_mirror = reverse_direction(&mirror_gc);
+    let mut images = vec![
+        ("identity", normalized(&gc)),
+        ("mirror", normalized(&mirror_gc)),
+        ("reverse", normalized(&reverse_gc)),
+        ("reverse_mirror", normalized(&reverse_mirror)),
+    ];
+    if involution {
+        let sign = change_sign(&gc);
+        let mirsym = mir_sym(&gc);
+        images.extend([
+            ("change_sign", normalized(&sign)),
+            ("reverse_change_sign", normalized(&reverse_direction(&sign))),
+            ("mir_sym", normalized(&mirsym)),
+            ("reverse_mir_sym", normalized(&reverse_direction(&mirsym))),
+        ]);
+    }
+    images
+}
+
+fn spherical_key(gc: &GaussCode) -> String {
+    let visits = gc
+        .crossings
+        .iter()
+        .map(i32::to_string)
+        .collect::<Vec<_>>()
+        .join(" ");
+    let signs = gc
+        .signs
+        .iter()
+        .map(|&s| if s == 1 { '+' } else { '-' })
+        .collect::<String>();
+    format!("{visits}\t{signs}")
+}
+
+fn compare_spherical(a: &GaussCode, b: &GaussCode) -> std::cmp::Ordering {
+    match knotoid::sphere::compare(a, b) {
+        1 => std::cmp::Ordering::Less,
+        -1 => std::cmp::Ordering::Greater,
+        _ => std::cmp::Ordering::Equal,
+    }
 }
 
 #[derive(Clone, Debug)]
@@ -307,9 +404,22 @@ fn best_image(gc: &GaussCode, involution: bool) -> (GaussCode, &'static str) {
     (image, name)
 }
 
+fn best_image_in(gc: &GaussCode, involution: bool, topology: Topology) -> (GaussCode, &'static str) {
+    if topology == Topology::Plane { return best_image(gc, involution); }
+    let (name, image) = spherical_symmetry_images(gc, involution)
+        .into_iter()
+        .min_by(|(na, a), (nb, b)| compare_spherical(a, b).then_with(|| na.cmp(nb)))
+        .expect("identity image exists");
+    (knotoid::sphere::canonical(&image), name)
+}
+
 /// Join rows only when their source or saved target has the same permitted
 /// symmetry orbit. No invariant value is used as a union key.
 pub fn build_classes(rows: &[RowEvidence], involution: bool) -> Result<Vec<Class>, String> {
+    build_classes_in(rows, involution, Topology::Plane)
+}
+
+pub fn build_classes_in(rows: &[RowEvidence], involution: bool, topology: Topology) -> Result<Vec<Class>, String> {
     let mut uf = UnionFind::new(rows.len());
     let mut first_row_by_diagram: BTreeMap<String, usize> = BTreeMap::new();
     for (i, row) in rows.iter().enumerate() {
@@ -319,14 +429,14 @@ pub fn build_classes(rows: &[RowEvidence], involution: bool) -> Result<Vec<Class
                 row.row
             ));
         }
-        let source_key = orbit_key(&row.source, involution);
+        let source_key = orbit_key_in(&row.source, involution, topology);
         if let Some(&other) = first_row_by_diagram.get(&source_key) {
             uf.join(i, other);
         } else {
             first_row_by_diagram.insert(source_key, i);
         }
         for target in &row.targets {
-            let target_key = orbit_key(target, involution);
+            let target_key = orbit_key_in(target, involution, topology);
             if let Some(&other) = first_row_by_diagram.get(&target_key) {
                 uf.join(i, other);
             } else {
@@ -391,7 +501,7 @@ pub fn build_classes(rows: &[RowEvidence], involution: bool) -> Result<Vec<Class
         }
         let mut best: Option<GaussCode> = None;
         for candidate in candidates {
-            let (image, _) = best_image(&candidate, involution);
+            let (image, _) = best_image_in(&candidate, involution, topology);
             let replace = best
                 .as_ref()
                 .map(|prior| {
@@ -404,11 +514,11 @@ pub fn build_classes(rows: &[RowEvidence], involution: bool) -> Result<Vec<Class
             }
         }
         let representative = best.expect("source row exists");
-        let representative_orbit = orbit_key(&representative, involution);
+        let representative_orbit = orbit_key_in(&representative, involution, topology);
         let source_anchor = members
             .iter()
             .copied()
-            .find(|&i| orbit_key(&rows[i].source, involution) == representative_orbit);
+            .find(|&i| orbit_key_in(&rows[i].source, involution, topology) == representative_orbit);
         let (representative_row, representative_kind) = match source_anchor {
             Some(i) if i == leader => (leader, "source"),
             Some(i) => (i, "component_source"),
@@ -507,6 +617,24 @@ mod tests {
         let wrong_sign_transport = gc("-2 1 3 4 5 6 -6 -5 -4 -3 -1 2\t+- ----\t6 0");
         assert_eq!(orbit_key(&a, true), orbit_key(&b, true));
         assert_ne!(orbit_key(&a, true), orbit_key(&wrong_sign_transport, true));
+    }
+
+    #[test]
+    fn spherical_orbit_keys_ignore_auxiliary_faces_and_match_full_symmetry_orbit() {
+        let a = gc("-1 2 1 -2\t--\t0");
+        let b = gc("-1 2 1 -2\t--\t1 2 3");
+        for involution in [false, true] {
+            let expected = symmetry_images_in(&a, involution, Topology::Sphere)
+                .into_iter()
+                .map(|(_, image)| spherical_key(&image))
+                .min()
+                .unwrap();
+            assert_eq!(orbit_key_in(&a, involution, Topology::Sphere), expected);
+            assert_eq!(
+                orbit_key_in(&a, involution, Topology::Sphere),
+                orbit_key_in(&b, involution, Topology::Sphere)
+            );
+        }
     }
 
     #[test]

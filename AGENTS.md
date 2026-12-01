@@ -16,8 +16,28 @@
   unconnected competitors are later added to the same partition.
 - Search exhaustion and equal invariants settle no unresolved pair. Promote a
   candidate to operational `prime` only under the complete-inventory and
-  composite-screen conditions documented in `README.md` and
+  certificate-screen conditions documented in `README.md` and
   `CLASSIFICATION.md`; this is not a mathematical non-compositeness proof.
+- Never classify a diagram `composite` from the historical syntactic split
+  screen alone. Require an exact planar split and two factor records with
+  verified nontrivial invariant keys from the byte-pinned factor sidecar.
+  Without a certificate, retain search eligibility and treat a positive
+  legacy screen only as a current-representative advisory against automatic
+  `prime` promotion.
+- Treat historical heuristic composite markers and checkpoints using prior
+  classifier settings as untrusted; start a fresh checkpoint when the
+  classifier settings version changes. Pin factor-sidecar bytes exactly on
+  every resume.
 - Preserve input, checkpoints, and supplied sidecar bytes. Make changes
   reviewable, avoid importing conclusions from private notes, and do not add
   `Co-authored-by` trailers.
+
+## Deferred work: Possible optimization
+
+The user deferred automatic integration of the focused-search improvements into
+the main classifier. See [Possible optimization](docs/POSSIBLE_OPTIMIZATION.md).
+Remember this as a proposal; do not implement it unless the user asks to proceed.
+
+## Spherical reproduction workflow
+
+For spherical input preparation and classifier runs, follow [SPHERICAL_REPRODUCTION.md](SPHERICAL_REPRODUCTION.md). Keep auxiliary tail-region arcs distinct from spherical data, preserve the exact factor-sidecar bytes on resume, and treat missing factor evidence as inconclusive.

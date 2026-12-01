@@ -7,8 +7,12 @@
 use rustc_hash::{FxHashMap, FxHashSet};
 use std::collections::HashMap;
 pub mod affine;
+pub mod composite;
 pub mod rules;
 pub mod separations;
+pub mod simplify;
+pub mod sphere;
+pub mod sphere_composite;
 
 /// A Gauss code: crossing sequence, per-crossing signs (indexed by label-1),
 /// and `endpoints`, the arcs incident to the designated planar exterior face.
@@ -399,7 +403,10 @@ pub fn remove_r1(gc: &GaussCode, loop_label: i32) -> GaussCode {
     newgc
 }
 
-/// Port of `is_composite` (planar branch; `planar` is always true here).
+/// Legacy operational splitting heuristic (planar branch; `planar` is always
+/// true here). A positive result only identifies a syntactic/geometric split;
+/// it does not certify that both induced factors are nontrivial. New
+/// classification code should use `composite::certified_composite` instead.
 pub fn is_composite(gc: &GaussCode, regionslist: &[Region]) -> bool {
     use std::collections::HashSet;
     let c = &gc.crossings;

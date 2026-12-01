@@ -1,0 +1,69 @@
+{
+  "arguments": {
+    "certificate_directory": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/spherical_reproduction_20261130/focused_sphere/arrow_audit_frontier_S1572_T1045/certs",
+    "engine": "/Users/dimos/Documents/GitHub/Knoto-ID/build-speed/src/polynomial_invariant",
+    "engine_flags": [
+      "--input-format=gauss",
+      "--arrow-polynomial",
+      "--no-diagram-simplification",
+      "--polynomial-method=frontier",
+      "--nb-moves-III=0",
+      "--nb-unsuccessfull-moves-III=0"
+    ],
+    "jobs": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/spherical_reproduction_20261130/focused_sphere/arrow_audit_frontier_S1572_T1045/inputs/jobs.tsv",
+    "verifier": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/spherical_reproduction_20261130/focused_sphere/gauss_connect",
+    "workers": 2
+  },
+  "certificates_verified": [
+    {
+      "certificate": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/spherical_reproduction_20261130/focused_sphere/arrow_audit_frontier_S1572_T1045/certs/S1572_T1045.cert",
+      "certificate_sha256": "eb9f6c60713fbaafb1a1e81a3caa0b85f88c6381ae2eeef51bec4477da861dbb",
+      "job": "S1572_T1045",
+      "verifier_command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/spherical_reproduction_20261130/focused_sphere/gauss_connect",
+        "--verify",
+        "--sphere",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/spherical_reproduction_20261130/focused_sphere/arrow_audit_frontier_S1572_T1045/inputs/jobs.tsv",
+        "S1572_T1045",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/spherical_reproduction_20261130/focused_sphere/arrow_audit_frontier_S1572_T1045/certs/S1572_T1045.cert"
+      ],
+      "verifier_stdout": "verified-sphere-v1\tS1572_T1045\tmirror\t208"
+    }
+  ],
+  "counts": {
+    "A_inversion_orbit_mismatches": 0,
+    "exact_oriented_arrow_mismatches": 0,
+    "jobs": 1,
+    "move_edges": 208,
+    "unique_diagrams": 210
+  },
+  "engine": {
+    "sha256": "7ded7792bb039c4a96b506ea3100ad012a6c47d6413c0526b63f4eb633c6ec06",
+    "version": "1.4.0"
+  },
+  "errors": [],
+  "hashes": {
+    "arrow_polynomial_parser": "f96862248f5d86f249ea62e9ebb5f17aade0a7304b395702760498104ea07ef9",
+    "auditor": "7a5c251c72d7f572ca66c46822781f287890735ef9cdbab23e3c0ef4dc95170b",
+    "certificate_audit_tsv": "99034d83f404dc65320afc5f8c5638b4a89edbe0a5db968f5915bd424c601ae0",
+    "certificates": {
+      "S1572_T1045": "eb9f6c60713fbaafb1a1e81a3caa0b85f88c6381ae2eeef51bec4477da861dbb"
+    },
+    "diagrams_tsv": "ffea9a3b5ef00f64aac0e1a4a11137d229641f96a7b07fc380f9bfedb1e924d9",
+    "edges_tsv": "daa7b8eeb3974bb1d6cb2560cffc667f0ef1255e7fe2bbf40822b0fba63ac51e",
+    "jobs": "13583ba61024aa20ef8a2653ea0b5324cc969f5ffad739dd5179051a715e225f",
+    "mismatches_json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "move_auditor": "10a76874322e0c22d1dbb446434b8299b482917a963e1bfffbcb623e88fb9333",
+    "orbit_checks_tsv": "a68c5a942a8c83dbca59a03a94e79ded12acde8f7b82345627d9ae8cbd6ac751",
+    "polynomials_tsv": "2d91c8e431536da6c1885bc22d2e2ffab38cb4f11fd7a88b8dd47bddc001ebaf"
+  },
+  "limitations": [
+    "Rust --verify --sphere is the move-legality and path-replay authority.",
+    "Arrow equality is an independent invariant audit, not an independent geometry proof."
+  ],
+  "schema": "spherical-connection-arrow-audit-v1",
+  "status": "pass",
+  "verifier": {
+    "sha256": "f73c762d9e2f40f5dc4bb888c9a274d839661d3a68319657b13e4f40b6f992eb"
+  }
+}

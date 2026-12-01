@@ -9,8 +9,8 @@ static NEXT: AtomicUsize = AtomicUsize::new(0);
 
 const A: &str = "-1 2 3 4 5 6 -6 -5 -4 -3 -2 1\t------\t6";
 const B: &str = "-1 2 3 4 5 6 -6 -5 -4 -3 -2 1\t-+----\t6";
-const OLD_SETTINGS: &str =
-    "classifier-v3 mode=false first=0 second=6 seed=7 involution=true affine=8 W1W2-v1";
+const CURRENT_SETTINGS: &str =
+    "classifier-v5 mode=false first=0 second=6 seed=7 involution=true affine=8 complete_through=None W1W2-v1";
 
 struct Case {
     dir: PathBuf,
@@ -100,7 +100,7 @@ impl Case {
     fn legacy_consolidated_settings(&self) -> String {
         let minimality = fs::read_to_string(&self.minimality).unwrap();
         let separations = fs::read_to_string(&self.separations).unwrap();
-        format!("{}\nminimality-sidecar-v1-bytes={}\n{}\nconsolidation-v1 targets=operational-saved-search symmetry_images=8\nseparations-sidecar-v1-bytes={}\n{}", OLD_SETTINGS, minimality.len(), minimality, separations.len(), separations)
+        format!("{}\nminimality-sidecar-v1-bytes={}\n{}\nseparations-sidecar-v1-bytes={}\n{}", CURRENT_SETTINGS, minimality.len(), minimality, separations.len(), separations)
     }
 
     fn run(&self, extra: &[&str]) -> Output {
@@ -120,7 +120,6 @@ impl Case {
                 "--minimality",
                 self.minimality.to_str().unwrap(),
                 "--consolidate-targets",
-                "--migrate-v2",
                 "--separations",
                 self.separations.to_str().unwrap(),
             ])
@@ -279,16 +278,12 @@ fn imported_all_eight_exclusion_is_source_bound_and_classified() {
     let case = Case::new(&rows);
     case.write_separations(&[("1,2", "report:1:2")]);
     write_old_checkpoint(&case, &[(A, "unresolved", ""), (B, "unresolved", "")]);
-    let before = fs::read(&case.checkpoint).unwrap();
     run_ok(case.run(&["--max-rounds", "0"]));
     let report = case.outputs(".consolidation.tsv");
     assert!(report.contains("#classes=2; source_rows=2; imported_separations=1"));
     assert!(report.contains("\tcandidate_prime\t"));
     assert!(!report.contains("separated_representative"));
-    assert_eq!(
-        fs::read(format!("{}.pre_v2_migration", case.checkpoint.display())).unwrap(),
-        before
-    );
+    assert!(!PathBuf::from(format!("{}.pre_v2_migration", case.checkpoint.display())).exists());
 }
 
 #[test]
@@ -304,6 +299,24 @@ fn same_component_separation_fails_before_checkpoint_mutation() {
         .contains("contradicts their consolidated component"));
     assert_eq!(fs::read(&case.checkpoint).unwrap(), before);
     assert!(!PathBuf::from(format!("{}.pre_v2_migration", case.checkpoint.display())).exists());
+}
+
+#[test]
+fn previous_classifier_settings_are_rejected_without_checkpoint_mutation() {
+    let rows = [(A, "unresolved")];
+    let case = Case::new(&rows);
+    case.write_separations(&[]);
+    write_old_checkpoint_with_settings(
+        &case,
+        &[(A, "composite", "")],
+        &["consolidated_composite_screen_v1=positive"],
+        "classifier-v4 mode=false first=0 second=6 seed=7 involution=true affine=8 W1W2-v1",
+    );
+    let before = fs::read(&case.checkpoint).unwrap();
+    let result = case.run(&["--max-rounds", "0"]);
+    assert!(!result.status.success());
+    assert!(String::from_utf8_lossy(&result.stderr).contains("resume settings or pinned sidecar bytes differ"));
+    assert_eq!(fs::read(&case.checkpoint).unwrap(), before);
 }
 
 #[test]
@@ -502,34 +515,33 @@ fn reducible_six_crossing_variants(base: &str, count: usize) -> Vec<String> {
 }
 
 #[test]
-fn composite_screen_precedes_search_and_survives_resume() {
-    const FIVE: &str = "-1 -2 3 4 -3 2 -5 1 5 -4\t---++\t0 7 8";
-    let first = reducible_six_crossing_variants(FIVE, 1).remove(0);
-    let input_rows = [(first.as_str(), "unresolved"), (A, "reduced")];
+fn certified_composite_survives_resume_and_pins_factor_bytes() {
+    let factor_path = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("tests/fixtures/composite_factors.tsv");
+    let factor_bytes = fs::read_to_string(&factor_path).unwrap();
+    let cases: Vec<_> = include_str!("fixtures/composite_cases.tsv").lines().skip(1).next().unwrap().split('\t').collect();
+    let composite_code = format!("{}\t{}\t{}", cases[3], cases[4], cases[5]);
+    let input_rows = [(composite_code.as_str(), "unresolved")];
     let case = Case::new(&input_rows);
     let input = fs::read_to_string(&case.input).unwrap();
-    case.write_minimality(&input_rows, &input, &[0, 0]);
+    case.write_minimality(&input_rows, &input, &[0]);
     case.write_separations(&[]);
-    write_old_checkpoint(
-        &case,
-        &[(first.as_str(), "unresolved", ""), (A, "reduced", FIVE)],
-    );
-    run_ok(case.run(&["--max-rounds", "1"]));
+    run_ok(run_classifier(&case, &case.checkpoint, &case.output, &["--factor-invariants", factor_path.to_str().unwrap()]));
     let classes = case.outputs(".consolidation.tsv");
-    // The constructed six-crossing R1 extension is caught by the existing
-    // operational composite screen, so it is retained as a composite class
-    // rather than being searched into the saved target component here.
-    assert!(classes.contains("#classes=2; source_rows=2"), "{classes}");
     assert!(classes.contains("\tcomposite\t"), "{classes}");
     let diagnostics = case.outputs(".diagnostics.tsv");
-    assert!(diagnostics.contains("consolidated_target_history_v1="));
-    run_ok(case.run(&["--resume", "--max-rounds", "2"]));
-    let resumed_classes = case.outputs(".consolidation.tsv");
-    assert!(resumed_classes.contains("#classes=2; source_rows=2"));
-    assert!(resumed_classes.contains("\tcomposite\t"));
-    assert!(case
-        .outputs(".diagnostics.tsv")
-        .contains("consolidated_composite_screen_v1=positive"));
+    assert!(diagnostics.contains("certified_composite_v2=positive"));
+    assert!(diagnostics.contains("composite_witness="));
+    let before = fs::read(&case.checkpoint).unwrap();
+    run_ok(case.run(&["--resume", "--max-rounds", "2", "--factor-invariants", factor_path.to_str().unwrap()]));
+    assert!(case.outputs(".consolidation.tsv").contains("\tcomposite\t"));
+    assert_eq!(fs::read(&case.checkpoint).unwrap(), before);
+    let changed_path = case.dir.join("changed-factor-data.tsv");
+    let changed_bytes = factor_bytes.replacen("cc7f848c8eb04efc39326e0c440fa3e64cfd361db917be15e3cae94d483a0e25", "dd7f848c8eb04efc39326e0c440fa3e64cfd361db917be15e3cae94d483a0e25", 1);
+    fs::write(&changed_path, &changed_bytes).unwrap();
+    let rejected = case.run(&["--resume", "--max-rounds", "2", "--factor-invariants", changed_path.to_str().unwrap()]);
+    assert!(!rejected.status.success());
+    assert!(String::from_utf8_lossy(&rejected.stderr).contains("pinned sidecar bytes differ"));
+    assert_eq!(fs::read(&case.checkpoint).unwrap(), before);
 }
 
 #[test]
@@ -544,8 +556,8 @@ fn off_inventory_saved_six_crossing_target_reopens_old_singleton() {
     let minimality_bytes = fs::read_to_string(&case.minimality).unwrap();
     let separations_bytes = fs::read_to_string(&case.separations).unwrap();
     let old_settings = format!(
-        "{}\nminimality-sidecar-v1-bytes={}\n{}\nconsolidation-v1 targets=operational-saved-search symmetry_images=8\nseparations-sidecar-v1-bytes={}\n{}",
-        OLD_SETTINGS, minimality_bytes.len(), minimality_bytes, separations_bytes.len(), separations_bytes
+        "{}\nminimality-sidecar-v1-bytes={}\n{}\nseparations-sidecar-v1-bytes={}\n{}",
+        CURRENT_SETTINGS, minimality_bytes.len(), minimality_bytes, separations_bytes.len(), separations_bytes
     );
     write_old_checkpoint_with_settings(
         &case,
@@ -560,10 +572,10 @@ fn off_inventory_saved_six_crossing_target_reopens_old_singleton() {
     let table = case.outputs(".consolidation.tsv");
     assert!(table.contains("#classes=2; source_rows=2"), "{table}");
     assert!(!table.contains("\tminimal_singleton\t"), "{table}");
-    assert_eq!(case.outputs("").matches("\tcandidate_prime\n").count(), 1);
+    assert_eq!(case.outputs("").matches("\tcandidate_prime\n").count(), 2);
     let checkpoint = fs::read(&case.checkpoint).unwrap();
     run_ok(case.run(&["--resume", "--max-rounds", "0"]));
     assert_eq!(fs::read(&case.checkpoint).unwrap(), checkpoint);
     assert_eq!(case.outputs(".consolidation.tsv"), table);
-    assert_eq!(case.outputs("").matches("\tcandidate_prime\n").count(), 1);
+    assert_eq!(case.outputs("").matches("\tcandidate_prime\n").count(), 2);
 }
