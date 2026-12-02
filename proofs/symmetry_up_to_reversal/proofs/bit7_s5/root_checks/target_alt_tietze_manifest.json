@@ -1,0 +1,8370 @@
+{
+  "schema": "bounded-alternative-safe-tietze-targets-v1",
+  "scope": "Only target presentations whose initial safe normalizer had free rank5; at most 32 seeded shuffles plus base/reverse/vertex-first/cyclic orders per case, 2s limit per case",
+  "input_manifest": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_run_manifest.json",
+  "input_manifest_sha256": "0abfbabf2149abb86f97e82be3d25bfc5aaf39d31e86c6f9188d275f8db89a13",
+  "records": [
+    {
+      "id": "5_230",
+      "variant": "base_cyclic_1",
+      "rank": 4,
+      "word_length_score": 234,
+      "candidate_variants_tested": 50,
+      "trace": [
+        {
+          "eliminated": 1,
+          "solved_word": [
+            -10,
+            2,
+            10
+          ],
+          "from_relator": [
+            10,
+            1,
+            -10,
+            -2
+          ]
+        },
+        {
+          "eliminated": 2,
+          "solved_word": [
+            5,
+            3,
+            -5
+          ],
+          "from_relator": [
+            -5,
+            2,
+            5,
+            -3
+          ]
+        },
+        {
+          "eliminated": 9,
+          "solved_word": [
+            -5,
+            10,
+            5
+          ],
+          "from_relator": [
+            5,
+            9,
+            -5,
+            -10
+          ]
+        },
+        {
+          "eliminated": 6,
+          "solved_word": [
+            -10,
+            7,
+            10
+          ],
+          "from_relator": [
+            10,
+            6,
+            -10,
+            -7
+          ]
+        },
+        {
+          "eliminated": 8,
+          "solved_word": [
+            11,
+            -5,
+            10,
+            5,
+            -11
+          ],
+          "from_relator": [
+            -11,
+            8,
+            11,
+            -5,
+            -10,
+            5
+          ]
+        },
+        {
+          "eliminated": 13,
+          "solved_word": [
+            11,
+            -5,
+            -10,
+            5,
+            -11,
+            14,
+            11,
+            -5,
+            10,
+            5,
+            -11
+          ],
+          "from_relator": [
+            11,
+            -5,
+            10,
+            5,
+            -11,
+            13,
+            11,
+            -5,
+            -10,
+            5,
+            -11,
+            -14
+          ]
+        },
+        {
+          "eliminated": 3,
+          "solved_word": [
+            -11,
+            4,
+            11
+          ],
+          "from_relator": [
+            11,
+            3,
+            -11,
+            -4
+          ]
+        },
+        {
+          "eliminated": 14,
+          "solved_word": [
+            4,
+            15,
+            -4
+          ],
+          "from_relator": [
+            -4,
+            14,
+            4,
+            -15
+          ]
+        },
+        {
+          "eliminated": 4,
+          "solved_word": [
+            12,
+            5,
+            -12
+          ],
+          "from_relator": [
+            -12,
+            4,
+            12,
+            -5
+          ]
+        },
+        {
+          "eliminated": 16,
+          "solved_word": [
+            12,
+            -5,
+            -12,
+            17,
+            12,
+            5,
+            -12
+          ],
+          "from_relator": [
+            12,
+            5,
+            -12,
+            16,
+            12,
+            -5,
+            -12,
+            -17
+          ]
+        },
+        {
+          "eliminated": 7,
+          "solved_word": [
+            -12,
+            11,
+            -5,
+            10,
+            5,
+            -11,
+            12
+          ],
+          "from_relator": [
+            12,
+            7,
+            -12,
+            11,
+            -5,
+            -10,
+            5,
+            -11
+          ]
+        },
+        {
+          "eliminated": 17,
+          "solved_word": [
+            11,
+            -5,
+            10,
+            5,
+            -11,
+            18,
+            11,
+            -5,
+            -10,
+            5,
+            -11
+          ],
+          "from_relator": [
+            11,
+            -5,
+            -10,
+            5,
+            -11,
+            17,
+            11,
+            -5,
+            10,
+            5,
+            -11,
+            -18
+          ]
+        },
+        {
+          "eliminated": 15,
+          "solved_word": [
+            12,
+            -5,
+            -12,
+            11,
+            -5,
+            10,
+            5,
+            -11,
+            -10,
+            5,
+            -11,
+            12,
+            -5,
+            -12,
+            11,
+            -5,
+            10,
+            -5,
+            -10,
+            5,
+            -11,
+            12,
+            5,
+            -12
+          ],
+          "from_relator": [
+            -10,
+            5,
+            -11,
+            12,
+            5,
+            -12,
+            11,
+            -5,
+            10,
+            11,
+            -5,
+            -10,
+            5,
+            -11,
+            12,
+            5,
+            -12,
+            15,
+            12,
+            -5,
+            -12,
+            11,
+            -5,
+            10,
+            5
+          ]
+        },
+        {
+          "eliminated": 10,
+          "solved_word": [
+            -12,
+            -18
+          ],
+          "from_relator": [
+            -10,
+            -12,
+            -18
+          ]
+        }
+      ],
+      "safe_reconstruction_original_relators": true,
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_altinputs/TARGET_5_230_ALT.txt",
+      "input_sha256": "ccdc03a97abd1bbe193f42263f300b67c4bca4c4a634901f82bc2014fbb5fc02",
+      "tested": [
+        {
+          "variant": "base",
+          "free_rank": 5,
+          "word_length_score": 276,
+          "trace_steps": 13
+        },
+        {
+          "variant": "reverse",
+          "free_rank": 4,
+          "word_length_score": 250,
+          "trace_steps": 14
+        },
+        {
+          "variant": "vertices_first",
+          "free_rank": 5,
+          "word_length_score": 264,
+          "trace_steps": 13
+        },
+        {
+          "variant": "vertices_first_reverse",
+          "free_rank": 4,
+          "word_length_score": 236,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_1",
+          "free_rank": 4,
+          "word_length_score": 234,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_2",
+          "free_rank": 4,
+          "word_length_score": 250,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_3",
+          "free_rank": 4,
+          "word_length_score": 263,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_4",
+          "free_rank": 4,
+          "word_length_score": 438,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_5",
+          "free_rank": 4,
+          "word_length_score": 458,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_6",
+          "free_rank": 4,
+          "word_length_score": 406,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_7",
+          "free_rank": 5,
+          "word_length_score": 233,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_8",
+          "free_rank": 5,
+          "word_length_score": 229,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_9",
+          "free_rank": 5,
+          "word_length_score": 226,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_10",
+          "free_rank": 5,
+          "word_length_score": 294,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_11",
+          "free_rank": 5,
+          "word_length_score": 282,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_12",
+          "free_rank": 5,
+          "word_length_score": 251,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_14",
+          "free_rank": 5,
+          "word_length_score": 342,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_15",
+          "free_rank": 5,
+          "word_length_score": 250,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_00",
+          "free_rank": 4,
+          "word_length_score": 456,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_01",
+          "free_rank": 4,
+          "word_length_score": 793,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_02",
+          "free_rank": 4,
+          "word_length_score": 280,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_03",
+          "free_rank": 4,
+          "word_length_score": 344,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_04",
+          "free_rank": 4,
+          "word_length_score": 498,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_05",
+          "free_rank": 4,
+          "word_length_score": 793,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_06",
+          "free_rank": 5,
+          "word_length_score": 499,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_07",
+          "free_rank": 5,
+          "word_length_score": 663,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_08",
+          "free_rank": 4,
+          "word_length_score": 262,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_09",
+          "free_rank": 4,
+          "word_length_score": 406,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_10",
+          "free_rank": 5,
+          "word_length_score": 233,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_11",
+          "free_rank": 5,
+          "word_length_score": 428,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_12",
+          "free_rank": 5,
+          "word_length_score": 260,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_13",
+          "free_rank": 4,
+          "word_length_score": 236,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_14",
+          "free_rank": 4,
+          "word_length_score": 457,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_15",
+          "free_rank": 4,
+          "word_length_score": 328,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_16",
+          "free_rank": 5,
+          "word_length_score": 387,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_17",
+          "free_rank": 4,
+          "word_length_score": 260,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_18",
+          "free_rank": 4,
+          "word_length_score": 885,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_19",
+          "free_rank": 5,
+          "word_length_score": 482,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_20",
+          "free_rank": 5,
+          "word_length_score": 423,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_21",
+          "free_rank": 4,
+          "word_length_score": 260,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_22",
+          "free_rank": 4,
+          "word_length_score": 245,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_23",
+          "free_rank": 4,
+          "word_length_score": 250,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_24",
+          "free_rank": 5,
+          "word_length_score": 400,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_25",
+          "free_rank": 4,
+          "word_length_score": 236,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_26",
+          "free_rank": 5,
+          "word_length_score": 390,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_27",
+          "free_rank": 4,
+          "word_length_score": 280,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_28",
+          "free_rank": 4,
+          "word_length_score": 383,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_29",
+          "free_rank": 4,
+          "word_length_score": 262,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_30",
+          "free_rank": 4,
+          "word_length_score": 280,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_31",
+          "free_rank": 5,
+          "word_length_score": 398,
+          "trace_steps": 13
+        }
+      ],
+      "source_code": "1,-2,-3,3,4,-1,-5,-4,2,5|+-+--|3",
+      "original_relator_count": 16,
+      "original_relator_hash": "bb9ee26abe31dc37a91a5ad4ad98446f321a71dd0cb5f0beaffbebe990f63513",
+      "profile_command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_altinputs/TARGET_5_230_ALT.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_230_S5_ALT.tsv",
+        "60",
+        "12096000"
+      ],
+      "profile_returncode": 0,
+      "profile_stdout": "TARGET_5_230_ALT\tS5\tcomplete\t12096000/12096000\tweighted=3139200\tprofiles=2866\tmismatch=306\telapsed=0.385058\tmaxrss=2375680",
+      "profile_stderr": "",
+      "profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_230_S5_ALT.tsv",
+      "profile_sha256": "0f8474aaad1e63a83746ba1d50e0b0c20efe005b866cacb273dc7c672947a476"
+    },
+    {
+      "id": "5_529",
+      "variant": "base_cyclic_4",
+      "rank": 4,
+      "word_length_score": 380,
+      "candidate_variants_tested": 50,
+      "trace": [
+        {
+          "eliminated": 6,
+          "solved_word": [
+            -10,
+            7,
+            10
+          ],
+          "from_relator": [
+            10,
+            6,
+            -10,
+            -7
+          ]
+        },
+        {
+          "eliminated": 7,
+          "solved_word": [
+            11,
+            8,
+            -11
+          ],
+          "from_relator": [
+            -11,
+            7,
+            11,
+            -8
+          ]
+        },
+        {
+          "eliminated": 13,
+          "solved_word": [
+            11,
+            -8,
+            -11,
+            14,
+            11,
+            8,
+            -11
+          ],
+          "from_relator": [
+            11,
+            8,
+            -11,
+            13,
+            11,
+            -8,
+            -11,
+            -14
+          ]
+        },
+        {
+          "eliminated": 3,
+          "solved_word": [
+            11,
+            4,
+            -11
+          ],
+          "from_relator": [
+            -11,
+            3,
+            11,
+            -4
+          ]
+        },
+        {
+          "eliminated": 14,
+          "solved_word": [
+            11,
+            -4,
+            -11,
+            15,
+            11,
+            4,
+            -11
+          ],
+          "from_relator": [
+            11,
+            4,
+            -11,
+            14,
+            11,
+            -4,
+            -11,
+            -15
+          ]
+        },
+        {
+          "eliminated": 4,
+          "solved_word": [
+            -12,
+            5,
+            12
+          ],
+          "from_relator": [
+            12,
+            4,
+            -12,
+            -5
+          ]
+        },
+        {
+          "eliminated": 16,
+          "solved_word": [
+            5,
+            17,
+            -5
+          ],
+          "from_relator": [
+            -5,
+            16,
+            5,
+            -17
+          ]
+        },
+        {
+          "eliminated": 8,
+          "solved_word": [
+            -12,
+            9,
+            12
+          ],
+          "from_relator": [
+            12,
+            8,
+            -12,
+            -9
+          ]
+        },
+        {
+          "eliminated": 17,
+          "solved_word": [
+            9,
+            18,
+            -9
+          ],
+          "from_relator": [
+            -9,
+            17,
+            9,
+            -18
+          ]
+        },
+        {
+          "eliminated": 1,
+          "solved_word": [
+            -12,
+            -9,
+            -5,
+            12,
+            -11,
+            -15,
+            11,
+            -12,
+            5,
+            9,
+            12,
+            -11
+          ],
+          "from_relator": [
+            1,
+            11,
+            -12,
+            -9,
+            -5,
+            12,
+            -11,
+            15,
+            11,
+            -12,
+            5,
+            9,
+            12
+          ]
+        },
+        {
+          "eliminated": 10,
+          "solved_word": [
+            -12,
+            -18
+          ],
+          "from_relator": [
+            -10,
+            -12,
+            -18
+          ]
+        },
+        {
+          "eliminated": 15,
+          "solved_word": [
+            5,
+            9,
+            18,
+            -9,
+            -5,
+            12,
+            -11
+          ],
+          "from_relator": [
+            15,
+            11,
+            -12,
+            5,
+            9,
+            -18,
+            -9,
+            -5
+          ]
+        },
+        {
+          "eliminated": 18,
+          "solved_word": [
+            -9,
+            -5,
+            11,
+            -12,
+            5,
+            12,
+            -11,
+            -2,
+            11,
+            -12,
+            9,
+            12,
+            -11,
+            -12
+          ],
+          "from_relator": [
+            11,
+            -12,
+            9,
+            12,
+            -11,
+            -12,
+            -18,
+            -9,
+            -5,
+            11,
+            -12,
+            5,
+            12,
+            -11,
+            -2
+          ]
+        },
+        {
+          "eliminated": 2,
+          "solved_word": [
+            -5,
+            11,
+            -12,
+            5,
+            12,
+            -11,
+            5
+          ],
+          "from_relator": [
+            5,
+            2,
+            -5,
+            11,
+            -12,
+            -5,
+            12,
+            -11
+          ]
+        }
+      ],
+      "safe_reconstruction_original_relators": true,
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_altinputs/TARGET_5_529_ALT.txt",
+      "input_sha256": "61444f982540417f0261dfabd4ea46bf43962ee9737b0db39d8aa8e33a25f93b",
+      "tested": [
+        {
+          "variant": "base",
+          "free_rank": 5,
+          "word_length_score": 305,
+          "trace_steps": 13
+        },
+        {
+          "variant": "reverse",
+          "free_rank": 4,
+          "word_length_score": 562,
+          "trace_steps": 14
+        },
+        {
+          "variant": "vertices_first",
+          "free_rank": 5,
+          "word_length_score": 267,
+          "trace_steps": 13
+        },
+        {
+          "variant": "vertices_first_reverse",
+          "free_rank": 4,
+          "word_length_score": 552,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_1",
+          "free_rank": 5,
+          "word_length_score": 521,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_2",
+          "free_rank": 4,
+          "word_length_score": 773,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_3",
+          "free_rank": 5,
+          "word_length_score": 444,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_4",
+          "free_rank": 4,
+          "word_length_score": 380,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_5",
+          "free_rank": 5,
+          "word_length_score": 274,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_6",
+          "free_rank": 5,
+          "word_length_score": 274,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_7",
+          "free_rank": 5,
+          "word_length_score": 300,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_8",
+          "free_rank": 5,
+          "word_length_score": 280,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_9",
+          "free_rank": 5,
+          "word_length_score": 245,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_10",
+          "free_rank": 5,
+          "word_length_score": 257,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_11",
+          "free_rank": 5,
+          "word_length_score": 253,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_12",
+          "free_rank": 5,
+          "word_length_score": 250,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_14",
+          "free_rank": 5,
+          "word_length_score": 435,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_15",
+          "free_rank": 5,
+          "word_length_score": 328,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_00",
+          "free_rank": 5,
+          "word_length_score": 300,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_01",
+          "free_rank": 4,
+          "word_length_score": 537,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_02",
+          "free_rank": 4,
+          "word_length_score": 773,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_03",
+          "free_rank": 4,
+          "word_length_score": 568,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_04",
+          "free_rank": 4,
+          "word_length_score": 561,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_05",
+          "free_rank": 4,
+          "word_length_score": 537,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_06",
+          "free_rank": 5,
+          "word_length_score": 255,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_07",
+          "free_rank": 5,
+          "word_length_score": 265,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_08",
+          "free_rank": 5,
+          "word_length_score": 256,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_09",
+          "free_rank": 4,
+          "word_length_score": 675,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_10",
+          "free_rank": 5,
+          "word_length_score": 300,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_11",
+          "free_rank": 5,
+          "word_length_score": 341,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_12",
+          "free_rank": 5,
+          "word_length_score": 540,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_13",
+          "free_rank": 4,
+          "word_length_score": 679,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_14",
+          "free_rank": 4,
+          "word_length_score": 578,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_15",
+          "free_rank": 6,
+          "word_length_score": 532,
+          "trace_steps": 12
+        },
+        {
+          "variant": "fixed_shuffle_16",
+          "free_rank": 5,
+          "word_length_score": 263,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_17",
+          "free_rank": 4,
+          "word_length_score": 803,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_18",
+          "free_rank": 5,
+          "word_length_score": 537,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_19",
+          "free_rank": 5,
+          "word_length_score": 221,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_20",
+          "free_rank": 5,
+          "word_length_score": 303,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_21",
+          "free_rank": 4,
+          "word_length_score": 773,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_22",
+          "free_rank": 5,
+          "word_length_score": 510,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_23",
+          "free_rank": 4,
+          "word_length_score": 784,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_24",
+          "free_rank": 4,
+          "word_length_score": 606,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_25",
+          "free_rank": 5,
+          "word_length_score": 328,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_26",
+          "free_rank": 5,
+          "word_length_score": 290,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_27",
+          "free_rank": 5,
+          "word_length_score": 444,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_28",
+          "free_rank": 4,
+          "word_length_score": 584,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_29",
+          "free_rank": 5,
+          "word_length_score": 429,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_30",
+          "free_rank": 5,
+          "word_length_score": 510,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_31",
+          "free_rank": 5,
+          "word_length_score": 578,
+          "trace_steps": 13
+        }
+      ],
+      "source_code": "-1,2,-3,3,-2,4,-5,1,-4,5|-----|3",
+      "original_relator_count": 16,
+      "original_relator_hash": "9760c98c96f34b0d332e556650488d9f29f889a97e292ad6a6cee5b5184baff5",
+      "profile_command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_altinputs/TARGET_5_529_ALT.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_529_S5_ALT.tsv",
+        "60",
+        "12096000"
+      ],
+      "profile_returncode": 0,
+      "profile_stdout": "TARGET_5_529_ALT\tS5\tcomplete\t12096000/12096000\tweighted=2016000\tprofiles=2650\tmismatch=208\telapsed=0.753076\tmaxrss=2359296",
+      "profile_stderr": "",
+      "profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_529_S5_ALT.tsv",
+      "profile_sha256": "410a524b34ce2d1983e0e3457d50fb077fd20049f5146c2284b6facf1ea3de0c"
+    },
+    {
+      "id": "5_530",
+      "variant": "base_cyclic_4",
+      "rank": 4,
+      "word_length_score": 638,
+      "candidate_variants_tested": 54,
+      "trace": [
+        {
+          "eliminated": 8,
+          "solved_word": [
+            -12,
+            9,
+            12
+          ],
+          "from_relator": [
+            12,
+            8,
+            -12,
+            -9
+          ]
+        },
+        {
+          "eliminated": 9,
+          "solved_word": [
+            13,
+            10,
+            -13
+          ],
+          "from_relator": [
+            -13,
+            9,
+            13,
+            -10
+          ]
+        },
+        {
+          "eliminated": 15,
+          "solved_word": [
+            13,
+            -10,
+            -13,
+            16,
+            13,
+            10,
+            -13
+          ],
+          "from_relator": [
+            13,
+            10,
+            -13,
+            15,
+            13,
+            -10,
+            -13,
+            -16
+          ]
+        },
+        {
+          "eliminated": 3,
+          "solved_word": [
+            -13,
+            4,
+            13
+          ],
+          "from_relator": [
+            13,
+            3,
+            -13,
+            -4
+          ]
+        },
+        {
+          "eliminated": 16,
+          "solved_word": [
+            4,
+            17,
+            -4
+          ],
+          "from_relator": [
+            -4,
+            16,
+            4,
+            -17
+          ]
+        },
+        {
+          "eliminated": 6,
+          "solved_word": [
+            -13,
+            7,
+            13
+          ],
+          "from_relator": [
+            13,
+            6,
+            -13,
+            -7
+          ]
+        },
+        {
+          "eliminated": 17,
+          "solved_word": [
+            7,
+            18,
+            -7
+          ],
+          "from_relator": [
+            -7,
+            17,
+            7,
+            -18
+          ]
+        },
+        {
+          "eliminated": 5,
+          "solved_word": [
+            14,
+            -13,
+            7,
+            13,
+            -14
+          ],
+          "from_relator": [
+            -14,
+            5,
+            14,
+            -13,
+            -7,
+            13
+          ]
+        },
+        {
+          "eliminated": 19,
+          "solved_word": [
+            14,
+            -13,
+            -7,
+            13,
+            -14,
+            20,
+            14,
+            -13,
+            7,
+            13,
+            -14
+          ],
+          "from_relator": [
+            14,
+            -13,
+            7,
+            13,
+            -14,
+            19,
+            14,
+            -13,
+            -7,
+            13,
+            -14,
+            -20
+          ]
+        },
+        {
+          "eliminated": 2,
+          "solved_word": [
+            14,
+            -13,
+            4,
+            13,
+            -14
+          ],
+          "from_relator": [
+            -14,
+            2,
+            14,
+            -13,
+            -4,
+            13
+          ]
+        },
+        {
+          "eliminated": 20,
+          "solved_word": [
+            14,
+            -13,
+            -4,
+            13,
+            -14,
+            21,
+            14,
+            -13,
+            4,
+            13,
+            -14
+          ],
+          "from_relator": [
+            14,
+            -13,
+            4,
+            13,
+            -14,
+            20,
+            14,
+            -13,
+            -4,
+            13,
+            -14,
+            -21
+          ]
+        },
+        {
+          "eliminated": 10,
+          "solved_word": [
+            -14,
+            11,
+            14
+          ],
+          "from_relator": [
+            14,
+            10,
+            -14,
+            -11
+          ]
+        },
+        {
+          "eliminated": 21,
+          "solved_word": [
+            11,
+            22,
+            -11
+          ],
+          "from_relator": [
+            -11,
+            21,
+            11,
+            -22
+          ]
+        },
+        {
+          "eliminated": 1,
+          "solved_word": [
+            -14,
+            -11,
+            14,
+            -13,
+            4,
+            7,
+            -18,
+            -7,
+            -4,
+            13,
+            -14,
+            11,
+            14,
+            -13
+          ],
+          "from_relator": [
+            1,
+            13,
+            -14,
+            -11,
+            14,
+            -13,
+            4,
+            7,
+            18,
+            -7,
+            -4,
+            13,
+            -14,
+            11,
+            14
+          ]
+        },
+        {
+          "eliminated": 12,
+          "solved_word": [
+            -14,
+            -22
+          ],
+          "from_relator": [
+            -12,
+            -14,
+            -22
+          ]
+        },
+        {
+          "eliminated": 18,
+          "solved_word": [
+            14,
+            -13,
+            -7,
+            -4,
+            13,
+            -14,
+            11,
+            22,
+            -11,
+            14,
+            -13,
+            4,
+            7
+          ],
+          "from_relator": [
+            18,
+            -7,
+            -4,
+            13,
+            -14,
+            11,
+            -22,
+            -11,
+            14,
+            -13,
+            4,
+            7,
+            13,
+            -14
+          ]
+        },
+        {
+          "eliminated": 22,
+          "solved_word": [
+            -11,
+            14,
+            -13,
+            4,
+            7,
+            13,
+            -14,
+            -7,
+            -4,
+            14,
+            -13,
+            -4,
+            13,
+            -14,
+            13,
+            -14,
+            11,
+            14,
+            -13,
+            -14
+          ],
+          "from_relator": [
+            13,
+            -14,
+            11,
+            14,
+            -13,
+            -14,
+            -22,
+            -11,
+            14,
+            -13,
+            4,
+            7,
+            13,
+            -14,
+            -7,
+            -4,
+            14,
+            -13,
+            -4,
+            13,
+            -14
+          ]
+        },
+        {
+          "eliminated": 4,
+          "solved_word": [
+            7,
+            14,
+            -13,
+            7,
+            13,
+            -14,
+            -7
+          ],
+          "from_relator": [
+            -7,
+            4,
+            7,
+            14,
+            -13,
+            -7,
+            13,
+            -14
+          ]
+        }
+      ],
+      "safe_reconstruction_original_relators": true,
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_altinputs/TARGET_5_530_ALT.txt",
+      "input_sha256": "6826e96dc2983aca57ebb6d923cfe3677203595fa0a8444d21d8e83ba9ddc734",
+      "tested": [
+        {
+          "variant": "base",
+          "free_rank": 5,
+          "word_length_score": 480,
+          "trace_steps": 17
+        },
+        {
+          "variant": "reverse",
+          "free_rank": 4,
+          "word_length_score": 1004,
+          "trace_steps": 18
+        },
+        {
+          "variant": "vertices_first",
+          "free_rank": 6,
+          "word_length_score": 888,
+          "trace_steps": 16
+        },
+        {
+          "variant": "vertices_first_reverse",
+          "free_rank": 4,
+          "word_length_score": 998,
+          "trace_steps": 18
+        },
+        {
+          "variant": "base_cyclic_1",
+          "free_rank": 5,
+          "word_length_score": 705,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_2",
+          "free_rank": 4,
+          "word_length_score": 1371,
+          "trace_steps": 18
+        },
+        {
+          "variant": "base_cyclic_3",
+          "free_rank": 5,
+          "word_length_score": 799,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_4",
+          "free_rank": 4,
+          "word_length_score": 638,
+          "trace_steps": 18
+        },
+        {
+          "variant": "base_cyclic_5",
+          "free_rank": 5,
+          "word_length_score": 584,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_6",
+          "free_rank": 5,
+          "word_length_score": 584,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_7",
+          "free_rank": 5,
+          "word_length_score": 482,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_8",
+          "free_rank": 5,
+          "word_length_score": 593,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_9",
+          "free_rank": 5,
+          "word_length_score": 530,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_10",
+          "free_rank": 5,
+          "word_length_score": 522,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_11",
+          "free_rank": 5,
+          "word_length_score": 485,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_12",
+          "free_rank": 5,
+          "word_length_score": 475,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_13",
+          "free_rank": 5,
+          "word_length_score": 457,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_14",
+          "free_rank": 6,
+          "word_length_score": 765,
+          "trace_steps": 16
+        },
+        {
+          "variant": "base_cyclic_15",
+          "free_rank": 6,
+          "word_length_score": 798,
+          "trace_steps": 16
+        },
+        {
+          "variant": "base_cyclic_16",
+          "free_rank": 6,
+          "word_length_score": 851,
+          "trace_steps": 16
+        },
+        {
+          "variant": "base_cyclic_18",
+          "free_rank": 5,
+          "word_length_score": 607,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_19",
+          "free_rank": 5,
+          "word_length_score": 514,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_00",
+          "free_rank": 4,
+          "word_length_score": 638,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_01",
+          "free_rank": 5,
+          "word_length_score": 431,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_02",
+          "free_rank": 5,
+          "word_length_score": 394,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_03",
+          "free_rank": 5,
+          "word_length_score": 415,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_04",
+          "free_rank": 5,
+          "word_length_score": 893,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_05",
+          "free_rank": 5,
+          "word_length_score": 463,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_06",
+          "free_rank": 5,
+          "word_length_score": 453,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_07",
+          "free_rank": 5,
+          "word_length_score": 532,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_08",
+          "free_rank": 5,
+          "word_length_score": 461,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_09",
+          "free_rank": 5,
+          "word_length_score": 487,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_10",
+          "free_rank": 5,
+          "word_length_score": 463,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_11",
+          "free_rank": 5,
+          "word_length_score": 384,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_12",
+          "free_rank": 5,
+          "word_length_score": 660,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_13",
+          "free_rank": 5,
+          "word_length_score": 383,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_14",
+          "free_rank": 5,
+          "word_length_score": 495,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_15",
+          "free_rank": 5,
+          "word_length_score": 464,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_16",
+          "free_rank": 4,
+          "word_length_score": 1053,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_17",
+          "free_rank": 5,
+          "word_length_score": 844,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_18",
+          "free_rank": 5,
+          "word_length_score": 624,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_19",
+          "free_rank": 5,
+          "word_length_score": 742,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_20",
+          "free_rank": 4,
+          "word_length_score": 1388,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_21",
+          "free_rank": 5,
+          "word_length_score": 558,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_22",
+          "free_rank": 5,
+          "word_length_score": 525,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_23",
+          "free_rank": 5,
+          "word_length_score": 409,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_24",
+          "free_rank": 5,
+          "word_length_score": 556,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_25",
+          "free_rank": 5,
+          "word_length_score": 501,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_26",
+          "free_rank": 5,
+          "word_length_score": 427,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_27",
+          "free_rank": 5,
+          "word_length_score": 1464,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_28",
+          "free_rank": 4,
+          "word_length_score": 1020,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_29",
+          "free_rank": 5,
+          "word_length_score": 785,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_30",
+          "free_rank": 5,
+          "word_length_score": 797,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_31",
+          "free_rank": 4,
+          "word_length_score": 1219,
+          "trace_steps": 18
+        }
+      ],
+      "source_code": "-1,2,-3,3,-2,4,-5,1,-4,5|--+--|3",
+      "original_relator_count": 20,
+      "original_relator_hash": "bd07b47a0d755004284d5d43d67047bdd64c869339326de282e168a34980c98c",
+      "profile_command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_altinputs/TARGET_5_530_ALT.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_530_S5_ALT.tsv",
+        "60",
+        "12096000"
+      ],
+      "profile_returncode": 0,
+      "profile_stdout": "TARGET_5_530_ALT\tS5\tcomplete\t12096000/12096000\tweighted=1828800\tprofiles=2596\tmismatch=208\telapsed=1.56064\tmaxrss=2375680",
+      "profile_stderr": "",
+      "profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_530_S5_ALT.tsv",
+      "profile_sha256": "88e78770b06a43df1467c246351f01b2e2b738ff947046ce489913a50c59ebcd"
+    },
+    {
+      "id": "5_531",
+      "variant": "base_cyclic_4",
+      "rank": 4,
+      "word_length_score": 532,
+      "candidate_variants_tested": 54,
+      "trace": [
+        {
+          "eliminated": 8,
+          "solved_word": [
+            -12,
+            9,
+            12
+          ],
+          "from_relator": [
+            12,
+            8,
+            -12,
+            -9
+          ]
+        },
+        {
+          "eliminated": 10,
+          "solved_word": [
+            13,
+            11,
+            -13
+          ],
+          "from_relator": [
+            -13,
+            10,
+            13,
+            -11
+          ]
+        },
+        {
+          "eliminated": 15,
+          "solved_word": [
+            13,
+            -11,
+            -13,
+            16,
+            13,
+            11,
+            -13
+          ],
+          "from_relator": [
+            13,
+            11,
+            -13,
+            15,
+            13,
+            -11,
+            -13,
+            -16
+          ]
+        },
+        {
+          "eliminated": 3,
+          "solved_word": [
+            13,
+            4,
+            -13
+          ],
+          "from_relator": [
+            -13,
+            3,
+            13,
+            -4
+          ]
+        },
+        {
+          "eliminated": 16,
+          "solved_word": [
+            13,
+            -4,
+            -13,
+            17,
+            13,
+            4,
+            -13
+          ],
+          "from_relator": [
+            13,
+            4,
+            -13,
+            16,
+            13,
+            -4,
+            -13,
+            -17
+          ]
+        },
+        {
+          "eliminated": 6,
+          "solved_word": [
+            13,
+            7,
+            -13
+          ],
+          "from_relator": [
+            -13,
+            6,
+            13,
+            -7
+          ]
+        },
+        {
+          "eliminated": 17,
+          "solved_word": [
+            13,
+            -7,
+            -13,
+            18,
+            13,
+            7,
+            -13
+          ],
+          "from_relator": [
+            13,
+            7,
+            -13,
+            17,
+            13,
+            -7,
+            -13,
+            -18
+          ]
+        },
+        {
+          "eliminated": 5,
+          "solved_word": [
+            -14,
+            13,
+            7,
+            -13,
+            14
+          ],
+          "from_relator": [
+            14,
+            5,
+            -14,
+            13,
+            -7,
+            -13
+          ]
+        },
+        {
+          "eliminated": 19,
+          "solved_word": [
+            13,
+            7,
+            -13,
+            20,
+            13,
+            -7,
+            -13
+          ],
+          "from_relator": [
+            13,
+            -7,
+            -13,
+            19,
+            13,
+            7,
+            -13,
+            -20
+          ]
+        },
+        {
+          "eliminated": 2,
+          "solved_word": [
+            -14,
+            13,
+            4,
+            -13,
+            14
+          ],
+          "from_relator": [
+            14,
+            2,
+            -14,
+            13,
+            -4,
+            -13
+          ]
+        },
+        {
+          "eliminated": 20,
+          "solved_word": [
+            13,
+            4,
+            -13,
+            21,
+            13,
+            -4,
+            -13
+          ],
+          "from_relator": [
+            13,
+            -4,
+            -13,
+            20,
+            13,
+            4,
+            -13,
+            -21
+          ]
+        },
+        {
+          "eliminated": 9,
+          "solved_word": [
+            -14,
+            13,
+            11,
+            -13,
+            14
+          ],
+          "from_relator": [
+            14,
+            9,
+            -14,
+            13,
+            -11,
+            -13
+          ]
+        },
+        {
+          "eliminated": 21,
+          "solved_word": [
+            13,
+            11,
+            -13,
+            22,
+            13,
+            -11,
+            -13
+          ],
+          "from_relator": [
+            13,
+            -11,
+            -13,
+            21,
+            13,
+            11,
+            -13,
+            -22
+          ]
+        },
+        {
+          "eliminated": 1,
+          "solved_word": [
+            -11,
+            -4,
+            -7,
+            -13,
+            -18,
+            13,
+            7,
+            4,
+            11,
+            -13
+          ],
+          "from_relator": [
+            1,
+            13,
+            -11,
+            -4,
+            -7,
+            -13,
+            18,
+            13,
+            7,
+            4,
+            11
+          ]
+        },
+        {
+          "eliminated": 12,
+          "solved_word": [
+            -14,
+            -22
+          ],
+          "from_relator": [
+            -12,
+            -14,
+            -22
+          ]
+        },
+        {
+          "eliminated": 18,
+          "solved_word": [
+            13,
+            7,
+            4,
+            11,
+            -13,
+            22,
+            13,
+            -11,
+            -4,
+            -7,
+            -13,
+            14,
+            -13
+          ],
+          "from_relator": [
+            18,
+            13,
+            -14,
+            13,
+            7,
+            4,
+            11,
+            -13,
+            -22,
+            13,
+            -11,
+            -4,
+            -7,
+            -13
+          ]
+        },
+        {
+          "eliminated": 22,
+          "solved_word": [
+            -11,
+            -14,
+            13,
+            -4,
+            -13,
+            14,
+            -4,
+            -7,
+            -14,
+            13,
+            7,
+            4,
+            11,
+            -13
+          ],
+          "from_relator": [
+            -4,
+            -7,
+            -14,
+            13,
+            7,
+            4,
+            11,
+            -13,
+            -22,
+            -11,
+            -14,
+            13,
+            -4,
+            -13,
+            14
+          ]
+        },
+        {
+          "eliminated": 4,
+          "solved_word": [
+            -7,
+            -14,
+            13,
+            7,
+            -13,
+            14,
+            7
+          ],
+          "from_relator": [
+            7,
+            4,
+            -7,
+            -14,
+            13,
+            -7,
+            -13,
+            14
+          ]
+        }
+      ],
+      "safe_reconstruction_original_relators": true,
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_altinputs/TARGET_5_531_ALT.txt",
+      "input_sha256": "484d59c4b3182787e5f8000a4eb3a943bba1d6f158fc9ef7783605f5aa42dff0",
+      "tested": [
+        {
+          "variant": "base",
+          "free_rank": 5,
+          "word_length_score": 537,
+          "trace_steps": 17
+        },
+        {
+          "variant": "reverse",
+          "free_rank": 4,
+          "word_length_score": 723,
+          "trace_steps": 18
+        },
+        {
+          "variant": "vertices_first",
+          "free_rank": 5,
+          "word_length_score": 1243,
+          "trace_steps": 17
+        },
+        {
+          "variant": "vertices_first_reverse",
+          "free_rank": 4,
+          "word_length_score": 924,
+          "trace_steps": 18
+        },
+        {
+          "variant": "base_cyclic_1",
+          "free_rank": 5,
+          "word_length_score": 742,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_2",
+          "free_rank": 4,
+          "word_length_score": 1402,
+          "trace_steps": 18
+        },
+        {
+          "variant": "base_cyclic_3",
+          "free_rank": 5,
+          "word_length_score": 648,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_4",
+          "free_rank": 4,
+          "word_length_score": 532,
+          "trace_steps": 18
+        },
+        {
+          "variant": "base_cyclic_5",
+          "free_rank": 5,
+          "word_length_score": 488,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_6",
+          "free_rank": 5,
+          "word_length_score": 488,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_7",
+          "free_rank": 4,
+          "word_length_score": 799,
+          "trace_steps": 18
+        },
+        {
+          "variant": "base_cyclic_8",
+          "free_rank": 5,
+          "word_length_score": 766,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_9",
+          "free_rank": 5,
+          "word_length_score": 757,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_10",
+          "free_rank": 5,
+          "word_length_score": 875,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_11",
+          "free_rank": 5,
+          "word_length_score": 812,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_12",
+          "free_rank": 5,
+          "word_length_score": 724,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_13",
+          "free_rank": 5,
+          "word_length_score": 674,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_14",
+          "free_rank": 5,
+          "word_length_score": 1134,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_15",
+          "free_rank": 5,
+          "word_length_score": 1073,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_16",
+          "free_rank": 5,
+          "word_length_score": 1172,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_18",
+          "free_rank": 5,
+          "word_length_score": 672,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_19",
+          "free_rank": 5,
+          "word_length_score": 440,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_00",
+          "free_rank": 4,
+          "word_length_score": 863,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_01",
+          "free_rank": 4,
+          "word_length_score": 698,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_02",
+          "free_rank": 4,
+          "word_length_score": 793,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_03",
+          "free_rank": 4,
+          "word_length_score": 695,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_04",
+          "free_rank": 4,
+          "word_length_score": 1023,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_05",
+          "free_rank": 4,
+          "word_length_score": 905,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_06",
+          "free_rank": 5,
+          "word_length_score": 648,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_07",
+          "free_rank": 4,
+          "word_length_score": 631,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_08",
+          "free_rank": 4,
+          "word_length_score": 949,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_09",
+          "free_rank": 4,
+          "word_length_score": 979,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_10",
+          "free_rank": 5,
+          "word_length_score": 1153,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_11",
+          "free_rank": 5,
+          "word_length_score": 730,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_12",
+          "free_rank": 5,
+          "word_length_score": 574,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_13",
+          "free_rank": 5,
+          "word_length_score": 1169,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_14",
+          "free_rank": 4,
+          "word_length_score": 1041,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_15",
+          "free_rank": 5,
+          "word_length_score": 700,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_16",
+          "free_rank": 4,
+          "word_length_score": 1218,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_17",
+          "free_rank": 5,
+          "word_length_score": 1345,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_18",
+          "free_rank": 4,
+          "word_length_score": 939,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_19",
+          "free_rank": 4,
+          "word_length_score": 871,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_20",
+          "free_rank": 4,
+          "word_length_score": 937,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_21",
+          "free_rank": 5,
+          "word_length_score": 497,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_22",
+          "free_rank": 5,
+          "word_length_score": 1174,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_23",
+          "free_rank": 5,
+          "word_length_score": 742,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_24",
+          "free_rank": 4,
+          "word_length_score": 1175,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_25",
+          "free_rank": 5,
+          "word_length_score": 644,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_26",
+          "free_rank": 4,
+          "word_length_score": 857,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_27",
+          "free_rank": 4,
+          "word_length_score": 1092,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_28",
+          "free_rank": 4,
+          "word_length_score": 931,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_29",
+          "free_rank": 5,
+          "word_length_score": 630,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_30",
+          "free_rank": 4,
+          "word_length_score": 629,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_31",
+          "free_rank": 4,
+          "word_length_score": 1379,
+          "trace_steps": 18
+        }
+      ],
+      "source_code": "-1,2,-3,3,-2,4,-5,1,-4,5|-+---|3",
+      "original_relator_count": 20,
+      "original_relator_hash": "8f59858691b942d2c2cb1d53e28f18af9495f539d54cc64b96bebbd0fcb132fc",
+      "profile_command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_altinputs/TARGET_5_531_ALT.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_531_S5_ALT.tsv",
+        "60",
+        "12096000"
+      ],
+      "profile_returncode": 0,
+      "profile_stdout": "TARGET_5_531_ALT\tS5\tcomplete\t12096000/12096000\tweighted=1828800\tprofiles=2618\tmismatch=72\telapsed=1.3224\tmaxrss=2359296",
+      "profile_stderr": "",
+      "profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_531_S5_ALT.tsv",
+      "profile_sha256": "4cede10731915ef21669fbe5d4df3d78d85ac3b28d1784ff809b8587ab8f8a63"
+    },
+    {
+      "id": "5_532",
+      "variant": "fixed_shuffle_07",
+      "rank": 4,
+      "word_length_score": 314,
+      "candidate_variants_tested": 50,
+      "trace": [
+        {
+          "eliminated": 8,
+          "solved_word": [
+            11,
+            9,
+            -11
+          ],
+          "from_relator": [
+            -11,
+            8,
+            11,
+            -9
+          ]
+        },
+        {
+          "eliminated": 15,
+          "solved_word": [
+            16,
+            12,
+            -11
+          ],
+          "from_relator": [
+            15,
+            11,
+            -12,
+            -16
+          ]
+        },
+        {
+          "eliminated": 14,
+          "solved_word": [
+            4,
+            16,
+            12,
+            -11,
+            -4
+          ],
+          "from_relator": [
+            -4,
+            14,
+            4,
+            11,
+            -12,
+            -16
+          ]
+        },
+        {
+          "eliminated": 1,
+          "solved_word": [
+            -9,
+            2,
+            9
+          ],
+          "from_relator": [
+            9,
+            1,
+            -9,
+            -2
+          ]
+        },
+        {
+          "eliminated": 10,
+          "solved_word": [
+            -12,
+            -18
+          ],
+          "from_relator": [
+            -10,
+            -12,
+            -18
+          ]
+        },
+        {
+          "eliminated": 5,
+          "solved_word": [
+            2,
+            6,
+            -2
+          ],
+          "from_relator": [
+            -2,
+            5,
+            2,
+            -6
+          ]
+        },
+        {
+          "eliminated": 9,
+          "solved_word": [
+            -6,
+            -12,
+            -18,
+            6
+          ],
+          "from_relator": [
+            6,
+            9,
+            -6,
+            18,
+            12
+          ]
+        },
+        {
+          "eliminated": 3,
+          "solved_word": [
+            2,
+            -6,
+            2,
+            6,
+            -2
+          ],
+          "from_relator": [
+            2,
+            -6,
+            2,
+            6,
+            -2,
+            -3
+          ]
+        },
+        {
+          "eliminated": 16,
+          "solved_word": [
+            -4,
+            17,
+            4
+          ],
+          "from_relator": [
+            4,
+            16,
+            -4,
+            -17
+          ]
+        },
+        {
+          "eliminated": 4,
+          "solved_word": [
+            12,
+            2,
+            6,
+            -2,
+            -12
+          ],
+          "from_relator": [
+            -12,
+            4,
+            12,
+            2,
+            -6,
+            -2
+          ]
+        },
+        {
+          "eliminated": 7,
+          "solved_word": [
+            -12,
+            11,
+            -6,
+            -12,
+            -18,
+            6,
+            -11,
+            12
+          ],
+          "from_relator": [
+            12,
+            7,
+            -12,
+            11,
+            -6,
+            18,
+            12,
+            6,
+            -11
+          ]
+        },
+        {
+          "eliminated": 12,
+          "solved_word": [
+            -18,
+            6,
+            -11,
+            -18,
+            -6,
+            18,
+            11,
+            -6
+          ],
+          "from_relator": [
+            -18,
+            6,
+            18,
+            11,
+            -6,
+            18,
+            12,
+            6,
+            -11
+          ]
+        },
+        {
+          "eliminated": 13,
+          "solved_word": [
+            -18,
+            -6,
+            18,
+            17,
+            -18,
+            6,
+            -11,
+            -18,
+            -6,
+            18,
+            11,
+            -6,
+            2,
+            6,
+            -2,
+            -11,
+            -18,
+            6,
+            -11,
+            -18,
+            -6,
+            18,
+            11,
+            -6,
+            2,
+            -6,
+            -2,
+            6,
+            -11,
+            -18,
+            6,
+            18,
+            11,
+            18
+          ],
+          "from_relator": [
+            -18,
+            6,
+            18,
+            13,
+            -18,
+            -11,
+            -18,
+            -6,
+            18,
+            11,
+            -6,
+            2,
+            6,
+            -2,
+            6,
+            -11,
+            -18,
+            6,
+            18,
+            11,
+            -6,
+            18,
+            11,
+            2,
+            -6,
+            -2,
+            6,
+            -11,
+            -18,
+            6,
+            18,
+            11,
+            -6,
+            18,
+            -17
+          ]
+        },
+        {
+          "eliminated": 17,
+          "solved_word": [
+            -18,
+            6,
+            18,
+            -6,
+            18
+          ],
+          "from_relator": [
+            -18,
+            -6,
+            18,
+            17,
+            -18,
+            6
+          ]
+        }
+      ],
+      "safe_reconstruction_original_relators": true,
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_altinputs/TARGET_5_532_ALT.txt",
+      "input_sha256": "add4d65a58abe8548621635f91691b8b210d401f5e47b5844704fbbd9a6354ab",
+      "tested": [
+        {
+          "variant": "base",
+          "free_rank": 5,
+          "word_length_score": 332,
+          "trace_steps": 13
+        },
+        {
+          "variant": "reverse",
+          "free_rank": 4,
+          "word_length_score": 422,
+          "trace_steps": 14
+        },
+        {
+          "variant": "vertices_first",
+          "free_rank": 5,
+          "word_length_score": 560,
+          "trace_steps": 13
+        },
+        {
+          "variant": "vertices_first_reverse",
+          "free_rank": 4,
+          "word_length_score": 464,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_1",
+          "free_rank": 5,
+          "word_length_score": 492,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_2",
+          "free_rank": 4,
+          "word_length_score": 732,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_3",
+          "free_rank": 5,
+          "word_length_score": 363,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_4",
+          "free_rank": 4,
+          "word_length_score": 334,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_5",
+          "free_rank": 5,
+          "word_length_score": 228,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_6",
+          "free_rank": 5,
+          "word_length_score": 228,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_7",
+          "free_rank": 5,
+          "word_length_score": 303,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_8",
+          "free_rank": 5,
+          "word_length_score": 277,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_9",
+          "free_rank": 5,
+          "word_length_score": 266,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_10",
+          "free_rank": 5,
+          "word_length_score": 476,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_11",
+          "free_rank": 5,
+          "word_length_score": 440,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_12",
+          "free_rank": 5,
+          "word_length_score": 529,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_14",
+          "free_rank": 5,
+          "word_length_score": 434,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_15",
+          "free_rank": 5,
+          "word_length_score": 282,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_00",
+          "free_rank": 5,
+          "word_length_score": 268,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_01",
+          "free_rank": 5,
+          "word_length_score": 631,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_02",
+          "free_rank": 4,
+          "word_length_score": 646,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_03",
+          "free_rank": 4,
+          "word_length_score": 624,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_04",
+          "free_rank": 4,
+          "word_length_score": 596,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_05",
+          "free_rank": 4,
+          "word_length_score": 479,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_06",
+          "free_rank": 4,
+          "word_length_score": 342,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_07",
+          "free_rank": 4,
+          "word_length_score": 314,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_08",
+          "free_rank": 4,
+          "word_length_score": 340,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_09",
+          "free_rank": 4,
+          "word_length_score": 747,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_10",
+          "free_rank": 5,
+          "word_length_score": 303,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_11",
+          "free_rank": 5,
+          "word_length_score": 646,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_12",
+          "free_rank": 5,
+          "word_length_score": 816,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_13",
+          "free_rank": 4,
+          "word_length_score": 698,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_14",
+          "free_rank": 4,
+          "word_length_score": 647,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_15",
+          "free_rank": 4,
+          "word_length_score": 506,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_16",
+          "free_rank": 5,
+          "word_length_score": 375,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_17",
+          "free_rank": 4,
+          "word_length_score": 611,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_18",
+          "free_rank": 4,
+          "word_length_score": 543,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_19",
+          "free_rank": 5,
+          "word_length_score": 448,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_20",
+          "free_rank": 4,
+          "word_length_score": 396,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_21",
+          "free_rank": 4,
+          "word_length_score": 732,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_22",
+          "free_rank": 4,
+          "word_length_score": 476,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_23",
+          "free_rank": 4,
+          "word_length_score": 388,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_24",
+          "free_rank": 5,
+          "word_length_score": 760,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_25",
+          "free_rank": 4,
+          "word_length_score": 360,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_26",
+          "free_rank": 5,
+          "word_length_score": 222,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_27",
+          "free_rank": 5,
+          "word_length_score": 384,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_28",
+          "free_rank": 4,
+          "word_length_score": 617,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_29",
+          "free_rank": 5,
+          "word_length_score": 386,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_30",
+          "free_rank": 4,
+          "word_length_score": 476,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_31",
+          "free_rank": 5,
+          "word_length_score": 594,
+          "trace_steps": 13
+        }
+      ],
+      "source_code": "-1,2,-3,3,-2,4,-5,1,-4,5|-++--|3",
+      "original_relator_count": 16,
+      "original_relator_hash": "b9e83ccdae7dd72b99f92c7037ef0ed6555d0f1e564b4df0a905edcdf035e6de",
+      "profile_command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_altinputs/TARGET_5_532_ALT.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_532_S5_ALT.tsv",
+        "60",
+        "12096000"
+      ],
+      "profile_returncode": 0,
+      "profile_stdout": "TARGET_5_532_ALT\tS5\tcomplete\t12096000/12096000\tweighted=2016000\tprofiles=2636\tmismatch=208\telapsed=0.374464\tmaxrss=2375680",
+      "profile_stderr": "",
+      "profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_532_S5_ALT.tsv",
+      "profile_sha256": "9804e40213874f89e66eab9a46ca4c0e71826a75b6d3b7df8e36c08796933b78"
+    },
+    {
+      "id": "5_562",
+      "variant": "fixed_shuffle_07",
+      "rank": 4,
+      "word_length_score": 292,
+      "candidate_variants_tested": 50,
+      "trace": [
+        {
+          "eliminated": 2,
+          "solved_word": [
+            -11,
+            3,
+            11
+          ],
+          "from_relator": [
+            11,
+            2,
+            -11,
+            -3
+          ]
+        },
+        {
+          "eliminated": 15,
+          "solved_word": [
+            16,
+            12,
+            -11
+          ],
+          "from_relator": [
+            15,
+            11,
+            -12,
+            -16
+          ]
+        },
+        {
+          "eliminated": 14,
+          "solved_word": [
+            -8,
+            16,
+            12,
+            -11,
+            8
+          ],
+          "from_relator": [
+            8,
+            14,
+            -8,
+            11,
+            -12,
+            -16
+          ]
+        },
+        {
+          "eliminated": 1,
+          "solved_word": [
+            -6,
+            -11,
+            3,
+            11,
+            6
+          ],
+          "from_relator": [
+            6,
+            1,
+            -6,
+            -11,
+            -3,
+            11
+          ]
+        },
+        {
+          "eliminated": 10,
+          "solved_word": [
+            -12,
+            -18
+          ],
+          "from_relator": [
+            -10,
+            -12,
+            -18
+          ]
+        },
+        {
+          "eliminated": 5,
+          "solved_word": [
+            -11,
+            -3,
+            11,
+            6,
+            -11,
+            3,
+            11
+          ],
+          "from_relator": [
+            -11,
+            3,
+            11,
+            5,
+            -11,
+            -3,
+            11,
+            -6
+          ]
+        },
+        {
+          "eliminated": 9,
+          "solved_word": [
+            -11,
+            -3,
+            11,
+            -6,
+            -11,
+            3,
+            11,
+            -12,
+            -18,
+            -11,
+            -3,
+            11,
+            6,
+            -11,
+            3,
+            11
+          ],
+          "from_relator": [
+            -11,
+            -3,
+            11,
+            6,
+            -11,
+            3,
+            11,
+            9,
+            -11,
+            -3,
+            11,
+            -6,
+            -11,
+            3,
+            11,
+            18,
+            12
+          ]
+        },
+        {
+          "eliminated": 4,
+          "solved_word": [
+            -7,
+            -11,
+            -3,
+            11,
+            6,
+            -11,
+            3,
+            11,
+            7
+          ],
+          "from_relator": [
+            7,
+            4,
+            -7,
+            -11,
+            -3,
+            11,
+            -6,
+            -11,
+            3,
+            11
+          ]
+        },
+        {
+          "eliminated": 16,
+          "solved_word": [
+            8,
+            17,
+            -8
+          ],
+          "from_relator": [
+            -8,
+            16,
+            8,
+            -17
+          ]
+        },
+        {
+          "eliminated": 7,
+          "solved_word": [
+            -12,
+            8,
+            12
+          ],
+          "from_relator": [
+            12,
+            7,
+            -12,
+            -8
+          ]
+        },
+        {
+          "eliminated": 6,
+          "solved_word": [
+            -11,
+            3,
+            11,
+            -12,
+            8,
+            3,
+            -8,
+            12,
+            -11,
+            -3,
+            11
+          ],
+          "from_relator": [
+            3,
+            -8,
+            12,
+            -11,
+            -3,
+            11,
+            -6,
+            -11,
+            3,
+            11,
+            -12,
+            8
+          ]
+        },
+        {
+          "eliminated": 13,
+          "solved_word": [
+            3,
+            17,
+            -8,
+            12,
+            -11,
+            8,
+            -3
+          ],
+          "from_relator": [
+            -3,
+            13,
+            3,
+            -8,
+            11,
+            -12,
+            8,
+            -17
+          ]
+        },
+        {
+          "eliminated": 17,
+          "solved_word": [
+            -3,
+            18,
+            3
+          ],
+          "from_relator": [
+            3,
+            17,
+            -3,
+            -18
+          ]
+        },
+        {
+          "eliminated": 18,
+          "solved_word": [
+            -12,
+            8,
+            3,
+            -8,
+            12,
+            -11,
+            -8,
+            11,
+            -12,
+            8,
+            -3,
+            -8
+          ],
+          "from_relator": [
+            8,
+            11,
+            -12,
+            8,
+            -3,
+            -8,
+            12,
+            18,
+            8,
+            3,
+            -8,
+            12,
+            -11
+          ]
+        }
+      ],
+      "safe_reconstruction_original_relators": true,
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_altinputs/TARGET_5_562_ALT.txt",
+      "input_sha256": "ca13abf5d8d391885525a4510aec17227bf0b4bca916aad94a0e0a473aab0b68",
+      "tested": [
+        {
+          "variant": "base",
+          "free_rank": 5,
+          "word_length_score": 316,
+          "trace_steps": 13
+        },
+        {
+          "variant": "reverse",
+          "free_rank": 4,
+          "word_length_score": 316,
+          "trace_steps": 14
+        },
+        {
+          "variant": "vertices_first",
+          "free_rank": 5,
+          "word_length_score": 476,
+          "trace_steps": 13
+        },
+        {
+          "variant": "vertices_first_reverse",
+          "free_rank": 4,
+          "word_length_score": 338,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_1",
+          "free_rank": 5,
+          "word_length_score": 482,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_2",
+          "free_rank": 4,
+          "word_length_score": 316,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_3",
+          "free_rank": 4,
+          "word_length_score": 316,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_4",
+          "free_rank": 5,
+          "word_length_score": 236,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_5",
+          "free_rank": 4,
+          "word_length_score": 638,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_6",
+          "free_rank": 4,
+          "word_length_score": 354,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_7",
+          "free_rank": 4,
+          "word_length_score": 556,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_8",
+          "free_rank": 4,
+          "word_length_score": 880,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_9",
+          "free_rank": 5,
+          "word_length_score": 388,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_10",
+          "free_rank": 5,
+          "word_length_score": 963,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_11",
+          "free_rank": 5,
+          "word_length_score": 893,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_12",
+          "free_rank": 5,
+          "word_length_score": 451,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_14",
+          "free_rank": 5,
+          "word_length_score": 420,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_15",
+          "free_rank": 5,
+          "word_length_score": 322,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_00",
+          "free_rank": 5,
+          "word_length_score": 526,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_01",
+          "free_rank": 4,
+          "word_length_score": 466,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_02",
+          "free_rank": 4,
+          "word_length_score": 316,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_03",
+          "free_rank": 5,
+          "word_length_score": 438,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_04",
+          "free_rank": 4,
+          "word_length_score": 328,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_05",
+          "free_rank": 4,
+          "word_length_score": 393,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_06",
+          "free_rank": 5,
+          "word_length_score": 353,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_07",
+          "free_rank": 4,
+          "word_length_score": 292,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_08",
+          "free_rank": 5,
+          "word_length_score": 373,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_09",
+          "free_rank": 4,
+          "word_length_score": 464,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_10",
+          "free_rank": 4,
+          "word_length_score": 556,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_11",
+          "free_rank": 4,
+          "word_length_score": 346,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_12",
+          "free_rank": 5,
+          "word_length_score": 539,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_13",
+          "free_rank": 4,
+          "word_length_score": 370,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_14",
+          "free_rank": 4,
+          "word_length_score": 382,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_15",
+          "free_rank": 4,
+          "word_length_score": 528,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_16",
+          "free_rank": 4,
+          "word_length_score": 442,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_17",
+          "free_rank": 4,
+          "word_length_score": 378,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_18",
+          "free_rank": 5,
+          "word_length_score": 302,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_19",
+          "free_rank": 5,
+          "word_length_score": 646,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_20",
+          "free_rank": 4,
+          "word_length_score": 354,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_21",
+          "free_rank": 4,
+          "word_length_score": 502,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_22",
+          "free_rank": 4,
+          "word_length_score": 410,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_23",
+          "free_rank": 4,
+          "word_length_score": 316,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_24",
+          "free_rank": 5,
+          "word_length_score": 294,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_25",
+          "free_rank": 5,
+          "word_length_score": 510,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_26",
+          "free_rank": 4,
+          "word_length_score": 544,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_27",
+          "free_rank": 5,
+          "word_length_score": 226,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_28",
+          "free_rank": 4,
+          "word_length_score": 422,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_29",
+          "free_rank": 4,
+          "word_length_score": 338,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_30",
+          "free_rank": 4,
+          "word_length_score": 398,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_31",
+          "free_rank": 5,
+          "word_length_score": 638,
+          "trace_steps": 13
+        }
+      ],
+      "source_code": "-1,2,-3,4,-2,1,-5,3,-4,5|-----|3,8",
+      "original_relator_count": 16,
+      "original_relator_hash": "48b9d612f62e874366fa5d6221cbc507a096d72f16d1cfef3cf38d3609545061",
+      "profile_command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_altinputs/TARGET_5_562_ALT.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_562_S5_ALT.tsv",
+        "60",
+        "12096000"
+      ],
+      "profile_returncode": 0,
+      "profile_stdout": "TARGET_5_562_ALT\tS5\tcomplete\t12096000/12096000\tweighted=2188800\tprofiles=2758\tmismatch=394\telapsed=0.534495\tmaxrss=2424832",
+      "profile_stderr": "",
+      "profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_562_S5_ALT.tsv",
+      "profile_sha256": "54757092c51f92a9969dfbe914c66ee2d1bf9fe7d53e1ea754e6b3f65ab45e3a"
+    },
+    {
+      "id": "5_633",
+      "variant": "fixed_shuffle_25",
+      "rank": 4,
+      "word_length_score": 318,
+      "candidate_variants_tested": 50,
+      "trace": [
+        {
+          "eliminated": 3,
+          "solved_word": [
+            -12,
+            4,
+            12
+          ],
+          "from_relator": [
+            12,
+            3,
+            -12,
+            -4
+          ]
+        },
+        {
+          "eliminated": 1,
+          "solved_word": [
+            6,
+            2,
+            -6
+          ],
+          "from_relator": [
+            -6,
+            1,
+            6,
+            -2
+          ]
+        },
+        {
+          "eliminated": 6,
+          "solved_word": [
+            -9,
+            7,
+            9
+          ],
+          "from_relator": [
+            9,
+            6,
+            -9,
+            -7
+          ]
+        },
+        {
+          "eliminated": 7,
+          "solved_word": [
+            11,
+            8,
+            -11
+          ],
+          "from_relator": [
+            -11,
+            7,
+            11,
+            -8
+          ]
+        },
+        {
+          "eliminated": 10,
+          "solved_word": [
+            -9,
+            11,
+            8,
+            -11,
+            9,
+            11,
+            -8,
+            -11,
+            9
+          ],
+          "from_relator": [
+            -9,
+            11,
+            8,
+            -11,
+            9,
+            11,
+            -8,
+            -11,
+            9,
+            -10
+          ]
+        },
+        {
+          "eliminated": 2,
+          "solved_word": [
+            11,
+            -12,
+            4,
+            12,
+            -11
+          ],
+          "from_relator": [
+            -11,
+            2,
+            11,
+            -12,
+            -4,
+            12
+          ]
+        },
+        {
+          "eliminated": 13,
+          "solved_word": [
+            11,
+            -12,
+            -4,
+            12,
+            -11,
+            14,
+            11,
+            -12,
+            4,
+            12,
+            -11
+          ],
+          "from_relator": [
+            11,
+            -12,
+            4,
+            12,
+            -11,
+            13,
+            11,
+            -12,
+            -4,
+            12,
+            -11,
+            -14
+          ]
+        },
+        {
+          "eliminated": 5,
+          "solved_word": [
+            -9,
+            11,
+            8,
+            -11,
+            9,
+            11,
+            -12,
+            4,
+            12,
+            -11,
+            -9,
+            11,
+            8,
+            -11,
+            9,
+            11,
+            -12,
+            -4,
+            12,
+            -11,
+            -9,
+            11,
+            -8,
+            -11,
+            9
+          ],
+          "from_relator": [
+            11,
+            -12,
+            -4,
+            12,
+            -11,
+            -9,
+            11,
+            -8,
+            -11,
+            9,
+            5,
+            -9,
+            11,
+            8,
+            -11,
+            9,
+            11,
+            -12,
+            4,
+            12,
+            -11,
+            -9,
+            11,
+            -8,
+            -11,
+            9
+          ]
+        },
+        {
+          "eliminated": 14,
+          "solved_word": [
+            11,
+            -8,
+            -11,
+            15,
+            11,
+            8,
+            -11
+          ],
+          "from_relator": [
+            11,
+            8,
+            -11,
+            14,
+            11,
+            -8,
+            -11,
+            -15
+          ]
+        },
+        {
+          "eliminated": 17,
+          "solved_word": [
+            4,
+            18,
+            -4
+          ],
+          "from_relator": [
+            -4,
+            17,
+            4,
+            -18
+          ]
+        },
+        {
+          "eliminated": 8,
+          "solved_word": [
+            -12,
+            9,
+            12
+          ],
+          "from_relator": [
+            12,
+            8,
+            -12,
+            -9
+          ]
+        },
+        {
+          "eliminated": 16,
+          "solved_word": [
+            9,
+            4,
+            18,
+            -4,
+            -9
+          ],
+          "from_relator": [
+            -9,
+            16,
+            9,
+            4,
+            -18,
+            -4
+          ]
+        },
+        {
+          "eliminated": 15,
+          "solved_word": [
+            9,
+            4,
+            18,
+            -4,
+            -9,
+            12,
+            -11
+          ],
+          "from_relator": [
+            15,
+            11,
+            -12,
+            9,
+            4,
+            -18,
+            -4,
+            -9
+          ]
+        },
+        {
+          "eliminated": 18,
+          "solved_word": [
+            -9,
+            11,
+            -12,
+            9,
+            12,
+            -11,
+            -9,
+            11,
+            -12,
+            -9,
+            12,
+            -11,
+            9,
+            -12
+          ],
+          "from_relator": [
+            -9,
+            11,
+            -12,
+            9,
+            12,
+            -11,
+            -9,
+            11,
+            -12,
+            -9,
+            12,
+            -11,
+            9,
+            -12,
+            -18
+          ]
+        }
+      ],
+      "safe_reconstruction_original_relators": true,
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_altinputs/TARGET_5_633_ALT.txt",
+      "input_sha256": "9a66a18d0ca2ae29cfe30b8949cf80593ed0c06b641f70f4804606bc85a1f6c9",
+      "tested": [
+        {
+          "variant": "base",
+          "free_rank": 5,
+          "word_length_score": 231,
+          "trace_steps": 13
+        },
+        {
+          "variant": "reverse",
+          "free_rank": 4,
+          "word_length_score": 650,
+          "trace_steps": 14
+        },
+        {
+          "variant": "vertices_first",
+          "free_rank": 5,
+          "word_length_score": 229,
+          "trace_steps": 13
+        },
+        {
+          "variant": "vertices_first_reverse",
+          "free_rank": 4,
+          "word_length_score": 662,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_1",
+          "free_rank": 5,
+          "word_length_score": 281,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_2",
+          "free_rank": 5,
+          "word_length_score": 415,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_3",
+          "free_rank": 5,
+          "word_length_score": 365,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_4",
+          "free_rank": 4,
+          "word_length_score": 406,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_5",
+          "free_rank": 4,
+          "word_length_score": 382,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_6",
+          "free_rank": 4,
+          "word_length_score": 406,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_7",
+          "free_rank": 5,
+          "word_length_score": 271,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_8",
+          "free_rank": 5,
+          "word_length_score": 242,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_9",
+          "free_rank": 5,
+          "word_length_score": 231,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_10",
+          "free_rank": 5,
+          "word_length_score": 244,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_11",
+          "free_rank": 5,
+          "word_length_score": 224,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_12",
+          "free_rank": 5,
+          "word_length_score": 224,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_14",
+          "free_rank": 5,
+          "word_length_score": 325,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_15",
+          "free_rank": 5,
+          "word_length_score": 240,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_00",
+          "free_rank": 5,
+          "word_length_score": 406,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_01",
+          "free_rank": 4,
+          "word_length_score": 402,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_02",
+          "free_rank": 4,
+          "word_length_score": 650,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_03",
+          "free_rank": 5,
+          "word_length_score": 613,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_04",
+          "free_rank": 5,
+          "word_length_score": 225,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_05",
+          "free_rank": 5,
+          "word_length_score": 656,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_06",
+          "free_rank": 5,
+          "word_length_score": 221,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_07",
+          "free_rank": 5,
+          "word_length_score": 322,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_08",
+          "free_rank": 5,
+          "word_length_score": 365,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_09",
+          "free_rank": 5,
+          "word_length_score": 287,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_10",
+          "free_rank": 5,
+          "word_length_score": 271,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_11",
+          "free_rank": 5,
+          "word_length_score": 302,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_12",
+          "free_rank": 5,
+          "word_length_score": 406,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_13",
+          "free_rank": 5,
+          "word_length_score": 302,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_14",
+          "free_rank": 5,
+          "word_length_score": 239,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_15",
+          "free_rank": 4,
+          "word_length_score": 346,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_16",
+          "free_rank": 5,
+          "word_length_score": 221,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_17",
+          "free_rank": 5,
+          "word_length_score": 261,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_18",
+          "free_rank": 4,
+          "word_length_score": 350,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_19",
+          "free_rank": 4,
+          "word_length_score": 524,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_20",
+          "free_rank": 5,
+          "word_length_score": 448,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_21",
+          "free_rank": 5,
+          "word_length_score": 288,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_22",
+          "free_rank": 4,
+          "word_length_score": 866,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_23",
+          "free_rank": 4,
+          "word_length_score": 650,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_24",
+          "free_rank": 4,
+          "word_length_score": 390,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_25",
+          "free_rank": 4,
+          "word_length_score": 318,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_26",
+          "free_rank": 5,
+          "word_length_score": 284,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_27",
+          "free_rank": 5,
+          "word_length_score": 524,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_28",
+          "free_rank": 5,
+          "word_length_score": 205,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_29",
+          "free_rank": 5,
+          "word_length_score": 355,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_30",
+          "free_rank": 4,
+          "word_length_score": 1096,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_31",
+          "free_rank": 4,
+          "word_length_score": 402,
+          "trace_steps": 14
+        }
+      ],
+      "source_code": "1,-2,-3,-1,2,4,-5,5,-4,3|++---|7",
+      "original_relator_count": 16,
+      "original_relator_hash": "2ed19ef03a5cb7ae7b3114f7cb9bbe83cf22e363f7830b297b3343ea76b95ad7",
+      "profile_command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_altinputs/TARGET_5_633_ALT.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_633_S5_ALT.tsv",
+        "60",
+        "12096000"
+      ],
+      "profile_returncode": 0,
+      "profile_stdout": "TARGET_5_633_ALT\tS5\tcomplete\t12096000/12096000\tweighted=2188800\tprofiles=2732\tmismatch=332\telapsed=0.311362\tmaxrss=2359296",
+      "profile_stderr": "",
+      "profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_633_S5_ALT.tsv",
+      "profile_sha256": "ea5a82f588a532ad4252407e1ccbff5ef603383932308c544cc10f8c311b2837"
+    },
+    {
+      "id": "5_634",
+      "variant": "fixed_shuffle_16",
+      "rank": 4,
+      "word_length_score": 698,
+      "candidate_variants_tested": 54,
+      "trace": [
+        {
+          "eliminated": 12,
+          "solved_word": [
+            -14,
+            -22
+          ],
+          "from_relator": [
+            -12,
+            -14,
+            -22
+          ]
+        },
+        {
+          "eliminated": 18,
+          "solved_word": [
+            19,
+            14,
+            -13
+          ],
+          "from_relator": [
+            18,
+            13,
+            -14,
+            -19
+          ]
+        },
+        {
+          "eliminated": 6,
+          "solved_word": [
+            14,
+            7,
+            -14
+          ],
+          "from_relator": [
+            -14,
+            6,
+            14,
+            -7
+          ]
+        },
+        {
+          "eliminated": 7,
+          "solved_word": [
+            -13,
+            8,
+            13
+          ],
+          "from_relator": [
+            13,
+            7,
+            -13,
+            -8
+          ]
+        },
+        {
+          "eliminated": 16,
+          "solved_word": [
+            8,
+            17,
+            -8
+          ],
+          "from_relator": [
+            -8,
+            16,
+            8,
+            -17
+          ]
+        },
+        {
+          "eliminated": 10,
+          "solved_word": [
+            -13,
+            11,
+            13
+          ],
+          "from_relator": [
+            13,
+            10,
+            -13,
+            -11
+          ]
+        },
+        {
+          "eliminated": 8,
+          "solved_word": [
+            11,
+            9,
+            -11
+          ],
+          "from_relator": [
+            -11,
+            8,
+            11,
+            -9
+          ]
+        },
+        {
+          "eliminated": 5,
+          "solved_word": [
+            1,
+            14,
+            -13,
+            11,
+            9,
+            -11,
+            13,
+            -14,
+            -1
+          ],
+          "from_relator": [
+            -1,
+            5,
+            1,
+            14,
+            -13,
+            11,
+            -9,
+            -11,
+            13,
+            -14
+          ]
+        },
+        {
+          "eliminated": 20,
+          "solved_word": [
+            14,
+            -13,
+            11,
+            -9,
+            -11,
+            13,
+            -14,
+            21,
+            14,
+            -13,
+            11,
+            9,
+            -11,
+            13,
+            -14
+          ],
+          "from_relator": [
+            14,
+            -13,
+            11,
+            9,
+            -11,
+            13,
+            -14,
+            20,
+            14,
+            -13,
+            11,
+            -9,
+            -11,
+            13,
+            -14,
+            -21
+          ]
+        },
+        {
+          "eliminated": 1,
+          "solved_word": [
+            -13,
+            -15
+          ],
+          "from_relator": [
+            1,
+            15,
+            13
+          ]
+        },
+        {
+          "eliminated": 4,
+          "solved_word": [
+            22,
+            14,
+            -13,
+            -15,
+            14,
+            -13,
+            11,
+            9,
+            -11,
+            13,
+            -14,
+            15,
+            13,
+            -14,
+            -22
+          ],
+          "from_relator": [
+            -14,
+            -22,
+            4,
+            22,
+            14,
+            -13,
+            -15,
+            14,
+            -13,
+            11,
+            -9,
+            -11,
+            13,
+            -14,
+            15,
+            13
+          ]
+        },
+        {
+          "eliminated": 21,
+          "solved_word": [
+            22,
+            14,
+            -13,
+            -15,
+            14,
+            -13,
+            11,
+            9,
+            -11,
+            13,
+            -14,
+            15,
+            13,
+            -14,
+            22,
+            14,
+            -13,
+            -15,
+            14,
+            -13,
+            11,
+            -9,
+            -11,
+            13,
+            -14,
+            15,
+            13,
+            -14,
+            -22
+          ],
+          "from_relator": [
+            14,
+            -13,
+            -15,
+            14,
+            -13,
+            11,
+            -9,
+            -11,
+            13,
+            -14,
+            15,
+            13,
+            -14,
+            -22,
+            21,
+            22,
+            14,
+            -13,
+            -15,
+            14,
+            -13,
+            11,
+            9,
+            -11,
+            13,
+            -14,
+            15,
+            13,
+            -14,
+            -22
+          ]
+        },
+        {
+          "eliminated": 15,
+          "solved_word": [
+            14,
+            -13,
+            11,
+            9,
+            -11,
+            13,
+            -14,
+            -2,
+            14,
+            -13,
+            11,
+            -9,
+            -11,
+            13,
+            -14,
+            -13
+          ],
+          "from_relator": [
+            14,
+            -13,
+            11,
+            -9,
+            -11,
+            13,
+            -14,
+            -13,
+            -15,
+            14,
+            -13,
+            11,
+            9,
+            -11,
+            13,
+            -14,
+            -2
+          ]
+        },
+        {
+          "eliminated": 17,
+          "solved_word": [
+            11,
+            19,
+            14,
+            -13,
+            -11
+          ],
+          "from_relator": [
+            -11,
+            17,
+            11,
+            13,
+            -14,
+            -19
+          ]
+        },
+        {
+          "eliminated": 22,
+          "solved_word": [
+            14,
+            -13,
+            11,
+            9,
+            -11,
+            13,
+            -14,
+            -11,
+            14,
+            -13,
+            11,
+            -9,
+            -11,
+            13,
+            -14,
+            -14
+          ],
+          "from_relator": [
+            14,
+            -13,
+            11,
+            9,
+            -11,
+            13,
+            -14,
+            11,
+            14,
+            -13,
+            11,
+            -9,
+            -11,
+            13,
+            -14,
+            22,
+            14
+          ]
+        },
+        {
+          "eliminated": 19,
+          "solved_word": [
+            -9,
+            -11,
+            2,
+            14,
+            -13,
+            11,
+            9,
+            -11,
+            13,
+            -14,
+            -2,
+            14,
+            -13,
+            11,
+            -9,
+            -11,
+            13,
+            -14,
+            -13,
+            -2,
+            11,
+            9,
+            13,
+            -14
+          ],
+          "from_relator": [
+            2,
+            14,
+            -13,
+            11,
+            9,
+            -11,
+            13,
+            -14,
+            -2,
+            14,
+            -13,
+            11,
+            -9,
+            -11,
+            13,
+            -14,
+            -13,
+            -2,
+            11,
+            9,
+            13,
+            -14,
+            -19,
+            -9,
+            -11
+          ]
+        },
+        {
+          "eliminated": 2,
+          "solved_word": [
+            13,
+            3,
+            -13
+          ],
+          "from_relator": [
+            -13,
+            2,
+            13,
+            -3
+          ]
+        },
+        {
+          "eliminated": 9,
+          "solved_word": [
+            14,
+            -13,
+            11,
+            13,
+            -14
+          ],
+          "from_relator": [
+            -14,
+            9,
+            14,
+            -13,
+            -11,
+            13
+          ]
+        }
+      ],
+      "safe_reconstruction_original_relators": true,
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_altinputs/TARGET_5_634_ALT.txt",
+      "input_sha256": "9e6416319818fd3813eeba749533664341bf87e333c3f6e4bf6fd4be2a3921f1",
+      "tested": [
+        {
+          "variant": "base",
+          "free_rank": 5,
+          "word_length_score": 364,
+          "trace_steps": 17
+        },
+        {
+          "variant": "reverse",
+          "free_rank": 4,
+          "word_length_score": 1076,
+          "trace_steps": 18
+        },
+        {
+          "variant": "vertices_first",
+          "free_rank": 6,
+          "word_length_score": 655,
+          "trace_steps": 16
+        },
+        {
+          "variant": "vertices_first_reverse",
+          "free_rank": 4,
+          "word_length_score": 1096,
+          "trace_steps": 18
+        },
+        {
+          "variant": "base_cyclic_1",
+          "free_rank": 5,
+          "word_length_score": 416,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_2",
+          "free_rank": 5,
+          "word_length_score": 553,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_3",
+          "free_rank": 5,
+          "word_length_score": 503,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_4",
+          "free_rank": 4,
+          "word_length_score": 752,
+          "trace_steps": 18
+        },
+        {
+          "variant": "base_cyclic_5",
+          "free_rank": 4,
+          "word_length_score": 752,
+          "trace_steps": 18
+        },
+        {
+          "variant": "base_cyclic_6",
+          "free_rank": 4,
+          "word_length_score": 752,
+          "trace_steps": 18
+        },
+        {
+          "variant": "base_cyclic_7",
+          "free_rank": 5,
+          "word_length_score": 689,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_8",
+          "free_rank": 5,
+          "word_length_score": 711,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_9",
+          "free_rank": 5,
+          "word_length_score": 696,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_10",
+          "free_rank": 5,
+          "word_length_score": 697,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_11",
+          "free_rank": 5,
+          "word_length_score": 654,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_12",
+          "free_rank": 5,
+          "word_length_score": 647,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_13",
+          "free_rank": 5,
+          "word_length_score": 613,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_14",
+          "free_rank": 6,
+          "word_length_score": 581,
+          "trace_steps": 16
+        },
+        {
+          "variant": "base_cyclic_15",
+          "free_rank": 6,
+          "word_length_score": 598,
+          "trace_steps": 16
+        },
+        {
+          "variant": "base_cyclic_16",
+          "free_rank": 6,
+          "word_length_score": 634,
+          "trace_steps": 16
+        },
+        {
+          "variant": "base_cyclic_18",
+          "free_rank": 5,
+          "word_length_score": 471,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_19",
+          "free_rank": 5,
+          "word_length_score": 382,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_00",
+          "free_rank": 5,
+          "word_length_score": 648,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_01",
+          "free_rank": 5,
+          "word_length_score": 293,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_02",
+          "free_rank": 5,
+          "word_length_score": 389,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_03",
+          "free_rank": 6,
+          "word_length_score": 465,
+          "trace_steps": 16
+        },
+        {
+          "variant": "fixed_shuffle_04",
+          "free_rank": 5,
+          "word_length_score": 278,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_05",
+          "free_rank": 5,
+          "word_length_score": 361,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_06",
+          "free_rank": 5,
+          "word_length_score": 379,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_07",
+          "free_rank": 5,
+          "word_length_score": 443,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_08",
+          "free_rank": 5,
+          "word_length_score": 581,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_09",
+          "free_rank": 5,
+          "word_length_score": 521,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_10",
+          "free_rank": 5,
+          "word_length_score": 403,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_11",
+          "free_rank": 5,
+          "word_length_score": 334,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_12",
+          "free_rank": 4,
+          "word_length_score": 722,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_13",
+          "free_rank": 5,
+          "word_length_score": 440,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_14",
+          "free_rank": 5,
+          "word_length_score": 513,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_15",
+          "free_rank": 5,
+          "word_length_score": 392,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_16",
+          "free_rank": 4,
+          "word_length_score": 698,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_17",
+          "free_rank": 5,
+          "word_length_score": 335,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_18",
+          "free_rank": 5,
+          "word_length_score": 389,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_19",
+          "free_rank": 4,
+          "word_length_score": 828,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_20",
+          "free_rank": 4,
+          "word_length_score": 1076,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_21",
+          "free_rank": 5,
+          "word_length_score": 601,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_22",
+          "free_rank": 5,
+          "word_length_score": 331,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_23",
+          "free_rank": 5,
+          "word_length_score": 462,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_24",
+          "free_rank": 5,
+          "word_length_score": 561,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_25",
+          "free_rank": 5,
+          "word_length_score": 415,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_26",
+          "free_rank": 5,
+          "word_length_score": 422,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_27",
+          "free_rank": 5,
+          "word_length_score": 450,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_28",
+          "free_rank": 6,
+          "word_length_score": 770,
+          "trace_steps": 16
+        },
+        {
+          "variant": "fixed_shuffle_29",
+          "free_rank": 5,
+          "word_length_score": 550,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_30",
+          "free_rank": 4,
+          "word_length_score": 867,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_31",
+          "free_rank": 5,
+          "word_length_score": 572,
+          "trace_steps": 17
+        }
+      ],
+      "source_code": "1,-2,-3,-1,2,4,-5,5,-4,3|++--+|7",
+      "original_relator_count": 20,
+      "original_relator_hash": "81822ff5ed6d4773ead202643bd404fc2456b16642b581432eafe3140a6a8420",
+      "profile_command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_altinputs/TARGET_5_634_ALT.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_634_S5_ALT.tsv",
+        "60",
+        "12096000"
+      ],
+      "profile_returncode": 0,
+      "profile_stdout": "TARGET_5_634_ALT\tS5\tcomplete\t12096000/12096000\tweighted=1857600\tprofiles=2692\tmismatch=326\telapsed=0.70219\tmaxrss=2359296",
+      "profile_stderr": "",
+      "profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_634_S5_ALT.tsv",
+      "profile_sha256": "e437e6dc0c393f937106c20c69a8c3223d257da06c47db0d8d598925052fd455"
+    },
+    {
+      "id": "5_635",
+      "variant": "fixed_shuffle_10",
+      "rank": 4,
+      "word_length_score": 347,
+      "candidate_variants_tested": 54,
+      "trace": [
+        {
+          "eliminated": 10,
+          "solved_word": [
+            13,
+            11,
+            -13
+          ],
+          "from_relator": [
+            -13,
+            10,
+            13,
+            -11
+          ]
+        },
+        {
+          "eliminated": 7,
+          "solved_word": [
+            13,
+            8,
+            -13
+          ],
+          "from_relator": [
+            -13,
+            7,
+            13,
+            -8
+          ]
+        },
+        {
+          "eliminated": 1,
+          "solved_word": [
+            -13,
+            -15
+          ],
+          "from_relator": [
+            1,
+            15,
+            13
+          ]
+        },
+        {
+          "eliminated": 2,
+          "solved_word": [
+            -12,
+            3,
+            12
+          ],
+          "from_relator": [
+            12,
+            2,
+            -12,
+            -3
+          ]
+        },
+        {
+          "eliminated": 13,
+          "solved_word": [
+            -15,
+            6,
+            -12,
+            -3,
+            12,
+            -6
+          ],
+          "from_relator": [
+            -6,
+            -13,
+            -15,
+            6,
+            -12,
+            -3,
+            12
+          ]
+        },
+        {
+          "eliminated": 17,
+          "solved_word": [
+            -15,
+            6,
+            -12,
+            -3,
+            12,
+            -6,
+            -11,
+            6,
+            -12,
+            3,
+            12,
+            -6,
+            15,
+            18,
+            -15,
+            6,
+            -12,
+            -3,
+            12,
+            -6,
+            11,
+            6,
+            -12,
+            3,
+            12,
+            -6,
+            15
+          ],
+          "from_relator": [
+            -15,
+            6,
+            -12,
+            -3,
+            12,
+            -6,
+            11,
+            6,
+            -12,
+            3,
+            12,
+            -6,
+            15,
+            17,
+            -15,
+            6,
+            -12,
+            -3,
+            12,
+            -6,
+            -11,
+            6,
+            -12,
+            3,
+            12,
+            -6,
+            15,
+            -18
+          ]
+        },
+        {
+          "eliminated": 21,
+          "solved_word": [
+            4,
+            22,
+            -4
+          ],
+          "from_relator": [
+            -4,
+            21,
+            4,
+            -22
+          ]
+        },
+        {
+          "eliminated": 15,
+          "solved_word": [
+            -4,
+            16,
+            4
+          ],
+          "from_relator": [
+            4,
+            15,
+            -4,
+            -16
+          ]
+        },
+        {
+          "eliminated": 11,
+          "solved_word": [
+            6,
+            12,
+            -6
+          ],
+          "from_relator": [
+            -6,
+            11,
+            6,
+            -12
+          ]
+        },
+        {
+          "eliminated": 9,
+          "solved_word": [
+            -14,
+            -4,
+            -16,
+            4,
+            6,
+            -12,
+            -3,
+            12,
+            3,
+            12,
+            -6,
+            -4,
+            16,
+            4,
+            14
+          ],
+          "from_relator": [
+            14,
+            9,
+            -14,
+            -4,
+            -16,
+            4,
+            6,
+            -12,
+            -3,
+            -12,
+            3,
+            12,
+            -6,
+            -4,
+            16,
+            4
+          ]
+        },
+        {
+          "eliminated": 5,
+          "solved_word": [
+            6,
+            -12,
+            3,
+            12,
+            6,
+            -12,
+            -3,
+            12,
+            -6
+          ],
+          "from_relator": [
+            -12,
+            -3,
+            12,
+            -6,
+            5,
+            6,
+            -12,
+            3,
+            12,
+            -6
+          ]
+        },
+        {
+          "eliminated": 19,
+          "solved_word": [
+            -4,
+            -16,
+            4,
+            6,
+            -12,
+            -3,
+            12,
+            3,
+            12,
+            -6,
+            -4,
+            16,
+            4,
+            20,
+            -4,
+            -16,
+            4,
+            6,
+            -12,
+            -3,
+            -12,
+            3,
+            12,
+            -6,
+            -4,
+            16,
+            4
+          ],
+          "from_relator": [
+            -4,
+            -16,
+            4,
+            6,
+            -12,
+            -3,
+            -12,
+            3,
+            12,
+            -6,
+            -4,
+            16,
+            4,
+            19,
+            -4,
+            -16,
+            4,
+            6,
+            -12,
+            -3,
+            12,
+            3,
+            12,
+            -6,
+            -4,
+            16,
+            4,
+            -20
+          ]
+        },
+        {
+          "eliminated": 12,
+          "solved_word": [
+            -14,
+            -22
+          ],
+          "from_relator": [
+            -12,
+            -14,
+            -22
+          ]
+        },
+        {
+          "eliminated": 8,
+          "solved_word": [
+            6,
+            22,
+            14,
+            3,
+            -14,
+            -22,
+            -6,
+            -4,
+            16,
+            4,
+            14,
+            6,
+            -14,
+            -4,
+            -16,
+            4,
+            6,
+            22,
+            14,
+            -3,
+            -14,
+            -22,
+            -6
+          ],
+          "from_relator": [
+            14,
+            6,
+            -14,
+            -4,
+            -16,
+            4,
+            6,
+            22,
+            14,
+            -3,
+            -14,
+            -22,
+            -6,
+            -8,
+            6,
+            22,
+            14,
+            3,
+            -14,
+            -22,
+            -6,
+            -4,
+            16,
+            4
+          ]
+        },
+        {
+          "eliminated": 6,
+          "solved_word": [
+            -4,
+            16,
+            4,
+            -16,
+            4
+          ],
+          "from_relator": [
+            -6,
+            -4,
+            16,
+            4,
+            -16,
+            4
+          ]
+        },
+        {
+          "eliminated": 18,
+          "solved_word": [
+            -16,
+            4,
+            22,
+            14,
+            -3,
+            -14,
+            -22,
+            3,
+            -14,
+            -22,
+            -4,
+            16,
+            14,
+            -4,
+            16,
+            4,
+            -16,
+            4,
+            -14,
+            16,
+            14,
+            -4,
+            16,
+            -4,
+            -16,
+            4,
+            -14,
+            -16,
+            4,
+            22,
+            14,
+            -3,
+            22,
+            14,
+            3,
+            -14,
+            -22,
+            -4,
+            16
+          ],
+          "from_relator": [
+            3,
+            -14,
+            -22,
+            -4,
+            16,
+            14,
+            -4,
+            16,
+            4,
+            -16,
+            4,
+            -14,
+            16,
+            14,
+            -4,
+            16,
+            -4,
+            -16,
+            4,
+            -14,
+            -16,
+            4,
+            22,
+            14,
+            -3,
+            22,
+            14,
+            3,
+            -14,
+            -22,
+            -4,
+            16,
+            -18,
+            -16,
+            4,
+            22,
+            14,
+            -3,
+            -14,
+            -22
+          ]
+        },
+        {
+          "eliminated": 20,
+          "solved_word": [
+            14,
+            -4,
+            16,
+            4,
+            -16,
+            4,
+            -14,
+            4,
+            22,
+            -4,
+            14,
+            -4,
+            16,
+            -4,
+            -16,
+            4,
+            -14
+          ],
+          "from_relator": [
+            14,
+            -4,
+            16,
+            -4,
+            -16,
+            4,
+            -14,
+            20,
+            14,
+            -4,
+            16,
+            4,
+            -16,
+            4,
+            -14,
+            4,
+            -22,
+            -4
+          ]
+        },
+        {
+          "eliminated": 3,
+          "solved_word": [
+            -14,
+            4,
+            14
+          ],
+          "from_relator": [
+            14,
+            3,
+            -14,
+            -4
+          ]
+        }
+      ],
+      "safe_reconstruction_original_relators": true,
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_altinputs/TARGET_5_635_ALT.txt",
+      "input_sha256": "dd58951f16fc9a3372ef024dc496a6812abaf5fc5024fb54b39f969692b48724",
+      "tested": [
+        {
+          "variant": "base",
+          "free_rank": 5,
+          "word_length_score": 418,
+          "trace_steps": 17
+        },
+        {
+          "variant": "reverse",
+          "free_rank": 4,
+          "word_length_score": 646,
+          "trace_steps": 18
+        },
+        {
+          "variant": "vertices_first",
+          "free_rank": 4,
+          "word_length_score": 486,
+          "trace_steps": 18
+        },
+        {
+          "variant": "vertices_first_reverse",
+          "free_rank": 4,
+          "word_length_score": 622,
+          "trace_steps": 18
+        },
+        {
+          "variant": "base_cyclic_1",
+          "free_rank": 5,
+          "word_length_score": 344,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_2",
+          "free_rank": 5,
+          "word_length_score": 469,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_3",
+          "free_rank": 5,
+          "word_length_score": 492,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_4",
+          "free_rank": 4,
+          "word_length_score": 990,
+          "trace_steps": 18
+        },
+        {
+          "variant": "base_cyclic_5",
+          "free_rank": 4,
+          "word_length_score": 990,
+          "trace_steps": 18
+        },
+        {
+          "variant": "base_cyclic_6",
+          "free_rank": 4,
+          "word_length_score": 740,
+          "trace_steps": 18
+        },
+        {
+          "variant": "base_cyclic_7",
+          "free_rank": 5,
+          "word_length_score": 351,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_8",
+          "free_rank": 4,
+          "word_length_score": 527,
+          "trace_steps": 18
+        },
+        {
+          "variant": "base_cyclic_9",
+          "free_rank": 4,
+          "word_length_score": 490,
+          "trace_steps": 18
+        },
+        {
+          "variant": "base_cyclic_10",
+          "free_rank": 4,
+          "word_length_score": 449,
+          "trace_steps": 18
+        },
+        {
+          "variant": "base_cyclic_11",
+          "free_rank": 4,
+          "word_length_score": 404,
+          "trace_steps": 18
+        },
+        {
+          "variant": "base_cyclic_12",
+          "free_rank": 4,
+          "word_length_score": 453,
+          "trace_steps": 18
+        },
+        {
+          "variant": "base_cyclic_13",
+          "free_rank": 4,
+          "word_length_score": 425,
+          "trace_steps": 18
+        },
+        {
+          "variant": "base_cyclic_14",
+          "free_rank": 4,
+          "word_length_score": 476,
+          "trace_steps": 18
+        },
+        {
+          "variant": "base_cyclic_15",
+          "free_rank": 4,
+          "word_length_score": 451,
+          "trace_steps": 18
+        },
+        {
+          "variant": "base_cyclic_16",
+          "free_rank": 4,
+          "word_length_score": 451,
+          "trace_steps": 18
+        },
+        {
+          "variant": "base_cyclic_18",
+          "free_rank": 5,
+          "word_length_score": 527,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_19",
+          "free_rank": 5,
+          "word_length_score": 358,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_00",
+          "free_rank": 5,
+          "word_length_score": 374,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_01",
+          "free_rank": 4,
+          "word_length_score": 492,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_02",
+          "free_rank": 5,
+          "word_length_score": 516,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_03",
+          "free_rank": 5,
+          "word_length_score": 248,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_04",
+          "free_rank": 5,
+          "word_length_score": 342,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_05",
+          "free_rank": 5,
+          "word_length_score": 973,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_06",
+          "free_rank": 4,
+          "word_length_score": 548,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_07",
+          "free_rank": 5,
+          "word_length_score": 335,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_08",
+          "free_rank": 5,
+          "word_length_score": 665,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_09",
+          "free_rank": 5,
+          "word_length_score": 444,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_10",
+          "free_rank": 4,
+          "word_length_score": 347,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_11",
+          "free_rank": 5,
+          "word_length_score": 404,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_12",
+          "free_rank": 4,
+          "word_length_score": 1240,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_13",
+          "free_rank": 4,
+          "word_length_score": 425,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_14",
+          "free_rank": 5,
+          "word_length_score": 363,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_15",
+          "free_rank": 5,
+          "word_length_score": 380,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_16",
+          "free_rank": 4,
+          "word_length_score": 798,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_17",
+          "free_rank": 4,
+          "word_length_score": 548,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_18",
+          "free_rank": 5,
+          "word_length_score": 492,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_19",
+          "free_rank": 4,
+          "word_length_score": 702,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_20",
+          "free_rank": 4,
+          "word_length_score": 736,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_21",
+          "free_rank": 5,
+          "word_length_score": 329,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_22",
+          "free_rank": 5,
+          "word_length_score": 519,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_23",
+          "free_rank": 5,
+          "word_length_score": 585,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_24",
+          "free_rank": 5,
+          "word_length_score": 397,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_25",
+          "free_rank": 5,
+          "word_length_score": 587,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_26",
+          "free_rank": 4,
+          "word_length_score": 376,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_27",
+          "free_rank": 4,
+          "word_length_score": 398,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_28",
+          "free_rank": 5,
+          "word_length_score": 798,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_29",
+          "free_rank": 5,
+          "word_length_score": 424,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_30",
+          "free_rank": 4,
+          "word_length_score": 537,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_31",
+          "free_rank": 5,
+          "word_length_score": 378,
+          "trace_steps": 17
+        }
+      ],
+      "source_code": "1,-2,-3,-1,2,4,-5,5,-4,3|++-+-|7",
+      "original_relator_count": 20,
+      "original_relator_hash": "f0bb20f63da4dff55e6f29993c54514fcfabef08b09abf8e484dad2b71fa4e92",
+      "profile_command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_altinputs/TARGET_5_635_ALT.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_635_S5_ALT.tsv",
+        "60",
+        "12096000"
+      ],
+      "profile_returncode": 0,
+      "profile_stdout": "TARGET_5_635_ALT\tS5\tcomplete\t12096000/12096000\tweighted=1857600\tprofiles=2709\tmismatch=317\telapsed=0.64118\tmaxrss=2342912",
+      "profile_stderr": "",
+      "profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_635_S5_ALT.tsv",
+      "profile_sha256": "2eaebcfa7125ce5b5076af3dc516c5fb1c45ff8e851e9579b8164a657fa57dd8"
+    },
+    {
+      "id": "5_655",
+      "variant": "base_cyclic_3",
+      "rank": 4,
+      "word_length_score": 529,
+      "candidate_variants_tested": 54,
+      "trace": [
+        {
+          "eliminated": 11,
+          "solved_word": [
+            -7,
+            12,
+            7
+          ],
+          "from_relator": [
+            7,
+            11,
+            -7,
+            -12
+          ]
+        },
+        {
+          "eliminated": 8,
+          "solved_word": [
+            -7,
+            -12,
+            7,
+            9,
+            -7,
+            12,
+            7
+          ],
+          "from_relator": [
+            -7,
+            12,
+            7,
+            8,
+            -7,
+            -12,
+            7,
+            -9
+          ]
+        },
+        {
+          "eliminated": 3,
+          "solved_word": [
+            13,
+            4,
+            -13
+          ],
+          "from_relator": [
+            -13,
+            3,
+            13,
+            -4
+          ]
+        },
+        {
+          "eliminated": 15,
+          "solved_word": [
+            13,
+            -4,
+            -13,
+            16,
+            13,
+            4,
+            -13
+          ],
+          "from_relator": [
+            13,
+            4,
+            -13,
+            15,
+            13,
+            -4,
+            -13,
+            -16
+          ]
+        },
+        {
+          "eliminated": 5,
+          "solved_word": [
+            -13,
+            6,
+            13
+          ],
+          "from_relator": [
+            13,
+            5,
+            -13,
+            -6
+          ]
+        },
+        {
+          "eliminated": 16,
+          "solved_word": [
+            6,
+            17,
+            -6
+          ],
+          "from_relator": [
+            -6,
+            16,
+            6,
+            -17
+          ]
+        },
+        {
+          "eliminated": 10,
+          "solved_word": [
+            13,
+            -7,
+            12,
+            7,
+            -13
+          ],
+          "from_relator": [
+            -13,
+            10,
+            13,
+            -7,
+            -12,
+            7
+          ]
+        },
+        {
+          "eliminated": 17,
+          "solved_word": [
+            13,
+            -7,
+            -12,
+            7,
+            -13,
+            18,
+            13,
+            -7,
+            12,
+            7,
+            -13
+          ],
+          "from_relator": [
+            13,
+            -7,
+            12,
+            7,
+            -13,
+            17,
+            13,
+            -7,
+            -12,
+            7,
+            -13,
+            -18
+          ]
+        },
+        {
+          "eliminated": 9,
+          "solved_word": [
+            -14,
+            13,
+            -7,
+            12,
+            7,
+            -13,
+            14
+          ],
+          "from_relator": [
+            14,
+            9,
+            -14,
+            13,
+            -7,
+            -12,
+            7,
+            -13
+          ]
+        },
+        {
+          "eliminated": 19,
+          "solved_word": [
+            13,
+            -7,
+            12,
+            7,
+            -13,
+            20,
+            13,
+            -7,
+            -12,
+            7,
+            -13
+          ],
+          "from_relator": [
+            13,
+            -7,
+            -12,
+            7,
+            -13,
+            19,
+            13,
+            -7,
+            12,
+            7,
+            -13,
+            -20
+          ]
+        },
+        {
+          "eliminated": 6,
+          "solved_word": [
+            14,
+            7,
+            -14
+          ],
+          "from_relator": [
+            -14,
+            6,
+            14,
+            -7
+          ]
+        },
+        {
+          "eliminated": 20,
+          "solved_word": [
+            14,
+            -7,
+            -14,
+            21,
+            14,
+            7,
+            -14
+          ],
+          "from_relator": [
+            14,
+            7,
+            -14,
+            20,
+            14,
+            -7,
+            -14,
+            -21
+          ]
+        },
+        {
+          "eliminated": 2,
+          "solved_word": [
+            -14,
+            13,
+            4,
+            -13,
+            14
+          ],
+          "from_relator": [
+            14,
+            2,
+            -14,
+            13,
+            -4,
+            -13
+          ]
+        },
+        {
+          "eliminated": 21,
+          "solved_word": [
+            13,
+            4,
+            -13,
+            22,
+            13,
+            -4,
+            -13
+          ],
+          "from_relator": [
+            13,
+            -4,
+            -13,
+            21,
+            13,
+            4,
+            -13,
+            -22
+          ]
+        },
+        {
+          "eliminated": 1,
+          "solved_word": [
+            -4,
+            -13,
+            14,
+            7,
+            -14,
+            13,
+            -7,
+            -12,
+            7,
+            -13,
+            -18,
+            13,
+            -7,
+            12,
+            7,
+            -13,
+            14,
+            -7,
+            -14,
+            13,
+            4,
+            -13
+          ],
+          "from_relator": [
+            1,
+            13,
+            -4,
+            -13,
+            14,
+            7,
+            -14,
+            13,
+            -7,
+            -12,
+            7,
+            -13,
+            18,
+            13,
+            -7,
+            12,
+            7,
+            -13,
+            14,
+            -7,
+            -14,
+            13,
+            4
+          ]
+        },
+        {
+          "eliminated": 12,
+          "solved_word": [
+            -14,
+            -22
+          ],
+          "from_relator": [
+            -12,
+            -14,
+            -22
+          ]
+        },
+        {
+          "eliminated": 18,
+          "solved_word": [
+            13,
+            -7,
+            -14,
+            -22,
+            7,
+            -13,
+            14,
+            -7,
+            -14,
+            13,
+            4,
+            -13,
+            22,
+            13,
+            -4,
+            -13,
+            14,
+            7,
+            -14,
+            13,
+            -7,
+            22,
+            14,
+            7,
+            -13,
+            14,
+            -13
+          ],
+          "from_relator": [
+            18,
+            13,
+            -14,
+            13,
+            -7,
+            -14,
+            -22,
+            7,
+            -13,
+            14,
+            -7,
+            -14,
+            13,
+            4,
+            -13,
+            -22,
+            13,
+            -4,
+            -13,
+            14,
+            7,
+            -14,
+            13,
+            -7,
+            22,
+            14,
+            7,
+            -13
+          ]
+        },
+        {
+          "eliminated": 4,
+          "solved_word": [
+            -13,
+            14,
+            7,
+            -14,
+            13,
+            -7,
+            22,
+            14,
+            7,
+            -14,
+            13,
+            -7,
+            -14,
+            -22,
+            7,
+            -13,
+            14,
+            -7,
+            -14,
+            -22
+          ],
+          "from_relator": [
+            -22,
+            -4,
+            -13,
+            14,
+            7,
+            -14,
+            13,
+            -7,
+            22,
+            14,
+            7,
+            -14,
+            13,
+            -7,
+            -14,
+            -22,
+            7,
+            -13,
+            14,
+            -7,
+            -14
+          ]
+        }
+      ],
+      "safe_reconstruction_original_relators": true,
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_altinputs/TARGET_5_655_ALT.txt",
+      "input_sha256": "37a4fa8a53610b4c112a48d4fe7bde4bc56f2e72e1bea7a4f969549c7d57e606",
+      "tested": [
+        {
+          "variant": "base",
+          "free_rank": 5,
+          "word_length_score": 499,
+          "trace_steps": 17
+        },
+        {
+          "variant": "reverse",
+          "free_rank": 4,
+          "word_length_score": 1224,
+          "trace_steps": 18
+        },
+        {
+          "variant": "vertices_first",
+          "free_rank": 5,
+          "word_length_score": 1487,
+          "trace_steps": 17
+        },
+        {
+          "variant": "vertices_first_reverse",
+          "free_rank": 4,
+          "word_length_score": 1114,
+          "trace_steps": 18
+        },
+        {
+          "variant": "base_cyclic_1",
+          "free_rank": 5,
+          "word_length_score": 774,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_2",
+          "free_rank": 4,
+          "word_length_score": 1224,
+          "trace_steps": 18
+        },
+        {
+          "variant": "base_cyclic_3",
+          "free_rank": 4,
+          "word_length_score": 529,
+          "trace_steps": 18
+        },
+        {
+          "variant": "base_cyclic_4",
+          "free_rank": 4,
+          "word_length_score": 842,
+          "trace_steps": 18
+        },
+        {
+          "variant": "base_cyclic_5",
+          "free_rank": 4,
+          "word_length_score": 842,
+          "trace_steps": 18
+        },
+        {
+          "variant": "base_cyclic_6",
+          "free_rank": 4,
+          "word_length_score": 826,
+          "trace_steps": 18
+        },
+        {
+          "variant": "base_cyclic_7",
+          "free_rank": 5,
+          "word_length_score": 950,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_8",
+          "free_rank": 5,
+          "word_length_score": 932,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_9",
+          "free_rank": 5,
+          "word_length_score": 1007,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_10",
+          "free_rank": 5,
+          "word_length_score": 1165,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_11",
+          "free_rank": 5,
+          "word_length_score": 1034,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_12",
+          "free_rank": 5,
+          "word_length_score": 977,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_13",
+          "free_rank": 5,
+          "word_length_score": 971,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_14",
+          "free_rank": 5,
+          "word_length_score": 959,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_15",
+          "free_rank": 5,
+          "word_length_score": 1036,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_16",
+          "free_rank": 5,
+          "word_length_score": 1328,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_18",
+          "free_rank": 5,
+          "word_length_score": 672,
+          "trace_steps": 17
+        },
+        {
+          "variant": "base_cyclic_19",
+          "free_rank": 5,
+          "word_length_score": 746,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_00",
+          "free_rank": 4,
+          "word_length_score": 529,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_01",
+          "free_rank": 4,
+          "word_length_score": 780,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_02",
+          "free_rank": 6,
+          "word_length_score": 460,
+          "trace_steps": 16
+        },
+        {
+          "variant": "fixed_shuffle_03",
+          "free_rank": 5,
+          "word_length_score": 1695,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_04",
+          "free_rank": 4,
+          "word_length_score": 1508,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_05",
+          "free_rank": 4,
+          "word_length_score": 1528,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_06",
+          "free_rank": 5,
+          "word_length_score": 383,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_07",
+          "free_rank": 4,
+          "word_length_score": 1592,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_08",
+          "free_rank": 4,
+          "word_length_score": 554,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_09",
+          "free_rank": 5,
+          "word_length_score": 485,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_10",
+          "free_rank": 5,
+          "word_length_score": 903,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_11",
+          "free_rank": 5,
+          "word_length_score": 1652,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_12",
+          "free_rank": 4,
+          "word_length_score": 1786,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_13",
+          "free_rank": 5,
+          "word_length_score": 1239,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_14",
+          "free_rank": 5,
+          "word_length_score": 457,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_15",
+          "free_rank": 5,
+          "word_length_score": 354,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_16",
+          "free_rank": 4,
+          "word_length_score": 1281,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_17",
+          "free_rank": 5,
+          "word_length_score": 777,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_18",
+          "free_rank": 4,
+          "word_length_score": 702,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_19",
+          "free_rank": 4,
+          "word_length_score": 842,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_20",
+          "free_rank": 4,
+          "word_length_score": 546,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_21",
+          "free_rank": 4,
+          "word_length_score": 576,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_22",
+          "free_rank": 5,
+          "word_length_score": 1678,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_23",
+          "free_rank": 5,
+          "word_length_score": 860,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_24",
+          "free_rank": 4,
+          "word_length_score": 1742,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_25",
+          "free_rank": 4,
+          "word_length_score": 1114,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_26",
+          "free_rank": 5,
+          "word_length_score": 655,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_27",
+          "free_rank": 5,
+          "word_length_score": 1108,
+          "trace_steps": 17
+        },
+        {
+          "variant": "fixed_shuffle_28",
+          "free_rank": 4,
+          "word_length_score": 1236,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_29",
+          "free_rank": 4,
+          "word_length_score": 1656,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_30",
+          "free_rank": 4,
+          "word_length_score": 1584,
+          "trace_steps": 18
+        },
+        {
+          "variant": "fixed_shuffle_31",
+          "free_rank": 4,
+          "word_length_score": 1114,
+          "trace_steps": 18
+        }
+      ],
+      "source_code": "-1,2,-3,4,-2,3,-5,5,-4,1|-----|7",
+      "original_relator_count": 20,
+      "original_relator_hash": "bf5446f2c0deacd59ccbfe0c0d2a376500f5e650f005ee0839887b6cd1881b1c",
+      "profile_command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_altinputs/TARGET_5_655_ALT.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_655_S5_ALT.tsv",
+        "60",
+        "12096000"
+      ],
+      "profile_returncode": 0,
+      "profile_stdout": "TARGET_5_655_ALT\tS5\tcomplete\t12096000/12096000\tweighted=2188800\tprofiles=2740\tmismatch=252\telapsed=1.03587\tmaxrss=2375680",
+      "profile_stderr": "",
+      "profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_655_S5_ALT.tsv",
+      "profile_sha256": "70888e3a6417621bdacfbad8814af2547dff0c6f859839de6a703fc930b7af17"
+    },
+    {
+      "id": "5_658",
+      "variant": "base_cyclic_3",
+      "rank": 4,
+      "word_length_score": 325,
+      "candidate_variants_tested": 50,
+      "trace": [
+        {
+          "eliminated": 9,
+          "solved_word": [
+            5,
+            10,
+            -5
+          ],
+          "from_relator": [
+            -5,
+            9,
+            5,
+            -10
+          ]
+        },
+        {
+          "eliminated": 6,
+          "solved_word": [
+            5,
+            10,
+            -5,
+            7,
+            5,
+            -10,
+            -5
+          ],
+          "from_relator": [
+            5,
+            -10,
+            -5,
+            6,
+            5,
+            10,
+            -5,
+            -7
+          ]
+        },
+        {
+          "eliminated": 4,
+          "solved_word": [
+            11,
+            5,
+            -11
+          ],
+          "from_relator": [
+            -11,
+            4,
+            11,
+            -5
+          ]
+        },
+        {
+          "eliminated": 13,
+          "solved_word": [
+            11,
+            -5,
+            -11,
+            14,
+            11,
+            5,
+            -11
+          ],
+          "from_relator": [
+            11,
+            5,
+            -11,
+            13,
+            11,
+            -5,
+            -11,
+            -14
+          ]
+        },
+        {
+          "eliminated": 7,
+          "solved_word": [
+            -11,
+            8,
+            11
+          ],
+          "from_relator": [
+            11,
+            7,
+            -11,
+            -8
+          ]
+        },
+        {
+          "eliminated": 14,
+          "solved_word": [
+            8,
+            15,
+            -8
+          ],
+          "from_relator": [
+            -8,
+            14,
+            8,
+            -15
+          ]
+        },
+        {
+          "eliminated": 8,
+          "solved_word": [
+            12,
+            5,
+            10,
+            -5,
+            -12
+          ],
+          "from_relator": [
+            -12,
+            8,
+            12,
+            5,
+            -10,
+            -5
+          ]
+        },
+        {
+          "eliminated": 16,
+          "solved_word": [
+            12,
+            5,
+            -10,
+            -5,
+            -12,
+            17,
+            12,
+            5,
+            10,
+            -5,
+            -12
+          ],
+          "from_relator": [
+            12,
+            5,
+            10,
+            -5,
+            -12,
+            16,
+            12,
+            5,
+            -10,
+            -5,
+            -12,
+            -17
+          ]
+        },
+        {
+          "eliminated": 3,
+          "solved_word": [
+            -12,
+            11,
+            5,
+            -11,
+            12
+          ],
+          "from_relator": [
+            12,
+            3,
+            -12,
+            11,
+            -5,
+            -11
+          ]
+        },
+        {
+          "eliminated": 17,
+          "solved_word": [
+            11,
+            5,
+            -11,
+            18,
+            11,
+            -5,
+            -11
+          ],
+          "from_relator": [
+            11,
+            -5,
+            -11,
+            17,
+            11,
+            5,
+            -11,
+            -18
+          ]
+        },
+        {
+          "eliminated": 1,
+          "solved_word": [
+            -5,
+            -11,
+            12,
+            5,
+            10,
+            -5,
+            -12,
+            -15,
+            12,
+            5,
+            -10,
+            -5,
+            -12,
+            11,
+            5,
+            -11
+          ],
+          "from_relator": [
+            1,
+            11,
+            -5,
+            -11,
+            12,
+            5,
+            10,
+            -5,
+            -12,
+            15,
+            12,
+            5,
+            -10,
+            -5,
+            -12,
+            11,
+            5
+          ]
+        },
+        {
+          "eliminated": 10,
+          "solved_word": [
+            -12,
+            -18
+          ],
+          "from_relator": [
+            -10,
+            -12,
+            -18
+          ]
+        },
+        {
+          "eliminated": 15,
+          "solved_word": [
+            12,
+            5,
+            18,
+            12,
+            -5,
+            -12,
+            11,
+            5,
+            -11,
+            18,
+            11,
+            -5,
+            -11,
+            12,
+            5,
+            -12,
+            -18,
+            -5,
+            -11
+          ],
+          "from_relator": [
+            15,
+            11,
+            5,
+            18,
+            12,
+            -5,
+            -12,
+            11,
+            5,
+            -11,
+            -18,
+            11,
+            -5,
+            -11,
+            12,
+            5,
+            -12,
+            -18,
+            -5,
+            -12
+          ]
+        },
+        {
+          "eliminated": 2,
+          "solved_word": [
+            -12,
+            -18,
+            -5,
+            -11,
+            12,
+            5,
+            -12,
+            -18,
+            -5,
+            -12,
+            11,
+            5,
+            18,
+            12,
+            -5,
+            -12,
+            11,
+            5,
+            -11,
+            12
+          ],
+          "from_relator": [
+            -12,
+            -18,
+            -5,
+            -11,
+            12,
+            5,
+            -12,
+            -18,
+            -5,
+            -12,
+            11,
+            5,
+            18,
+            12,
+            -5,
+            -12,
+            11,
+            5,
+            -11,
+            12,
+            -2
+          ]
+        }
+      ],
+      "safe_reconstruction_original_relators": true,
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_altinputs/TARGET_5_658_ALT.txt",
+      "input_sha256": "c6c51c351facd923634fbc8a1bd79be8adaccb28e7a8bc16427109825b44da2c",
+      "tested": [
+        {
+          "variant": "base",
+          "free_rank": 5,
+          "word_length_score": 313,
+          "trace_steps": 13
+        },
+        {
+          "variant": "reverse",
+          "free_rank": 4,
+          "word_length_score": 342,
+          "trace_steps": 14
+        },
+        {
+          "variant": "vertices_first",
+          "free_rank": 5,
+          "word_length_score": 465,
+          "trace_steps": 13
+        },
+        {
+          "variant": "vertices_first_reverse",
+          "free_rank": 4,
+          "word_length_score": 388,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_1",
+          "free_rank": 5,
+          "word_length_score": 485,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_2",
+          "free_rank": 4,
+          "word_length_score": 342,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_3",
+          "free_rank": 4,
+          "word_length_score": 325,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_4",
+          "free_rank": 4,
+          "word_length_score": 684,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_5",
+          "free_rank": 4,
+          "word_length_score": 684,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_6",
+          "free_rank": 4,
+          "word_length_score": 522,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_7",
+          "free_rank": 5,
+          "word_length_score": 481,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_8",
+          "free_rank": 5,
+          "word_length_score": 478,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_9",
+          "free_rank": 5,
+          "word_length_score": 441,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_10",
+          "free_rank": 5,
+          "word_length_score": 708,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_11",
+          "free_rank": 5,
+          "word_length_score": 680,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_12",
+          "free_rank": 5,
+          "word_length_score": 432,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_14",
+          "free_rank": 5,
+          "word_length_score": 419,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_15",
+          "free_rank": 5,
+          "word_length_score": 368,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_00",
+          "free_rank": 5,
+          "word_length_score": 395,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_01",
+          "free_rank": 5,
+          "word_length_score": 1202,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_02",
+          "free_rank": 4,
+          "word_length_score": 342,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_03",
+          "free_rank": 5,
+          "word_length_score": 1252,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_04",
+          "free_rank": 4,
+          "word_length_score": 501,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_05",
+          "free_rank": 4,
+          "word_length_score": 461,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_06",
+          "free_rank": 5,
+          "word_length_score": 269,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_07",
+          "free_rank": 5,
+          "word_length_score": 416,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_08",
+          "free_rank": 4,
+          "word_length_score": 325,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_09",
+          "free_rank": 5,
+          "word_length_score": 559,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_10",
+          "free_rank": 5,
+          "word_length_score": 481,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_11",
+          "free_rank": 5,
+          "word_length_score": 1266,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_12",
+          "free_rank": 5,
+          "word_length_score": 836,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_13",
+          "free_rank": 5,
+          "word_length_score": 416,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_14",
+          "free_rank": 4,
+          "word_length_score": 461,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_15",
+          "free_rank": 5,
+          "word_length_score": 440,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_16",
+          "free_rank": 5,
+          "word_length_score": 409,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_17",
+          "free_rank": 5,
+          "word_length_score": 629,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_18",
+          "free_rank": 4,
+          "word_length_score": 1088,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_19",
+          "free_rank": 4,
+          "word_length_score": 1046,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_20",
+          "free_rank": 4,
+          "word_length_score": 522,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_21",
+          "free_rank": 4,
+          "word_length_score": 342,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_22",
+          "free_rank": 4,
+          "word_length_score": 564,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_23",
+          "free_rank": 4,
+          "word_length_score": 342,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_24",
+          "free_rank": 5,
+          "word_length_score": 1456,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_25",
+          "free_rank": 4,
+          "word_length_score": 544,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_26",
+          "free_rank": 5,
+          "word_length_score": 294,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_27",
+          "free_rank": 4,
+          "word_length_score": 391,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_28",
+          "free_rank": 4,
+          "word_length_score": 500,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_29",
+          "free_rank": 5,
+          "word_length_score": 409,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_30",
+          "free_rank": 4,
+          "word_length_score": 1130,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_31",
+          "free_rank": 5,
+          "word_length_score": 836,
+          "trace_steps": 13
+        }
+      ],
+      "source_code": "-1,2,-3,4,-2,3,-5,5,-4,1|-++++|7",
+      "original_relator_count": 16,
+      "original_relator_hash": "290745a9f2903785eb0ba8659bceec046544201862a3c42fe6d5f6d78bf3293d",
+      "profile_command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_altinputs/TARGET_5_658_ALT.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_658_S5_ALT.tsv",
+        "60",
+        "12096000"
+      ],
+      "profile_returncode": 0,
+      "profile_stdout": "TARGET_5_658_ALT\tS5\tcomplete\t12096000/12096000\tweighted=2188800\tprofiles=2706\tmismatch=280\telapsed=1.02597\tmaxrss=2326528",
+      "profile_stderr": "",
+      "profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_658_S5_ALT.tsv",
+      "profile_sha256": "b9254745d13d98073b850cda34077c47cde9e3694b37a163a85e88734158407d"
+    },
+    {
+      "id": "5_930",
+      "variant": "base_cyclic_4",
+      "rank": 4,
+      "word_length_score": 248,
+      "candidate_variants_tested": 50,
+      "trace": [
+        {
+          "eliminated": 5,
+          "solved_word": [
+            -8,
+            6,
+            8
+          ],
+          "from_relator": [
+            8,
+            5,
+            -8,
+            -6
+          ]
+        },
+        {
+          "eliminated": 2,
+          "solved_word": [
+            11,
+            3,
+            -11
+          ],
+          "from_relator": [
+            -11,
+            2,
+            11,
+            -3
+          ]
+        },
+        {
+          "eliminated": 13,
+          "solved_word": [
+            11,
+            -3,
+            -11,
+            14,
+            11,
+            3,
+            -11
+          ],
+          "from_relator": [
+            11,
+            3,
+            -11,
+            13,
+            11,
+            -3,
+            -11,
+            -14
+          ]
+        },
+        {
+          "eliminated": 6,
+          "solved_word": [
+            11,
+            7,
+            -11
+          ],
+          "from_relator": [
+            -11,
+            6,
+            11,
+            -7
+          ]
+        },
+        {
+          "eliminated": 14,
+          "solved_word": [
+            11,
+            -7,
+            -11,
+            15,
+            11,
+            7,
+            -11
+          ],
+          "from_relator": [
+            11,
+            7,
+            -11,
+            14,
+            11,
+            -7,
+            -11,
+            -15
+          ]
+        },
+        {
+          "eliminated": 7,
+          "solved_word": [
+            -12,
+            8,
+            12
+          ],
+          "from_relator": [
+            12,
+            7,
+            -12,
+            -8
+          ]
+        },
+        {
+          "eliminated": 16,
+          "solved_word": [
+            8,
+            17,
+            -8
+          ],
+          "from_relator": [
+            -8,
+            16,
+            8,
+            -17
+          ]
+        },
+        {
+          "eliminated": 3,
+          "solved_word": [
+            -12,
+            4,
+            12
+          ],
+          "from_relator": [
+            12,
+            3,
+            -12,
+            -4
+          ]
+        },
+        {
+          "eliminated": 17,
+          "solved_word": [
+            4,
+            18,
+            -4
+          ],
+          "from_relator": [
+            -4,
+            17,
+            4,
+            -18
+          ]
+        },
+        {
+          "eliminated": 1,
+          "solved_word": [
+            -12,
+            -4,
+            -8,
+            12,
+            -11,
+            -15,
+            11,
+            -12,
+            8,
+            4,
+            12,
+            -11
+          ],
+          "from_relator": [
+            1,
+            11,
+            -12,
+            -4,
+            -8,
+            12,
+            -11,
+            15,
+            11,
+            -12,
+            8,
+            4,
+            12
+          ]
+        },
+        {
+          "eliminated": 10,
+          "solved_word": [
+            -12,
+            -18
+          ],
+          "from_relator": [
+            -10,
+            -12,
+            -18
+          ]
+        },
+        {
+          "eliminated": 15,
+          "solved_word": [
+            8,
+            4,
+            18,
+            -4,
+            -8,
+            12,
+            -11
+          ],
+          "from_relator": [
+            15,
+            11,
+            -12,
+            8,
+            4,
+            -18,
+            -4,
+            -8
+          ]
+        },
+        {
+          "eliminated": 9,
+          "solved_word": [
+            -12,
+            -18,
+            -4,
+            -8,
+            11,
+            -12,
+            8,
+            4,
+            12,
+            -11,
+            8,
+            11,
+            -12,
+            -4,
+            -8,
+            12,
+            -11,
+            8,
+            4,
+            18,
+            12
+          ],
+          "from_relator": [
+            -12,
+            -18,
+            -4,
+            -8,
+            11,
+            -12,
+            8,
+            4,
+            12,
+            -11,
+            8,
+            11,
+            -12,
+            -4,
+            -8,
+            12,
+            -11,
+            8,
+            4,
+            18,
+            12,
+            -9
+          ]
+        },
+        {
+          "eliminated": 18,
+          "solved_word": [
+            -4,
+            -8,
+            11,
+            -12,
+            8,
+            4,
+            12,
+            -11,
+            -8,
+            11,
+            -12,
+            -4,
+            12,
+            -11,
+            8,
+            -12
+          ],
+          "from_relator": [
+            8,
+            -12,
+            -18,
+            -4,
+            -8,
+            11,
+            -12,
+            8,
+            4,
+            12,
+            -11,
+            -8,
+            11,
+            -12,
+            -4,
+            12,
+            -11
+          ]
+        }
+      ],
+      "safe_reconstruction_original_relators": true,
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_altinputs/TARGET_5_930_ALT.txt",
+      "input_sha256": "fe7a094f51491dc41e6f04421179e7fd9d1d270365233df6911cc3a1c141c022",
+      "tested": [
+        {
+          "variant": "base",
+          "free_rank": 5,
+          "word_length_score": 224,
+          "trace_steps": 13
+        },
+        {
+          "variant": "reverse",
+          "free_rank": 4,
+          "word_length_score": 359,
+          "trace_steps": 14
+        },
+        {
+          "variant": "vertices_first",
+          "free_rank": 5,
+          "word_length_score": 288,
+          "trace_steps": 13
+        },
+        {
+          "variant": "vertices_first_reverse",
+          "free_rank": 4,
+          "word_length_score": 341,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_1",
+          "free_rank": 4,
+          "word_length_score": 363,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_2",
+          "free_rank": 4,
+          "word_length_score": 359,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_3",
+          "free_rank": 4,
+          "word_length_score": 258,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_4",
+          "free_rank": 4,
+          "word_length_score": 248,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_5",
+          "free_rank": 4,
+          "word_length_score": 270,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_6",
+          "free_rank": 4,
+          "word_length_score": 270,
+          "trace_steps": 14
+        },
+        {
+          "variant": "base_cyclic_7",
+          "free_rank": 5,
+          "word_length_score": 279,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_8",
+          "free_rank": 5,
+          "word_length_score": 270,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_9",
+          "free_rank": 5,
+          "word_length_score": 252,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_10",
+          "free_rank": 5,
+          "word_length_score": 261,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_11",
+          "free_rank": 5,
+          "word_length_score": 261,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_12",
+          "free_rank": 5,
+          "word_length_score": 270,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_14",
+          "free_rank": 5,
+          "word_length_score": 288,
+          "trace_steps": 13
+        },
+        {
+          "variant": "base_cyclic_15",
+          "free_rank": 5,
+          "word_length_score": 234,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_00",
+          "free_rank": 4,
+          "word_length_score": 268,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_01",
+          "free_rank": 5,
+          "word_length_score": 1271,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_02",
+          "free_rank": 4,
+          "word_length_score": 359,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_03",
+          "free_rank": 5,
+          "word_length_score": 393,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_04",
+          "free_rank": 5,
+          "word_length_score": 310,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_05",
+          "free_rank": 5,
+          "word_length_score": 523,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_06",
+          "free_rank": 4,
+          "word_length_score": 248,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_07",
+          "free_rank": 5,
+          "word_length_score": 281,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_08",
+          "free_rank": 6,
+          "word_length_score": 478,
+          "trace_steps": 12
+        },
+        {
+          "variant": "fixed_shuffle_09",
+          "free_rank": 4,
+          "word_length_score": 436,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_10",
+          "free_rank": 4,
+          "word_length_score": 576,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_11",
+          "free_rank": 4,
+          "word_length_score": 718,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_12",
+          "free_rank": 5,
+          "word_length_score": 1103,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_13",
+          "free_rank": 4,
+          "word_length_score": 341,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_14",
+          "free_rank": 5,
+          "word_length_score": 220,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_15",
+          "free_rank": 6,
+          "word_length_score": 820,
+          "trace_steps": 12
+        },
+        {
+          "variant": "fixed_shuffle_16",
+          "free_rank": 4,
+          "word_length_score": 428,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_17",
+          "free_rank": 5,
+          "word_length_score": 433,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_18",
+          "free_rank": 4,
+          "word_length_score": 348,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_19",
+          "free_rank": 4,
+          "word_length_score": 404,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_20",
+          "free_rank": 5,
+          "word_length_score": 367,
+          "trace_steps": 13
+        },
+        {
+          "variant": "fixed_shuffle_21",
+          "free_rank": 4,
+          "word_length_score": 384,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_22",
+          "free_rank": 4,
+          "word_length_score": 386,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_23",
+          "free_rank": 4,
+          "word_length_score": 359,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_24",
+          "free_rank": 4,
+          "word_length_score": 676,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_25",
+          "free_rank": 4,
+          "word_length_score": 300,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_26",
+          "free_rank": 4,
+          "word_length_score": 438,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_27",
+          "free_rank": 4,
+          "word_length_score": 258,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_28",
+          "free_rank": 4,
+          "word_length_score": 294,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_29",
+          "free_rank": 4,
+          "word_length_score": 384,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_30",
+          "free_rank": 4,
+          "word_length_score": 438,
+          "trace_steps": 14
+        },
+        {
+          "variant": "fixed_shuffle_31",
+          "free_rank": 5,
+          "word_length_score": 1044,
+          "trace_steps": 13
+        }
+      ],
+      "source_code": "1,-2,-3,4,-5,5,2,-1,-4,3|-----|5",
+      "original_relator_count": 16,
+      "original_relator_hash": "c7656dc58b3495983df7a47c7e3e50c1c35e2589653a09c0dea76bf1795c2142",
+      "profile_command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_altinputs/TARGET_5_930_ALT.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_930_S5_ALT.tsv",
+        "60",
+        "12096000"
+      ],
+      "profile_returncode": 0,
+      "profile_stdout": "TARGET_5_930_ALT\tS5\tcomplete\t12096000/12096000\tweighted=2188800\tprofiles=2696\tmismatch=374\telapsed=0.331434\tmaxrss=2375680",
+      "profile_stderr": "",
+      "profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_930_S5_ALT.tsv",
+      "profile_sha256": "6d17e7745c16d4bf3652a350091c4440abaa3b7b9559d06d826debfe9264e40d"
+    }
+  ]
+}

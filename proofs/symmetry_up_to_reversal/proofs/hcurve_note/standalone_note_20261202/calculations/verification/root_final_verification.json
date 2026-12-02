@@ -1,0 +1,46 @@
+{
+  "status": "verified",
+  "planar_cases_checked": 36,
+  "new_planar_connections_from_supplied_spherical_certificates": 0,
+  "supplied_path_failures": {
+    "move_blocked": 35,
+    "different_terminal_exterior": 1
+  },
+  "S5_complete_source_target_inequalities": 36,
+  "reverse_rotation_comparisons_excluded": 36,
+  "prior_rotation_only_comparisons_excluded": 36,
+  "rotation_up_to_reversal_result": "All36 cases are non-rotatable even up to reversal. This conclusion combines new reverse-rotation obstructions with the pinned prior rotation-only obstructions.",
+  "prior_rotation_audit_sha256": "2b50028659d25a7b0e9fa42b8a2ae9755a3baea4a8a8ebde611a4744bba48f09",
+  "root_verification": [
+    "Reviewed finite-group and conjugacy weighting arguments; counts are raw homomorphisms, not conjugacy-class counts.",
+    "Reviewed and reran original-exterior propagation for all36 certificate pairs.",
+    "Independently replayed51 group elimination traces and reconstruction/peripheral formulas.",
+    "Independently reparsed all36 source/target/alternate-normalization full profiles; all differences and transformation rules checked.",
+    "Reviewed and reran full auxiliary crossing/route audit on72 H embeddings and source exterior/presentation audit on36.",
+    "Checked Diagram and converter face conventions: sigma inverse versus sigma exchanges the two arc-side labels, explaining the negative delta conversion.",
+    "Verified three known positive S5 controls remain symmetric."
+  ],
+  "scope": "A necessary invariant of labeled standard-rail compactifications. No claim of completeness for the invariant; no manuscript, catalogue, or repository classification labels changed.",
+  "manuscript_sha256_unchanged": {
+    "knotoid_class.tex": "6c91d8f457269ce3b2289bc6e6357c59686c444b446f64f8ca301aaee762aba0",
+    "knotoid_class.pdf": "8108b1b4f56189500d0444f6aebcd2e396e589753d653a66b464c2c1c8c1f12c",
+    "proofs_calculations.tex": "335b3a308f63900bbd3e08e9ac7cb4adefde7c30821110fcc415d939dff6ceb2"
+  },
+  "catalogue_sha256_unchanged": "4b71a6985dced62aec558ef7bc37c172c080e950fc86baaed8347683d33ad823",
+  "evidence_sha256": {
+    "cases36.json": "9b0248b55acec78148d80cd8df423766f6be063746e01993b39ea4be444841df",
+    "root_exterior_verification.json": "fb7c3dc4b9af91dc5d9c6d8b945efd45fb2118feb3c5d1f74633d0153449334c",
+    "s5/batch_summary.json": "15be7963d1e25730e15a77bbf04d85e0359a6ea28dbcb6b1acae1fcc06cf1750",
+    "s5/preflight.json": "93ffe946000f30f74571f7f66a9198eb0e5e213b8b569d7df7d158c18318ea43",
+    "s5/symmetric_group_profile.cpp": "525d8e657775f3c9a62358d6300dcccb263ac6a0f548ec9d9888879026d06d9f",
+    "s5/symmetric_group_profile": "9afb3eddf8108d3da7fd16776681fc66843d94e9d594a9c7946a713bd10d913c",
+    "s5/root_checks/alternate_normalization/comparison.json": "69b02253fb96cf191755ac1d93f013ac3f0804ad57d3c393dace15f059066bbd",
+    "root_checks/auxiliary_crossing_event_audit.json": "2e51485ccd42c453f6e31bdd85117f094bab3396fd7965b0330ecdd04651d098",
+    "root_checks/hgraph36_independent_audit.json": "fde5d5e5f93401d4ba3951a586115f4229c8a33522f049d51ec3057f6222366c",
+    "root_checks/target_geometry_audit.json": "53cb006a99c8f66fd270127b636bdc56e1f4db5542c44f19069d13387257c9ea",
+    "root_checks/target_profile_transform_audit.json": "cf06870985e1037311a432d55271cb7316c94229fc29480effdf1a48f2607da4",
+    "root_checks/root_elimination_verification.json": "c2c2237c614eb9426440a07f119eb11b3ba3d45069134114bb381b9d655908d3",
+    "root_checks/root_profile_verification.json": "8dcaff0eb0cf5ec94854326f97c213e49d2df30a3304e54fdaf1dfa98febd823",
+    "root_conjugacy_normalization.json": "0d6f289b9eb1b9f0520bd1554060ca87761c8ecced6e323225b11451bf2518a2"
+  }
+}

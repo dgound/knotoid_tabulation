@@ -1,0 +1,290 @@
+{
+  "schema": "constant-biquandle-direct-witness-verification-v1",
+  "conclusion": "The profile mismatch for this one operation is independently reproduced by exhaustive arc assignments and local region propagation; this is an obstruction only if the invariant is valid for the equivalence category.",
+  "dataset_row": {
+    "id": "3_15",
+    "visits": [
+      -1,
+      2,
+      -3,
+      1,
+      -2,
+      3
+    ],
+    "crossing_signs": "---",
+    "exterior_arcs": [
+      1,
+      4
+    ],
+    "crossings": 3,
+    "knotType": false
+  },
+  "quandle": "S4 transpositions, x\u25b7y=y^-1xy",
+  "automorphism": "conjugation by (123)",
+  "group_element_permutation_zero_based": [
+    1,
+    2,
+    0,
+    3
+  ],
+  "quandle_elements_zero_based": [
+    [
+      0,
+      1,
+      3,
+      2
+    ],
+    [
+      0,
+      2,
+      1,
+      3
+    ],
+    [
+      0,
+      3,
+      2,
+      1
+    ],
+    [
+      1,
+      0,
+      2,
+      3
+    ],
+    [
+      2,
+      1,
+      0,
+      3
+    ],
+    [
+      3,
+      1,
+      2,
+      0
+    ]
+  ],
+  "f_index_permutation": [
+    2,
+    3,
+    5,
+    4,
+    1,
+    0
+  ],
+  "operation_bit": 3,
+  "images": [
+    {
+      "bit": 0,
+      "visits": [
+        -1,
+        2,
+        -3,
+        1,
+        -2,
+        3
+      ],
+      "signs": "---",
+      "exterior_arcs": [
+        1,
+        4
+      ],
+      "direct_enumeration": {
+        "outer_color": 0,
+        "endpoint_arc_colors": [
+          3,
+          3
+        ],
+        "middle_assignments_enumerated": 7776,
+        "crossing_valid_arc_assignment_count": 5,
+        "crossing_valid_arc_assignments": [
+          [
+            3,
+            0,
+            2,
+            2,
+            5,
+            1,
+            3
+          ],
+          [
+            3,
+            1,
+            3,
+            1,
+            3,
+            1,
+            3
+          ],
+          [
+            3,
+            2,
+            5,
+            0,
+            2,
+            1,
+            3
+          ],
+          [
+            3,
+            3,
+            4,
+            4,
+            1,
+            1,
+            3
+          ],
+          [
+            3,
+            4,
+            1,
+            3,
+            4,
+            1,
+            3
+          ]
+        ],
+        "consistent_region_extensions_from_outer_0": 2,
+        "full_profile_counts": [
+          [
+            [
+              0,
+              1,
+              3,
+              1,
+              3
+            ],
+            1
+          ],
+          [
+            [
+              0,
+              5,
+              3,
+              5,
+              3
+            ],
+            1
+          ]
+        ],
+        "target_profile_count": 1
+      }
+    },
+    {
+      "bit": 3,
+      "visits": [
+        1,
+        -2,
+        3,
+        -1,
+        2,
+        -3
+      ],
+      "signs": "---",
+      "exterior_arcs": [
+        1,
+        4
+      ],
+      "direct_enumeration": {
+        "outer_color": 0,
+        "endpoint_arc_colors": [
+          3,
+          3
+        ],
+        "middle_assignments_enumerated": 7776,
+        "crossing_valid_arc_assignment_count": 5,
+        "crossing_valid_arc_assignments": [
+          [
+            3,
+            4,
+            1,
+            3,
+            4,
+            1,
+            3
+          ],
+          [
+            3,
+            4,
+            2,
+            5,
+            5,
+            0,
+            3
+          ],
+          [
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3
+          ],
+          [
+            3,
+            4,
+            4,
+            1,
+            1,
+            3,
+            3
+          ],
+          [
+            3,
+            4,
+            5,
+            0,
+            2,
+            5,
+            3
+          ]
+        ],
+        "consistent_region_extensions_from_outer_0": 2,
+        "full_profile_counts": [
+          [
+            [
+              0,
+              5,
+              3,
+              5,
+              3
+            ],
+            2
+          ]
+        ],
+        "target_profile_count": 0
+      }
+    }
+  ],
+  "enumeration": "Fix arcs 0 and 6 to color 3; exhaust all 6^5 assignments to arcs 1..5; check each of the three signed crossing maps F/F^-1; propagate regions from exterior color 0 over independently reconstructed rotation-system faces; retain the full multiplicity profile.",
+  "screen_crosscheck": {
+    "g": 0,
+    "g_xor_shift": 3,
+    "color_tuple": [
+      0,
+      1,
+      3,
+      1,
+      3
+    ],
+    "count_g": 1,
+    "count_g_xor_shift": 0
+  },
+  "provenance": {
+    "catalogue_path": "/Users/dimos/Documents/GitHub/knotoid_tabulation/site/data/planar-through-5.json",
+    "catalogue_sha256": "2ad0ee553caae73cb9993c040255c542f2d3f328c5b2579f0a112c0c73cbed7e",
+    "screen_per_diagram_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/results/constant_biquandles/planar_per_diagram.jsonl",
+    "screen_per_diagram_sha256": "3cb00d6d9c33690ae3cd114757ebf34b7d1a030c95f4e3f1354789cafdd451fd",
+    "screen_script_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/screen_constant_biquandles.py",
+    "screen_script_sha256": "5a768d56e5eac9f22629cf721c269dd04312f1486f11bb5a00a7f637c22e5e00",
+    "verifier_script_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/verify_constant_biquandles/verify_3_15_witness.py",
+    "verifier_script_sha256": "475b84020e58adc780f583f9655887bfda3019db008b8ad8d9541be60473e26b",
+    "transform_source_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/recompute_symmetry_screen.py",
+    "transform_source_sha256": "4290ab5697615376798925acf76d4c0b87c1f5e53813de2364004273d2b2612f",
+    "rotation_system_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/pinned_solver/conversion_audit.py",
+    "rotation_system_sha256": "fc40c6a38a4cedf7b95e851fdc76c607e951c7596c98d5cb43db96683d194e55",
+    "primary_source": "Horvat, Constructing biquandles, arXiv:1810.03027v4, \u00a72; https://arxiv.org/pdf/1810.03027v4"
+  }
+}

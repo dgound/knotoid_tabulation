@@ -1,0 +1,25 @@
+{
+  "schema": "up-to-reversal-residual-jobs-v3",
+  "row_count": 37,
+  "by_space": {
+    "planar": 37
+  },
+  "by_operation": {
+    "rotation_up_to_reversal": 37
+  },
+  "by_crossings": {
+    "4": 3,
+    "5": 34
+  },
+  "source_aggregate_sha256": "2b50028659d25a7b0e9fa42b8a2ae9755a3baea4a8a8ebde611a4744bba48f09",
+  "source_summary_sha256": "062c736a77cc4937178427cf8e3ec484cd9bb0be56757ccb0aebc690a380e5e3",
+  "rows_path": "symmetry_recomputation_20261201/up_to_reversal/search/residual_jobs_after_linear_screen.jsonl",
+  "rows_sha256": "2eb9f4fb23dc2e5b9d6136c8d45f0ea88d410f662ea75a38f1bb8f0ab9bb23b7",
+  "old_rotatable_residual_ids": {
+    "planar": [
+      "5_99"
+    ],
+    "spherical": []
+  },
+  "q15_screen_sha256": "02c83bed59e4d655a19e3e2a830c665cbf8ff99922dafdde42fd584f60226cb2"
+}

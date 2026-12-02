@@ -1,0 +1,1031 @@
+{
+  "schema": "independent-target-hgraph-geometry-audit-v1",
+  "case_count": 36,
+  "error_count": 0,
+  "root_input": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/saved_representatives_remaining36/root_input_verification.json",
+  "root_input_sha256": "dbd328f95fe6078ff667620137b3ffee3f8d10f266f4d906a281beb667aa0873",
+  "method": "Target is the exact pinned bit-7 Gauss code with its transformed exterior set. Reviewed H converter re-extracts the candidate; an independent half-edge rotation/DSU implementation checks zero-edge source recovery, crossing-sign prefix, Euler genus-zero face count, and the merged exterior boundary.",
+  "errors": [],
+  "cases": [
+    {
+      "id": "4_80",
+      "target_code": "1,-2,-3,-1,2,4,-4,3|++--|6",
+      "extraction_status": "unique_embedding",
+      "faces": 16,
+      "crossings": 12,
+      "source_exterior": [
+        6
+      ],
+      "recomputed_merged_outer_boundary": [
+        6
+      ],
+      "edge_word_lengths": {
+        "zero": 16,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "4_86",
+      "target_code": "-1,2,-3,1,-2,4,-4,3|----|6",
+      "extraction_status": "unique_embedding",
+      "faces": 16,
+      "crossings": 12,
+      "source_exterior": [
+        6
+      ],
+      "recomputed_merged_outer_boundary": [
+        6
+      ],
+      "edge_word_lengths": {
+        "zero": 16,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "4_87",
+      "target_code": "-1,2,-3,1,-2,4,-4,3|---+|6",
+      "extraction_status": "unique_embedding",
+      "faces": 16,
+      "crossings": 12,
+      "source_exterior": [
+        6
+      ],
+      "recomputed_merged_outer_boundary": [
+        6
+      ],
+      "edge_word_lengths": {
+        "zero": 16,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_218",
+      "target_code": "-1,-2,3,-3,4,1,-5,-4,2,5|-----|3",
+      "extraction_status": "unique_embedding",
+      "faces": 17,
+      "crossings": 13,
+      "source_exterior": [
+        3
+      ],
+      "recomputed_merged_outer_boundary": [
+        3
+      ],
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_219",
+      "target_code": "-1,-2,3,-3,4,1,-5,-4,2,5|--+--|3",
+      "extraction_status": "unique_embedding",
+      "faces": 21,
+      "crossings": 17,
+      "source_exterior": [
+        3
+      ],
+      "recomputed_merged_outer_boundary": [
+        3
+      ],
+      "edge_word_lengths": {
+        "zero": 22,
+        "plus_tail": 3,
+        "plus_head": 3,
+        "minus_tail": 3,
+        "minus_head": 3
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_230",
+      "target_code": "1,-2,-3,3,4,-1,-5,-4,2,5|+-+--|3",
+      "extraction_status": "unique_embedding",
+      "faces": 17,
+      "crossings": 13,
+      "source_exterior": [
+        3
+      ],
+      "recomputed_merged_outer_boundary": [
+        3
+      ],
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_269",
+      "target_code": "1,-2,-3,-1,2,-4,5,-5,4,3|++-+-|7",
+      "extraction_status": "unique_embedding",
+      "faces": 21,
+      "crossings": 17,
+      "source_exterior": [
+        7
+      ],
+      "recomputed_merged_outer_boundary": [
+        7
+      ],
+      "edge_word_lengths": {
+        "zero": 22,
+        "plus_tail": 3,
+        "plus_head": 3,
+        "minus_tail": 3,
+        "minus_head": 3
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_279",
+      "target_code": "-1,2,-3,1,-2,-4,5,-5,4,3|---+-|7",
+      "extraction_status": "unique_embedding",
+      "faces": 21,
+      "crossings": 17,
+      "source_exterior": [
+        7
+      ],
+      "recomputed_merged_outer_boundary": [
+        7
+      ],
+      "edge_word_lengths": {
+        "zero": 22,
+        "plus_tail": 3,
+        "plus_head": 3,
+        "minus_tail": 3,
+        "minus_head": 3
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_280",
+      "target_code": "-1,2,-3,1,-2,-4,5,-5,4,3|---++|7",
+      "extraction_status": "unique_embedding",
+      "faces": 17,
+      "crossings": 13,
+      "source_exterior": [
+        7
+      ],
+      "recomputed_merged_outer_boundary": [
+        7
+      ],
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_412",
+      "target_code": "-1,2,-3,3,4,-5,-2,-4,5,1|---++|3",
+      "extraction_status": "unique_embedding",
+      "faces": 21,
+      "crossings": 17,
+      "source_exterior": [
+        3
+      ],
+      "recomputed_merged_outer_boundary": [
+        3
+      ],
+      "edge_word_lengths": {
+        "zero": 22,
+        "plus_tail": 3,
+        "plus_head": 3,
+        "minus_tail": 3,
+        "minus_head": 3
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_487",
+      "target_code": "1,-2,3,-1,-4,-3,2,5,-5,4|+----|8",
+      "extraction_status": "unique_embedding",
+      "faces": 17,
+      "crossings": 13,
+      "source_exterior": [
+        8
+      ],
+      "recomputed_merged_outer_boundary": [
+        8
+      ],
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_488",
+      "target_code": "1,-2,3,-1,-4,-3,2,5,-5,4|+---+|8",
+      "extraction_status": "unique_embedding",
+      "faces": 17,
+      "crossings": 13,
+      "source_exterior": [
+        8
+      ],
+      "recomputed_merged_outer_boundary": [
+        8
+      ],
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_505",
+      "target_code": "-1,2,-3,1,-4,3,-2,5,-5,4|-++--|8",
+      "extraction_status": "unique_embedding",
+      "faces": 17,
+      "crossings": 13,
+      "source_exterior": [
+        8
+      ],
+      "recomputed_merged_outer_boundary": [
+        8
+      ],
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_506",
+      "target_code": "-1,2,-3,1,-4,3,-2,5,-5,4|-++-+|8",
+      "extraction_status": "unique_embedding",
+      "faces": 17,
+      "crossings": 13,
+      "source_exterior": [
+        8
+      ],
+      "recomputed_merged_outer_boundary": [
+        8
+      ],
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_529",
+      "target_code": "-1,2,-3,3,-2,4,-5,1,-4,5|-----|3",
+      "extraction_status": "unique_embedding",
+      "faces": 17,
+      "crossings": 13,
+      "source_exterior": [
+        3
+      ],
+      "recomputed_merged_outer_boundary": [
+        3
+      ],
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_530",
+      "target_code": "-1,2,-3,3,-2,4,-5,1,-4,5|--+--|3",
+      "extraction_status": "unique_embedding",
+      "faces": 21,
+      "crossings": 17,
+      "source_exterior": [
+        3
+      ],
+      "recomputed_merged_outer_boundary": [
+        3
+      ],
+      "edge_word_lengths": {
+        "zero": 22,
+        "plus_tail": 3,
+        "plus_head": 3,
+        "minus_tail": 3,
+        "minus_head": 3
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_531",
+      "target_code": "-1,2,-3,3,-2,4,-5,1,-4,5|-+---|3",
+      "extraction_status": "unique_embedding",
+      "faces": 21,
+      "crossings": 17,
+      "source_exterior": [
+        3
+      ],
+      "recomputed_merged_outer_boundary": [
+        3
+      ],
+      "edge_word_lengths": {
+        "zero": 22,
+        "plus_tail": 3,
+        "plus_head": 3,
+        "minus_tail": 3,
+        "minus_head": 3
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_532",
+      "target_code": "-1,2,-3,3,-2,4,-5,1,-4,5|-++--|3",
+      "extraction_status": "unique_embedding",
+      "faces": 17,
+      "crossings": 13,
+      "source_exterior": [
+        3
+      ],
+      "recomputed_merged_outer_boundary": [
+        3
+      ],
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_533",
+      "target_code": "-1,2,3,-3,-2,4,-5,1,-4,5|-----|3",
+      "extraction_status": "unique_embedding",
+      "faces": 21,
+      "crossings": 17,
+      "source_exterior": [
+        3
+      ],
+      "recomputed_merged_outer_boundary": [
+        3
+      ],
+      "edge_word_lengths": {
+        "zero": 22,
+        "plus_tail": 3,
+        "plus_head": 3,
+        "minus_tail": 3,
+        "minus_head": 3
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_534",
+      "target_code": "-1,2,3,-3,-2,4,-5,1,-4,5|-++--|3",
+      "extraction_status": "unique_embedding",
+      "faces": 21,
+      "crossings": 17,
+      "source_exterior": [
+        3
+      ],
+      "recomputed_merged_outer_boundary": [
+        3
+      ],
+      "edge_word_lengths": {
+        "zero": 22,
+        "plus_tail": 3,
+        "plus_head": 3,
+        "minus_tail": 3,
+        "minus_head": 3
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_542",
+      "target_code": "-1,2,-3,3,-4,1,-5,4,-2,5|-+++-|3",
+      "extraction_status": "unique_embedding",
+      "faces": 17,
+      "crossings": 13,
+      "source_exterior": [
+        3
+      ],
+      "recomputed_merged_outer_boundary": [
+        3
+      ],
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_562",
+      "target_code": "-1,2,-3,4,-2,1,-5,3,-4,5|-----|3,8",
+      "extraction_status": "unique_embedding",
+      "faces": 17,
+      "crossings": 13,
+      "source_exterior": [
+        3,
+        8
+      ],
+      "recomputed_merged_outer_boundary": [
+        3,
+        8
+      ],
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_564",
+      "target_code": "-1,2,-3,4,-2,1,-5,3,-4,5|-----|2,4,8",
+      "extraction_status": "unique_embedding",
+      "faces": 13,
+      "crossings": 9,
+      "source_exterior": [
+        2,
+        4,
+        8
+      ],
+      "recomputed_merged_outer_boundary": [
+        2,
+        4,
+        8
+      ],
+      "edge_word_lengths": {
+        "zero": 14,
+        "plus_tail": 1,
+        "plus_head": 1,
+        "minus_tail": 1,
+        "minus_head": 1
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_594",
+      "target_code": "1,-2,-3,4,2,-1,-5,3,-4,5|++---|2,4,8",
+      "extraction_status": "unique_embedding",
+      "faces": 13,
+      "crossings": 9,
+      "source_exterior": [
+        2,
+        4,
+        8
+      ],
+      "recomputed_merged_outer_boundary": [
+        2,
+        4,
+        8
+      ],
+      "edge_word_lengths": {
+        "zero": 14,
+        "plus_tail": 1,
+        "plus_head": 1,
+        "minus_tail": 1,
+        "minus_head": 1
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_633",
+      "target_code": "1,-2,-3,-1,2,4,-5,5,-4,3|++---|7",
+      "extraction_status": "unique_embedding",
+      "faces": 17,
+      "crossings": 13,
+      "source_exterior": [
+        7
+      ],
+      "recomputed_merged_outer_boundary": [
+        7
+      ],
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_634",
+      "target_code": "1,-2,-3,-1,2,4,-5,5,-4,3|++--+|7",
+      "extraction_status": "unique_embedding",
+      "faces": 21,
+      "crossings": 17,
+      "source_exterior": [
+        7
+      ],
+      "recomputed_merged_outer_boundary": [
+        7
+      ],
+      "edge_word_lengths": {
+        "zero": 22,
+        "plus_tail": 3,
+        "plus_head": 3,
+        "minus_tail": 3,
+        "minus_head": 3
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_635",
+      "target_code": "1,-2,-3,-1,2,4,-5,5,-4,3|++-+-|7",
+      "extraction_status": "unique_embedding",
+      "faces": 21,
+      "crossings": 17,
+      "source_exterior": [
+        7
+      ],
+      "recomputed_merged_outer_boundary": [
+        7
+      ],
+      "edge_word_lengths": {
+        "zero": 22,
+        "plus_tail": 3,
+        "plus_head": 3,
+        "minus_tail": 3,
+        "minus_head": 3
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_655",
+      "target_code": "-1,2,-3,4,-2,3,-5,5,-4,1|-----|7",
+      "extraction_status": "unique_embedding",
+      "faces": 21,
+      "crossings": 17,
+      "source_exterior": [
+        7
+      ],
+      "recomputed_merged_outer_boundary": [
+        7
+      ],
+      "edge_word_lengths": {
+        "zero": 22,
+        "plus_tail": 3,
+        "plus_head": 3,
+        "minus_tail": 3,
+        "minus_head": 3
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_656",
+      "target_code": "-1,2,-3,4,-2,3,-5,5,-4,1|----+|7",
+      "extraction_status": "unique_embedding",
+      "faces": 17,
+      "crossings": 13,
+      "source_exterior": [
+        7
+      ],
+      "recomputed_merged_outer_boundary": [
+        7
+      ],
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_657",
+      "target_code": "-1,2,-3,4,-2,3,-5,5,-4,1|-+++-|7",
+      "extraction_status": "unique_embedding",
+      "faces": 21,
+      "crossings": 17,
+      "source_exterior": [
+        7
+      ],
+      "recomputed_merged_outer_boundary": [
+        7
+      ],
+      "edge_word_lengths": {
+        "zero": 22,
+        "plus_tail": 3,
+        "plus_head": 3,
+        "minus_tail": 3,
+        "minus_head": 3
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_658",
+      "target_code": "-1,2,-3,4,-2,3,-5,5,-4,1|-++++|7",
+      "extraction_status": "unique_embedding",
+      "faces": 17,
+      "crossings": 13,
+      "source_exterior": [
+        7
+      ],
+      "recomputed_merged_outer_boundary": [
+        7
+      ],
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_662",
+      "target_code": "-1,2,3,1,-4,-3,-5,5,-2,4|-+---|7",
+      "extraction_status": "unique_embedding",
+      "faces": 21,
+      "crossings": 17,
+      "source_exterior": [
+        7
+      ],
+      "recomputed_merged_outer_boundary": [
+        7
+      ],
+      "edge_word_lengths": {
+        "zero": 22,
+        "plus_tail": 3,
+        "plus_head": 3,
+        "minus_tail": 3,
+        "minus_head": 3
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_791",
+      "target_code": "-1,2,-3,4,-5,1,-2,3,-4,5|-----|3,8",
+      "extraction_status": "unique_embedding",
+      "faces": 13,
+      "crossings": 9,
+      "source_exterior": [
+        3,
+        8
+      ],
+      "recomputed_merged_outer_boundary": [
+        3,
+        8
+      ],
+      "edge_word_lengths": {
+        "zero": 14,
+        "plus_tail": 1,
+        "plus_head": 1,
+        "minus_tail": 1,
+        "minus_head": 1
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_854",
+      "target_code": "-1,2,-3,4,-5,5,-2,1,-4,3|++---|5",
+      "extraction_status": "unique_embedding",
+      "faces": 17,
+      "crossings": 13,
+      "source_exterior": [
+        5
+      ],
+      "recomputed_merged_outer_boundary": [
+        5
+      ],
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_915",
+      "target_code": "1,-2,-3,3,2,4,-5,-1,-4,5|+++--|3",
+      "extraction_status": "unique_embedding",
+      "faces": 21,
+      "crossings": 17,
+      "source_exterior": [
+        3
+      ],
+      "recomputed_merged_outer_boundary": [
+        3
+      ],
+      "edge_word_lengths": {
+        "zero": 22,
+        "plus_tail": 3,
+        "plus_head": 3,
+        "minus_tail": 3,
+        "minus_head": 3
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    },
+    {
+      "id": "5_930",
+      "target_code": "1,-2,-3,4,-5,5,2,-1,-4,3|-----|5",
+      "extraction_status": "unique_embedding",
+      "faces": 17,
+      "crossings": 13,
+      "source_exterior": [
+        5
+      ],
+      "recomputed_merged_outer_boundary": [
+        5
+      ],
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "checks": {
+        "unique_target_embedding": true,
+        "zero_word_restricts_exactly_to_target": true,
+        "sign_prefix_matches_exact_target": true,
+        "genus_zero": true,
+        "face_count_matches_extraction": true,
+        "merged_outer_boundary_matches_target_exterior": true
+      }
+    }
+  ]
+}

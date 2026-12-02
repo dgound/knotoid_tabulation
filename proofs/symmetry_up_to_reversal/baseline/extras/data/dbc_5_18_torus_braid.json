@@ -1,0 +1,413 @@
+{
+  "schema": "exact-5_18-dbc-torus-braid-v1",
+  "scope": "The 5_18 double-cover lift is exactly a 3-strand torus braid up to equality/conjugacy in B3; this is not a numerical identification.",
+  "sources": {
+    "lift_inputs_sha256": "fe77c3a9f10001ae54072c58490d3f858500fd16bc2b2e48150e12fdb2a71245",
+    "lift_case_id": "5_18",
+    "lifted_code": [
+      -1,
+      2,
+      -3,
+      9,
+      8,
+      -7,
+      -10,
+      1,
+      5,
+      -4,
+      -9,
+      10,
+      6,
+      -5,
+      -2,
+      3,
+      4,
+      -8,
+      7,
+      -6
+    ],
+    "lifted_signs": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "pd_code": [
+      [
+        19,
+        6,
+        0,
+        7
+      ],
+      [
+        13,
+        0,
+        14,
+        1
+      ],
+      [
+        1,
+        14,
+        2,
+        15
+      ],
+      [
+        8,
+        15,
+        9,
+        16
+      ],
+      [
+        12,
+        7,
+        13,
+        8
+      ],
+      [
+        18,
+        11,
+        19,
+        12
+      ],
+      [
+        4,
+        17,
+        5,
+        18
+      ],
+      [
+        16,
+        3,
+        17,
+        4
+      ],
+      [
+        9,
+        2,
+        10,
+        3
+      ],
+      [
+        5,
+        10,
+        6,
+        11
+      ]
+    ],
+    "spherogram_version": "2.4.1",
+    "spherogram_seifert_braid_algorithm_source": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/remaining_analysis/dbc/.venv/lib/python3.11/site-packages/spherogram/links/seifert.py",
+    "seifert_py_sha256": "4dd55a6b72b87b838bb6a5e573dc03b3f2d54f19f4d73993d0a702e3047e21cc"
+  },
+  "braids": {
+    "lift_braid_word": [
+      -1,
+      -1,
+      -2,
+      -1,
+      -2,
+      -1,
+      -2,
+      -2,
+      -1,
+      -2
+    ],
+    "lift_braid_generators": [
+      1,
+      2
+    ],
+    "lift_braid_length": 10,
+    "closed_lift_braid_components": 1,
+    "closed_lift_braid_crossings": 10,
+    "10_124_braid_word": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2,
+      2,
+      2
+    ],
+    "mirror_10_124_braid_word": [
+      -1,
+      -2,
+      -2,
+      -2,
+      -2,
+      -2,
+      -1,
+      -2,
+      -2,
+      -2
+    ],
+    "standard_positive_T3_5_braid": [
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2
+    ],
+    "standard_negative_T3_5_braid": [
+      -1,
+      -2,
+      -1,
+      -2,
+      -1,
+      -2,
+      -1,
+      -2,
+      -1,
+      -2
+    ]
+  },
+  "exact_group_checks": {
+    "group": "B_3",
+    "short_relation_replay": {
+      "rule": "replace sigma_1^-1 sigma_2^-1 sigma_1^-1 by sigma_2^-1 sigma_1^-1 sigma_2^-1 and conversely",
+      "states_explored": 18,
+      "moves": [
+        {
+          "resulting_word": [
+            -1,
+            -2,
+            -1,
+            -2,
+            -2,
+            -1,
+            -2,
+            -2,
+            -1,
+            -2
+          ],
+          "start_index_zero_based": 1,
+          "before": [
+            -1,
+            -2,
+            -1
+          ],
+          "after": [
+            -2,
+            -1,
+            -2
+          ]
+        },
+        {
+          "resulting_word": [
+            -1,
+            -2,
+            -1,
+            -2,
+            -1,
+            -2,
+            -1,
+            -2,
+            -1,
+            -2
+          ],
+          "start_index_zero_based": 4,
+          "before": [
+            -2,
+            -1,
+            -2
+          ],
+          "after": [
+            -1,
+            -2,
+            -1
+          ]
+        }
+      ],
+      "conclusion": "The lift word rewrites to (sigma_1^-1 sigma_2^-1)^5 using exactly two braid relations."
+    },
+    "representation": "Artin faithful action on F_3; sigma_i maps x_i -> x_i*x_(i+1)*x_i^-1 and x_(i+1) -> x_i; inverse maps x_i -> x_(i+1), x_(i+1) -> x_(i+1)^-1*x_i*x_(i+1). Free words are freely reduced after every substitution.",
+    "braid_relation_check_sigma1_sigma2": true,
+    "lift_word_equals_standard_negative_torus_braid": true,
+    "torus_10_124_conjugacy_to_standard_positive": {
+      "conjugator_C": [
+        -1,
+        2
+      ],
+      "identity": "C * braid(10_124) * C^-1 = (sigma_1 sigma_2)^5",
+      "verified_by_equal_Artin_automorphisms": true
+    },
+    "lift_conjugacy_to_mirror_of_10_124": {
+      "conjugator_C": [
+        1,
+        -2
+      ],
+      "identity": "C^-1 * lift_braid * C = mirror(braid(10_124))",
+      "verified_by_equal_Artin_automorphisms": true
+    },
+    "artin_images": {
+      "lift_braid": [
+        [
+          -3,
+          -2,
+          -1,
+          3,
+          1,
+          2,
+          3
+        ],
+        [
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3
+        ],
+        [
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          2,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3
+        ]
+      ],
+      "standard_negative": [
+        [
+          -3,
+          -2,
+          -1,
+          3,
+          1,
+          2,
+          3
+        ],
+        [
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3
+        ],
+        [
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          2,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3
+        ]
+      ],
+      "mirror_10_124": [
+        [
+          -3,
+          -2,
+          -1,
+          2,
+          -3,
+          -2,
+          -1,
+          2,
+          3,
+          -2,
+          1,
+          2,
+          3,
+          -2,
+          1,
+          2,
+          3
+        ],
+        [
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          2,
+          -3,
+          -2,
+          1,
+          2,
+          3,
+          -2,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3
+        ],
+        [
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          2,
+          -3,
+          -2,
+          -1,
+          2,
+          3,
+          -2,
+          1,
+          2,
+          3,
+          2,
+          -3,
+          -2,
+          -1,
+          2,
+          -3,
+          -2,
+          1,
+          2,
+          3,
+          -2,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  "conclusion": "The lifted complement is the complement of the mirror of T(3,5), hence is Seifert-fibered and nonhyperbolic. The hyperbolicity theorem therefore gives no obstruction to rotation for this row."
+}

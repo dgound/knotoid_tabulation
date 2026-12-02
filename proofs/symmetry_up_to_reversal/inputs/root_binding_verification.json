@@ -1,0 +1,8 @@
+{
+  "checked_search_positives": 56,
+  "independent_source_target_transforms": true,
+  "strict_identity_headers_and_initial_codes": true,
+  "sphere_initial_code_check": "visits and signs; exterior immaterial in sphere mode",
+  "certificate_file_hashes": true,
+  "scope": "Independent binding/header/hash check; move replay performed by strict Rust verifier, not duplicated here."
+}

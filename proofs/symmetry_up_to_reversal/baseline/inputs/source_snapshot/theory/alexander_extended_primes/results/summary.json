@@ -1,0 +1,318 @@
+{
+  "schema": "two-parameter-alexander-shadow-extended-primes-v1",
+  "scope": {
+    "eligible_properties": 74,
+    "by_space": {
+      "planar": 68,
+      "spherical": 6
+    },
+    "by_operation": {
+      "rotation": 73,
+      "mirror": 1
+    },
+    "candidate_manifest": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/search/runs/tier2_identity_200k_cap_n_plus4_20261201/eligible_jobs.jsonl",
+    "candidate_manifest_sha256": "12d8c8f92ab32a7c6e668cabdb0ff07e3334cb8bc81047e7d7b15cb4c07e93d0",
+    "selection_basis": "current tier2 eligible_jobs after validated invariant screens; source row and transformed target revalidated against exact catalogue diagrams",
+    "population_description": "remaining symmetry-property cases after excluding known classical/normal representatives",
+    "knot_type_flag_note": "The raw catalogue flag is preserved per row; planar knotType=false is not interpreted as spherical non-knot-type/properness.",
+    "raw_source_knot_type_flag_counts": {
+      "False": 74
+    }
+  },
+  "family": {
+    "fields": [
+      11,
+      13
+    ],
+    "s_and_t": "all nonzero field elements",
+    "parameters_per_field": {
+      "11": 100,
+      "13": 144
+    },
+    "positive_under": "t*a + (1-t/s)*b",
+    "positive_over": "s^-1*b",
+    "negative_under": "t^-1*a + (1-s/t)*b",
+    "negative_over": "s*b",
+    "region_rule": "region-left = t*region-right + arc-color",
+    "profile_projection": "existing canonical projected affine-subspace profile; planar outer/tail/head coordinates, spherical tail/head plus endpoint arcs"
+  },
+  "method": "Reused recompute_alexander_two_parameter.run_record, the same diagram transforms, finite-field equations, affine solver, projected-kernel RREF, and fiber multiplicity. Screened only each eligible source and its specified target across the eight-transform orbit; no full coloring tuple enumeration and no equality-based classification.",
+  "cross_checks": {
+    "parameter_count": 244,
+    "move_checks": {
+      "case_count": 2440,
+      "all_match": true,
+      "fixture_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/spherical_reproduction_20261130/move_audit/sphere-move-audit.tsv",
+      "fixture_sha256": "03f7a386c274a7ff78ea532419ae7a0f98d7e1de00959e0ec1fe871a9d9e3797",
+      "move_type_case_counts": {
+        "R1": 244,
+        "AddR1": 732,
+        "AddR2": 732,
+        "R3": 732
+      }
+    },
+    "t_minus_one_comparison": "run_record asserts the new general profile equals the existing t=-1 one-parameter profile at each p,s,transform; no assertion failures."
+  },
+  "outputs": {
+    "per_property": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/theory/alexander_extended_primes/results/per_property.jsonl",
+    "per_property_sha256": "e413af0d142d6c629a6183ad8df4f07ff3b44a1e3cc37b0429bf6781eccfb929"
+  },
+  "counts_by_prime_operation": {
+    "11": {
+      "1": {
+        "obstructed": 4,
+        "unknown": 96
+      },
+      "3": {
+        "unknown": 7300
+      }
+    },
+    "13": {
+      "1": {
+        "obstructed": 4,
+        "unknown": 140
+      },
+      "3": {
+        "unknown": 10512
+      }
+    }
+  },
+  "crossing_counts": {
+    "p11_1_n6": {
+      "unknown": 96,
+      "obstructed": 4
+    },
+    "p11_3_n2": {
+      "unknown": 100
+    },
+    "p11_3_n3": {
+      "unknown": 300
+    },
+    "p11_3_n4": {
+      "unknown": 1300
+    },
+    "p11_3_n5": {
+      "unknown": 5400
+    },
+    "p11_3_n6": {
+      "unknown": 200
+    },
+    "p13_1_n6": {
+      "unknown": 140,
+      "obstructed": 4
+    },
+    "p13_3_n2": {
+      "unknown": 144
+    },
+    "p13_3_n3": {
+      "unknown": 432
+    },
+    "p13_3_n4": {
+      "unknown": 1872
+    },
+    "p13_3_n5": {
+      "unknown": 7776
+    },
+    "p13_3_n6": {
+      "unknown": 288
+    }
+  },
+  "new_obstructions_vs_prior_p3_p5_p7_output": [
+    {
+      "space": "spherical",
+      "id": "6_86",
+      "crossings": 6,
+      "operation": "mirror",
+      "operation_mask": 1,
+      "parameter": "F11_s2_t6",
+      "witness": {
+        "g": 0,
+        "g_xor_shift": 1,
+        "tuple": [
+          1,
+          6,
+          0,
+          0
+        ],
+        "count_a": 1,
+        "count_b": 0
+      },
+      "prior_lower_screen_tested_same_operation": true,
+      "prior_p3_p5_p7_obstruction": false
+    },
+    {
+      "space": "spherical",
+      "id": "6_86",
+      "crossings": 6,
+      "operation": "mirror",
+      "operation_mask": 1,
+      "parameter": "F11_s3_t4",
+      "witness": {
+        "g": 0,
+        "g_xor_shift": 1,
+        "tuple": [
+          1,
+          8,
+          0,
+          0
+        ],
+        "count_a": 1,
+        "count_b": 0
+      },
+      "prior_lower_screen_tested_same_operation": true,
+      "prior_p3_p5_p7_obstruction": false
+    },
+    {
+      "space": "spherical",
+      "id": "6_86",
+      "crossings": 6,
+      "operation": "mirror",
+      "operation_mask": 1,
+      "parameter": "F11_s4_t3",
+      "witness": {
+        "g": 0,
+        "g_xor_shift": 1,
+        "tuple": [
+          1,
+          9,
+          0,
+          0
+        ],
+        "count_a": 0,
+        "count_b": 1
+      },
+      "prior_lower_screen_tested_same_operation": true,
+      "prior_p3_p5_p7_obstruction": false
+    },
+    {
+      "space": "spherical",
+      "id": "6_86",
+      "crossings": 6,
+      "operation": "mirror",
+      "operation_mask": 1,
+      "parameter": "F11_s6_t2",
+      "witness": {
+        "g": 0,
+        "g_xor_shift": 1,
+        "tuple": [
+          1,
+          10,
+          0,
+          0
+        ],
+        "count_a": 0,
+        "count_b": 1
+      },
+      "prior_lower_screen_tested_same_operation": true,
+      "prior_p3_p5_p7_obstruction": false
+    },
+    {
+      "space": "spherical",
+      "id": "6_86",
+      "crossings": 6,
+      "operation": "mirror",
+      "operation_mask": 1,
+      "parameter": "F13_s3_t9",
+      "witness": {
+        "g": 0,
+        "g_xor_shift": 1,
+        "tuple": [
+          1,
+          5,
+          0,
+          0
+        ],
+        "count_a": 1,
+        "count_b": 0
+      },
+      "prior_lower_screen_tested_same_operation": true,
+      "prior_p3_p5_p7_obstruction": false
+    },
+    {
+      "space": "spherical",
+      "id": "6_86",
+      "crossings": 6,
+      "operation": "mirror",
+      "operation_mask": 1,
+      "parameter": "F13_s5_t8",
+      "witness": {
+        "g": 0,
+        "g_xor_shift": 1,
+        "tuple": [
+          1,
+          6,
+          0,
+          0
+        ],
+        "count_a": 0,
+        "count_b": 1
+      },
+      "prior_lower_screen_tested_same_operation": true,
+      "prior_p3_p5_p7_obstruction": false
+    },
+    {
+      "space": "spherical",
+      "id": "6_86",
+      "crossings": 6,
+      "operation": "mirror",
+      "operation_mask": 1,
+      "parameter": "F13_s8_t5",
+      "witness": {
+        "g": 0,
+        "g_xor_shift": 1,
+        "tuple": [
+          1,
+          9,
+          0,
+          0
+        ],
+        "count_a": 1,
+        "count_b": 0
+      },
+      "prior_lower_screen_tested_same_operation": true,
+      "prior_p3_p5_p7_obstruction": false
+    },
+    {
+      "space": "spherical",
+      "id": "6_86",
+      "crossings": 6,
+      "operation": "mirror",
+      "operation_mask": 1,
+      "parameter": "F13_s9_t3",
+      "witness": {
+        "g": 0,
+        "g_xor_shift": 1,
+        "tuple": [
+          1,
+          11,
+          0,
+          0
+        ],
+        "count_a": 0,
+        "count_b": 1
+      },
+      "prior_lower_screen_tested_same_operation": true,
+      "prior_p3_p5_p7_obstruction": false
+    }
+  ],
+  "prior_lower_field_coverage": {
+    "eligible_properties_with_same_operation_in_old_output": 74,
+    "note": "The old two-parameter run is not the selection source; this field only distinguishes genuinely new p=11/13 obstructions where the same property/operation was previously tested."
+  },
+  "source_sha256": {
+    "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/spherical_reproduction_20261130/move_audit/sphere-move-audit.tsv": "03f7a386c274a7ff78ea532419ae7a0f98d7e1de00959e0ec1fe871a9d9e3797",
+    "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/pinned_solver/affine_orbit_audit.py": "d62e08464007260012279963a2ebbb899a05d76fb3df6a3f5054b6ca430c67be",
+    "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/recompute_alexander_family.py": "2253a80c8dde25c284412962f309ee7b4c9e0f1e9d8d313e3559de6f2f24f9e7",
+    "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/recompute_alexander_two_parameter.py": "ebb55388c845ee62e93ee1dd8abf816a864bf9a9e79abc1d5a37e41f4723615e",
+    "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/recompute_symmetry_screen.py": "4290ab5697615376798925acf76d4c0b87c1f5e53813de2364004273d2b2612f",
+    "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/recompute_w1_family.py": "ac40bd06a0be985c597fb25e6317dc1c4fc1639fa4acfee1e10c1371ecf99339",
+    "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/results/alexander_two_parameter/planar_per_diagram.jsonl": "55fd3b25af9259744e445138911447883910ccdaaaf10bc7b4374e78aabbfd48",
+    "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/results/alexander_two_parameter/spherical_per_diagram.jsonl": "48b5032303497faa4e7b7c8e4ae8cbbf2b04d2ea26409a98bbe4d605ea1dccc1",
+    "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/results/validated_screen_summary.json": "827ae08c8e4551b03755762126bcba65a2ff388d582dea84ca337424a1cfef13",
+    "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/search/runs/tier2_identity_200k_cap_n_plus4_20261201/eligible_jobs.jsonl": "12d8c8f92ab32a7c6e668cabdb0ff07e3334cb8bc81047e7d7b15cb4c07e93d0",
+    "/Users/dimos/Documents/GitHub/knotoid_tabulation/site/data/planar-through-5.json": "2ad0ee553caae73cb9993c040255c542f2d3f328c5b2579f0a112c0c73cbed7e",
+    "/Users/dimos/Documents/GitHub/knotoid_tabulation/site/data/spherical-through-6.json": "bf78b445292e3c8f517327cab6bf29a1a1724893abd7ef4a217a29553ad6020d"
+  },
+  "interpretation": "A mismatch is a necessary-invariant obstruction for that operation, conditional on the reviewed shadow-biquandle invariance. Equal profiles remain UNKNOWN and establish no equivalence.",
+  "runner_sha256": "eede285449e4023768e08463d5689cc307fe96fc9c6fdf093693ac0ce1f21b22"
+}

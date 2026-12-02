@@ -1,0 +1,60 @@
+schema	hgraph-symmetric-group-profile-v1
+id	5_542
+group	S3
+status	complete
+degree	3
+free_generators	4
+raw_assignments	1296
+normalized_assignments	648
+assignment_cap	648
+assignments_examined	648
+accepted_reduced_assignments_unweighted	108
+original_relators_reconstructed_and_verified	108
+weighted_homomorphism_count	216
+profile_entries	41
+revrot_profile_mismatched_keys	0
+full_profile_revrot_symmetric	true
+elapsed_seconds	0.000183208
+max_rss_bytes	1982464
+subgroup_pair_cache_entries	21
+P	1,1,1	1,1,1	1,1,1	1,1,1	1,1,1	1	1	1
+P	1,1,1	1,1,1	2,1	1,1,1	2,1	1	2	3
+P	1,1,1	1,1,1	3	1,1,1	3	1	3	2
+P	1,1,1	2,1	1,1,1	2,1	1,1,1	2	1	3
+P	1,1,1	2,1	2,1	2,1	2,1	2	2	9
+P	1,1,1	2,1	3	2,1	3	2	3	6
+P	1,1,1	3	1,1,1	3	1,1,1	3	1	2
+P	1,1,1	3	2,1	3	2,1	3	2	6
+P	1,1,1	3	3	3	3	3	3	4
+P	2,1	1,1,1	1,1,1	2,1	2,1	2	2	3
+P	2,1	1,1,1	2,1	2,1	1,1,1	2	2	3
+P	2,1	1,1,1	2,1	2,1	3	2	6	6
+P	2,1	1,1,1	3	2,1	2,1	2	6	6
+P	2,1	2,1	1,1,1	1,1,1	2,1	2	2	3
+P	2,1	2,1	1,1,1	3	2,1	6	2	6
+P	2,1	2,1	2,1	1,1,1	1,1,1	2	2	3
+P	2,1	2,1	2,1	1,1,1	3	2	6	6
+P	2,1	2,1	2,1	3	1,1,1	6	2	6
+P	2,1	2,1	2,1	3	3	6	6	12
+P	2,1	2,1	3	1,1,1	2,1	2	6	6
+P	2,1	2,1	3	3	2,1	6	6	12
+P	2,1	3	1,1,1	2,1	2,1	6	2	6
+P	2,1	3	2,1	2,1	1,1,1	6	2	6
+P	2,1	3	2,1	2,1	3	6	6	12
+P	2,1	3	3	2,1	2,1	6	6	12
+P	3	1,1,1	1,1,1	3	3	3	3	2
+P	3	1,1,1	2,1	3	2,1	3	6	6
+P	3	1,1,1	3	3	1,1,1	3	3	2
+P	3	1,1,1	3	3	3	3	3	2
+P	3	2,1	1,1,1	2,1	3	6	3	6
+P	3	2,1	2,1	2,1	2,1	6	6	18
+P	3	2,1	3	2,1	1,1,1	6	3	6
+P	3	2,1	3	2,1	3	6	3	6
+P	3	3	1,1,1	1,1,1	3	3	3	2
+P	3	3	1,1,1	3	3	3	3	2
+P	3	3	2,1	1,1,1	2,1	3	6	6
+P	3	3	2,1	3	2,1	3	6	6
+P	3	3	3	1,1,1	1,1,1	3	3	2
+P	3	3	3	1,1,1	3	3	3	2
+P	3	3	3	3	1,1,1	3	3	2
+P	3	3	3	3	3	3	3	2

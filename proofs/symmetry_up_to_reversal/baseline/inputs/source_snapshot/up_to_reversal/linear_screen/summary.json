@@ -1,0 +1,166 @@
+{
+  "schema": "two-parameter-alexander-full-boundary-bit7-screen-v1",
+  "interpretation": "Only unequal full boundary affine profiles obstruct; equality remains UNKNOWN. No new coloring enumeration was used.",
+  "residual_count": 39,
+  "status_counts": {
+    "obstructed": 2,
+    "unknown": 37
+  },
+  "new_obstruction_ids": [
+    "5_541",
+    "5_543"
+  ],
+  "parameters": {
+    "fields": [
+      3,
+      5,
+      7,
+      11,
+      13
+    ],
+    "nonzero_s_and_t": "all"
+  },
+  "profile_boundary": [
+    "outer_region",
+    "tail_region",
+    "initial_arc_color",
+    "head_region",
+    "final_arc_color"
+  ],
+  "controls": {
+    "bit7_known_positive": [
+      {
+        "id": "4_93",
+        "bit": 7,
+        "source_code": {
+          "visits": [
+            -1,
+            2,
+            -3,
+            1,
+            -4,
+            3,
+            -2,
+            4
+          ],
+          "signs": "-++-",
+          "exterior": [
+            1,
+            3,
+            6
+          ]
+        },
+        "target_code": {
+          "visits": [
+            -1,
+            2,
+            -3,
+            1,
+            -4,
+            3,
+            -2,
+            4
+          ],
+          "signs": "-++-",
+          "exterior": [
+            2,
+            5,
+            7
+          ]
+        },
+        "parameter_count": 300,
+        "all_match": true,
+        "seconds": 0.433
+      },
+      {
+        "id": "5_575",
+        "bit": 7,
+        "source_code": {
+          "visits": [
+            -1,
+            2,
+            -3,
+            1,
+            -4,
+            5,
+            -5,
+            3,
+            -2,
+            4
+          ],
+          "signs": "-++--",
+          "exterior": [
+            6
+          ]
+        },
+        "target_code": {
+          "visits": [
+            -1,
+            2,
+            -3,
+            4,
+            -4,
+            1,
+            -5,
+            3,
+            -2,
+            5
+          ],
+          "signs": "-++--",
+          "exterior": [
+            4
+          ]
+        },
+        "parameter_count": 300,
+        "all_match": true,
+        "seconds": 0.613
+      }
+    ],
+    "planar_R1": {
+      "fixture_source": {
+        "visits": [
+          -1,
+          1
+        ],
+        "signs": "-",
+        "exterior": [
+          0,
+          1,
+          2
+        ]
+      },
+      "fixture_target": {
+        "visits": [],
+        "signs": "",
+        "exterior": [
+          0
+        ]
+      },
+      "parameter_count": 300,
+      "all_match": true,
+      "seconds": 0.014
+    }
+  },
+  "benchmark": {
+    "sample_cases": 39,
+    "sample_parameters_per_case": 300,
+    "profile_checks": 11222,
+    "elapsed_seconds": 22.3683,
+    "profile_checks_per_second": 501.69,
+    "sample_witnessed_cases": 2
+  },
+  "runtime_seconds": 22.122,
+  "source_sha256": {
+    "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/search/residual_jobs_after_tier2.jsonl": "37dcd3ae9fc097ff06ff4a6d5011b884aae21a4db86be2f98e6c11242069f4ef",
+    "/Users/dimos/Documents/GitHub/knotoid_tabulation/site/data/planar-through-5.json": "2ad0ee553caae73cb9993c040255c542f2d3f328c5b2579f0a112c0c73cbed7e",
+    "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/aggregate_up_to_reversal.py": "bb1778ac1f3a06f000b933cc2a24b4b7861c12ce59ff7af81665743de92dce78",
+    "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/recompute_alexander_two_parameter.py": "ebb55388c845ee62e93ee1dd8abf816a864bf9a9e79abc1d5a37e41f4723615e",
+    "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/recompute_alexander_family.py": "2253a80c8dde25c284412962f309ee7b4c9e0f1e9d8d313e3559de6f2f24f9e7",
+    "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/recompute_symmetry_screen.py": "4290ab5697615376798925acf76d4c0b87c1f5e53813de2364004273d2b2612f",
+    "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/pinned_solver/affine_orbit_audit.py": "d62e08464007260012279963a2ebbb899a05d76fb3df6a3f5054b6ca430c67be",
+    "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/up_to_reversal_per_diagram.jsonl": "9edd3560d454e5002903e8045d3a00dfd51b8a7bb1ad6c82ccc9b810b395b4a0",
+    "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/search/verified_search_positive_evidence.jsonl": "4b5975a2541f67f7819728e5cc878365382c676d2fe923ac18f9effd97e0d109"
+  },
+  "results_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/linear_screen/results.jsonl",
+  "results_sha256": "da9e763cb637dabddb6d6a800315475ca8a81220f0ee764eb7e72f9797a1a9bc"
+}

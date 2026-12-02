@@ -1,0 +1,40 @@
+\paragraph{A finite check for $4_{80}$.}
+All products use the convention $xy=x\circ y$ (the rightmost permutation acts first). Put
+\[
+p=cbc^{-1},\qquad q=dbd^{-1}.
+\]
+The pinned reduced relators are exact inverses. The first relator, written as an equation, is
+\[
+d^{-1}ad=c^{-1}a^{-1}q p q^{-1}ac.
+\]
+Set $u=p^{-1}ap$ and $v=p^{-1}qp$, so $a=pup^{-1}$. The five edge-meridian conjugacy classes reconstructed from the original generators are represented by
+\[
+u,\quad c,\quad d,\quad u^{-1}c^{-1},\quad v^{-1}d^{-1}.
+\]
+The fifth representative is conjugate to the stored head meridian word. The accompanying checker verifies the inverse relator identity, the equation rewrite, and these claims against the pinned reconstruction words; the pinned independent elimination replay verifies the full original presentation.
+
+For $P=((2,2,1),(2,1,1,1),(3,1,1),(4,1),(2,2,1))$, the tail types force $u=(12)(34)$ and $c=(13)$ up to simultaneous conjugacy. There are exactly 60 admissible ordered $(u,c)$ pairs. The common centralizer of this representative is $\{1,(13)(24)\}$, so its conjugacy orbit has size $120/2=60$. For this representative, enumerate $b\in S_5$ and $d$ among the 20 three-cycles; set $p=cbc^{-1}$ and $a=pup^{-1}$. Test the single displayed relation and the five edge cycle types. Exactly four pairs $(b,d)$ pass:
+\[
+\begin{array}{c|c}
+b&d\\\hline
+(24)(35)&(354)\\
+(25)(34)&(234)\\
+(12)(45)&(124)\\
+(15)(24)&(152)
+\end{array}
+\]
+The equation shows $d^{-1}ad$ is conjugate to $p$, and $p$ is conjugate to $b$. Thus $a,b,u$ have the same cycle type; since $u$ has type $(2,2,1)$, it suffices to test the 15 double transpositions for $b$. This reduces the check to $15\cdot20=300$ pairs, and the unrestricted $120\cdot20=2400$ check gives the same four solutions. Consequently the raw homomorphism count is $60\cdot4=240$.
+
+For the reversed tuple $T(P)=((2,2,1),(2,2,1),(4,1),(3,1,1),(2,1,1,1))$, take $u=(12)(45)$ and $c=(23)(45)$. Again there are 60 admissible ordered pairs in one simultaneous-conjugacy orbit; the common centralizer is $\{1,(45)\}$. Here $d$ ranges over the 30 four-cycles. The six passing pairs are
+\[
+\begin{array}{c|c}
+b&d\\\hline
+(12)(34)&(1245)\\
+(12)(35)&(1254)\\
+(13)(45)&(1324)\\
+(13)(45)&(1325)\\
+(14)(23)&(1453)\\
+(15)(23)&(1543)
+\end{array}
+\]
+The restricted check has $15\cdot30=450$ candidates; checking all $120\cdot30=3600$ pairs independently returns the same six. Hence the raw count is $60\cdot6=360$. Counts here are homomorphism counts, not conjugacy-orbit counts.

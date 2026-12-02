@@ -1,0 +1,852 @@
+{
+  "schema": "baseline-positive-search-replay-v1",
+  "status": "verified",
+  "records": 56,
+  "planar_records": 54,
+  "spherical_records": 2,
+  "planar_traces_replayed": 54,
+  "spherical_steps_replayed": 12,
+  "bindings": [
+    {
+      "space": "planar",
+      "id": "3_15",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 1 -2 3|---|1 4",
+      "target_code": "-1 2 -3 1 -2 3|---|2 5",
+      "certificate": "baseline/certificates/search/planar_3_15_bit7.tsv",
+      "certificate_sha256": "a99905f2f745ca6b0171416b6b01487f83cb88bdd945426880faa1c0e9fd08a6",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "4_101",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 1 4 -4 -2 3|---+|5",
+      "target_code": "-1 2 3 -3 -4 1 -2 4|--+-|3",
+      "certificate": "baseline/certificates/search/planar_4_101_bit7.tsv",
+      "certificate_sha256": "a99ab5818976123240bfc7b6fca2a3845659161262a9b7ddf682d2e1d69f2cf0",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "4_129",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 4 -2 3 -4 1|----|2 5",
+      "target_code": "-1 2 -3 4 -2 3 -4 1|----|3 6",
+      "certificate": "baseline/certificates/search/planar_4_129_bit7.tsv",
+      "certificate_sha256": "7f4f18a8e6491bf54fb3a37396b3a03a1838778a33b491d3f215ae85dce5dc9f",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "4_22",
+      "bit": 5,
+      "operation": "mirror_up_to_reversal",
+      "source_code": "-1 -2 2 -3 -4 3 1 4|-++-|2",
+      "target_code": "-1 -2 -3 1 3 -4 4 2|++--|6",
+      "certificate": "baseline/certificates/search/planar_4_22_bit5.tsv",
+      "certificate_sha256": "30f2cfb0c73679795945624bc2db60c93339dca6f176c8b797e81e5317434893",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 2,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "4_27",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 -2 2 3 -4 1 -3 4|----|2",
+      "target_code": "-1 2 -3 1 -2 -4 4 3|----|6",
+      "certificate": "baseline/certificates/search/planar_4_27_bit7.tsv",
+      "certificate_sha256": "5f9831fad1869d14fee3ab4fc809c6cd97a6af37a14e943fee7eb5ab9b6724d9",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "4_28",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 -2 2 3 -4 1 -3 4|-+--|2",
+      "target_code": "-1 2 -3 1 -2 -4 4 3|---+|6",
+      "certificate": "baseline/certificates/search/planar_4_28_bit7.tsv",
+      "certificate_sha256": "63ec86abd02e7b1ef5ce3ee22d0925b465e5ea4e7e55cffd33a5b57b5ef53947",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 16,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "4_81",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -2 -3 4 1 3 -4|-+++|2",
+      "target_code": "1 -2 -3 -1 2 4 -4 3|++-+|6",
+      "certificate": "baseline/certificates/search/planar_4_81_bit7.tsv",
+      "certificate_sha256": "c434f2ef94fbb331076640bd6b6b12eae256a5d1e9a3b74f1bbc2b779d6b09b4",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "4_84",
+      "bit": 5,
+      "operation": "mirror_up_to_reversal",
+      "source_code": "-1 2 -2 -3 4 3 1 -4|--++|2",
+      "target_code": "1 -2 -3 -1 3 4 -4 2|-+-+|6",
+      "certificate": "baseline/certificates/search/planar_4_84_bit5.tsv",
+      "certificate_sha256": "c2c5c1e08bad9237f915a7e56b12c22662039ab428d998db0b78ee53afa6ffad",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 2,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "4_93",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 1 -4 3 -2 4|-++-|1 3 6",
+      "target_code": "-1 2 -3 1 -4 3 -2 4|-++-|2 5 7",
+      "certificate": "baseline/certificates/search/planar_4_93_bit7.tsv",
+      "certificate_sha256": "74216ecc2dbf161879ca2c8b0b0948787167e5d91f1732e08ac540bd1b3f13ae",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 30,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "4_95",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 1 -4 4 -2 3|----|5",
+      "target_code": "-1 2 -3 3 -4 1 -2 4|----|3",
+      "certificate": "baseline/certificates/search/planar_4_95_bit7.tsv",
+      "certificate_sha256": "299ff63bc020b05dcb59afff6eaf496ce90c122a2e50e193cb4e9483ae518388",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "4_96",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 1 -4 4 -2 3|---+|5",
+      "target_code": "-1 2 -3 3 -4 1 -2 4|--+-|3",
+      "certificate": "baseline/certificates/search/planar_4_96_bit7.tsv",
+      "certificate_sha256": "eddc415fccf86c044c97762f1d2262d5ad9c10611286f0c251ca4f83180f6772",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_100",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 -2 2 3 -4 1 -5 4 -3 5|-+++-|2",
+      "target_code": "-1 2 -3 1 -4 3 -2 -5 5 4|-++-+|8",
+      "certificate": "baseline/certificates/search/planar_5_100_bit7.tsv",
+      "certificate_sha256": "a6280f854297b65d1a10771334eb4b58c1c79022ed873280da5a41a0863281d0",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 118,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_146",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 -2 -3 2 -4 -5 1 5 4 3|-+--+|5 8",
+      "target_code": "-1 -2 -3 -4 3 2 -5 1 5 4|--+-+|2 5",
+      "certificate": "baseline/certificates/search/planar_5_146_bit7.tsv",
+      "certificate_sha256": "0e1ed593efa3811b121bfd1a39035cd424fb580cadef30c360392f35911e434d",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_167",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 -2 -3 3 2 4 -5 1 -4 5|-----|3",
+      "target_code": "-1 2 -3 1 -2 -4 -5 5 4 3|-----|7",
+      "certificate": "baseline/certificates/search/planar_5_167_bit7.tsv",
+      "certificate_sha256": "16174fb1d5830c558c1c84ef76517af835bbba46f7692bdfb568d3aa1b289bf9",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 18,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_168",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 -2 -3 3 2 4 -5 1 -4 5|-++--|3",
+      "target_code": "-1 2 -3 1 -2 -4 -5 5 4 3|---++|7",
+      "certificate": "baseline/certificates/search/planar_5_168_bit7.tsv",
+      "certificate_sha256": "1b52fa61c300b0378f597df665cb900918a952fa25dad093545e4983b892d666",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 24,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_229",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 -2 3 1 4 -3 -5 5 2 -4|---+-|7",
+      "target_code": "1 -2 -3 3 4 -1 -5 -4 2 5|+----|3",
+      "certificate": "baseline/certificates/search/planar_5_229_bit7.tsv",
+      "certificate_sha256": "857bec2ed91a2ef935ca740e9d7c7d8f4a27a5266ca6ab6a6be18b2a9f0457f0",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 12,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_268",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 -2 3 -3 2 -4 5 1 4 -5|--+++|3",
+      "target_code": "1 -2 -3 -1 2 -4 5 -5 4 3|++--+|7",
+      "certificate": "baseline/certificates/search/planar_5_268_bit7.tsv",
+      "certificate_sha256": "37d7f1bed23cc7a8ea38bb453a2af8046a1c7abee457844af3b4c51cf739786e",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 18,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_270",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 -2 3 -3 2 -4 5 1 4 -5|-++++|3",
+      "target_code": "1 -2 -3 -1 2 -4 5 -5 4 3|++-++|7",
+      "certificate": "baseline/certificates/search/planar_5_270_bit7.tsv",
+      "certificate_sha256": "067bd8d774df768d23f064ca554053732611942cc2c8b2ef96de40781bcf2126",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 14,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_332",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 -2 3 -4 2 -5 5 -3 4 1|-+++-|6",
+      "target_code": "-1 -2 3 -4 4 -5 2 -3 5 1|-++-+|4",
+      "certificate": "baseline/certificates/search/planar_5_332_bit7.tsv",
+      "certificate_sha256": "b2013e0a820725a9e03693fa3f9fba1d8f5ff65342677c58c2a015269977420b",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_333",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 -2 3 -4 2 -5 5 -3 4 1|-++++|6",
+      "target_code": "-1 -2 3 -4 4 -5 2 -3 5 1|-++++|4",
+      "certificate": "baseline/certificates/search/planar_5_333_bit7.tsv",
+      "certificate_sha256": "26c51bb931a337e128e4c6234d7b066051ec9e338cde3965ecd313929f8ecb07",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_344",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 -2 3 -4 2 5 -5 -3 4 1|-+++-|6",
+      "target_code": "-1 -2 3 4 -4 -5 2 -3 5 1|-++-+|4",
+      "certificate": "baseline/certificates/search/planar_5_344_bit7.tsv",
+      "certificate_sha256": "40b2d008412e4915f0ab7ec89d43d94e09b35b67308b1ac3a8ec29694f1eb8a6",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_345",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 -2 3 -4 -3 2 5 1 -5 4|-----|2 5",
+      "target_code": "-1 2 -3 -2 -4 5 1 -5 4 3|-----|5 8",
+      "certificate": "baseline/certificates/search/planar_5_345_bit7.tsv",
+      "certificate_sha256": "a3b17a085f9eea37fd8a240d46a616df084a987535f3ef208eb8da544be02072",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_348",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 -2 3 -4 -3 2 5 1 -5 4|-----|1 3 5 7 9",
+      "target_code": "-1 2 -3 -2 -4 5 1 -5 4 3|-----|1 3 5 7 9",
+      "certificate": "baseline/certificates/search/planar_5_348_bit7.tsv",
+      "certificate_sha256": "9c5417d1a99e10f8e06eacb08c7e4fe004e5857b24731893b8ca66cf0e1969b2",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_383",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 -2 3 -4 5 -3 4 -5 2 1|-----|3 6",
+      "target_code": "-1 -2 3 -4 5 -3 4 -5 2 1|-----|4 7",
+      "certificate": "baseline/certificates/search/planar_5_383_bit7.tsv",
+      "certificate_sha256": "eb892b6ace7398224f53133160c8d5022442687b8f750a5561033b7eecb86cc8",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_413",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 -2 3 4 2 -3 -5 5 -4 1|-++-+|7",
+      "target_code": "-1 2 -3 3 4 -5 -2 -4 5 1|--+++|3",
+      "certificate": "baseline/certificates/search/planar_5_413_bit7.tsv",
+      "certificate_sha256": "df534bc63d571e4a1981b356335c58539df1061e399c771f41b46f8a5298d216",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 8,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_552",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 1 -4 -5 5 3 -2 4|-++--|6",
+      "target_code": "-1 2 -3 -4 4 1 -5 3 -2 5|-++--|4",
+      "certificate": "baseline/certificates/search/planar_5_552_bit7.tsv",
+      "certificate_sha256": "a41044abad9ee567a15021b0c418699089e897236e5eefc67aa6ad636bccc260",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 40,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_553",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 1 -4 -5 5 4 -2 3|-----|6",
+      "target_code": "-1 2 -3 -4 4 3 -5 1 -2 5|-----|4",
+      "certificate": "baseline/certificates/search/planar_5_553_bit7.tsv",
+      "certificate_sha256": "ef1a701cc9819892ecd680011b01e944f19cf12e21444c3236041b63df440cec",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_554",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 1 -4 -5 5 4 -2 3|---++|6",
+      "target_code": "-1 2 -3 -4 4 3 -5 1 -2 5|--++-|4",
+      "certificate": "baseline/certificates/search/planar_5_554_bit7.tsv",
+      "certificate_sha256": "f2137632c0d22a7438881645b6987d25886f4ba58fad48425ee49adabd6143f7",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_563",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 1 -4 5 -2 3 -5 4|-----|5 9",
+      "target_code": "-1 2 -3 4 -2 1 -5 3 -4 5|-----|1 5",
+      "certificate": "baseline/certificates/search/planar_5_563_bit7.tsv",
+      "certificate_sha256": "c2c32b3e1839771d6b2521b7f3b368c24809b79d2312a033490eb1262865d48a",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 60,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_565",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 1 -4 5 -2 3 -5 4|-----|1 4 6 9",
+      "target_code": "-1 2 -3 4 -2 1 -5 3 -4 5|-----|1 4 6 9",
+      "certificate": "baseline/certificates/search/planar_5_565_bit7.tsv",
+      "certificate_sha256": "afc80deedf951baa2280ff5ac74157ba698542312be6674b5fe69edb1b8921a8",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_575",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 1 -4 5 -5 3 -2 4|-++--|6",
+      "target_code": "-1 2 -3 4 -4 1 -5 3 -2 5|-++--|4",
+      "certificate": "baseline/certificates/search/planar_5_575_bit7.tsv",
+      "certificate_sha256": "fbf983a2a8764a33f13baddb95aa3dc702beed8ffefd72450169a13f1a943d60",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 49,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_576",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 1 -4 5 -5 3 -2 4|-++-+|6",
+      "target_code": "-1 2 -3 4 -4 1 -5 3 -2 5|-+++-|4",
+      "certificate": "baseline/certificates/search/planar_5_576_bit7.tsv",
+      "certificate_sha256": "b434db9b50427cd7b8033d642686ab91a6db2aa82aaf8c6b6123c8dcfbc49822",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 20,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_577",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 1 -4 5 -5 4 -2 3|-----|6",
+      "target_code": "-1 2 -3 4 -4 3 -5 1 -2 5|-----|4",
+      "certificate": "baseline/certificates/search/planar_5_577_bit7.tsv",
+      "certificate_sha256": "df3a32e7695f164ab6ba3e29339864b334daf2b86af332522141fe9dd7ee7e52",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_578",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 1 -4 5 -5 4 -2 3|----+|6",
+      "target_code": "-1 2 -3 4 -4 3 -5 1 -2 5|---+-|4",
+      "certificate": "baseline/certificates/search/planar_5_578_bit7.tsv",
+      "certificate_sha256": "3874a0731a67952d990a553d76cbb5d9a41e08334463c2e6eaa6b1c080052146",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_579",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 1 -4 5 -5 4 -2 3|---+-|6",
+      "target_code": "-1 2 -3 4 -4 3 -5 1 -2 5|--+--|4",
+      "certificate": "baseline/certificates/search/planar_5_579_bit7.tsv",
+      "certificate_sha256": "eee3cd1bbd169ba696255a74121276176bf38ea4b6daa69989cce6743bc23106",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_580",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 1 -4 5 -5 4 -2 3|---++|6",
+      "target_code": "-1 2 -3 4 -4 3 -5 1 -2 5|--++-|4",
+      "certificate": "baseline/certificates/search/planar_5_580_bit7.tsv",
+      "certificate_sha256": "af494e5d0bf41219f78eed77d90333e7c6b875dc40ff993130942d2be48a45b9",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_607",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 1 4 -5 5 -4 -2 3|---+-|6",
+      "target_code": "-1 2 3 -4 4 -3 -5 1 -2 5|--+--|4",
+      "certificate": "baseline/certificates/search/planar_5_607_bit7.tsv",
+      "certificate_sha256": "088c38b341c9d9b14b6f08976d11b2f377c7807d446d957f3372c592b81fd802",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_608",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 1 4 -5 5 -4 -2 3|---++|6",
+      "target_code": "-1 2 3 -4 4 -3 -5 1 -2 5|--++-|4",
+      "certificate": "baseline/certificates/search/planar_5_608_bit7.tsv",
+      "certificate_sha256": "07892e77dc1508f72c796fa5269a41366248cb609c31133bd4bdeab91a1a4fa1",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_611",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 1 4 5 -5 -4 -2 3|---++|6",
+      "target_code": "-1 2 3 4 -4 -3 -5 1 -2 5|--++-|4",
+      "certificate": "baseline/certificates/search/planar_5_611_bit7.tsv",
+      "certificate_sha256": "d109a4d778fbe7b776d33eeb7f231027fdf126f47bb8946d5ae5b806d81fb15f",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_698",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 -4 4 5 -2 3 -5 1|---+-|4",
+      "target_code": "-1 2 -3 4 -2 -5 5 3 -4 1|----+|6",
+      "certificate": "baseline/certificates/search/planar_5_698_bit7.tsv",
+      "certificate_sha256": "f051de56f0f88a2d8ef0745437fb9f259e48252b7a3efdde5182395da1f56115",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_760",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 4 -2 3 5 -5 -4 1|-----|7",
+      "target_code": "-1 2 3 -3 -4 5 -2 4 -5 1|-----|3",
+      "certificate": "baseline/certificates/search/planar_5_760_bit7.tsv",
+      "certificate_sha256": "578e56837a6aa07a7d72f9763a07c623c83473a929967377230d124d88674e0c",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_761",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 4 -2 3 5 -5 -4 1|----+|7",
+      "target_code": "-1 2 3 -3 -4 5 -2 4 -5 1|--+--|3",
+      "certificate": "baseline/certificates/search/planar_5_761_bit7.tsv",
+      "certificate_sha256": "5b9c61c5dd3b34aed9d7a5f8cb2c2af532872d1a1b769a8e1b5e107fef29c688",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 16,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_762",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 4 -2 3 5 -5 -4 1|-+++-|7",
+      "target_code": "-1 2 3 -3 -4 5 -2 4 -5 1|-+-++|3",
+      "certificate": "baseline/certificates/search/planar_5_762_bit7.tsv",
+      "certificate_sha256": "cad8ee0ec3a9da14fa1d4447251fa57caa6b46cefc882a1bcd9337509272d882",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 16,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_763",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 4 -2 3 5 -5 -4 1|-++++|7",
+      "target_code": "-1 2 3 -3 -4 5 -2 4 -5 1|-++++|3",
+      "certificate": "baseline/certificates/search/planar_5_763_bit7.tsv",
+      "certificate_sha256": "557da5e8e99f9a49ea4a6d7eb9fccb9680465d392fc04a29f751102aa91f0987",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_771",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 4 -2 5 -4 3 -5 1|-+--+|2 4 7",
+      "target_code": "-1 2 -3 4 -2 5 -4 3 -5 1|-+--+|3 6 8",
+      "certificate": "baseline/certificates/search/planar_5_771_bit7.tsv",
+      "certificate_sha256": "26b999572958d622d8fc6883bfb77745ece8ce41991f024853daf9c94bc5c948",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 32,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_772",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 4 -2 5 -5 3 -4 1|-----|6",
+      "target_code": "-1 2 -3 4 -4 5 -2 3 -5 1|-----|4",
+      "certificate": "baseline/certificates/search/planar_5_772_bit7.tsv",
+      "certificate_sha256": "2a58b9a28af420bac0ac445e552abd1c0ae62189198a970c148e71a90ef47f8f",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_773",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 4 -2 5 -5 3 -4 1|----+|6",
+      "target_code": "-1 2 -3 4 -4 5 -2 3 -5 1|---+-|4",
+      "certificate": "baseline/certificates/search/planar_5_773_bit7.tsv",
+      "certificate_sha256": "c16f31b2a324cb601ce1c64deb882b4bcd1e00d0ce48baae34805a05bca4a246",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_774",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 4 3 -2 -5 1 5 -4|-++++|2 5",
+      "target_code": "1 -2 -3 2 4 -5 -1 5 -4 3|++-++|5 8",
+      "certificate": "baseline/certificates/search/planar_5_774_bit7.tsv",
+      "certificate_sha256": "405bf838d9f75facda215b4aa6a370b4e19a5d756cbb70bfcd4501d3fb203908",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_777",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 4 3 -2 -5 1 5 -4|-++++|1 3 5 7 9",
+      "target_code": "1 -2 -3 2 4 -5 -1 5 -4 3|++-++|1 3 5 7 9",
+      "certificate": "baseline/certificates/search/planar_5_777_bit7.tsv",
+      "certificate_sha256": "0dfd2d4b9e92e2ba441df933d273f84f324f8bf06b4aae395932beebdcc00e14",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_790",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 4 -5 1 -2 3 -4 5|-----|1 6",
+      "target_code": "-1 2 -3 4 -5 1 -2 3 -4 5|-----|4 9",
+      "certificate": "baseline/certificates/search/planar_5_790_bit7.tsv",
+      "certificate_sha256": "67645ecc0e88b384a539a5e4c5b6dd7d9ee69c8929abaeebe50e26884b9fc7e4",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 48,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_800",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 4 -5 1 -2 5 -4 3|-----|1 6",
+      "target_code": "-1 2 -3 4 -5 3 -2 1 -4 5|-----|4 9",
+      "certificate": "baseline/certificates/search/planar_5_800_bit7.tsv",
+      "certificate_sha256": "3b47bb40ad661f894b360325311fe1cb6d777b4465209047038d36acf581a958",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 54,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_801",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 4 -5 1 -2 5 -4 3|-----|1 5 7",
+      "target_code": "-1 2 -3 4 -5 3 -2 1 -4 5|-----|3 5 9",
+      "certificate": "baseline/certificates/search/planar_5_801_bit7.tsv",
+      "certificate_sha256": "90ca1403b2b1409942af7ff28c83bf17e08a833d106666cf0e06db6c601f10f0",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 50,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_838",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 4 -5 3 -4 5 -2 1|-----|3 6",
+      "target_code": "-1 2 -3 4 -5 3 -4 5 -2 1|-----|4 7",
+      "certificate": "baseline/certificates/search/planar_5_838_bit7.tsv",
+      "certificate_sha256": "7a253f55513efe1cae86d4e9952bacdb8e24cbe608db38992cd027d0d6cd96a6",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_842",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 4 -5 3 -4 5 -2 1|-++++|3 6",
+      "target_code": "-1 2 -3 4 -5 3 -4 5 -2 1|-++++|4 7",
+      "certificate": "baseline/certificates/search/planar_5_842_bit7.tsv",
+      "certificate_sha256": "37a19f2f97fa610128166477a15b3dfcbe92839af5f02b39e830ef131a006781",
+      "replay": {
+        "mode": "independent planar face rewrite replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "spherical",
+      "id": "5_18",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 4 3 -2 -5 1 5 -4|-++++|0 7 8",
+      "target_code": "1 -2 -3 2 4 -5 -1 5 -4 3|++-++|2 3 10",
+      "certificate": "baseline/certificates/search/spherical_5_18_bit7.tsv",
+      "certificate_sha256": "09730e88e4a0c74b18da163aa56d1f0a43b4b5186fb5a9b95d39925f59dd92c4",
+      "replay": {
+        "mode": "independent spherical per-step planar-face replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    },
+    {
+      "space": "spherical",
+      "id": "6_96",
+      "bit": 7,
+      "operation": "rotation_up_to_reversal",
+      "source_code": "-1 2 -3 4 -5 -2 3 6 -4 1 5 -6|------|0 4 9 10",
+      "target_code": "1 -2 -3 4 -1 -5 6 2 -4 5 -6 3|------|2 3 8 12",
+      "certificate": "baseline/certificates/search/spherical_6_96_bit7.tsv",
+      "certificate_sha256": "2595cd6f99b6754abe75b3ab55b53632cee3558be5b725d9690347762b1f4fbf",
+      "replay": {
+        "mode": "independent spherical per-step planar-face replay",
+        "steps": 6,
+        "status": "verified"
+      }
+    }
+  ],
+  "trace_sha256": "311330703f38ea6d001707543b128ec44cf7186580b94b81896aa1a550a4bb71"
+}

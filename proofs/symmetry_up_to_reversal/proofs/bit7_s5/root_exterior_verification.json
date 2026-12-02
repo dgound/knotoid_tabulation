@@ -1,0 +1,15 @@
+{
+  "status": "verified",
+  "root_reran_transport": true,
+  "transport_result_sha256": "7e1a1e073027b1db7e441a66f91076acab55a0dd45992d6c2950833d8fda9367",
+  "cases": 36,
+  "total_certificate_moves": 170,
+  "new_planar_connections": 0,
+  "path_specific_move_blocked": 35,
+  "path_specific_terminal_exterior_mismatch": [
+    "5_791"
+  ],
+  "input_bindings_checked": true,
+  "execution_errors": 0,
+  "limitation": "These recorded spherical paths are not planar proofs; no inequivalence is inferred."
+}

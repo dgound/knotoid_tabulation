@@ -1,0 +1,39 @@
+{
+  "3": {
+    "classes": {
+      "1,1,1": 1,
+      "2,1": 3,
+      "3": 2
+    },
+    "group_order": 6,
+    "rank4_normalized_assignments": 648,
+    "rank4_raw_assignments": 1296
+  },
+  "4": {
+    "classes": {
+      "1,1,1,1": 1,
+      "2,1,1": 6,
+      "2,2": 3,
+      "3,1": 8,
+      "4": 6
+    },
+    "group_order": 24,
+    "rank4_normalized_assignments": 69120,
+    "rank4_raw_assignments": 331776
+  },
+  "5": {
+    "classes": {
+      "1,1,1,1,1": 1,
+      "2,1,1,1": 10,
+      "2,2,1": 15,
+      "3,1,1": 20,
+      "3,2": 20,
+      "4,1": 30,
+      "5": 24
+    },
+    "group_order": 120,
+    "rank4_normalized_assignments": 12096000,
+    "rank4_raw_assignments": 207360000
+  },
+  "argument": "Fix one reduced generator image to one representative of each conjugacy class C, enumerate the others freely, weight every conjugation-invariant record by |C|. Simultaneous conjugation bijects the assignment fibers over conjugate first images and preserves all relators, edge cycle types, and peripheral image orders. This gives counts of homomorphisms, not conjugacy classes; no centralizer division is used."
+}

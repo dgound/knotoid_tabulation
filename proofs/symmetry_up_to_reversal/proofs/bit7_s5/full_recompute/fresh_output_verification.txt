@@ -1,0 +1,13 @@
+{
+  "status": "verified",
+  "exact_full_profile_matches": 36,
+  "exact_target_permutation_matches": 36,
+  "exact_saved_target_reference_matches": 36,
+  "five_type_marginal_obstructions": 36,
+  "worked_4_80_counts": [
+    240,
+    360
+  ],
+  "disjoint_table_cases": 35,
+  "disjoint_group_count": 11
+}

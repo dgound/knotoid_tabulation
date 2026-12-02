@@ -1,0 +1,26 @@
+{
+  "positive_basecases.json": {
+    "sha256": "7bdc95d889d8317e305a87e4d6b98d98ece848e222fca57ea5565ba273492b2b",
+    "historical_source": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/theory/positive_basecases.json"
+  },
+  "closed_gauss_mirror_checks.json": {
+    "sha256": "e1e1f0c9faa7fc289ad6e1a9b37ed8e8fb0dd0375a3c398066ed901d064fda6d",
+    "historical_source": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/theory/closed_gauss_mirror_checks.json"
+  },
+  "check_closed_gauss_mirror_codes.py": {
+    "sha256": "b09dbc802efc1eb5a1dc181dc532acfa45d912f0a4f626d70a40372012b7e08a",
+    "historical_source": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/theory/check_closed_gauss_mirror_codes.py"
+  },
+  "signed_height.py": {
+    "sha256": "ca1b5b2fc654a7e846373992771095a5d68fadfa35dad72ab60b219eb7150dd5",
+    "historical_source": "/Users/dimos/Documents/GitHub/knotoid_tabulation/proofs/planar_up_to_five/primeness/vendor/tools/unresolved_obstructions/signed_height.py"
+  },
+  "planar_catalogue.tsv": {
+    "sha256": "4b71a6985dced62aec558ef7bc37c172c080e950fc86baaed8347683d33ad823",
+    "historical_source": "/Users/dimos/Documents/GitHub/knotoid_classification_code/output/manuscript_integration_20261002/figures/plane/primes_5_crossings_plane.txt"
+  },
+  "spherical_catalogue.tsv": {
+    "sha256": "21c77d579128531816b9d20c09f4855a53af56b2ae26e415beb1f35111679850",
+    "historical_source": "/Users/dimos/Documents/GitHub/knotoid_classification_code/output/manuscript_integration_20261002/figures/sphere/primes_6_crossings_sphere_with_external_region.txt"
+  }
+}

@@ -1,0 +1,1671 @@
+{
+  "schema": "independent-hgraph36-source-exterior-presentation-audit-v1",
+  "case_count": 36,
+  "all36_error_count": 0,
+  "inputs": {
+    "root_input": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/saved_representatives_remaining36/root_input_verification.json",
+    "root_input_sha256": "dbd328f95fe6078ff667620137b3ffee3f8d10f266f4d906a281beb667aa0873",
+    "cases36": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/cases36.json",
+    "cases36_sha256": "9b0248b55acec78148d80cd8df423766f6be063746e01993b39ea4be444841df",
+    "s3_batch": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/resolution_37/structure/hgraph_s3_batch.json",
+    "s3_batch_sha256": "1922aa8e0e757e9422ae6d5c45a98307328ecb18743f65560b154b9d55f60995",
+    "rotation_diagnostic": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/resolution_37/structure/hgraph_rotation_diagnostic.json",
+    "rotation_diagnostic_sha256": "498c0d6d762b46665f39a7522ddd9dde0e84612c29e20dc1065d4562d55268c6",
+    "residuals": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/resolution_37/w1/planar_residuals.jsonl",
+    "residuals_sha256": "02a5b9e7f5ec52846ec12eeece6b12f1c5ea0c10a9f370c7e1148287b26a96d1",
+    "catalogue": "/Users/dimos/Documents/GitHub/knotoid_classification_code/output/manuscript_integration_20261002/figures/plane/primes_5_crossings_plane.txt",
+    "catalogue_sha256": "4b71a6985dced62aec558ef7bc37c172c080e950fc86baaed8347683d33ad823"
+  },
+  "method": "Independently parse exact signed Gauss code and original exterior, verify source against residual snapshot and authoritative catalogue, reconstruct the dual routes using Diagram half-edge faces, verify that saved H zero edge restricts exactly to the pinned source visits, the saved crossing-sign prefix matches the source, reconstruct the H ribbon graph from saved edge words/signs/vertex rotation choices and independently validate genus zero plus the merged exterior boundary, and reconstruct Wirtinger plus three vertex relators from the saved directed words. It does not independently regenerate each auxiliary-crossing insertion from event data. Existing normalized S5 files are compared when present.",
+  "errors": [],
+  "records": [
+    {
+      "id": "4_80",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,2,-2,-3,4,1,3,-4|--++|2",
+      "source_exterior": [
+        2
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          6,
+          2
+        ],
+        "head_to_exterior": [
+          6,
+          2
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 3,
+        "faces": 5,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 16,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "presentation_generator_count": 17,
+      "presentation_relator_count": 15,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "4_86",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,2,-2,3,-4,1,-3,4|----|2",
+      "source_exterior": [
+        2
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          6,
+          2
+        ],
+        "head_to_exterior": [
+          6,
+          2
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 3,
+        "faces": 5,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 16,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "presentation_generator_count": 17,
+      "presentation_relator_count": 15,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "4_87",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,2,-2,3,-4,1,-3,4|-+--|2",
+      "source_exterior": [
+        2
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          5,
+          2
+        ],
+        "head_to_exterior": [
+          5,
+          2
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 3,
+        "faces": 5,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 16,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "presentation_generator_count": 17,
+      "presentation_relator_count": 15,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_218",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,-2,3,1,-4,-3,5,-5,2,4|-----|7",
+      "source_exterior": [
+        7
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          3,
+          7
+        ],
+        "head_to_exterior": [
+          3,
+          7
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 5,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "presentation_generator_count": 18,
+      "presentation_relator_count": 16,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_219",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,-2,3,1,-4,-3,5,-5,2,4|----+|7",
+      "source_exterior": [
+        7
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          3,
+          6,
+          7
+        ],
+        "head_to_exterior": [
+          3,
+          6,
+          7
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 5,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 22,
+        "plus_tail": 3,
+        "plus_head": 3,
+        "minus_tail": 3,
+        "minus_head": 3
+      },
+      "presentation_generator_count": 22,
+      "presentation_relator_count": 20,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_230",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,-2,3,1,4,-3,-5,5,2,-4|---++|7",
+      "source_exterior": [
+        7
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          3,
+          7
+        ],
+        "head_to_exterior": [
+          3,
+          7
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 5,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "presentation_generator_count": 18,
+      "presentation_relator_count": 16,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_269",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,-2,3,-3,2,-4,5,1,4,-5|-+-++|3",
+      "source_exterior": [
+        3
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          8,
+          2,
+          3
+        ],
+        "head_to_exterior": [
+          8,
+          2,
+          3
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 4,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 22,
+        "plus_tail": 3,
+        "plus_head": 3,
+        "minus_tail": 3,
+        "minus_head": 3
+      },
+      "presentation_generator_count": 22,
+      "presentation_relator_count": 20,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_279",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,-2,3,-3,2,4,-5,1,-4,5|-+---|3",
+      "source_exterior": [
+        3
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          8,
+          2,
+          3
+        ],
+        "head_to_exterior": [
+          8,
+          2,
+          3
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 4,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 22,
+        "plus_tail": 3,
+        "plus_head": 3,
+        "minus_tail": 3,
+        "minus_head": 3
+      },
+      "presentation_generator_count": 22,
+      "presentation_relator_count": 20,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_280",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,-2,3,-3,2,4,-5,1,-4,5|-++--|3",
+      "source_exterior": [
+        3
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          8,
+          3
+        ],
+        "head_to_exterior": [
+          8,
+          3
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 4,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "presentation_generator_count": 18,
+      "presentation_relator_count": 16,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_412",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,-2,3,4,2,-3,-5,5,-4,1|-++--|7",
+      "source_exterior": [
+        7
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          1,
+          3,
+          7
+        ],
+        "head_to_exterior": [
+          1,
+          3,
+          7
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 5,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 22,
+        "plus_tail": 3,
+        "plus_head": 3,
+        "minus_tail": 3,
+        "minus_head": 3
+      },
+      "presentation_generator_count": 22,
+      "presentation_relator_count": 20,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_487",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,2,-2,-3,4,1,5,-4,3,-5|----+|2",
+      "source_exterior": [
+        2
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          6,
+          2
+        ],
+        "head_to_exterior": [
+          6,
+          2
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 3,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "presentation_generator_count": 18,
+      "presentation_relator_count": 16,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_488",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,2,-2,-3,4,1,5,-4,3,-5|-+--+|2",
+      "source_exterior": [
+        2
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          5,
+          2
+        ],
+        "head_to_exterior": [
+          5,
+          2
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 3,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "presentation_generator_count": 18,
+      "presentation_relator_count": 16,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_505",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,2,-2,3,-4,1,-5,4,-3,5|--++-|2",
+      "source_exterior": [
+        2
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          6,
+          2
+        ],
+        "head_to_exterior": [
+          6,
+          2
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 3,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "presentation_generator_count": 18,
+      "presentation_relator_count": 16,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_506",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,2,-2,3,-4,1,-5,4,-3,5|-+++-|2",
+      "source_exterior": [
+        2
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          5,
+          2
+        ],
+        "head_to_exterior": [
+          5,
+          2
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 3,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "presentation_generator_count": 18,
+      "presentation_relator_count": 16,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_529",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,2,-3,1,-2,4,-5,5,-4,3|-----|7",
+      "source_exterior": [
+        7
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          2,
+          7
+        ],
+        "head_to_exterior": [
+          2,
+          7
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 5,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "presentation_generator_count": 18,
+      "presentation_relator_count": 16,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_530",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,2,-3,1,-2,4,-5,5,-4,3|----+|7",
+      "source_exterior": [
+        7
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          2,
+          6,
+          7
+        ],
+        "head_to_exterior": [
+          2,
+          6,
+          7
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 5,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 22,
+        "plus_tail": 3,
+        "plus_head": 3,
+        "minus_tail": 3,
+        "minus_head": 3
+      },
+      "presentation_generator_count": 22,
+      "presentation_relator_count": 20,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_531",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,2,-3,1,-2,4,-5,5,-4,3|---+-|7",
+      "source_exterior": [
+        7
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          3,
+          6,
+          7
+        ],
+        "head_to_exterior": [
+          3,
+          6,
+          7
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 5,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 22,
+        "plus_tail": 3,
+        "plus_head": 3,
+        "minus_tail": 3,
+        "minus_head": 3
+      },
+      "presentation_generator_count": 22,
+      "presentation_relator_count": 20,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_532",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,2,-3,1,-2,4,-5,5,-4,3|---++|7",
+      "source_exterior": [
+        7
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          3,
+          7
+        ],
+        "head_to_exterior": [
+          3,
+          7
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 5,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "presentation_generator_count": 18,
+      "presentation_relator_count": 16,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_533",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,2,-3,1,-2,4,5,-5,-4,3|-----|7",
+      "source_exterior": [
+        7
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          2,
+          6,
+          7
+        ],
+        "head_to_exterior": [
+          2,
+          6,
+          7
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 5,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 22,
+        "plus_tail": 3,
+        "plus_head": 3,
+        "minus_tail": 3,
+        "minus_head": 3
+      },
+      "presentation_generator_count": 22,
+      "presentation_relator_count": 20,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_534",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,2,-3,1,-2,4,5,-5,-4,3|---++|7",
+      "source_exterior": [
+        7
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          3,
+          6,
+          7
+        ],
+        "head_to_exterior": [
+          3,
+          6,
+          7
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 5,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 22,
+        "plus_tail": 3,
+        "plus_head": 3,
+        "minus_tail": 3,
+        "minus_head": 3
+      },
+      "presentation_generator_count": 22,
+      "presentation_relator_count": 20,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_542",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,2,-3,1,-4,3,-5,5,-2,4|-++-+|7",
+      "source_exterior": [
+        7
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          3,
+          7
+        ],
+        "head_to_exterior": [
+          3,
+          7
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 5,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "presentation_generator_count": 18,
+      "presentation_relator_count": 16,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_562",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,2,-3,1,-4,5,-2,3,-5,4|-----|2,7",
+      "source_exterior": [
+        2,
+        7
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          3,
+          7
+        ],
+        "head_to_exterior": [
+          3,
+          7
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 4,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "presentation_generator_count": 18,
+      "presentation_relator_count": 16,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_564",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,2,-3,1,-4,5,-2,3,-5,4|-----|2,6,8",
+      "source_exterior": [
+        2,
+        6,
+        8
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          8
+        ],
+        "head_to_exterior": [
+          8
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 3,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 14,
+        "plus_tail": 1,
+        "plus_head": 1,
+        "minus_tail": 1,
+        "minus_head": 1
+      },
+      "presentation_generator_count": 14,
+      "presentation_relator_count": 12,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_594",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,2,-3,1,4,-5,-2,3,5,-4|---++|2,6,8",
+      "source_exterior": [
+        2,
+        6,
+        8
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          8
+        ],
+        "head_to_exterior": [
+          8
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 3,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 14,
+        "plus_tail": 1,
+        "plus_head": 1,
+        "minus_tail": 1,
+        "minus_head": 1
+      },
+      "presentation_generator_count": 14,
+      "presentation_relator_count": 12,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_633",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,2,-3,3,-2,-4,5,1,4,-5|---++|3",
+      "source_exterior": [
+        3
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          8,
+          3
+        ],
+        "head_to_exterior": [
+          8,
+          3
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 4,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "presentation_generator_count": 18,
+      "presentation_relator_count": 16,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_634",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,2,-3,3,-2,-4,5,1,4,-5|--+++|3",
+      "source_exterior": [
+        3
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          8,
+          2,
+          3
+        ],
+        "head_to_exterior": [
+          8,
+          2,
+          3
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 4,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 22,
+        "plus_tail": 3,
+        "plus_head": 3,
+        "minus_tail": 3,
+        "minus_head": 3
+      },
+      "presentation_generator_count": 22,
+      "presentation_relator_count": 20,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_635",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,2,-3,3,-2,-4,5,1,4,-5|-+-++|3",
+      "source_exterior": [
+        3
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          7,
+          2,
+          3
+        ],
+        "head_to_exterior": [
+          7,
+          2,
+          3
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 4,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 22,
+        "plus_tail": 3,
+        "plus_head": 3,
+        "minus_tail": 3,
+        "minus_head": 3
+      },
+      "presentation_generator_count": 22,
+      "presentation_relator_count": 20,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_655",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,2,-3,3,-4,5,-2,4,-5,1|-----|3",
+      "source_exterior": [
+        3
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          1,
+          7,
+          3
+        ],
+        "head_to_exterior": [
+          1,
+          7,
+          3
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 4,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 22,
+        "plus_tail": 3,
+        "plus_head": 3,
+        "minus_tail": 3,
+        "minus_head": 3
+      },
+      "presentation_generator_count": 22,
+      "presentation_relator_count": 20,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_656",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,2,-3,3,-4,5,-2,4,-5,1|--+--|3",
+      "source_exterior": [
+        3
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          6,
+          3
+        ],
+        "head_to_exterior": [
+          6,
+          3
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 4,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "presentation_generator_count": 18,
+      "presentation_relator_count": 16,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_657",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,2,-3,3,-4,5,-2,4,-5,1|-+-++|3",
+      "source_exterior": [
+        3
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          1,
+          6,
+          3
+        ],
+        "head_to_exterior": [
+          1,
+          6,
+          3
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 4,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 22,
+        "plus_tail": 3,
+        "plus_head": 3,
+        "minus_tail": 3,
+        "minus_head": 3
+      },
+      "presentation_generator_count": 22,
+      "presentation_relator_count": 20,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_658",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,2,-3,3,-4,5,-2,4,-5,1|-++++|3",
+      "source_exterior": [
+        3
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          7,
+          3
+        ],
+        "head_to_exterior": [
+          7,
+          3
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 4,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "presentation_generator_count": 18,
+      "presentation_relator_count": 16,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_662",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,2,-3,3,4,1,-5,-4,-2,5|-+---|3",
+      "source_exterior": [
+        3
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          5,
+          8,
+          3
+        ],
+        "head_to_exterior": [
+          5,
+          8,
+          3
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 5,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 22,
+        "plus_tail": 3,
+        "plus_head": 3,
+        "minus_tail": 3,
+        "minus_head": 3
+      },
+      "presentation_generator_count": 22,
+      "presentation_relator_count": 20,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_791",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,2,-3,4,-5,1,-2,3,-4,5|-----|2,7",
+      "source_exterior": [
+        2,
+        7
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          2
+        ],
+        "head_to_exterior": [
+          2
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 3,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 14,
+        "plus_tail": 1,
+        "plus_head": 1,
+        "minus_tail": 1,
+        "minus_head": 1
+      },
+      "presentation_generator_count": 14,
+      "presentation_relator_count": 12,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_854",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,2,-3,4,-5,5,-2,1,-4,3|--++-|5",
+      "source_exterior": [
+        5
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          8,
+          5
+        ],
+        "head_to_exterior": [
+          8,
+          5
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 5,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "presentation_generator_count": 18,
+      "presentation_relator_count": 16,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_915",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,2,3,1,-2,-4,-5,5,4,-3|--+++|7",
+      "source_exterior": [
+        7
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          2,
+          6,
+          7
+        ],
+        "head_to_exterior": [
+          2,
+          6,
+          7
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 5,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 22,
+        "plus_tail": 3,
+        "plus_head": 3,
+        "minus_tail": 3,
+        "minus_head": 3
+      },
+      "presentation_generator_count": 22,
+      "presentation_relator_count": 20,
+      "normalized_spec_checked": true
+    },
+    {
+      "id": "5_930",
+      "checks": {
+        "cases36_exact_source_target": true,
+        "residual_source_exact": true,
+        "catalog_source_exact": true,
+        "source_exterior_exact": true,
+        "dual_paths_recomputed": true,
+        "events_recomputed": true,
+        "H_zero_word_restricts_to_source": true,
+        "H_crossing_signs_begin_with_source": true,
+        "H_embedding_genuszero_exterior": true,
+        "relators_independently_rebuilt": true,
+        "s5_normalized_spec_matches_independent_relators": true
+      },
+      "source_code": "-1,2,3,-4,-5,5,-2,1,4,-3|-----|5",
+      "source_exterior": [
+        5
+      ],
+      "recomputed_route": {
+        "tail_to_exterior": [
+          8,
+          5
+        ],
+        "head_to_exterior": [
+          8,
+          5
+        ],
+        "tail_face": 0,
+        "head_face": 0,
+        "exterior_face": 5,
+        "faces": 6,
+        "euler": 2
+      },
+      "edge_word_lengths": {
+        "zero": 18,
+        "plus_tail": 2,
+        "plus_head": 2,
+        "minus_tail": 2,
+        "minus_head": 2
+      },
+      "presentation_generator_count": 18,
+      "presentation_relator_count": 16,
+      "normalized_spec_checked": true
+    }
+  ]
+}

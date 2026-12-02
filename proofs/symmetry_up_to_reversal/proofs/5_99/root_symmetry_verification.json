@@ -1,0 +1,44 @@
+{
+  "conclusion": "5_99 is rotatable up to reversal: K is R-equivalent to D and D = reverse(rotation(D)).",
+  "historical_label_writer": "not recovered; this validates the symmetry independently using saved recent paths",
+  "source": "-1,-2,2,3,-4,1,-5,4,-3,5|--++-|2",
+  "fixed_diagram": "-1,-2,-3,4,-5,-6,2,5,-4,3,6,1|--+++-|2,6,10",
+  "reverse_rotation_image": "-1,-2,-3,4,-5,-6,2,5,-4,3,6,1|--+++-|2,6,10",
+  "crossing_relabeling_after_reverse_rotation": {
+    "1": 1,
+    "6": 2,
+    "3": 3,
+    "4": 4,
+    "5": 5,
+    "2": 6
+  },
+  "path_length": 59,
+  "all_saved_parent_nodes_checked": 60,
+  "path_max_crossings": 9,
+  "checkpoint_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/resolution_37/search/benchmarks/pilot_cap9_500000_baseline/planar_5_99_rotation_up_to_reversal_bit7.checkpoint",
+  "checkpoint_sha256": "65aeb86faed7496a26d17beae2220a4452d1e89c35d70cccc605be42ef026be0",
+  "certificate_sha256": "b468b0af42c82fe6e2ce5af8add094c614b304ba0783b0305cf14bcade96d6d4",
+  "manifest_sha256": "6f73872afe11c250649944f5458b8d43176689a59ee2f10f8594041b2f887f7b",
+  "verifier_binary_sha256": "78a6be1ece1dad55e3ff951e2c0821b12ffc6dce0d366404f15236a9610885e4",
+  "root_replay_stdout": "verified-oriented-v1\tsaved_fixed_point_depth59_candidate\tidentity\t59",
+  "exact_fixed_code_equality": true,
+  "proof": "K ~ D = reverse(rotation(D)) ~ reverse(rotation(K)); involutions carry Reidemeister moves to Reidemeister moves.",
+  "manuscript_unchanged": {
+    "knotoid_class.tex": true,
+    "knotoid_class.pdf": true,
+    "proofs_calculations.tex": true
+  },
+  "source_audit": "source code exact-match to historical catalog row287190 verified in prior root archive audit",
+  "independent_python_face_replay": {
+    "root_reran": true,
+    "direction": "D to K",
+    "steps": 59,
+    "verified": 1,
+    "failed": 0,
+    "inconclusive": 0,
+    "verifier": "/Users/dimos/Documents/GitHub/knotoid_classification_code/tools/gauss_rules/verify.py",
+    "verifier_sha256": "ac5b265d9ce45a265c765e7a64171850de7186a7c4b3738365ab7f15111723ad",
+    "input_sha256": "1a399a8609d8532563105369896eab1ad93eb885f3af4348dc4e91242109db30",
+    "report": "checkpoint_states/fixed_point_depth59_independent_verification.json"
+  }
+}

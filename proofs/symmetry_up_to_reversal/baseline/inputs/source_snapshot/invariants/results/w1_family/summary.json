@@ -1,0 +1,6774 @@
+{
+  "schema": "w1-shadow-family-screen-v1",
+  "status": "provisional until independent local-move/theory review",
+  "family": {
+    "field_primes": [
+      3,
+      5,
+      7,
+      11,
+      13
+    ],
+    "under_positive": "a+1",
+    "over_positive": "2a-b+1",
+    "under_negative": "a-1",
+    "over_negative": "2a-b-1",
+    "region_relation": "left_face+right_face=arc_color"
+  },
+  "interpretation": "Necessary-invariant obstructions only; equal profiles are UNKNOWN. Results are not consumed as candidate exclusions until move/theory review passes.",
+  "cross_checks": {
+    "q3_matches_existing_profiles": "asserted for every transformed screened record",
+    "direct_small_field_exhaustive": {
+      "checked_case_count": 440,
+      "max_full_solution_dimension": 2,
+      "cases": [
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 3,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 3,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 3,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 3,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 3,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 3,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 3,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 3,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 5,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 5,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 5,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 5,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 5,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 5,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 5,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 5,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 7,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 7,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 7,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 7,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 7,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 7,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 7,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 7,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 11,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 11,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 11,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 11,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 11,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 11,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 11,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 11,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 13,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 13,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 13,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 13,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 13,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 13,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 13,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "1_1",
+          "p": 13,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 3,
+          "bit": 0,
+          "solution_dimension": 0
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 3,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 3,
+          "bit": 2,
+          "solution_dimension": 0
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 3,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 3,
+          "bit": 4,
+          "solution_dimension": 0
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 3,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 3,
+          "bit": 6,
+          "solution_dimension": 0
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 3,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 5,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 5,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 5,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 5,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 5,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 5,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 5,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 5,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 7,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 7,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 7,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 7,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 7,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 7,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 7,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 7,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 11,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 11,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 11,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 11,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 11,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 11,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 11,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 11,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 13,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 13,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 13,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 13,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 13,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 13,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 13,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_1",
+          "p": 13,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 3,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 3,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 3,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 3,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 3,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 3,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 3,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 3,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 5,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 5,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 5,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 5,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 5,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 5,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 5,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 5,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 7,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 7,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 7,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 7,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 7,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 7,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 7,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 7,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 11,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 11,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 11,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 11,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 11,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 11,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 11,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 11,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 13,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 13,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 13,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 13,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 13,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 13,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 13,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_2",
+          "p": 13,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 3,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 3,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 3,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 3,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 3,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 3,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 3,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 3,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 5,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 5,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 5,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 5,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 5,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 5,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 5,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 5,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 7,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 7,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 7,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 7,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 7,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 7,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 7,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 7,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 11,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 11,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 11,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 11,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 11,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 11,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 11,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 11,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 13,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 13,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 13,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 13,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 13,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 13,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 13,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_3",
+          "p": 13,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 3,
+          "bit": 0,
+          "solution_dimension": 0
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 3,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 3,
+          "bit": 2,
+          "solution_dimension": 0
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 3,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 3,
+          "bit": 4,
+          "solution_dimension": 0
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 3,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 3,
+          "bit": 6,
+          "solution_dimension": 0
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 3,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 5,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 5,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 5,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 5,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 5,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 5,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 5,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 5,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 7,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 7,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 7,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 7,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 7,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 7,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 7,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 7,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 11,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 11,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 11,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 11,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 11,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 11,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 11,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 11,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 13,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 13,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 13,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 13,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 13,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 13,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 13,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_4",
+          "p": 13,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 3,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 3,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 3,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 3,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 3,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 3,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 3,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 3,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 5,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 5,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 5,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 5,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 5,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 5,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 5,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 5,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 7,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 7,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 7,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 7,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 7,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 7,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 7,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 7,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 11,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 11,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 11,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 11,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 11,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 11,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 11,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 11,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 13,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 13,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 13,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 13,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 13,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 13,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 13,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_5",
+          "p": 13,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 3,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 3,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 3,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 3,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 3,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 3,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 3,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 3,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 5,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 5,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 5,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 5,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 5,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 5,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 5,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 5,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 7,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 7,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 7,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 7,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 7,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 7,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 7,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 7,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 11,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 11,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 11,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 11,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 11,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 11,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 11,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 11,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 13,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 13,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 13,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 13,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 13,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 13,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 13,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "2_6",
+          "p": 13,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 3,
+          "bit": 0,
+          "solution_dimension": 2
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 3,
+          "bit": 1,
+          "solution_dimension": 2
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 3,
+          "bit": 2,
+          "solution_dimension": 2
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 3,
+          "bit": 3,
+          "solution_dimension": 2
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 3,
+          "bit": 4,
+          "solution_dimension": 2
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 3,
+          "bit": 5,
+          "solution_dimension": 2
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 3,
+          "bit": 6,
+          "solution_dimension": 2
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 3,
+          "bit": 7,
+          "solution_dimension": 2
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 5,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 5,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 5,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 5,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 5,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 5,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 5,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 5,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 7,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 7,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 7,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 7,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 7,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 7,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 7,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 7,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 11,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 11,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 11,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 11,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 11,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 11,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 11,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 11,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 13,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 13,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 13,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 13,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 13,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 13,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 13,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "planar",
+          "id": "3_1",
+          "p": 13,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 3,
+          "bit": 0,
+          "solution_dimension": 0
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 3,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 3,
+          "bit": 2,
+          "solution_dimension": 0
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 3,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 3,
+          "bit": 4,
+          "solution_dimension": 0
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 3,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 3,
+          "bit": 6,
+          "solution_dimension": 0
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 3,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 5,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 5,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 5,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 5,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 5,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 5,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 5,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 5,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 7,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 7,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 7,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 7,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 7,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 7,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 7,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 7,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 11,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 11,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 11,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 11,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 11,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 11,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 11,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 11,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 13,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 13,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 13,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 13,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 13,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 13,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 13,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "2_1",
+          "p": 13,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 3,
+          "bit": 0,
+          "solution_dimension": 2
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 3,
+          "bit": 1,
+          "solution_dimension": 2
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 3,
+          "bit": 2,
+          "solution_dimension": 2
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 3,
+          "bit": 3,
+          "solution_dimension": 2
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 3,
+          "bit": 4,
+          "solution_dimension": 2
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 3,
+          "bit": 5,
+          "solution_dimension": 2
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 3,
+          "bit": 6,
+          "solution_dimension": 2
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 3,
+          "bit": 7,
+          "solution_dimension": 2
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 5,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 5,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 5,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 5,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 5,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 5,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 5,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 5,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 7,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 7,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 7,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 7,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 7,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 7,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 7,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 7,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 11,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 11,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 11,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 11,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 11,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 11,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 11,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 11,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 13,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 13,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 13,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 13,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 13,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 13,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 13,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_1",
+          "p": 13,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 3,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 3,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 3,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 3,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 3,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 3,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 3,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 3,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 5,
+          "bit": 0,
+          "solution_dimension": 0
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 5,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 5,
+          "bit": 2,
+          "solution_dimension": 0
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 5,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 5,
+          "bit": 4,
+          "solution_dimension": 0
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 5,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 5,
+          "bit": 6,
+          "solution_dimension": 0
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 5,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 7,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 7,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 7,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 7,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 7,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 7,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 7,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 7,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 11,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 11,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 11,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 11,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 11,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 11,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 11,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 11,
+          "bit": 7,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 13,
+          "bit": 0,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 13,
+          "bit": 1,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 13,
+          "bit": 2,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 13,
+          "bit": 3,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 13,
+          "bit": 4,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 13,
+          "bit": 5,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 13,
+          "bit": 6,
+          "solution_dimension": 1
+        },
+        {
+          "dataset": "spherical",
+          "id": "3_2",
+          "p": 13,
+          "bit": 7,
+          "solution_dimension": 1
+        }
+      ]
+    },
+    "move_sanity": {
+      "fixture_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/spherical_reproduction_20261130/move_audit/sphere-move-audit.tsv",
+      "fixture_sha256": "03f7a386c274a7ff78ea532419ae7a0f98d7e1de00959e0ec1fe871a9d9e3797",
+      "case_count": 50,
+      "all_match": true,
+      "cases": [
+        {
+          "fixture": "planar_r1",
+          "move": "R1",
+          "p": 3,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                1,
+                1
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 3
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                1,
+                1
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 3
+          }
+        },
+        {
+          "fixture": "planar_r1",
+          "move": "R1",
+          "p": 5,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                1,
+                1
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 3
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                1,
+                1
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 3
+          }
+        },
+        {
+          "fixture": "planar_r1",
+          "move": "R1",
+          "p": 7,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                1,
+                1
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 3
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                1,
+                1
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 3
+          }
+        },
+        {
+          "fixture": "planar_r1",
+          "move": "R1",
+          "p": 11,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                1,
+                1
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 3
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                1,
+                1
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 3
+          }
+        },
+        {
+          "fixture": "planar_r1",
+          "move": "R1",
+          "p": 13,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                1,
+                1
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 3
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                1,
+                1
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 3
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "AddR1",
+          "move_data": "AddR1 { arc: 0, sign: -1, over: 0 }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            -1,
+            1,
+            -2,
+            -3,
+            -4,
+            2,
+            3,
+            4
+          ],
+          "target_signs": "-+-+",
+          "p": 3,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "AddR1",
+          "move_data": "AddR1 { arc: 0, sign: -1, over: 0 }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            -1,
+            1,
+            -2,
+            -3,
+            -4,
+            2,
+            3,
+            4
+          ],
+          "target_signs": "-+-+",
+          "p": 5,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "AddR1",
+          "move_data": "AddR1 { arc: 0, sign: -1, over: 0 }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            -1,
+            1,
+            -2,
+            -3,
+            -4,
+            2,
+            3,
+            4
+          ],
+          "target_signs": "-+-+",
+          "p": 7,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "AddR1",
+          "move_data": "AddR1 { arc: 0, sign: -1, over: 0 }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            -1,
+            1,
+            -2,
+            -3,
+            -4,
+            2,
+            3,
+            4
+          ],
+          "target_signs": "-+-+",
+          "p": 11,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "AddR1",
+          "move_data": "AddR1 { arc: 0, sign: -1, over: 0 }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            -1,
+            1,
+            -2,
+            -3,
+            -4,
+            2,
+            3,
+            4
+          ],
+          "target_signs": "-+-+",
+          "p": 13,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "AddR1",
+          "move_data": "AddR1 { arc: 0, sign: -1, over: 1 }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            1,
+            -1,
+            -2,
+            -3,
+            -4,
+            2,
+            3,
+            4
+          ],
+          "target_signs": "-+-+",
+          "p": 3,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "AddR1",
+          "move_data": "AddR1 { arc: 0, sign: -1, over: 1 }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            1,
+            -1,
+            -2,
+            -3,
+            -4,
+            2,
+            3,
+            4
+          ],
+          "target_signs": "-+-+",
+          "p": 5,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "AddR1",
+          "move_data": "AddR1 { arc: 0, sign: -1, over: 1 }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            1,
+            -1,
+            -2,
+            -3,
+            -4,
+            2,
+            3,
+            4
+          ],
+          "target_signs": "-+-+",
+          "p": 7,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "AddR1",
+          "move_data": "AddR1 { arc: 0, sign: -1, over: 1 }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            1,
+            -1,
+            -2,
+            -3,
+            -4,
+            2,
+            3,
+            4
+          ],
+          "target_signs": "-+-+",
+          "p": 11,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "AddR1",
+          "move_data": "AddR1 { arc: 0, sign: -1, over: 1 }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            1,
+            -1,
+            -2,
+            -3,
+            -4,
+            2,
+            3,
+            4
+          ],
+          "target_signs": "-+-+",
+          "p": 13,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "AddR1",
+          "move_data": "AddR1 { arc: 0, sign: 1, over: 0 }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            -1,
+            1,
+            -2,
+            -3,
+            -4,
+            2,
+            3,
+            4
+          ],
+          "target_signs": "++-+",
+          "p": 3,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "AddR1",
+          "move_data": "AddR1 { arc: 0, sign: 1, over: 0 }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            -1,
+            1,
+            -2,
+            -3,
+            -4,
+            2,
+            3,
+            4
+          ],
+          "target_signs": "++-+",
+          "p": 5,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "AddR1",
+          "move_data": "AddR1 { arc: 0, sign: 1, over: 0 }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            -1,
+            1,
+            -2,
+            -3,
+            -4,
+            2,
+            3,
+            4
+          ],
+          "target_signs": "++-+",
+          "p": 7,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "AddR1",
+          "move_data": "AddR1 { arc: 0, sign: 1, over: 0 }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            -1,
+            1,
+            -2,
+            -3,
+            -4,
+            2,
+            3,
+            4
+          ],
+          "target_signs": "++-+",
+          "p": 11,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "AddR1",
+          "move_data": "AddR1 { arc: 0, sign: 1, over: 0 }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            -1,
+            1,
+            -2,
+            -3,
+            -4,
+            2,
+            3,
+            4
+          ],
+          "target_signs": "++-+",
+          "p": 13,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "AddR2",
+          "move_data": "AddR2 { a: (0, -1), b: (0, 1), over: 0, region: 0 }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            -1,
+            -2,
+            1,
+            2,
+            -3,
+            -4,
+            -5,
+            3,
+            4,
+            5
+          ],
+          "target_signs": "+-+-+",
+          "p": 3,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "AddR2",
+          "move_data": "AddR2 { a: (0, -1), b: (0, 1), over: 0, region: 0 }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            -1,
+            -2,
+            1,
+            2,
+            -3,
+            -4,
+            -5,
+            3,
+            4,
+            5
+          ],
+          "target_signs": "+-+-+",
+          "p": 5,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "AddR2",
+          "move_data": "AddR2 { a: (0, -1), b: (0, 1), over: 0, region: 0 }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            -1,
+            -2,
+            1,
+            2,
+            -3,
+            -4,
+            -5,
+            3,
+            4,
+            5
+          ],
+          "target_signs": "+-+-+",
+          "p": 7,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "AddR2",
+          "move_data": "AddR2 { a: (0, -1), b: (0, 1), over: 0, region: 0 }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            -1,
+            -2,
+            1,
+            2,
+            -3,
+            -4,
+            -5,
+            3,
+            4,
+            5
+          ],
+          "target_signs": "+-+-+",
+          "p": 11,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "AddR2",
+          "move_data": "AddR2 { a: (0, -1), b: (0, 1), over: 0, region: 0 }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            -1,
+            -2,
+            1,
+            2,
+            -3,
+            -4,
+            -5,
+            3,
+            4,
+            5
+          ],
+          "target_signs": "+-+-+",
+          "p": 13,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "AddR2",
+          "move_data": "AddR2 { a: (0, -1), b: (0, 1), over: 0, region: 1 }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            -1,
+            -2,
+            1,
+            2,
+            -3,
+            -4,
+            -5,
+            3,
+            4,
+            5
+          ],
+          "target_signs": "+-+-+",
+          "p": 3,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "AddR2",
+          "move_data": "AddR2 { a: (0, -1), b: (0, 1), over: 0, region: 1 }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            -1,
+            -2,
+            1,
+            2,
+            -3,
+            -4,
+            -5,
+            3,
+            4,
+            5
+          ],
+          "target_signs": "+-+-+",
+          "p": 5,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "AddR2",
+          "move_data": "AddR2 { a: (0, -1), b: (0, 1), over: 0, region: 1 }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            -1,
+            -2,
+            1,
+            2,
+            -3,
+            -4,
+            -5,
+            3,
+            4,
+            5
+          ],
+          "target_signs": "+-+-+",
+          "p": 7,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "AddR2",
+          "move_data": "AddR2 { a: (0, -1), b: (0, 1), over: 0, region: 1 }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            -1,
+            -2,
+            1,
+            2,
+            -3,
+            -4,
+            -5,
+            3,
+            4,
+            5
+          ],
+          "target_signs": "+-+-+",
+          "p": 11,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "AddR2",
+          "move_data": "AddR2 { a: (0, -1), b: (0, 1), over: 0, region: 1 }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            -1,
+            -2,
+            1,
+            2,
+            -3,
+            -4,
+            -5,
+            3,
+            4,
+            5
+          ],
+          "target_signs": "+-+-+",
+          "p": 13,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "AddR2",
+          "move_data": "AddR2 { a: (0, -1), b: (0, 1), over: 1, region: 0 }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            1,
+            2,
+            -1,
+            -2,
+            -3,
+            -4,
+            -5,
+            3,
+            4,
+            5
+          ],
+          "target_signs": "-++-+",
+          "p": 3,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "AddR2",
+          "move_data": "AddR2 { a: (0, -1), b: (0, 1), over: 1, region: 0 }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            1,
+            2,
+            -1,
+            -2,
+            -3,
+            -4,
+            -5,
+            3,
+            4,
+            5
+          ],
+          "target_signs": "-++-+",
+          "p": 5,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "AddR2",
+          "move_data": "AddR2 { a: (0, -1), b: (0, 1), over: 1, region: 0 }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            1,
+            2,
+            -1,
+            -2,
+            -3,
+            -4,
+            -5,
+            3,
+            4,
+            5
+          ],
+          "target_signs": "-++-+",
+          "p": 7,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "AddR2",
+          "move_data": "AddR2 { a: (0, -1), b: (0, 1), over: 1, region: 0 }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            1,
+            2,
+            -1,
+            -2,
+            -3,
+            -4,
+            -5,
+            3,
+            4,
+            5
+          ],
+          "target_signs": "-++-+",
+          "p": 11,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "AddR2",
+          "move_data": "AddR2 { a: (0, -1), b: (0, 1), over: 1, region: 0 }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            1,
+            2,
+            -1,
+            -2,
+            -3,
+            -4,
+            -5,
+            3,
+            4,
+            5
+          ],
+          "target_signs": "-++-+",
+          "p": 13,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "R3",
+          "move_data": "R3 { where_: [[-1, -2], [-3, 1], [2, 3]], triangle: [(1, -1), (3, -1), (5, -1)] }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            -1,
+            -2,
+            2,
+            -3,
+            3,
+            1
+          ],
+          "target_signs": "-++",
+          "p": 3,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "R3",
+          "move_data": "R3 { where_: [[-1, -2], [-3, 1], [2, 3]], triangle: [(1, -1), (3, -1), (5, -1)] }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            -1,
+            -2,
+            2,
+            -3,
+            3,
+            1
+          ],
+          "target_signs": "-++",
+          "p": 5,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "R3",
+          "move_data": "R3 { where_: [[-1, -2], [-3, 1], [2, 3]], triangle: [(1, -1), (3, -1), (5, -1)] }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            -1,
+            -2,
+            2,
+            -3,
+            3,
+            1
+          ],
+          "target_signs": "-++",
+          "p": 7,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "R3",
+          "move_data": "R3 { where_: [[-1, -2], [-3, 1], [2, 3]], triangle: [(1, -1), (3, -1), (5, -1)] }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            -1,
+            -2,
+            2,
+            -3,
+            3,
+            1
+          ],
+          "target_signs": "-++",
+          "p": 11,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "R3",
+          "move_data": "R3 { where_: [[-1, -2], [-3, 1], [2, 3]], triangle: [(1, -1), (3, -1), (5, -1)] }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "+-+",
+          "target_visits": [
+            -1,
+            -2,
+            2,
+            -3,
+            3,
+            1
+          ],
+          "target_signs": "-++",
+          "p": 13,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "R3",
+          "move_data": "R3 { where_: [[-1, -2], [-3, 1], [2, 3]], triangle: [(1, 1), (3, 1), (5, 1)] }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "-+-",
+          "target_visits": [
+            -1,
+            -2,
+            2,
+            -3,
+            3,
+            1
+          ],
+          "target_signs": "+--",
+          "p": 3,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "R3",
+          "move_data": "R3 { where_: [[-1, -2], [-3, 1], [2, 3]], triangle: [(1, 1), (3, 1), (5, 1)] }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "-+-",
+          "target_visits": [
+            -1,
+            -2,
+            2,
+            -3,
+            3,
+            1
+          ],
+          "target_signs": "+--",
+          "p": 5,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "R3",
+          "move_data": "R3 { where_: [[-1, -2], [-3, 1], [2, 3]], triangle: [(1, 1), (3, 1), (5, 1)] }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "-+-",
+          "target_visits": [
+            -1,
+            -2,
+            2,
+            -3,
+            3,
+            1
+          ],
+          "target_signs": "+--",
+          "p": 7,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "R3",
+          "move_data": "R3 { where_: [[-1, -2], [-3, 1], [2, 3]], triangle: [(1, 1), (3, 1), (5, 1)] }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "-+-",
+          "target_visits": [
+            -1,
+            -2,
+            2,
+            -3,
+            3,
+            1
+          ],
+          "target_signs": "+--",
+          "p": 11,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "R3",
+          "move_data": "R3 { where_: [[-1, -2], [-3, 1], [2, 3]], triangle: [(1, 1), (3, 1), (5, 1)] }",
+          "source_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "source_signs": "-+-",
+          "target_visits": [
+            -1,
+            -2,
+            2,
+            -3,
+            3,
+            1
+          ],
+          "target_signs": "+--",
+          "p": 13,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "R3",
+          "move_data": "R3 { where_: [[-1, -2], [2, -3], [3, 1]], triangle: [(1, -1), (3, -1), (5, -1)] }",
+          "source_visits": [
+            -1,
+            -2,
+            2,
+            -3,
+            3,
+            1
+          ],
+          "source_signs": "+--",
+          "target_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "target_signs": "-+-",
+          "p": 3,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "R3",
+          "move_data": "R3 { where_: [[-1, -2], [2, -3], [3, 1]], triangle: [(1, -1), (3, -1), (5, -1)] }",
+          "source_visits": [
+            -1,
+            -2,
+            2,
+            -3,
+            3,
+            1
+          ],
+          "source_signs": "+--",
+          "target_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "target_signs": "-+-",
+          "p": 5,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "R3",
+          "move_data": "R3 { where_: [[-1, -2], [2, -3], [3, 1]], triangle: [(1, -1), (3, -1), (5, -1)] }",
+          "source_visits": [
+            -1,
+            -2,
+            2,
+            -3,
+            3,
+            1
+          ],
+          "source_signs": "+--",
+          "target_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "target_signs": "-+-",
+          "p": 7,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "R3",
+          "move_data": "R3 { where_: [[-1, -2], [2, -3], [3, 1]], triangle: [(1, -1), (3, -1), (5, -1)] }",
+          "source_visits": [
+            -1,
+            -2,
+            2,
+            -3,
+            3,
+            1
+          ],
+          "source_signs": "+--",
+          "target_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "target_signs": "-+-",
+          "p": 11,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        },
+        {
+          "fixture": "sphere_move_audit",
+          "move": "R3",
+          "move_data": "R3 { where_: [[-1, -2], [2, -3], [3, 1]], triangle: [(1, -1), (3, -1), (5, -1)] }",
+          "source_visits": [
+            -1,
+            -2,
+            2,
+            -3,
+            3,
+            1
+          ],
+          "source_signs": "+--",
+          "target_visits": [
+            -1,
+            -2,
+            -3,
+            1,
+            2,
+            3
+          ],
+          "target_signs": "-+-",
+          "p": 13,
+          "matches": true,
+          "source_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          },
+          "target_profile": {
+            "empty": false,
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "basis": [
+              [
+                1,
+                2,
+                1,
+                2
+              ]
+            ],
+            "basis_pivots": [
+              0
+            ],
+            "profile_dimension": 1,
+            "fiber_dimension": 0,
+            "ambient_dimension": 4
+          }
+        }
+      ]
+    }
+  },
+  "sources": {
+    "planar": {
+      "path": "/Users/dimos/Documents/GitHub/knotoid_tabulation/site/data/planar-through-5.json",
+      "sha256": "2ad0ee553caae73cb9993c040255c542f2d3f328c5b2579f0a112c0c73cbed7e"
+    },
+    "spherical": {
+      "path": "/Users/dimos/Documents/GitHub/knotoid_tabulation/site/data/spherical-through-6.json",
+      "sha256": "bf78b445292e3c8f517327cab6bf29a1a1724893abd7ef4a217a29553ad6020d"
+    },
+    "affine_solver_sha256": "d62e08464007260012279963a2ebbb899a05d76fb3df6a3f5054b6ca430c67be"
+  },
+  "datasets": [
+    {
+      "name": "planar",
+      "screened_rows": 86,
+      "source_records": 1137,
+      "runtime_seconds": 1.1,
+      "per_diagram_path": "results/w1_family/planar_per_diagram.jsonl",
+      "per_diagram_sha256": "bc6f864f2c5dbc19f95ba4dbe2c098586679e84606e67d0f0db5248d691f10ae",
+      "counts_by_parameter": {
+        "F11_W1": {
+          "1": {
+            "obstructed": 0,
+            "unknown": 1
+          },
+          "3": {
+            "obstructed": 12,
+            "unknown": 74
+          }
+        },
+        "F13_W1": {
+          "1": {
+            "obstructed": 0,
+            "unknown": 1
+          },
+          "3": {
+            "obstructed": 12,
+            "unknown": 74
+          }
+        },
+        "F3_W1": {
+          "1": {
+            "obstructed": 0,
+            "unknown": 1
+          },
+          "3": {
+            "obstructed": 0,
+            "unknown": 86
+          }
+        },
+        "F5_W1": {
+          "1": {
+            "obstructed": 0,
+            "unknown": 1
+          },
+          "3": {
+            "obstructed": 12,
+            "unknown": 74
+          }
+        },
+        "F7_W1": {
+          "1": {
+            "obstructed": 0,
+            "unknown": 1
+          },
+          "3": {
+            "obstructed": 12,
+            "unknown": 74
+          }
+        }
+      }
+    },
+    {
+      "name": "spherical",
+      "screened_rows": 16,
+      "source_records": 156,
+      "runtime_seconds": 0.25,
+      "per_diagram_path": "results/w1_family/spherical_per_diagram.jsonl",
+      "per_diagram_sha256": "0ed1054a72071802144c4c8ba5c1aefc0b80b6186963d1c45cf147295b4e1255",
+      "counts_by_parameter": {
+        "F11_W1": {
+          "1": {
+            "obstructed": 0,
+            "unknown": 3
+          },
+          "3": {
+            "obstructed": 1,
+            "unknown": 14
+          }
+        },
+        "F13_W1": {
+          "1": {
+            "obstructed": 0,
+            "unknown": 3
+          },
+          "3": {
+            "obstructed": 1,
+            "unknown": 14
+          }
+        },
+        "F3_W1": {
+          "1": {
+            "obstructed": 0,
+            "unknown": 3
+          },
+          "3": {
+            "obstructed": 0,
+            "unknown": 15
+          }
+        },
+        "F5_W1": {
+          "1": {
+            "obstructed": 0,
+            "unknown": 3
+          },
+          "3": {
+            "obstructed": 2,
+            "unknown": 13
+          }
+        },
+        "F7_W1": {
+          "1": {
+            "obstructed": 0,
+            "unknown": 3
+          },
+          "3": {
+            "obstructed": 1,
+            "unknown": 14
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schema": "planar-5_99-replay-package-check-v1",
+  "conclusion": "5_99 is rotatable up to reversal",
+  "source_5_99": "-1,-2,2,3,-4,1,-5,4,-3,5|--++-|2",
+  "bit7_target": {
+    "exterior": [
+      8
+    ],
+    "signs": "-++--",
+    "visits": [
+      -1,
+      2,
+      -3,
+      1,
+      -4,
+      3,
+      -2,
+      -5,
+      5,
+      4
+    ]
+  },
+  "fixed_diagram": "-1,-2,-3,4,-5,-6,2,5,-4,3,6,1|--+++-|2,6,10",
+  "fixed_under_bit7": true,
+  "saved_path_length": 59,
+  "saved_path_replayed_from_fixed_to_source": true,
+  "replay": {
+    "status": "verified",
+    "steps": 59,
+    "verified": 1,
+    "failed": 0,
+    "inconclusive": 0,
+    "mode": "vendored independent Python verifier",
+    "verification_report_sha256": "9633c66c1a7408fd67f21fd75ffb41c00dbd688d0fae06a509b1cce2d7d5f678"
+  },
+  "verified_sha256": {
+    "certificate": "b468b0af42c82fe6e2ce5af8add094c614b304ba0783b0305cf14bcade96d6d4",
+    "provenance": "883edfd1499ebf9e5c929f7e51d3a6e6f74eb0c8bbf7e36a573db200fe74c293",
+    "replay_trace": "1a399a8609d8532563105369896eab1ad93eb885f3af4348dc4e91242109db30",
+    "verifier": "ac5b265d9ce45a265c765e7a64171850de7186a7c4b3738365ab7f15111723ad",
+    "rotation_system_model": "e69d071fa70339b30228d1c9af725916bdbc89aa25dea995ad933d7edf4c96e5",
+    "involution_helper": "d5ae71aa1bf14dfdd926217b4a42157927983df91a00a607685a26e60308ae00"
+  }
+}

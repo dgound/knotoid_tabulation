@@ -1,0 +1,509 @@
+{
+  "schema": "independent-spherical-rotation-closure-check-v1",
+  "scope": "Only the remaining spherical rotation-up-to-reversal UNKNOWNs 6_35 and 6_39; no classification data modified.",
+  "sources": {
+    "/Users/dimos/Documents/GitHub/knotoid_tabulation/site/data/spherical-through-6.json": "bf78b445292e3c8f517327cab6bf29a1a1724893abd7ef4a217a29553ad6020d",
+    "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/theory/involution_obstructions.json": "c59a241c897fae467b8179364da5cccda788606e1de8a298ad2dc9efcaf37358",
+    "/Users/dimos/Documents/GitHub/knotoid_classification_code/tools/unresolved_obstructions/signed_height.py": "ca1b5b2fc654a7e846373992771095a5d68fadfa35dad72ab60b219eb7150dd5",
+    "/Users/dimos/Documents/GitHub/Knoto-ID/build-speed/src/polynomial_invariant": "7ded7792bb039c4a96b506ea3100ad012a6c47d6413c0526b63f4eb633c6ec06",
+    "/Users/dimos/Documents/GitHub/Knoto-ID/src/main.cpp": "02f852f4d56b46c810058e7c7bfa460cb1cbdce5ba89c6b09cfdef4c7918dfe2",
+    "/Users/dimos/Documents/GitHub/Knoto-ID/src/PlanarDiagram.cpp": "a617b4d4dcb36902bd4a3a0eee78c3db475638824b083bf3b5f6f4a921348c95",
+    "/Users/dimos/Documents/GitHub/Knoto-ID/src/PolynomialInvariant.cpp": "9e7b82e69d94c1f3b6360a0147242c72f31509d9fe037aa69878f0a4055b61a6",
+    "Knoto-ID_git_head": "0c9779d156f8f04689edc33a47b49b4d1758ea24"
+  },
+  "method": {
+    "geometry": "Recompute shortest dual shortcut, construct theta parallel edges, then form the two constituent closed Gauss words with the source signed_height.py routines.",
+    "bracket": "Recompute normalized bracket from closed cyclic signed Gauss words with signed_height.normalized_bracket; independently evaluate ordinary classical Jones with Knoto-ID CLI, input-format=gauss, closure-method=direct, no-diagram-simplification.",
+    "interpretation": "Rotation exchanges the ordered over/under closure types; reversal preserves each closure's unoriented knot type. If the two closure Jones polynomials differ, both rotation and reversal-rotation are obstructed."
+  },
+  "records": [
+    {
+      "id": "6_35",
+      "space": "spherical",
+      "catalogue_status": "prime",
+      "catalogue_code_exactly_matches_obstruction_input": true,
+      "catalogue_gauss": {
+        "visits": [
+          -1,
+          -2,
+          3,
+          4,
+          1,
+          -4,
+          5,
+          -6,
+          -5,
+          2,
+          -3,
+          6
+        ],
+        "signs": "----++"
+      },
+      "shortest_shortcut_count": 3,
+      "selected_shortcut_path_arc_and_sign": [
+        [
+          4,
+          -1
+        ],
+        [
+          6,
+          -1
+        ],
+        [
+          8,
+          -1
+        ]
+      ],
+      "theta_parallel_edge_words": {
+        "zero": [
+          -1,
+          -2,
+          3,
+          4,
+          8,
+          -7,
+          1,
+          -4,
+          10,
+          -9,
+          5,
+          -6,
+          12,
+          -11,
+          -5,
+          2,
+          -3,
+          6
+        ],
+        "plus": [
+          7,
+          9,
+          11
+        ],
+        "minus": [
+          -8,
+          -10,
+          -12
+        ]
+      },
+      "theta_crossing_signs": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "+",
+        "+",
+        "+",
+        "-",
+        "+",
+        "-",
+        "+",
+        "-"
+      ],
+      "closure_comparison": {
+        "over_equals_under_by_independent_exact_bracket": false,
+        "over_equals_under_by_native_ordinary_Jones_string": false,
+        "different_normalized_brackets_obstruct_rotation_and_reversal_rotation": true,
+        "native_ordinary_Jones_different": true
+      },
+      "closures": {
+        "over": {
+          "shortcut_closure_word_before_canonical_relabel": [
+            -1,
+            -2,
+            3,
+            4,
+            -7,
+            1,
+            -4,
+            -8,
+            5,
+            -6,
+            -9,
+            -5,
+            2,
+            -3,
+            6,
+            9,
+            8,
+            7
+          ],
+          "shortcut_closure_crossing_signs_before_canonical_relabel": [
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          "cyclic_gauss_code_for_Knoto_ID": "-1 -2 3 4 -5 1 -4 -6 7 -8 -9 -7 2 -3 8 9 6 5 ------++-",
+          "canonical_word": [
+            -1,
+            -2,
+            3,
+            4,
+            -5,
+            1,
+            -4,
+            -6,
+            7,
+            -8,
+            -9,
+            -7,
+            2,
+            -3,
+            8,
+            9,
+            6,
+            5
+          ],
+          "canonical_crossing_signs": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            -1
+          ],
+          "standard_library_normalized_bracket_A": {
+            "-28": -1,
+            "-24": 1,
+            "-20": -1,
+            "-16": 1,
+            "-8": 1
+          },
+          "Knoto_ID_ordinary_Jones_stdout": "Polynomial:  + A^(8) + A^(16) - A^(20) + A^(24) - A^(28)",
+          "Knoto_ID_ordinary_Jones_stderr": "seed: 1796156361\nLoading input diagram \ndiagram is cyclic\ndiagram has 9 crossings\npolynomial invariant: classical Jones polynomial.",
+          "Knoto_ID_command": [
+            "/Users/dimos/Documents/GitHub/Knoto-ID/build-speed/src/polynomial_invariant",
+            "--input-format=gauss",
+            "--closure-method=direct",
+            "--no-diagram-simplification",
+            "--polynomial-method=recursive",
+            "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/closure_checks/6_35_over.gauss"
+          ]
+        },
+        "under": {
+          "shortcut_closure_word_before_canonical_relabel": [
+            -1,
+            -2,
+            3,
+            4,
+            7,
+            1,
+            -4,
+            8,
+            5,
+            -6,
+            9,
+            -5,
+            2,
+            -3,
+            6,
+            -9,
+            -8,
+            -7
+          ],
+          "shortcut_closure_crossing_signs_before_canonical_relabel": [
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "cyclic_gauss_code_for_Knoto_ID": "-1 -2 3 4 5 1 -4 6 7 -8 9 -7 2 -3 8 -9 -6 -5 ----+++++",
+          "canonical_word": [
+            -1,
+            -2,
+            3,
+            4,
+            5,
+            1,
+            -4,
+            6,
+            7,
+            -8,
+            9,
+            -7,
+            2,
+            -3,
+            8,
+            -9,
+            -6,
+            -5
+          ],
+          "canonical_crossing_signs": [
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "standard_library_normalized_bracket_A": {
+            "0": 1
+          },
+          "Knoto_ID_ordinary_Jones_stdout": "Polynomial:  + 1",
+          "Knoto_ID_ordinary_Jones_stderr": "seed: 1796156361\nLoading input diagram \ndiagram is cyclic\ndiagram has 9 crossings\npolynomial invariant: classical Jones polynomial.",
+          "Knoto_ID_command": [
+            "/Users/dimos/Documents/GitHub/Knoto-ID/build-speed/src/polynomial_invariant",
+            "--input-format=gauss",
+            "--closure-method=direct",
+            "--no-diagram-simplification",
+            "--polynomial-method=recursive",
+            "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/closure_checks/6_35_under.gauss"
+          ]
+        }
+      }
+    },
+    {
+      "id": "6_39",
+      "space": "spherical",
+      "catalogue_status": "prime",
+      "catalogue_code_exactly_matches_obstruction_input": true,
+      "catalogue_gauss": {
+        "visits": [
+          -1,
+          -2,
+          3,
+          4,
+          -5,
+          2,
+          -6,
+          1,
+          6,
+          -3,
+          5,
+          -4
+        ],
+        "signs": "-----+"
+      },
+      "shortest_shortcut_count": 1,
+      "selected_shortcut_path_arc_and_sign": [
+        [
+          7,
+          -1
+        ],
+        [
+          3,
+          -1
+        ]
+      ],
+      "theta_parallel_edge_words": {
+        "zero": [
+          -1,
+          -2,
+          3,
+          10,
+          -9,
+          4,
+          -5,
+          2,
+          -6,
+          8,
+          -7,
+          1,
+          6,
+          -3,
+          5,
+          -4
+        ],
+        "plus": [
+          7,
+          9
+        ],
+        "minus": [
+          -8,
+          -10
+        ]
+      },
+      "theta_crossing_signs": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "+",
+        "+",
+        "-",
+        "+",
+        "-"
+      ],
+      "closure_comparison": {
+        "over_equals_under_by_independent_exact_bracket": false,
+        "over_equals_under_by_native_ordinary_Jones_string": false,
+        "different_normalized_brackets_obstruct_rotation_and_reversal_rotation": true,
+        "native_ordinary_Jones_different": true
+      },
+      "closures": {
+        "over": {
+          "shortcut_closure_word_before_canonical_relabel": [
+            -1,
+            -2,
+            3,
+            -8,
+            4,
+            -5,
+            2,
+            -6,
+            -7,
+            1,
+            6,
+            -3,
+            5,
+            -4,
+            8,
+            7
+          ],
+          "shortcut_closure_crossing_signs_before_canonical_relabel": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "cyclic_gauss_code_for_Knoto_ID": "-1 -2 3 -4 5 -6 2 -7 -8 1 7 -3 6 -5 4 8 ------+-",
+          "canonical_word": [
+            -1,
+            -2,
+            3,
+            -4,
+            5,
+            -6,
+            2,
+            -7,
+            -8,
+            1,
+            7,
+            -3,
+            6,
+            -5,
+            4,
+            8
+          ],
+          "canonical_crossing_signs": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1
+          ],
+          "standard_library_normalized_bracket_A": {
+            "-32": -1,
+            "-28": 1,
+            "-24": -2,
+            "-20": 3,
+            "-16": -2,
+            "-12": 3,
+            "-8": -2,
+            "-4": 1
+          },
+          "Knoto_ID_ordinary_Jones_stdout": "Polynomial:  + A^(4) - 2*A^(8) + 3*A^(12) - 2*A^(16) + 3*A^(20) - 2*A^(24) + A^(28) - A^(32)",
+          "Knoto_ID_ordinary_Jones_stderr": "seed: 1796156361\nLoading input diagram \ndiagram is cyclic\ndiagram has 8 crossings\npolynomial invariant: classical Jones polynomial.",
+          "Knoto_ID_command": [
+            "/Users/dimos/Documents/GitHub/Knoto-ID/build-speed/src/polynomial_invariant",
+            "--input-format=gauss",
+            "--closure-method=direct",
+            "--no-diagram-simplification",
+            "--polynomial-method=recursive",
+            "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/closure_checks/6_39_over.gauss"
+          ]
+        },
+        "under": {
+          "shortcut_closure_word_before_canonical_relabel": [
+            -1,
+            -2,
+            3,
+            8,
+            4,
+            -5,
+            2,
+            -6,
+            7,
+            1,
+            6,
+            -3,
+            5,
+            -4,
+            -8,
+            -7
+          ],
+          "shortcut_closure_crossing_signs_before_canonical_relabel": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1
+          ],
+          "cyclic_gauss_code_for_Knoto_ID": "-1 -2 3 4 5 -6 2 -7 8 1 7 -3 6 -5 -4 -8 ---+--++",
+          "canonical_word": [
+            -1,
+            -2,
+            3,
+            4,
+            5,
+            -6,
+            2,
+            -7,
+            8,
+            1,
+            7,
+            -3,
+            6,
+            -5,
+            -4,
+            -8
+          ],
+          "canonical_crossing_signs": [
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "standard_library_normalized_bracket_A": {
+            "-16": -1,
+            "-12": 1,
+            "-4": 1
+          },
+          "Knoto_ID_ordinary_Jones_stdout": "Polynomial:  + A^(4) + A^(12) - A^(16)",
+          "Knoto_ID_ordinary_Jones_stderr": "seed: 1796156361\nLoading input diagram \ndiagram is cyclic\ndiagram has 8 crossings\npolynomial invariant: classical Jones polynomial.",
+          "Knoto_ID_command": [
+            "/Users/dimos/Documents/GitHub/Knoto-ID/build-speed/src/polynomial_invariant",
+            "--input-format=gauss",
+            "--closure-method=direct",
+            "--no-diagram-simplification",
+            "--polynomial-method=recursive",
+            "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/closure_checks/6_39_under.gauss"
+          ]
+        }
+      }
+    }
+  ],
+  "all_four_closures_have_distinct_over_under_values": true
+}

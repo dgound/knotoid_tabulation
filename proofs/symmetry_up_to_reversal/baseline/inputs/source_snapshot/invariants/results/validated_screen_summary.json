@@ -1,0 +1,236 @@
+{
+  "schema": "reviewed-necessary-invariant-screen-v2",
+  "interpretation": "Every `unknown` remains unresolved: invariant agreement is not proof of symmetry. A mismatch is only an obstruction after its category invariance is justified. W1 and general Alexander family screens have passed local move and structural checks; still no positive classification is inferred.",
+  "datasets": [
+    {
+      "name": "planar",
+      "record_count": 1137,
+      "remaining_unknown_ids": {
+        "1": [
+          "4_1"
+        ],
+        "3": [
+          "2_5",
+          "3_1",
+          "3_11",
+          "3_15",
+          "3_24",
+          "4_1",
+          "4_28",
+          "4_63",
+          "4_72",
+          "4_80",
+          "4_86",
+          "4_94",
+          "4_116",
+          "4_129",
+          "4_130",
+          "4_139",
+          "4_142",
+          "4_145",
+          "4_149",
+          "5_1",
+          "5_2",
+          "5_15",
+          "5_17",
+          "5_18",
+          "5_100",
+          "5_196",
+          "5_202",
+          "5_218",
+          "5_230",
+          "5_333",
+          "5_344",
+          "5_372",
+          "5_384",
+          "5_393",
+          "5_399",
+          "5_487",
+          "5_505",
+          "5_532",
+          "5_542",
+          "5_562",
+          "5_564",
+          "5_565",
+          "5_575",
+          "5_577",
+          "5_580",
+          "5_594",
+          "5_608",
+          "5_658",
+          "5_698",
+          "5_725",
+          "5_733",
+          "5_736",
+          "5_762",
+          "5_769",
+          "5_772",
+          "5_790",
+          "5_791",
+          "5_800",
+          "5_806",
+          "5_838",
+          "5_843",
+          "5_858",
+          "5_874",
+          "5_875",
+          "5_880",
+          "5_886",
+          "5_911",
+          "5_928",
+          "5_934",
+          "5_940",
+          "5_943",
+          "5_945"
+        ]
+      },
+      "by_crossings": {
+        "1": {
+          "1": {
+            "obstructed": 1,
+            "unknown": 0
+          },
+          "3": {
+            "obstructed": 1,
+            "unknown": 0
+          }
+        },
+        "2": {
+          "1": {
+            "obstructed": 6,
+            "unknown": 0
+          },
+          "3": {
+            "obstructed": 5,
+            "unknown": 1
+          }
+        },
+        "3": {
+          "1": {
+            "obstructed": 26,
+            "unknown": 0
+          },
+          "3": {
+            "obstructed": 22,
+            "unknown": 4
+          }
+        },
+        "4": {
+          "1": {
+            "obstructed": 153,
+            "unknown": 1
+          },
+          "3": {
+            "obstructed": 140,
+            "unknown": 14
+          }
+        },
+        "5": {
+          "1": {
+            "obstructed": 950,
+            "unknown": 0
+          },
+          "3": {
+            "obstructed": 897,
+            "unknown": 53
+          }
+        }
+      },
+      "per_diagram_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/results/planar_validated_per_diagram.jsonl",
+      "per_diagram_sha256": "db3268db8324302b5a0c4a5aa2ffb9c44348e9859c9c62fb998652920d3569c8"
+    },
+    {
+      "name": "spherical",
+      "record_count": 156,
+      "remaining_unknown_ids": {
+        "1": [
+          "4_1",
+          "6_3",
+          "6_86"
+        ],
+        "3": [
+          "3_1",
+          "4_1",
+          "5_1",
+          "5_2",
+          "5_15",
+          "5_17",
+          "5_18",
+          "6_1",
+          "6_2",
+          "6_3",
+          "6_62",
+          "6_87"
+        ]
+      },
+      "by_crossings": {
+        "2": {
+          "1": {
+            "obstructed": 1,
+            "unknown": 0
+          },
+          "3": {
+            "obstructed": 1,
+            "unknown": 0
+          }
+        },
+        "3": {
+          "1": {
+            "obstructed": 2,
+            "unknown": 0
+          },
+          "3": {
+            "obstructed": 1,
+            "unknown": 1
+          }
+        },
+        "4": {
+          "1": {
+            "obstructed": 7,
+            "unknown": 1
+          },
+          "3": {
+            "obstructed": 7,
+            "unknown": 1
+          }
+        },
+        "5": {
+          "1": {
+            "obstructed": 24,
+            "unknown": 0
+          },
+          "3": {
+            "obstructed": 19,
+            "unknown": 5
+          }
+        },
+        "6": {
+          "1": {
+            "obstructed": 119,
+            "unknown": 2
+          },
+          "3": {
+            "obstructed": 116,
+            "unknown": 5
+          }
+        }
+      },
+      "per_diagram_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/results/spherical_validated_per_diagram.jsonl",
+      "per_diagram_sha256": "ac0cb18a519191970154963ca965d9e15a77410a84faa0ac923d5f04c8fd4d1b"
+    }
+  ],
+  "source_summaries": {
+    "affine": {
+      "summary.json": "415b32d4609f3f1d8d3fc7672ea2e813639e5534be3f2254eedecf145614f4ee"
+    },
+    "arrow": {
+      "arrow_summary.json": "6eb71c9f28893895e3b46f371842efcc2c7a816b71ec20d43b2082f0b01c23e0"
+    },
+    "W1": {
+      "w1_family/summary.json": "f4dd196003e5ebbc16bc045cd1b865ca0403e39e2651d0037324801e2e5b4872"
+    },
+    "two_parameter": {
+      "alexander_two_parameter/summary.json": "5dd68c0168d27b07c293fb66f89d6516e54478b2f8a1e8cc2458e013568421c6"
+    }
+  }
+}

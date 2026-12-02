@@ -1,0 +1,2324 @@
+{
+  "schema": "constant-automorphism-biquandle-screen-v1",
+  "meaning": "necessary invariant only; equal profiles are unknown, never proof of isotopy",
+  "primary_source": {
+    "title": "Eva Horvat, Constructing biquandles, arXiv:1810.03027v4, \u00a72",
+    "url": "https://arxiv.org/pdf/1810.03027v4",
+    "definitions": "Definition 2.2 and Theorem 2.3: x* y=\u03b2_y(x\u25b7y), x* y=\u03b2_y(x); constant \u03b2_y=f gives U=f\u2218\u25b7 and O=f. Theorem 2.3 states the resulting operations define a biquandle with underlying quandle Q."
+  },
+  "provenance": {
+    "planar_catalogue": "/Users/dimos/Documents/GitHub/knotoid_tabulation/site/data/planar-through-5.json",
+    "planar_catalogue_sha256": "2ad0ee553caae73cb9993c040255c542f2d3f328c5b2579f0a112c0c73cbed7e",
+    "spherical_catalogue": "/Users/dimos/Documents/GitHub/knotoid_tabulation/site/data/spherical-through-6.json",
+    "spherical_catalogue_sha256": "bf78b445292e3c8f517327cab6bf29a1a1724893abd7ef4a217a29553ad6020d",
+    "validated_candidate_summary": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/results/validated_screen_summary.json",
+    "validated_candidate_summary_sha256": "827ae08c8e4551b03755762126bcba65a2ff388d582dea84ca337424a1cfef13",
+    "rotation_system_module": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/pinned_solver/conversion_audit.py",
+    "rotation_system_sha256": "fc40c6a38a4cedf7b95e851fdc76c607e951c7596c98d5cb43db96683d194e55",
+    "base_screen_script": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/recompute_symmetry_screen.py",
+    "base_screen_script_sha256": "4290ab5697615376798925acf76d4c0b87c1f5e53813de2364004273d2b2612f",
+    "conjugation_quandle_script": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/screen_conjugation_quandles.py",
+    "conjugation_quandle_script_sha256": "d4c223dc10292df07ea49ad69a6e97a170f3c2a67d706ed5f1a64c317eeea435",
+    "move_audit": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/spherical_reproduction_20261130/move_audit/sphere-move-audit.tsv",
+    "move_audit_sha256": "03f7a386c274a7ff78ea532419ae7a0f98d7e1de00959e0ec1fe871a9d9e3797",
+    "screen_script": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/screen_constant_biquandles.py",
+    "screen_script_sha256": "5a768d56e5eac9f22629cf721c269dd04312f1486f11bb5a00a7f637c22e5e00"
+  },
+  "systems": [
+    {
+      "quandle": "S4_transpositions_q6",
+      "f": "id",
+      "order": 6,
+      "automorphism": true,
+      "constant_structure_condition": true,
+      "diagonal_condition": true,
+      "idempotence": true,
+      "operation_bijections": true,
+      "braid_switch_bijection": true,
+      "positive_negative_inverse": true,
+      "yang_baxter": true,
+      "shadow_exchange": true,
+      "region_inverse": true
+    },
+    {
+      "quandle": "S4_transpositions_q6",
+      "f": "(12)",
+      "order": 6,
+      "automorphism": true,
+      "constant_structure_condition": true,
+      "diagonal_condition": true,
+      "idempotence": true,
+      "operation_bijections": true,
+      "braid_switch_bijection": true,
+      "positive_negative_inverse": true,
+      "yang_baxter": true,
+      "shadow_exchange": true,
+      "region_inverse": true
+    },
+    {
+      "quandle": "S4_transpositions_q6",
+      "f": "(12)(34)",
+      "order": 6,
+      "automorphism": true,
+      "constant_structure_condition": true,
+      "diagonal_condition": true,
+      "idempotence": true,
+      "operation_bijections": true,
+      "braid_switch_bijection": true,
+      "positive_negative_inverse": true,
+      "yang_baxter": true,
+      "shadow_exchange": true,
+      "region_inverse": true
+    },
+    {
+      "quandle": "S4_transpositions_q6",
+      "f": "(123)",
+      "order": 6,
+      "automorphism": true,
+      "constant_structure_condition": true,
+      "diagonal_condition": true,
+      "idempotence": true,
+      "operation_bijections": true,
+      "braid_switch_bijection": true,
+      "positive_negative_inverse": true,
+      "yang_baxter": true,
+      "shadow_exchange": true,
+      "region_inverse": true
+    },
+    {
+      "quandle": "S4_transpositions_q6",
+      "f": "(1234)",
+      "order": 6,
+      "automorphism": true,
+      "constant_structure_condition": true,
+      "diagonal_condition": true,
+      "idempotence": true,
+      "operation_bijections": true,
+      "braid_switch_bijection": true,
+      "positive_negative_inverse": true,
+      "yang_baxter": true,
+      "shadow_exchange": true,
+      "region_inverse": true
+    },
+    {
+      "quandle": "S4_4cycles_q6",
+      "f": "id",
+      "order": 6,
+      "automorphism": true,
+      "constant_structure_condition": true,
+      "diagonal_condition": true,
+      "idempotence": true,
+      "operation_bijections": true,
+      "braid_switch_bijection": true,
+      "positive_negative_inverse": true,
+      "yang_baxter": true,
+      "shadow_exchange": true,
+      "region_inverse": true
+    },
+    {
+      "quandle": "S4_4cycles_q6",
+      "f": "(12)",
+      "order": 6,
+      "automorphism": true,
+      "constant_structure_condition": true,
+      "diagonal_condition": true,
+      "idempotence": true,
+      "operation_bijections": true,
+      "braid_switch_bijection": true,
+      "positive_negative_inverse": true,
+      "yang_baxter": true,
+      "shadow_exchange": true,
+      "region_inverse": true
+    },
+    {
+      "quandle": "S4_4cycles_q6",
+      "f": "(12)(34)",
+      "order": 6,
+      "automorphism": true,
+      "constant_structure_condition": true,
+      "diagonal_condition": true,
+      "idempotence": true,
+      "operation_bijections": true,
+      "braid_switch_bijection": true,
+      "positive_negative_inverse": true,
+      "yang_baxter": true,
+      "shadow_exchange": true,
+      "region_inverse": true
+    },
+    {
+      "quandle": "S4_4cycles_q6",
+      "f": "(123)",
+      "order": 6,
+      "automorphism": true,
+      "constant_structure_condition": true,
+      "diagonal_condition": true,
+      "idempotence": true,
+      "operation_bijections": true,
+      "braid_switch_bijection": true,
+      "positive_negative_inverse": true,
+      "yang_baxter": true,
+      "shadow_exchange": true,
+      "region_inverse": true
+    },
+    {
+      "quandle": "S4_4cycles_q6",
+      "f": "(1234)",
+      "order": 6,
+      "automorphism": true,
+      "constant_structure_condition": true,
+      "diagonal_condition": true,
+      "idempotence": true,
+      "operation_bijections": true,
+      "braid_switch_bijection": true,
+      "positive_negative_inverse": true,
+      "yang_baxter": true,
+      "shadow_exchange": true,
+      "region_inverse": true
+    },
+    {
+      "quandle": "A4_3cycle_class_A_q4",
+      "f": "id",
+      "order": 4,
+      "automorphism": true,
+      "constant_structure_condition": true,
+      "diagonal_condition": true,
+      "idempotence": true,
+      "operation_bijections": true,
+      "braid_switch_bijection": true,
+      "positive_negative_inverse": true,
+      "yang_baxter": true,
+      "shadow_exchange": true,
+      "region_inverse": true
+    },
+    {
+      "quandle": "A4_3cycle_class_A_q4",
+      "f": "(12)(34)",
+      "order": 4,
+      "automorphism": true,
+      "constant_structure_condition": true,
+      "diagonal_condition": true,
+      "idempotence": true,
+      "operation_bijections": true,
+      "braid_switch_bijection": true,
+      "positive_negative_inverse": true,
+      "yang_baxter": true,
+      "shadow_exchange": true,
+      "region_inverse": true
+    },
+    {
+      "quandle": "A4_3cycle_class_A_q4",
+      "f": "(123)",
+      "order": 4,
+      "automorphism": true,
+      "constant_structure_condition": true,
+      "diagonal_condition": true,
+      "idempotence": true,
+      "operation_bijections": true,
+      "braid_switch_bijection": true,
+      "positive_negative_inverse": true,
+      "yang_baxter": true,
+      "shadow_exchange": true,
+      "region_inverse": true
+    },
+    {
+      "quandle": "A4_3cycle_class_B_q4",
+      "f": "id",
+      "order": 4,
+      "automorphism": true,
+      "constant_structure_condition": true,
+      "diagonal_condition": true,
+      "idempotence": true,
+      "operation_bijections": true,
+      "braid_switch_bijection": true,
+      "positive_negative_inverse": true,
+      "yang_baxter": true,
+      "shadow_exchange": true,
+      "region_inverse": true
+    },
+    {
+      "quandle": "A4_3cycle_class_B_q4",
+      "f": "(12)(34)",
+      "order": 4,
+      "automorphism": true,
+      "constant_structure_condition": true,
+      "diagonal_condition": true,
+      "idempotence": true,
+      "operation_bijections": true,
+      "braid_switch_bijection": true,
+      "positive_negative_inverse": true,
+      "yang_baxter": true,
+      "shadow_exchange": true,
+      "region_inverse": true
+    },
+    {
+      "quandle": "A4_3cycle_class_B_q4",
+      "f": "(123)",
+      "order": 4,
+      "automorphism": true,
+      "constant_structure_condition": true,
+      "diagonal_condition": true,
+      "idempotence": true,
+      "operation_bijections": true,
+      "braid_switch_bijection": true,
+      "positive_negative_inverse": true,
+      "yang_baxter": true,
+      "shadow_exchange": true,
+      "region_inverse": true
+    }
+  ],
+  "move_sanity": {
+    "case_count": 160,
+    "all_match": true,
+    "cases": [
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "id",
+        "move": "planar_R1",
+        "spherical": false,
+        "matches": true,
+        "source_total": 12,
+        "target_total": 12
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "id",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 12,
+        "target_total": 12
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "id",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 12,
+        "target_total": 12
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "id",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 12,
+        "target_total": 12
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "id",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 12,
+        "target_total": 12
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "id",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 12,
+        "target_total": 12
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "id",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 12,
+        "target_total": 12
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "id",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 12,
+        "target_total": 12
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "id",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 12,
+        "target_total": 12
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "id",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 12,
+        "target_total": 12
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(12)",
+        "move": "planar_R1",
+        "spherical": false,
+        "matches": true,
+        "source_total": 8,
+        "target_total": 8
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(12)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 8,
+        "target_total": 8
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(12)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 8,
+        "target_total": 8
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(12)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 8,
+        "target_total": 8
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(12)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 8,
+        "target_total": 8
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(12)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 8,
+        "target_total": 8
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(12)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 8,
+        "target_total": 8
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(12)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 8,
+        "target_total": 8
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(12)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 8,
+        "target_total": 8
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(12)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 8,
+        "target_total": 8
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(12)(34)",
+        "move": "planar_R1",
+        "spherical": false,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(12)(34)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(12)(34)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(12)(34)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(12)(34)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(12)(34)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(12)(34)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(12)(34)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(12)(34)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(12)(34)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(123)",
+        "move": "planar_R1",
+        "spherical": false,
+        "matches": true,
+        "source_total": 6,
+        "target_total": 6
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(123)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 6,
+        "target_total": 6
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(123)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 6,
+        "target_total": 6
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(123)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 6,
+        "target_total": 6
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(123)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 6,
+        "target_total": 6
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(123)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 6,
+        "target_total": 6
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(123)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 6,
+        "target_total": 6
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(123)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 6,
+        "target_total": 6
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(123)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 6,
+        "target_total": 6
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(123)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 6,
+        "target_total": 6
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(1234)",
+        "move": "planar_R1",
+        "spherical": false,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(1234)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(1234)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(1234)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(1234)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(1234)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(1234)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(1234)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(1234)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_transpositions_q6",
+        "f": "(1234)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "id",
+        "move": "planar_R1",
+        "spherical": false,
+        "matches": true,
+        "source_total": 12,
+        "target_total": 12
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "id",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 12,
+        "target_total": 12
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "id",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 12,
+        "target_total": 12
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "id",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 12,
+        "target_total": 12
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "id",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 12,
+        "target_total": 12
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "id",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 12,
+        "target_total": 12
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "id",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 12,
+        "target_total": 12
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "id",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 12,
+        "target_total": 12
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "id",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 12,
+        "target_total": 12
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "id",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 12,
+        "target_total": 12
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(12)",
+        "move": "planar_R1",
+        "spherical": false,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(12)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(12)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(12)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(12)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(12)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(12)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(12)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(12)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(12)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(12)(34)",
+        "move": "planar_R1",
+        "spherical": false,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(12)(34)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(12)(34)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(12)(34)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(12)(34)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(12)(34)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(12)(34)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(12)(34)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(12)(34)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(12)(34)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(123)",
+        "move": "planar_R1",
+        "spherical": false,
+        "matches": true,
+        "source_total": 6,
+        "target_total": 6
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(123)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 6,
+        "target_total": 6
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(123)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 6,
+        "target_total": 6
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(123)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 6,
+        "target_total": 6
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(123)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 6,
+        "target_total": 6
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(123)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 6,
+        "target_total": 6
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(123)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 6,
+        "target_total": 6
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(123)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 6,
+        "target_total": 6
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(123)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 6,
+        "target_total": 6
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(123)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 6,
+        "target_total": 6
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(1234)",
+        "move": "planar_R1",
+        "spherical": false,
+        "matches": true,
+        "source_total": 8,
+        "target_total": 8
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(1234)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 8,
+        "target_total": 8
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(1234)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 8,
+        "target_total": 8
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(1234)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 8,
+        "target_total": 8
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(1234)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 8,
+        "target_total": 8
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(1234)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 8,
+        "target_total": 8
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(1234)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 8,
+        "target_total": 8
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(1234)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 8,
+        "target_total": 8
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(1234)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 8,
+        "target_total": 8
+      },
+      {
+        "quandle": "S4_4cycles_q6",
+        "f": "(1234)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 8,
+        "target_total": 8
+      },
+      {
+        "quandle": "A4_3cycle_class_A_q4",
+        "f": "id",
+        "move": "planar_R1",
+        "spherical": false,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_A_q4",
+        "f": "id",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_A_q4",
+        "f": "id",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_A_q4",
+        "f": "id",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_A_q4",
+        "f": "id",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_A_q4",
+        "f": "id",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_A_q4",
+        "f": "id",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_A_q4",
+        "f": "id",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_A_q4",
+        "f": "id",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_A_q4",
+        "f": "id",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_A_q4",
+        "f": "(12)(34)",
+        "move": "planar_R1",
+        "spherical": false,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_A_q4",
+        "f": "(12)(34)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_A_q4",
+        "f": "(12)(34)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_A_q4",
+        "f": "(12)(34)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_A_q4",
+        "f": "(12)(34)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_A_q4",
+        "f": "(12)(34)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_A_q4",
+        "f": "(12)(34)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_A_q4",
+        "f": "(12)(34)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_A_q4",
+        "f": "(12)(34)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_A_q4",
+        "f": "(12)(34)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_A_q4",
+        "f": "(123)",
+        "move": "planar_R1",
+        "spherical": false,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_A_q4",
+        "f": "(123)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_A_q4",
+        "f": "(123)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_A_q4",
+        "f": "(123)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_A_q4",
+        "f": "(123)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_A_q4",
+        "f": "(123)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_A_q4",
+        "f": "(123)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_A_q4",
+        "f": "(123)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_A_q4",
+        "f": "(123)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_A_q4",
+        "f": "(123)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_B_q4",
+        "f": "id",
+        "move": "planar_R1",
+        "spherical": false,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_B_q4",
+        "f": "id",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_B_q4",
+        "f": "id",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_B_q4",
+        "f": "id",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_B_q4",
+        "f": "id",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_B_q4",
+        "f": "id",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_B_q4",
+        "f": "id",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_B_q4",
+        "f": "id",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_B_q4",
+        "f": "id",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_B_q4",
+        "f": "id",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_B_q4",
+        "f": "(12)(34)",
+        "move": "planar_R1",
+        "spherical": false,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_B_q4",
+        "f": "(12)(34)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_B_q4",
+        "f": "(12)(34)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_B_q4",
+        "f": "(12)(34)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_B_q4",
+        "f": "(12)(34)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_B_q4",
+        "f": "(12)(34)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_B_q4",
+        "f": "(12)(34)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_B_q4",
+        "f": "(12)(34)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_B_q4",
+        "f": "(12)(34)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_B_q4",
+        "f": "(12)(34)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_B_q4",
+        "f": "(123)",
+        "move": "planar_R1",
+        "spherical": false,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_B_q4",
+        "f": "(123)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_B_q4",
+        "f": "(123)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_B_q4",
+        "f": "(123)",
+        "move": "AddR1",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_B_q4",
+        "f": "(123)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_B_q4",
+        "f": "(123)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_B_q4",
+        "f": "(123)",
+        "move": "AddR2",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_B_q4",
+        "f": "(123)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_B_q4",
+        "f": "(123)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      },
+      {
+        "quandle": "A4_3cycle_class_B_q4",
+        "f": "(123)",
+        "move": "R3",
+        "spherical": true,
+        "matches": true,
+        "source_total": 4,
+        "target_total": 4
+      }
+    ]
+  },
+  "identity_geometry_crosscheck": [
+    {
+      "dataset": "planar",
+      "id": "1_1",
+      "quandle": "S4_transpositions_q6",
+      "matches_identity_quandle": true
+    },
+    {
+      "dataset": "planar",
+      "id": "5_945",
+      "quandle": "S4_transpositions_q6",
+      "matches_identity_quandle": true
+    },
+    {
+      "dataset": "spherical",
+      "id": "2_1",
+      "quandle": "S4_transpositions_q6",
+      "matches_identity_quandle": true
+    },
+    {
+      "dataset": "spherical",
+      "id": "6_120",
+      "quandle": "S4_transpositions_q6",
+      "matches_identity_quandle": true
+    },
+    {
+      "dataset": "planar",
+      "id": "1_1",
+      "quandle": "S4_4cycles_q6",
+      "matches_identity_quandle": true
+    },
+    {
+      "dataset": "planar",
+      "id": "5_945",
+      "quandle": "S4_4cycles_q6",
+      "matches_identity_quandle": true
+    },
+    {
+      "dataset": "spherical",
+      "id": "2_1",
+      "quandle": "S4_4cycles_q6",
+      "matches_identity_quandle": true
+    },
+    {
+      "dataset": "spherical",
+      "id": "6_120",
+      "quandle": "S4_4cycles_q6",
+      "matches_identity_quandle": true
+    },
+    {
+      "dataset": "planar",
+      "id": "1_1",
+      "quandle": "A4_3cycle_class_A_q4",
+      "matches_identity_quandle": true
+    },
+    {
+      "dataset": "planar",
+      "id": "5_945",
+      "quandle": "A4_3cycle_class_A_q4",
+      "matches_identity_quandle": true
+    },
+    {
+      "dataset": "spherical",
+      "id": "2_1",
+      "quandle": "A4_3cycle_class_A_q4",
+      "matches_identity_quandle": true
+    },
+    {
+      "dataset": "spherical",
+      "id": "6_120",
+      "quandle": "A4_3cycle_class_A_q4",
+      "matches_identity_quandle": true
+    },
+    {
+      "dataset": "planar",
+      "id": "1_1",
+      "quandle": "A4_3cycle_class_B_q4",
+      "matches_identity_quandle": true
+    },
+    {
+      "dataset": "planar",
+      "id": "5_945",
+      "quandle": "A4_3cycle_class_B_q4",
+      "matches_identity_quandle": true
+    },
+    {
+      "dataset": "spherical",
+      "id": "2_1",
+      "quandle": "A4_3cycle_class_B_q4",
+      "matches_identity_quandle": true
+    },
+    {
+      "dataset": "spherical",
+      "id": "6_120",
+      "quandle": "A4_3cycle_class_B_q4",
+      "matches_identity_quandle": true
+    }
+  ],
+  "datasets": [
+    {
+      "name": "planar",
+      "spherical": false,
+      "target_ids": {
+        "2_5": [
+          3
+        ],
+        "3_11": [
+          3
+        ],
+        "3_15": [
+          3
+        ],
+        "3_24": [
+          3
+        ],
+        "4_28": [
+          3
+        ],
+        "4_63": [
+          3
+        ],
+        "4_72": [
+          3
+        ],
+        "4_80": [
+          3
+        ],
+        "4_86": [
+          3
+        ],
+        "4_94": [
+          3
+        ],
+        "4_116": [
+          3
+        ],
+        "4_129": [
+          3
+        ],
+        "4_130": [
+          3
+        ],
+        "4_139": [
+          3
+        ],
+        "4_142": [
+          3
+        ],
+        "4_145": [
+          3
+        ],
+        "4_149": [
+          3
+        ],
+        "5_15": [
+          3
+        ],
+        "5_17": [
+          3
+        ],
+        "5_18": [
+          3
+        ],
+        "5_100": [
+          3
+        ],
+        "5_196": [
+          3
+        ],
+        "5_202": [
+          3
+        ],
+        "5_218": [
+          3
+        ],
+        "5_230": [
+          3
+        ],
+        "5_333": [
+          3
+        ],
+        "5_344": [
+          3
+        ],
+        "5_372": [
+          3
+        ],
+        "5_384": [
+          3
+        ],
+        "5_393": [
+          3
+        ],
+        "5_399": [
+          3
+        ],
+        "5_487": [
+          3
+        ],
+        "5_505": [
+          3
+        ],
+        "5_532": [
+          3
+        ],
+        "5_542": [
+          3
+        ],
+        "5_562": [
+          3
+        ],
+        "5_564": [
+          3
+        ],
+        "5_565": [
+          3
+        ],
+        "5_575": [
+          3
+        ],
+        "5_577": [
+          3
+        ],
+        "5_580": [
+          3
+        ],
+        "5_594": [
+          3
+        ],
+        "5_608": [
+          3
+        ],
+        "5_658": [
+          3
+        ],
+        "5_698": [
+          3
+        ],
+        "5_725": [
+          3
+        ],
+        "5_733": [
+          3
+        ],
+        "5_736": [
+          3
+        ],
+        "5_762": [
+          3
+        ],
+        "5_769": [
+          3
+        ],
+        "5_772": [
+          3
+        ],
+        "5_790": [
+          3
+        ],
+        "5_791": [
+          3
+        ],
+        "5_800": [
+          3
+        ],
+        "5_806": [
+          3
+        ],
+        "5_838": [
+          3
+        ],
+        "5_843": [
+          3
+        ],
+        "5_858": [
+          3
+        ],
+        "5_874": [
+          3
+        ],
+        "5_875": [
+          3
+        ],
+        "5_880": [
+          3
+        ],
+        "5_886": [
+          3
+        ],
+        "5_911": [
+          3
+        ],
+        "5_928": [
+          3
+        ],
+        "5_934": [
+          3
+        ],
+        "5_940": [
+          3
+        ],
+        "5_943": [
+          3
+        ],
+        "5_945": [
+          3
+        ]
+      },
+      "tested_count": 68,
+      "per_diagram": "planar_per_diagram.jsonl",
+      "sha256": "3cb00d6d9c33690ae3cd114757ebf34b7d1a030c95f4e3f1354789cafdd451fd",
+      "counts_by_operation_and_system": {
+        "3:S4_transpositions_q6:id": {
+          "obstructed": 0,
+          "unknown": 68
+        },
+        "3:S4_transpositions_q6:(12)": {
+          "obstructed": 0,
+          "unknown": 68
+        },
+        "3:S4_transpositions_q6:(12)(34)": {
+          "obstructed": 0,
+          "unknown": 68
+        },
+        "3:S4_transpositions_q6:(123)": {
+          "obstructed": 13,
+          "unknown": 55
+        },
+        "3:S4_transpositions_q6:(1234)": {
+          "obstructed": 13,
+          "unknown": 55
+        },
+        "3:S4_4cycles_q6:id": {
+          "obstructed": 0,
+          "unknown": 68
+        },
+        "3:S4_4cycles_q6:(12)": {
+          "obstructed": 0,
+          "unknown": 68
+        },
+        "3:S4_4cycles_q6:(12)(34)": {
+          "obstructed": 0,
+          "unknown": 68
+        },
+        "3:S4_4cycles_q6:(123)": {
+          "obstructed": 13,
+          "unknown": 55
+        },
+        "3:S4_4cycles_q6:(1234)": {
+          "obstructed": 13,
+          "unknown": 55
+        },
+        "3:A4_3cycle_class_A_q4:id": {
+          "obstructed": 0,
+          "unknown": 68
+        },
+        "3:A4_3cycle_class_A_q4:(12)(34)": {
+          "obstructed": 0,
+          "unknown": 68
+        },
+        "3:A4_3cycle_class_A_q4:(123)": {
+          "obstructed": 0,
+          "unknown": 68
+        },
+        "3:A4_3cycle_class_B_q4:id": {
+          "obstructed": 0,
+          "unknown": 68
+        },
+        "3:A4_3cycle_class_B_q4:(12)(34)": {
+          "obstructed": 0,
+          "unknown": 68
+        },
+        "3:A4_3cycle_class_B_q4:(123)": {
+          "obstructed": 0,
+          "unknown": 68
+        }
+      },
+      "obstructed_ids_by_operation_and_system": {
+        "3:S4_transpositions_q6:(123)": [
+          "3_15",
+          "4_28",
+          "4_86",
+          "4_129",
+          "4_130",
+          "5_218",
+          "5_384",
+          "5_532",
+          "5_580",
+          "5_658",
+          "5_762",
+          "5_838",
+          "5_843"
+        ],
+        "3:S4_transpositions_q6:(1234)": [
+          "3_15",
+          "4_28",
+          "4_86",
+          "4_129",
+          "4_130",
+          "5_218",
+          "5_384",
+          "5_532",
+          "5_580",
+          "5_658",
+          "5_762",
+          "5_838",
+          "5_843"
+        ],
+        "3:S4_4cycles_q6:(123)": [
+          "3_15",
+          "4_28",
+          "4_86",
+          "4_129",
+          "4_130",
+          "5_218",
+          "5_384",
+          "5_532",
+          "5_580",
+          "5_658",
+          "5_762",
+          "5_838",
+          "5_843"
+        ],
+        "3:S4_4cycles_q6:(1234)": [
+          "3_15",
+          "4_28",
+          "4_86",
+          "4_129",
+          "4_130",
+          "5_218",
+          "5_384",
+          "5_532",
+          "5_580",
+          "5_658",
+          "5_762",
+          "5_838",
+          "5_843"
+        ]
+      },
+      "seconds": 5.21
+    },
+    {
+      "name": "spherical",
+      "spherical": true,
+      "target_ids": {
+        "5_15": [
+          3
+        ],
+        "5_17": [
+          3
+        ],
+        "5_18": [
+          3
+        ],
+        "6_62": [
+          3
+        ],
+        "6_87": [
+          3
+        ],
+        "6_86": [
+          1
+        ]
+      },
+      "tested_count": 6,
+      "per_diagram": "spherical_per_diagram.jsonl",
+      "sha256": "d40e5c455edfdf994058a39baf012e1cba4a2acb5baecd9b7cc24ae5581ef687",
+      "counts_by_operation_and_system": {
+        "3:S4_transpositions_q6:id": {
+          "obstructed": 0,
+          "unknown": 5
+        },
+        "3:S4_transpositions_q6:(12)": {
+          "obstructed": 0,
+          "unknown": 5
+        },
+        "3:S4_transpositions_q6:(12)(34)": {
+          "obstructed": 0,
+          "unknown": 5
+        },
+        "3:S4_transpositions_q6:(123)": {
+          "obstructed": 0,
+          "unknown": 5
+        },
+        "3:S4_transpositions_q6:(1234)": {
+          "obstructed": 0,
+          "unknown": 5
+        },
+        "3:S4_4cycles_q6:id": {
+          "obstructed": 0,
+          "unknown": 5
+        },
+        "3:S4_4cycles_q6:(12)": {
+          "obstructed": 0,
+          "unknown": 5
+        },
+        "3:S4_4cycles_q6:(12)(34)": {
+          "obstructed": 0,
+          "unknown": 5
+        },
+        "3:S4_4cycles_q6:(123)": {
+          "obstructed": 0,
+          "unknown": 5
+        },
+        "3:S4_4cycles_q6:(1234)": {
+          "obstructed": 0,
+          "unknown": 5
+        },
+        "3:A4_3cycle_class_A_q4:id": {
+          "obstructed": 0,
+          "unknown": 5
+        },
+        "3:A4_3cycle_class_A_q4:(12)(34)": {
+          "obstructed": 0,
+          "unknown": 5
+        },
+        "3:A4_3cycle_class_A_q4:(123)": {
+          "obstructed": 0,
+          "unknown": 5
+        },
+        "3:A4_3cycle_class_B_q4:id": {
+          "obstructed": 0,
+          "unknown": 5
+        },
+        "3:A4_3cycle_class_B_q4:(12)(34)": {
+          "obstructed": 0,
+          "unknown": 5
+        },
+        "3:A4_3cycle_class_B_q4:(123)": {
+          "obstructed": 0,
+          "unknown": 5
+        },
+        "1:S4_transpositions_q6:id": {
+          "obstructed": 0,
+          "unknown": 1
+        },
+        "1:S4_transpositions_q6:(12)": {
+          "obstructed": 0,
+          "unknown": 1
+        },
+        "1:S4_transpositions_q6:(12)(34)": {
+          "obstructed": 0,
+          "unknown": 1
+        },
+        "1:S4_transpositions_q6:(123)": {
+          "obstructed": 0,
+          "unknown": 1
+        },
+        "1:S4_transpositions_q6:(1234)": {
+          "obstructed": 0,
+          "unknown": 1
+        },
+        "1:S4_4cycles_q6:id": {
+          "obstructed": 0,
+          "unknown": 1
+        },
+        "1:S4_4cycles_q6:(12)": {
+          "obstructed": 0,
+          "unknown": 1
+        },
+        "1:S4_4cycles_q6:(12)(34)": {
+          "obstructed": 0,
+          "unknown": 1
+        },
+        "1:S4_4cycles_q6:(123)": {
+          "obstructed": 0,
+          "unknown": 1
+        },
+        "1:S4_4cycles_q6:(1234)": {
+          "obstructed": 0,
+          "unknown": 1
+        },
+        "1:A4_3cycle_class_A_q4:id": {
+          "obstructed": 0,
+          "unknown": 1
+        },
+        "1:A4_3cycle_class_A_q4:(12)(34)": {
+          "obstructed": 0,
+          "unknown": 1
+        },
+        "1:A4_3cycle_class_A_q4:(123)": {
+          "obstructed": 0,
+          "unknown": 1
+        },
+        "1:A4_3cycle_class_B_q4:id": {
+          "obstructed": 0,
+          "unknown": 1
+        },
+        "1:A4_3cycle_class_B_q4:(12)(34)": {
+          "obstructed": 0,
+          "unknown": 1
+        },
+        "1:A4_3cycle_class_B_q4:(123)": {
+          "obstructed": 0,
+          "unknown": 1
+        }
+      },
+      "obstructed_ids_by_operation_and_system": {},
+      "seconds": 0.95
+    }
+  ],
+  "comparison": {
+    "transformations": "all eight direct images, bit order as existing symmetry_recomputation bit convention: 1 mirror, 2 reflection, 3 rotation, 4 reversal, 5 reversal+mirror, 6 reversal+reflection, 7 reversal+rotation",
+    "criterion": "For each tested bit, compare all eight ordered profile counters V[g] against V[g XOR bit]. Any tuple multiplicity mismatch obstructs that operation; equality is unknown.",
+    "planar_profile": "(exterior region, tail-tip region, arc 0, head-tip region, final arc)",
+    "sphere_profile": "(tail-tip region, arc 0, head-tip region, final arc), exterior color summed out with multiplicities retained",
+    "region_rule": "right-to-left R_a(r)=f(r\u25b7a); inverse R_a^-1(r)=f^-1(r)\u25b7^-1a",
+    "crossing_rule": "F(x,y)=(f(x\u25b7f^-1(y)), f^-1(y)); F^-1(x,y)=(f^-1(x)\u25b7^-1 y, f(y))"
+  }
+}

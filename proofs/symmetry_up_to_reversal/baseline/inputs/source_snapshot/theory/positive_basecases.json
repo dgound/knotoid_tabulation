@@ -1,0 +1,1097 @@
+{
+  "schema": "positive-knot-type-symmetry-basecases-v1",
+  "scope": {
+    "planar": [
+      "3_1",
+      "4_1",
+      "5_1",
+      "5_2"
+    ],
+    "spherical": [
+      "3_1",
+      "4_1",
+      "5_1",
+      "5_2",
+      "6_1",
+      "6_2",
+      "6_3"
+    ],
+    "claims": "Only named knot-type catalogue rows and the stated orientation-preserving symmetry basecases; no arbitrary planar knot-type diagram claim."
+  },
+  "counts": {
+    "planar_rows": 4,
+    "spherical_rows": 7,
+    "endpoint_region_checks_passed": 11,
+    "computed_ordered_closure_polynomial_checks_passed": 22
+  },
+  "method": {
+    "region_check": "Imported signed_height._rotation_faces rotation-system routine; tail dart (0,0), head dart (2n,1); computed arc-index set of the common endpoint face compared exactly with the catalogue gc3 exterior list.",
+    "closure_check": "Recomputed ordered over-/under-closure normalized brackets from signed_height.ordered_closure_polynomials for each exact visits/signs word; parsed and compared each Laurent A-polynomial coefficient map against the web dataset strings. These matches do not identify a knot class by themselves.",
+    "name_identification": "Names are inherited from named knot rows in the historical plane/sphere source tables and matched to the web records by exact (visits, signs, exterior-arcs) triple. This audit does not infer knot isotopy from Jones/bracket values."
+  },
+  "sources": {
+    "plane": {
+      "dataset": "/Users/dimos/Documents/GitHub/knotoid_tabulation/site/data/planar-through-5.json",
+      "dataset_sha256": "2ad0ee553caae73cb9993c040255c542f2d3f328c5b2579f0a112c0c73cbed7e",
+      "catalogue": "/Users/dimos/Documents/GitHub/knotoid_classification_code/output/manuscript_integration_20261002/figures/plane/primes_5_crossings_plane.txt",
+      "catalogue_sha256": "4b71a6985dced62aec558ef7bc37c172c080e950fc86baaed8347683d33ad823",
+      "helper": "/Users/dimos/Documents/GitHub/knotoid_tabulation/proofs/planar_up_to_five/primeness/vendor/tools/unresolved_obstructions/signed_height.py",
+      "helper_sha256": "ca1b5b2fc654a7e846373992771095a5d68fadfa35dad72ab60b219eb7150dd5"
+    },
+    "sphere": {
+      "dataset": "/Users/dimos/Documents/GitHub/knotoid_tabulation/site/data/spherical-through-6.json",
+      "dataset_sha256": "bf78b445292e3c8f517327cab6bf29a1a1724893abd7ef4a217a29553ad6020d",
+      "catalogue": "/Users/dimos/Documents/GitHub/knotoid_classification_code/output/manuscript_integration_20261002/figures/sphere/primes_6_crossings_sphere_with_external_region.txt",
+      "catalogue_sha256": "21c77d579128531816b9d20c09f4855a53af56b2ae26e415beb1f35111679850",
+      "helper": "/Users/dimos/Documents/GitHub/knotoid_tabulation/proofs/planar_up_to_five/primeness/vendor/tools/unresolved_obstructions/signed_height.py",
+      "helper_sha256": "ca1b5b2fc654a7e846373992771095a5d68fadfa35dad72ab60b219eb7150dd5"
+    }
+  },
+  "public_theorem_sources": [
+    {
+      "claim": "Every knot-type knotoid is rotatable; for knot-type knotoids symmetry and mirror reflection coincide.",
+      "source": "Barbensi, Buck, Harrington, Lackenby, Knotoids, Definition 2.4 and Remark 2.5.",
+      "url": "https://people.maths.ox.ac.uk/lackenby/knotoidsARXIVE.pdf#page=6"
+    },
+    {
+      "claim": "The normal representative map from spherical to planar knotoids is equivariant with respect to reversion, symmetry, and mirror involutions.",
+      "source": "Turaev, Knotoids, Osaka J. Math. 49 (2012), Section 10, near p. 222 (normal diagrams and maps iota/rho).",
+      "url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/10080/ojm49_01_195.pdf#page=29"
+    },
+    {
+      "claim": "Fully amphicheiral means K=K^r and K=K^m in the oriented-pair sense; KnotInfo/Sage lists 4_1 and 6_3 as fully amphicheiral.",
+      "source": "Sage Knot Theory reference, KnotInfo symmetry_type documentation and examples for K6_3; Knot Atlas symmetry type definitions.",
+      "url": "https://doc.sagemath.org/html/en/reference/knots/sage/knots/knotinfo.html"
+    },
+    {
+      "claim": "4_1 is fully amphicheiral (earliest example) under KnotTheory symmetry type.",
+      "source": "Knot Atlas, Three Dimensional Invariants, definition/examples.",
+      "url": "https://katlas.org/wiki/Three_Dimensional_Invariants"
+    },
+    {
+      "claim": "Named classical crossing-number table convention.",
+      "source": "Knot Atlas Rolfsen Table.",
+      "url": "https://katlas.org/wiki/Rolfsen_Table"
+    }
+  ],
+  "records": [
+    {
+      "space": "plane",
+      "name": "3_1",
+      "crossings": 3,
+      "catalogue_csv_line": 9,
+      "raw_gauss_visits": [
+        -1,
+        2,
+        -3,
+        1,
+        -2,
+        3
+      ],
+      "crossing_signs": "---",
+      "catalogue_external_arc_indices": [
+        0,
+        2,
+        3,
+        4,
+        6
+      ],
+      "catalogue_knot_type_flag": true,
+      "catalogue_sphere_flag": true,
+      "exact_csv_gauss_match": true,
+      "region_check": {
+        "tail_face_index": 1,
+        "head_face_index": 1,
+        "tail_and_head_same_face": true,
+        "computed_endpoint_face_arcs": [
+          0,
+          2,
+          3,
+          4,
+          6
+        ],
+        "face_count": 4
+      },
+      "over_under_closure_checks": {
+        "over": {
+          "computed_exponent_coefficients": {
+            "-16": -1,
+            "-12": 1,
+            "-4": 1
+          },
+          "catalogue_exponent_coefficients": {
+            "-16": -1,
+            "-12": 1,
+            "-4": 1
+          },
+          "exact_match": true
+        },
+        "under": {
+          "computed_exponent_coefficients": {
+            "-16": -1,
+            "-12": 1,
+            "-4": 1
+          },
+          "catalogue_exponent_coefficients": {
+            "-16": -1,
+            "-12": 1,
+            "-4": 1
+          },
+          "exact_match": true
+        }
+      },
+      "catalogue_classical_name_basis": "The named table row is the source of the Rolfsen/standard prime-knot label; closure-polynomial equality is only an independent consistency check, not the knot-identification proof.",
+      "rotation_conclusion": {
+        "yes": true,
+        "basis": "Exact planar representative has both endpoints in the same designated exterior face (computed region check); its spherical image is knot-type. Turaev normal-diagram map is equivariant under the basic involutions, hence under rotation=mirror-after-symmetry."
+      }
+    },
+    {
+      "space": "plane",
+      "name": "4_1",
+      "crossings": 4,
+      "catalogue_csv_line": 35,
+      "raw_gauss_visits": [
+        -1,
+        2,
+        -3,
+        1,
+        -4,
+        3,
+        -2,
+        4
+      ],
+      "crossing_signs": "-++-",
+      "catalogue_external_arc_indices": [
+        0,
+        3,
+        4,
+        5,
+        8
+      ],
+      "catalogue_knot_type_flag": true,
+      "catalogue_sphere_flag": true,
+      "exact_csv_gauss_match": true,
+      "region_check": {
+        "tail_face_index": 1,
+        "head_face_index": 1,
+        "tail_and_head_same_face": true,
+        "computed_endpoint_face_arcs": [
+          0,
+          3,
+          4,
+          5,
+          8
+        ],
+        "face_count": 5
+      },
+      "over_under_closure_checks": {
+        "over": {
+          "computed_exponent_coefficients": {
+            "-8": 1,
+            "-4": -1,
+            "0": 1,
+            "4": -1,
+            "8": 1
+          },
+          "catalogue_exponent_coefficients": {
+            "-8": 1,
+            "-4": -1,
+            "0": 1,
+            "4": -1,
+            "8": 1
+          },
+          "exact_match": true
+        },
+        "under": {
+          "computed_exponent_coefficients": {
+            "-8": 1,
+            "-4": -1,
+            "0": 1,
+            "4": -1,
+            "8": 1
+          },
+          "catalogue_exponent_coefficients": {
+            "-8": 1,
+            "-4": -1,
+            "0": 1,
+            "4": -1,
+            "8": 1
+          },
+          "exact_match": true
+        }
+      },
+      "catalogue_classical_name_basis": "The named table row is the source of the Rolfsen/standard prime-knot label; closure-polynomial equality is only an independent consistency check, not the knot-identification proof.",
+      "rotation_conclusion": {
+        "yes": true,
+        "basis": "Exact planar representative has both endpoints in the same designated exterior face (computed region check); its spherical image is knot-type. Turaev normal-diagram map is equivariant under the basic involutions, hence under rotation=mirror-after-symmetry."
+      },
+      "mirror_conclusion": {
+        "yes": true,
+        "basis": "KnotInfo/Knot Atlas lists this classical knot as fully amphicheiral, explicitly meaning equal to both its reverse and its oriented mirror; Turaev normal map is equivariant, and for knot-type knotoids mirror/symmetry coincide (Barbensi Remark 2.5 note)."
+      },
+      "direct_closed_gauss_mirror_code_check": {
+        "mirror_operation": "mir: negate visits and crossing signs",
+        "exact_mirror_code_match": false,
+        "matching_cyclic_shifts_zero_based": [],
+        "sym_operation": "sym: negate crossing signs only",
+        "exact_sym_code_match": true,
+        "matching_sym_cyclic_shifts_zero_based": [
+          2,
+          6
+        ],
+        "interpretation": "Mirror check inconclusive; absence of a code match is not a negative result"
+      }
+    },
+    {
+      "space": "plane",
+      "name": "5_1",
+      "crossings": 5,
+      "catalogue_csv_line": 189,
+      "raw_gauss_visits": [
+        -1,
+        2,
+        -3,
+        4,
+        -5,
+        1,
+        -2,
+        3,
+        -4,
+        5
+      ],
+      "crossing_signs": "-----",
+      "catalogue_external_arc_indices": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        8,
+        10
+      ],
+      "catalogue_knot_type_flag": true,
+      "catalogue_sphere_flag": true,
+      "exact_csv_gauss_match": true,
+      "region_check": {
+        "tail_face_index": 1,
+        "head_face_index": 1,
+        "tail_and_head_same_face": true,
+        "computed_endpoint_face_arcs": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          8,
+          10
+        ],
+        "face_count": 6
+      },
+      "over_under_closure_checks": {
+        "over": {
+          "computed_exponent_coefficients": {
+            "-28": -1,
+            "-24": 1,
+            "-20": -1,
+            "-16": 1,
+            "-8": 1
+          },
+          "catalogue_exponent_coefficients": {
+            "-28": -1,
+            "-24": 1,
+            "-20": -1,
+            "-16": 1,
+            "-8": 1
+          },
+          "exact_match": true
+        },
+        "under": {
+          "computed_exponent_coefficients": {
+            "-28": -1,
+            "-24": 1,
+            "-20": -1,
+            "-16": 1,
+            "-8": 1
+          },
+          "catalogue_exponent_coefficients": {
+            "-28": -1,
+            "-24": 1,
+            "-20": -1,
+            "-16": 1,
+            "-8": 1
+          },
+          "exact_match": true
+        }
+      },
+      "catalogue_classical_name_basis": "The named table row is the source of the Rolfsen/standard prime-knot label; closure-polynomial equality is only an independent consistency check, not the knot-identification proof.",
+      "rotation_conclusion": {
+        "yes": true,
+        "basis": "Exact planar representative has both endpoints in the same designated exterior face (computed region check); its spherical image is knot-type. Turaev normal-diagram map is equivariant under the basic involutions, hence under rotation=mirror-after-symmetry."
+      }
+    },
+    {
+      "space": "plane",
+      "name": "5_2",
+      "crossings": 5,
+      "catalogue_csv_line": 190,
+      "raw_gauss_visits": [
+        -1,
+        2,
+        -3,
+        1,
+        -4,
+        5,
+        -2,
+        3,
+        -5,
+        4
+      ],
+      "crossing_signs": "-----",
+      "catalogue_external_arc_indices": [
+        0,
+        3,
+        4,
+        5,
+        8,
+        10
+      ],
+      "catalogue_knot_type_flag": true,
+      "catalogue_sphere_flag": true,
+      "exact_csv_gauss_match": true,
+      "region_check": {
+        "tail_face_index": 1,
+        "head_face_index": 1,
+        "tail_and_head_same_face": true,
+        "computed_endpoint_face_arcs": [
+          0,
+          3,
+          4,
+          5,
+          8,
+          10
+        ],
+        "face_count": 6
+      },
+      "over_under_closure_checks": {
+        "over": {
+          "computed_exponent_coefficients": {
+            "-24": -1,
+            "-20": 1,
+            "-16": -1,
+            "-12": 2,
+            "-8": -1,
+            "-4": 1
+          },
+          "catalogue_exponent_coefficients": {
+            "-24": -1,
+            "-20": 1,
+            "-16": -1,
+            "-12": 2,
+            "-8": -1,
+            "-4": 1
+          },
+          "exact_match": true
+        },
+        "under": {
+          "computed_exponent_coefficients": {
+            "-24": -1,
+            "-20": 1,
+            "-16": -1,
+            "-12": 2,
+            "-8": -1,
+            "-4": 1
+          },
+          "catalogue_exponent_coefficients": {
+            "-24": -1,
+            "-20": 1,
+            "-16": -1,
+            "-12": 2,
+            "-8": -1,
+            "-4": 1
+          },
+          "exact_match": true
+        }
+      },
+      "catalogue_classical_name_basis": "The named table row is the source of the Rolfsen/standard prime-knot label; closure-polynomial equality is only an independent consistency check, not the knot-identification proof.",
+      "rotation_conclusion": {
+        "yes": true,
+        "basis": "Exact planar representative has both endpoints in the same designated exterior face (computed region check); its spherical image is knot-type. Turaev normal-diagram map is equivariant under the basic involutions, hence under rotation=mirror-after-symmetry."
+      }
+    },
+    {
+      "space": "sphere",
+      "name": "3_1",
+      "crossings": 3,
+      "catalogue_csv_line": 3,
+      "raw_gauss_visits": [
+        -1,
+        2,
+        -3,
+        1,
+        -2,
+        3
+      ],
+      "crossing_signs": "---",
+      "catalogue_external_arc_indices": [
+        0,
+        2,
+        3,
+        4,
+        6
+      ],
+      "catalogue_knot_type_flag": true,
+      "catalogue_sphere_flag": true,
+      "exact_csv_gauss_match": true,
+      "region_check": {
+        "tail_face_index": 1,
+        "head_face_index": 1,
+        "tail_and_head_same_face": true,
+        "computed_endpoint_face_arcs": [
+          0,
+          2,
+          3,
+          4,
+          6
+        ],
+        "face_count": 4
+      },
+      "over_under_closure_checks": {
+        "over": {
+          "computed_exponent_coefficients": {
+            "-16": -1,
+            "-12": 1,
+            "-4": 1
+          },
+          "catalogue_exponent_coefficients": {
+            "-16": -1,
+            "-12": 1,
+            "-4": 1
+          },
+          "exact_match": true
+        },
+        "under": {
+          "computed_exponent_coefficients": {
+            "-16": -1,
+            "-12": 1,
+            "-4": 1
+          },
+          "catalogue_exponent_coefficients": {
+            "-16": -1,
+            "-12": 1,
+            "-4": 1
+          },
+          "exact_match": true
+        }
+      },
+      "catalogue_classical_name_basis": "The named table row is the source of the Rolfsen/standard prime-knot label; closure-polynomial equality is only an independent consistency check, not the knot-identification proof.",
+      "rotation_conclusion": {
+        "yes": true,
+        "basis": "Knot-type knotoid, so Barbensi et al. Remark 2.5; applies to this exact named row because its endpoint regions coincide."
+      }
+    },
+    {
+      "space": "sphere",
+      "name": "4_1",
+      "crossings": 4,
+      "catalogue_csv_line": 5,
+      "raw_gauss_visits": [
+        -1,
+        2,
+        -3,
+        1,
+        -4,
+        3,
+        -2,
+        4
+      ],
+      "crossing_signs": "-++-",
+      "catalogue_external_arc_indices": [
+        0,
+        3,
+        4,
+        5,
+        8
+      ],
+      "catalogue_knot_type_flag": true,
+      "catalogue_sphere_flag": true,
+      "exact_csv_gauss_match": true,
+      "region_check": {
+        "tail_face_index": 1,
+        "head_face_index": 1,
+        "tail_and_head_same_face": true,
+        "computed_endpoint_face_arcs": [
+          0,
+          3,
+          4,
+          5,
+          8
+        ],
+        "face_count": 5
+      },
+      "over_under_closure_checks": {
+        "over": {
+          "computed_exponent_coefficients": {
+            "-8": 1,
+            "-4": -1,
+            "0": 1,
+            "4": -1,
+            "8": 1
+          },
+          "catalogue_exponent_coefficients": {
+            "-8": 1,
+            "-4": -1,
+            "0": 1,
+            "4": -1,
+            "8": 1
+          },
+          "exact_match": true
+        },
+        "under": {
+          "computed_exponent_coefficients": {
+            "-8": 1,
+            "-4": -1,
+            "0": 1,
+            "4": -1,
+            "8": 1
+          },
+          "catalogue_exponent_coefficients": {
+            "-8": 1,
+            "-4": -1,
+            "0": 1,
+            "4": -1,
+            "8": 1
+          },
+          "exact_match": true
+        }
+      },
+      "catalogue_classical_name_basis": "The named table row is the source of the Rolfsen/standard prime-knot label; closure-polynomial equality is only an independent consistency check, not the knot-identification proof.",
+      "rotation_conclusion": {
+        "yes": true,
+        "basis": "Knot-type knotoid, so Barbensi et al. Remark 2.5; applies to this exact named row because its endpoint regions coincide."
+      },
+      "mirror_conclusion": {
+        "yes": true,
+        "basis": "KnotInfo/Knot Atlas lists this classical knot as fully amphicheiral, explicitly meaning equal to both its reverse and its oriented mirror; Turaev normal map is equivariant, and for knot-type knotoids mirror/symmetry coincide (Barbensi Remark 2.5 note)."
+      },
+      "direct_closed_gauss_mirror_code_check": {
+        "mirror_operation": "mir: negate visits and crossing signs",
+        "exact_mirror_code_match": false,
+        "matching_cyclic_shifts_zero_based": [],
+        "sym_operation": "sym: negate crossing signs only",
+        "exact_sym_code_match": true,
+        "matching_sym_cyclic_shifts_zero_based": [
+          2,
+          6
+        ],
+        "interpretation": "Mirror check inconclusive; absence of a code match is not a negative result"
+      }
+    },
+    {
+      "space": "sphere",
+      "name": "5_1",
+      "crossings": 5,
+      "catalogue_csv_line": 13,
+      "raw_gauss_visits": [
+        -1,
+        2,
+        -3,
+        4,
+        -5,
+        1,
+        -2,
+        3,
+        -4,
+        5
+      ],
+      "crossing_signs": "-----",
+      "catalogue_external_arc_indices": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        8,
+        10
+      ],
+      "catalogue_knot_type_flag": true,
+      "catalogue_sphere_flag": true,
+      "exact_csv_gauss_match": true,
+      "region_check": {
+        "tail_face_index": 1,
+        "head_face_index": 1,
+        "tail_and_head_same_face": true,
+        "computed_endpoint_face_arcs": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          8,
+          10
+        ],
+        "face_count": 6
+      },
+      "over_under_closure_checks": {
+        "over": {
+          "computed_exponent_coefficients": {
+            "-28": -1,
+            "-24": 1,
+            "-20": -1,
+            "-16": 1,
+            "-8": 1
+          },
+          "catalogue_exponent_coefficients": {
+            "-28": -1,
+            "-24": 1,
+            "-20": -1,
+            "-16": 1,
+            "-8": 1
+          },
+          "exact_match": true
+        },
+        "under": {
+          "computed_exponent_coefficients": {
+            "-28": -1,
+            "-24": 1,
+            "-20": -1,
+            "-16": 1,
+            "-8": 1
+          },
+          "catalogue_exponent_coefficients": {
+            "-28": -1,
+            "-24": 1,
+            "-20": -1,
+            "-16": 1,
+            "-8": 1
+          },
+          "exact_match": true
+        }
+      },
+      "catalogue_classical_name_basis": "The named table row is the source of the Rolfsen/standard prime-knot label; closure-polynomial equality is only an independent consistency check, not the knot-identification proof.",
+      "rotation_conclusion": {
+        "yes": true,
+        "basis": "Knot-type knotoid, so Barbensi et al. Remark 2.5; applies to this exact named row because its endpoint regions coincide."
+      }
+    },
+    {
+      "space": "sphere",
+      "name": "5_2",
+      "crossings": 5,
+      "catalogue_csv_line": 14,
+      "raw_gauss_visits": [
+        -1,
+        2,
+        -3,
+        1,
+        -4,
+        5,
+        -2,
+        3,
+        -5,
+        4
+      ],
+      "crossing_signs": "-----",
+      "catalogue_external_arc_indices": [
+        0,
+        3,
+        4,
+        5,
+        8,
+        10
+      ],
+      "catalogue_knot_type_flag": true,
+      "catalogue_sphere_flag": true,
+      "exact_csv_gauss_match": true,
+      "region_check": {
+        "tail_face_index": 1,
+        "head_face_index": 1,
+        "tail_and_head_same_face": true,
+        "computed_endpoint_face_arcs": [
+          0,
+          3,
+          4,
+          5,
+          8,
+          10
+        ],
+        "face_count": 6
+      },
+      "over_under_closure_checks": {
+        "over": {
+          "computed_exponent_coefficients": {
+            "-24": -1,
+            "-20": 1,
+            "-16": -1,
+            "-12": 2,
+            "-8": -1,
+            "-4": 1
+          },
+          "catalogue_exponent_coefficients": {
+            "-24": -1,
+            "-20": 1,
+            "-16": -1,
+            "-12": 2,
+            "-8": -1,
+            "-4": 1
+          },
+          "exact_match": true
+        },
+        "under": {
+          "computed_exponent_coefficients": {
+            "-24": -1,
+            "-20": 1,
+            "-16": -1,
+            "-12": 2,
+            "-8": -1,
+            "-4": 1
+          },
+          "catalogue_exponent_coefficients": {
+            "-24": -1,
+            "-20": 1,
+            "-16": -1,
+            "-12": 2,
+            "-8": -1,
+            "-4": 1
+          },
+          "exact_match": true
+        }
+      },
+      "catalogue_classical_name_basis": "The named table row is the source of the Rolfsen/standard prime-knot label; closure-polynomial equality is only an independent consistency check, not the knot-identification proof.",
+      "rotation_conclusion": {
+        "yes": true,
+        "basis": "Knot-type knotoid, so Barbensi et al. Remark 2.5; applies to this exact named row because its endpoint regions coincide."
+      }
+    },
+    {
+      "space": "sphere",
+      "name": "6_1",
+      "crossings": 6,
+      "catalogue_csv_line": 37,
+      "raw_gauss_visits": [
+        -1,
+        2,
+        -3,
+        1,
+        -4,
+        5,
+        -6,
+        3,
+        -2,
+        6,
+        -5,
+        4
+      ],
+      "crossing_signs": "-++---",
+      "catalogue_external_arc_indices": [
+        0,
+        3,
+        4,
+        5,
+        7,
+        10,
+        12
+      ],
+      "catalogue_knot_type_flag": true,
+      "catalogue_sphere_flag": true,
+      "exact_csv_gauss_match": true,
+      "region_check": {
+        "tail_face_index": 1,
+        "head_face_index": 1,
+        "tail_and_head_same_face": true,
+        "computed_endpoint_face_arcs": [
+          0,
+          3,
+          4,
+          5,
+          7,
+          10,
+          12
+        ],
+        "face_count": 7
+      },
+      "over_under_closure_checks": {
+        "over": {
+          "computed_exponent_coefficients": {
+            "-16": 1,
+            "-12": -1,
+            "-8": 1,
+            "-4": -2,
+            "0": 2,
+            "4": -1,
+            "8": 1
+          },
+          "catalogue_exponent_coefficients": {
+            "-16": 1,
+            "-12": -1,
+            "-8": 1,
+            "-4": -2,
+            "0": 2,
+            "4": -1,
+            "8": 1
+          },
+          "exact_match": true
+        },
+        "under": {
+          "computed_exponent_coefficients": {
+            "-16": 1,
+            "-12": -1,
+            "-8": 1,
+            "-4": -2,
+            "0": 2,
+            "4": -1,
+            "8": 1
+          },
+          "catalogue_exponent_coefficients": {
+            "-16": 1,
+            "-12": -1,
+            "-8": 1,
+            "-4": -2,
+            "0": 2,
+            "4": -1,
+            "8": 1
+          },
+          "exact_match": true
+        }
+      },
+      "catalogue_classical_name_basis": "The named table row is the source of the Rolfsen/standard prime-knot label; closure-polynomial equality is only an independent consistency check, not the knot-identification proof.",
+      "rotation_conclusion": {
+        "yes": true,
+        "basis": "Knot-type knotoid, so Barbensi et al. Remark 2.5; applies to this exact named row because its endpoint regions coincide."
+      }
+    },
+    {
+      "space": "sphere",
+      "name": "6_2",
+      "crossings": 6,
+      "catalogue_csv_line": 38,
+      "raw_gauss_visits": [
+        -1,
+        2,
+        -3,
+        1,
+        -4,
+        5,
+        -6,
+        3,
+        -2,
+        4,
+        -5,
+        6
+      ],
+      "crossing_signs": "-++---",
+      "catalogue_external_arc_indices": [
+        0,
+        3,
+        4,
+        6,
+        7,
+        10,
+        12
+      ],
+      "catalogue_knot_type_flag": true,
+      "catalogue_sphere_flag": true,
+      "exact_csv_gauss_match": true,
+      "region_check": {
+        "tail_face_index": 1,
+        "head_face_index": 1,
+        "tail_and_head_same_face": true,
+        "computed_endpoint_face_arcs": [
+          0,
+          3,
+          4,
+          6,
+          7,
+          10,
+          12
+        ],
+        "face_count": 7
+      },
+      "over_under_closure_checks": {
+        "over": {
+          "computed_exponent_coefficients": {
+            "-20": 1,
+            "-16": -2,
+            "-12": 2,
+            "-8": -2,
+            "-4": 2,
+            "0": -1,
+            "4": 1
+          },
+          "catalogue_exponent_coefficients": {
+            "-20": 1,
+            "-16": -2,
+            "-12": 2,
+            "-8": -2,
+            "-4": 2,
+            "0": -1,
+            "4": 1
+          },
+          "exact_match": true
+        },
+        "under": {
+          "computed_exponent_coefficients": {
+            "-20": 1,
+            "-16": -2,
+            "-12": 2,
+            "-8": -2,
+            "-4": 2,
+            "0": -1,
+            "4": 1
+          },
+          "catalogue_exponent_coefficients": {
+            "-20": 1,
+            "-16": -2,
+            "-12": 2,
+            "-8": -2,
+            "-4": 2,
+            "0": -1,
+            "4": 1
+          },
+          "exact_match": true
+        }
+      },
+      "catalogue_classical_name_basis": "The named table row is the source of the Rolfsen/standard prime-knot label; closure-polynomial equality is only an independent consistency check, not the knot-identification proof.",
+      "rotation_conclusion": {
+        "yes": true,
+        "basis": "Knot-type knotoid, so Barbensi et al. Remark 2.5; applies to this exact named row because its endpoint regions coincide."
+      }
+    },
+    {
+      "space": "sphere",
+      "name": "6_3",
+      "crossings": 6,
+      "catalogue_csv_line": 39,
+      "raw_gauss_visits": [
+        -1,
+        2,
+        -3,
+        1,
+        -4,
+        5,
+        -2,
+        3,
+        -6,
+        4,
+        -5,
+        6
+      ],
+      "crossing_signs": "---+++",
+      "catalogue_external_arc_indices": [
+        0,
+        3,
+        4,
+        8,
+        9,
+        12
+      ],
+      "catalogue_knot_type_flag": true,
+      "catalogue_sphere_flag": true,
+      "exact_csv_gauss_match": true,
+      "region_check": {
+        "tail_face_index": 1,
+        "head_face_index": 1,
+        "tail_and_head_same_face": true,
+        "computed_endpoint_face_arcs": [
+          0,
+          3,
+          4,
+          8,
+          9,
+          12
+        ],
+        "face_count": 7
+      },
+      "over_under_closure_checks": {
+        "over": {
+          "computed_exponent_coefficients": {
+            "-12": -1,
+            "-8": 2,
+            "-4": -2,
+            "0": 3,
+            "4": -2,
+            "8": 2,
+            "12": -1
+          },
+          "catalogue_exponent_coefficients": {
+            "-12": -1,
+            "-8": 2,
+            "-4": -2,
+            "0": 3,
+            "4": -2,
+            "8": 2,
+            "12": -1
+          },
+          "exact_match": true
+        },
+        "under": {
+          "computed_exponent_coefficients": {
+            "-12": -1,
+            "-8": 2,
+            "-4": -2,
+            "0": 3,
+            "4": -2,
+            "8": 2,
+            "12": -1
+          },
+          "catalogue_exponent_coefficients": {
+            "-12": -1,
+            "-8": 2,
+            "-4": -2,
+            "0": 3,
+            "4": -2,
+            "8": 2,
+            "12": -1
+          },
+          "exact_match": true
+        }
+      },
+      "catalogue_classical_name_basis": "The named table row is the source of the Rolfsen/standard prime-knot label; closure-polynomial equality is only an independent consistency check, not the knot-identification proof.",
+      "rotation_conclusion": {
+        "yes": true,
+        "basis": "Knot-type knotoid, so Barbensi et al. Remark 2.5; applies to this exact named row because its endpoint regions coincide."
+      },
+      "mirror_conclusion": {
+        "yes": true,
+        "basis": "KnotInfo/Knot Atlas lists this classical knot as fully amphicheiral, explicitly meaning equal to both its reverse and its oriented mirror; Turaev normal map is equivariant, and for knot-type knotoids mirror/symmetry coincide (Barbensi Remark 2.5 note)."
+      },
+      "direct_closed_gauss_mirror_code_check": {
+        "mirror_operation": "mir: negate visits and crossing signs",
+        "exact_mirror_code_match": false,
+        "matching_cyclic_shifts_zero_based": [],
+        "sym_operation": "sym: negate crossing signs only",
+        "exact_sym_code_match": false,
+        "matching_sym_cyclic_shifts_zero_based": [],
+        "interpretation": "Mirror check inconclusive; absence of a code match is not a negative result"
+      }
+    }
+  ],
+  "limitations": [
+    "The explicit Reidemeister/diagram identification of each CSV row with its standard Rolfsen knot is inherited from the named source catalogue; this artifact independently verifies exact row matching, the knot-type endpoint-region condition, and closure-polynomial consistency, but does not construct a fresh knot-isotopy sequence from each closure diagram.",
+    "The historical isotopy.class strings were not used as proof; they are source metadata, not a new symmetry certificate.",
+    "For planar entries, the conclusion is limited to the exact normal representatives checked here; it does not assert every planar diagram of a knot-type class has both endpoint regions in its chosen exterior."
+  ],
+  "direct_closed_gauss_mirror_audit": {
+    "result_file": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/theory/closed_gauss_mirror_checks.json",
+    "result_sha256": "e1e1f0c9faa7fc289ad6e1a9b37ed8e8fb0dd0375a3c398066ed901d064fda6d",
+    "checker_file": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/theory/check_closed_gauss_mirror_codes.py",
+    "checker_sha256": "b09dbc802efc1eb5a1dc181dc532acfa45d912f0a4f626d70a40372012b7e08a",
+    "summary": {
+      "mirror_exact_matches": [],
+      "mirror_inconclusive": [
+        "plane:4_1",
+        "sphere:4_1",
+        "sphere:6_3"
+      ],
+      "sym_exact_matches": [
+        "plane:4_1",
+        "sphere:4_1"
+      ],
+      "sym_inconclusive": [
+        "sphere:6_3"
+      ],
+      "reversal_exact_matches": []
+    },
+    "interpretation": "Exact code matches certify diagram-level oriented equivalence; failures are inconclusive."
+  }
+}

@@ -1,0 +1,558 @@
+{
+  "schema": "oriented-knotoid-symmetry-screen-v1",
+  "created_utc": "2026-12-01T17:25:00Z",
+  "interpretation": "Necessary-invariant screen only: a mismatch obstructs the operation if profiles are invariants for the category; equal profiles are UNKNOWN, never positive evidence.",
+  "bit_mapping": {
+    "1": "mirror",
+    "2": "projection_reflection",
+    "3": "rotation",
+    "4": "reversal",
+    "5": "reversal_mirror",
+    "6": "reversal_projection_reflection",
+    "7": "reversal_rotation"
+  },
+  "profile_definition": {
+    "planar": "q3/q5 tuples (t[0], t[1], t[3]) with multiplicities, direct solve_record for each transformed diagram.",
+    "spherical": "q3/q5 tuples (t[1], t[2], t[3], t[4]) with multiplicities; the designated exterior coordinate t[0] is summed out.",
+    "comparison": "For operation shift s, compare the ordered 8-vector V[g] with V[g XOR s] at every g=0..7, separately for q=3 and q=5."
+  },
+  "solver": {
+    "algorithm_source_original": "/Users/dimos/Documents/GitHub/knotoid_classification_code/tmp/independent_equivalence/affine_orbit_audit.py",
+    "original_sha256": "fa8c2c1a6ed920628ff7c5ed0e42aa072fdd03a7c1219598bc4f1a0bf9942183",
+    "pinned_solver_sha256": "d62e08464007260012279963a2ebbb899a05d76fb3df6a3f5054b6ca430c67be",
+    "pinned_rotation_system_sha256": "fc40c6a38a4cedf7b95e851fdc76c607e951c7596c98d5cb43db96683d194e55"
+  },
+  "command": "python3 /Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/recompute_symmetry_screen.py --planar /Users/dimos/Documents/GitHub/knotoid_tabulation/site/data/planar-through-5.json --spherical /Users/dimos/Documents/GitHub/knotoid_tabulation/site/data/spherical-through-6.json --out results",
+  "datasets": [
+    {
+      "dataset": "planar",
+      "source_path": "/Users/dimos/Documents/GitHub/knotoid_tabulation/site/data/planar-through-5.json",
+      "source_sha256": "2ad0ee553caae73cb9993c040255c542f2d3f328c5b2579f0a112c0c73cbed7e",
+      "record_count": 1137,
+      "crossing_operation_summary": {
+        "1": {
+          "1": {
+            "name": "mirror",
+            "obstructed": 0,
+            "unknown": 1,
+            "q3_obstructed": 0,
+            "q5_obstructed": 0
+          },
+          "2": {
+            "name": "projection_reflection",
+            "obstructed": 1,
+            "unknown": 0,
+            "q3_obstructed": 1,
+            "q5_obstructed": 1
+          },
+          "3": {
+            "name": "rotation",
+            "obstructed": 1,
+            "unknown": 0,
+            "q3_obstructed": 1,
+            "q5_obstructed": 1
+          },
+          "4": {
+            "name": "reversal",
+            "obstructed": 1,
+            "unknown": 0,
+            "q3_obstructed": 1,
+            "q5_obstructed": 1
+          },
+          "5": {
+            "name": "reversal_mirror",
+            "obstructed": 1,
+            "unknown": 0,
+            "q3_obstructed": 1,
+            "q5_obstructed": 1
+          },
+          "6": {
+            "name": "reversal_projection_reflection",
+            "obstructed": 0,
+            "unknown": 1,
+            "q3_obstructed": 0,
+            "q5_obstructed": 0
+          },
+          "7": {
+            "name": "reversal_rotation",
+            "obstructed": 0,
+            "unknown": 1,
+            "q3_obstructed": 0,
+            "q5_obstructed": 0
+          }
+        },
+        "2": {
+          "1": {
+            "name": "mirror",
+            "obstructed": 3,
+            "unknown": 3,
+            "q3_obstructed": 3,
+            "q5_obstructed": 2
+          },
+          "2": {
+            "name": "projection_reflection",
+            "obstructed": 5,
+            "unknown": 1,
+            "q3_obstructed": 5,
+            "q5_obstructed": 5
+          },
+          "3": {
+            "name": "rotation",
+            "obstructed": 4,
+            "unknown": 2,
+            "q3_obstructed": 4,
+            "q5_obstructed": 4
+          },
+          "4": {
+            "name": "reversal",
+            "obstructed": 4,
+            "unknown": 2,
+            "q3_obstructed": 4,
+            "q5_obstructed": 4
+          },
+          "5": {
+            "name": "reversal_mirror",
+            "obstructed": 4,
+            "unknown": 2,
+            "q3_obstructed": 4,
+            "q5_obstructed": 4
+          },
+          "6": {
+            "name": "reversal_projection_reflection",
+            "obstructed": 2,
+            "unknown": 4,
+            "q3_obstructed": 2,
+            "q5_obstructed": 2
+          },
+          "7": {
+            "name": "reversal_rotation",
+            "obstructed": 3,
+            "unknown": 3,
+            "q3_obstructed": 3,
+            "q5_obstructed": 3
+          }
+        },
+        "3": {
+          "1": {
+            "name": "mirror",
+            "obstructed": 14,
+            "unknown": 12,
+            "q3_obstructed": 10,
+            "q5_obstructed": 12
+          },
+          "2": {
+            "name": "projection_reflection",
+            "obstructed": 22,
+            "unknown": 4,
+            "q3_obstructed": 21,
+            "q5_obstructed": 16
+          },
+          "3": {
+            "name": "rotation",
+            "obstructed": 22,
+            "unknown": 4,
+            "q3_obstructed": 21,
+            "q5_obstructed": 18
+          },
+          "4": {
+            "name": "reversal",
+            "obstructed": 20,
+            "unknown": 6,
+            "q3_obstructed": 17,
+            "q5_obstructed": 14
+          },
+          "5": {
+            "name": "reversal_mirror",
+            "obstructed": 22,
+            "unknown": 4,
+            "q3_obstructed": 21,
+            "q5_obstructed": 14
+          },
+          "6": {
+            "name": "reversal_projection_reflection",
+            "obstructed": 10,
+            "unknown": 16,
+            "q3_obstructed": 10,
+            "q5_obstructed": 10
+          },
+          "7": {
+            "name": "reversal_rotation",
+            "obstructed": 14,
+            "unknown": 12,
+            "q3_obstructed": 12,
+            "q5_obstructed": 14
+          }
+        },
+        "4": {
+          "1": {
+            "name": "mirror",
+            "obstructed": 107,
+            "unknown": 47,
+            "q3_obstructed": 80,
+            "q5_obstructed": 94
+          },
+          "2": {
+            "name": "projection_reflection",
+            "obstructed": 138,
+            "unknown": 16,
+            "q3_obstructed": 132,
+            "q5_obstructed": 122
+          },
+          "3": {
+            "name": "rotation",
+            "obstructed": 132,
+            "unknown": 22,
+            "q3_obstructed": 126,
+            "q5_obstructed": 121
+          },
+          "4": {
+            "name": "reversal",
+            "obstructed": 121,
+            "unknown": 33,
+            "q3_obstructed": 107,
+            "q5_obstructed": 97
+          },
+          "5": {
+            "name": "reversal_mirror",
+            "obstructed": 131,
+            "unknown": 23,
+            "q3_obstructed": 116,
+            "q5_obstructed": 108
+          },
+          "6": {
+            "name": "reversal_projection_reflection",
+            "obstructed": 85,
+            "unknown": 69,
+            "q3_obstructed": 83,
+            "q5_obstructed": 82
+          },
+          "7": {
+            "name": "reversal_rotation",
+            "obstructed": 107,
+            "unknown": 47,
+            "q3_obstructed": 95,
+            "q5_obstructed": 104
+          }
+        },
+        "5": {
+          "1": {
+            "name": "mirror",
+            "obstructed": 734,
+            "unknown": 216,
+            "q3_obstructed": 564,
+            "q5_obstructed": 674
+          },
+          "2": {
+            "name": "projection_reflection",
+            "obstructed": 877,
+            "unknown": 73,
+            "q3_obstructed": 787,
+            "q5_obstructed": 817
+          },
+          "3": {
+            "name": "rotation",
+            "obstructed": 868,
+            "unknown": 82,
+            "q3_obstructed": 767,
+            "q5_obstructed": 807
+          },
+          "4": {
+            "name": "reversal",
+            "obstructed": 837,
+            "unknown": 113,
+            "q3_obstructed": 626,
+            "q5_obstructed": 713
+          },
+          "5": {
+            "name": "reversal_mirror",
+            "obstructed": 872,
+            "unknown": 78,
+            "q3_obstructed": 736,
+            "q5_obstructed": 766
+          },
+          "6": {
+            "name": "reversal_projection_reflection",
+            "obstructed": 642,
+            "unknown": 308,
+            "q3_obstructed": 578,
+            "q5_obstructed": 614
+          },
+          "7": {
+            "name": "reversal_rotation",
+            "obstructed": 728,
+            "unknown": 222,
+            "q3_obstructed": 643,
+            "q5_obstructed": 716
+          }
+        }
+      },
+      "per_diagram_path": "results/planar_per_diagram.jsonl",
+      "per_diagram_sha256": "22d234a484d8e33bba4588c99b275035c035be4f0cd5a83e09dd610d32cea9d0"
+    },
+    {
+      "dataset": "spherical",
+      "source_path": "/Users/dimos/Documents/GitHub/knotoid_tabulation/site/data/spherical-through-6.json",
+      "source_sha256": "bf78b445292e3c8f517327cab6bf29a1a1724893abd7ef4a217a29553ad6020d",
+      "record_count": 156,
+      "crossing_operation_summary": {
+        "2": {
+          "1": {
+            "name": "mirror",
+            "obstructed": 1,
+            "unknown": 0,
+            "q3_obstructed": 1,
+            "q5_obstructed": 0
+          },
+          "2": {
+            "name": "projection_reflection",
+            "obstructed": 1,
+            "unknown": 0,
+            "q3_obstructed": 1,
+            "q5_obstructed": 1
+          },
+          "3": {
+            "name": "rotation",
+            "obstructed": 1,
+            "unknown": 0,
+            "q3_obstructed": 1,
+            "q5_obstructed": 1
+          },
+          "4": {
+            "name": "reversal",
+            "obstructed": 0,
+            "unknown": 1,
+            "q3_obstructed": 0,
+            "q5_obstructed": 0
+          },
+          "5": {
+            "name": "reversal_mirror",
+            "obstructed": 1,
+            "unknown": 0,
+            "q3_obstructed": 1,
+            "q5_obstructed": 0
+          },
+          "6": {
+            "name": "reversal_projection_reflection",
+            "obstructed": 1,
+            "unknown": 0,
+            "q3_obstructed": 1,
+            "q5_obstructed": 1
+          },
+          "7": {
+            "name": "reversal_rotation",
+            "obstructed": 1,
+            "unknown": 0,
+            "q3_obstructed": 1,
+            "q5_obstructed": 1
+          }
+        },
+        "3": {
+          "1": {
+            "name": "mirror",
+            "obstructed": 1,
+            "unknown": 1,
+            "q3_obstructed": 0,
+            "q5_obstructed": 1
+          },
+          "2": {
+            "name": "projection_reflection",
+            "obstructed": 1,
+            "unknown": 1,
+            "q3_obstructed": 1,
+            "q5_obstructed": 1
+          },
+          "3": {
+            "name": "rotation",
+            "obstructed": 1,
+            "unknown": 1,
+            "q3_obstructed": 1,
+            "q5_obstructed": 1
+          },
+          "4": {
+            "name": "reversal",
+            "obstructed": 0,
+            "unknown": 2,
+            "q3_obstructed": 0,
+            "q5_obstructed": 0
+          },
+          "5": {
+            "name": "reversal_mirror",
+            "obstructed": 1,
+            "unknown": 1,
+            "q3_obstructed": 0,
+            "q5_obstructed": 1
+          },
+          "6": {
+            "name": "reversal_projection_reflection",
+            "obstructed": 1,
+            "unknown": 1,
+            "q3_obstructed": 1,
+            "q5_obstructed": 1
+          },
+          "7": {
+            "name": "reversal_rotation",
+            "obstructed": 1,
+            "unknown": 1,
+            "q3_obstructed": 1,
+            "q5_obstructed": 1
+          }
+        },
+        "4": {
+          "1": {
+            "name": "mirror",
+            "obstructed": 7,
+            "unknown": 1,
+            "q3_obstructed": 6,
+            "q5_obstructed": 6
+          },
+          "2": {
+            "name": "projection_reflection",
+            "obstructed": 7,
+            "unknown": 1,
+            "q3_obstructed": 7,
+            "q5_obstructed": 6
+          },
+          "3": {
+            "name": "rotation",
+            "obstructed": 7,
+            "unknown": 1,
+            "q3_obstructed": 7,
+            "q5_obstructed": 6
+          },
+          "4": {
+            "name": "reversal",
+            "obstructed": 0,
+            "unknown": 8,
+            "q3_obstructed": 0,
+            "q5_obstructed": 0
+          },
+          "5": {
+            "name": "reversal_mirror",
+            "obstructed": 7,
+            "unknown": 1,
+            "q3_obstructed": 6,
+            "q5_obstructed": 6
+          },
+          "6": {
+            "name": "reversal_projection_reflection",
+            "obstructed": 7,
+            "unknown": 1,
+            "q3_obstructed": 7,
+            "q5_obstructed": 6
+          },
+          "7": {
+            "name": "reversal_rotation",
+            "obstructed": 7,
+            "unknown": 1,
+            "q3_obstructed": 7,
+            "q5_obstructed": 6
+          }
+        },
+        "5": {
+          "1": {
+            "name": "mirror",
+            "obstructed": 20,
+            "unknown": 4,
+            "q3_obstructed": 15,
+            "q5_obstructed": 19
+          },
+          "2": {
+            "name": "projection_reflection",
+            "obstructed": 22,
+            "unknown": 2,
+            "q3_obstructed": 16,
+            "q5_obstructed": 21
+          },
+          "3": {
+            "name": "rotation",
+            "obstructed": 19,
+            "unknown": 5,
+            "q3_obstructed": 13,
+            "q5_obstructed": 18
+          },
+          "4": {
+            "name": "reversal",
+            "obstructed": 1,
+            "unknown": 23,
+            "q3_obstructed": 0,
+            "q5_obstructed": 1
+          },
+          "5": {
+            "name": "reversal_mirror",
+            "obstructed": 20,
+            "unknown": 4,
+            "q3_obstructed": 15,
+            "q5_obstructed": 19
+          },
+          "6": {
+            "name": "reversal_projection_reflection",
+            "obstructed": 22,
+            "unknown": 2,
+            "q3_obstructed": 16,
+            "q5_obstructed": 20
+          },
+          "7": {
+            "name": "reversal_rotation",
+            "obstructed": 19,
+            "unknown": 5,
+            "q3_obstructed": 13,
+            "q5_obstructed": 18
+          }
+        },
+        "6": {
+          "1": {
+            "name": "mirror",
+            "obstructed": 112,
+            "unknown": 9,
+            "q3_obstructed": 78,
+            "q5_obstructed": 92
+          },
+          "2": {
+            "name": "projection_reflection",
+            "obstructed": 117,
+            "unknown": 4,
+            "q3_obstructed": 88,
+            "q5_obstructed": 108
+          },
+          "3": {
+            "name": "rotation",
+            "obstructed": 113,
+            "unknown": 8,
+            "q3_obstructed": 90,
+            "q5_obstructed": 99
+          },
+          "4": {
+            "name": "reversal",
+            "obstructed": 15,
+            "unknown": 106,
+            "q3_obstructed": 0,
+            "q5_obstructed": 15
+          },
+          "5": {
+            "name": "reversal_mirror",
+            "obstructed": 110,
+            "unknown": 11,
+            "q3_obstructed": 78,
+            "q5_obstructed": 93
+          },
+          "6": {
+            "name": "reversal_projection_reflection",
+            "obstructed": 117,
+            "unknown": 4,
+            "q3_obstructed": 88,
+            "q5_obstructed": 98
+          },
+          "7": {
+            "name": "reversal_rotation",
+            "obstructed": 111,
+            "unknown": 10,
+            "q3_obstructed": 90,
+            "q5_obstructed": 98
+          }
+        }
+      },
+      "per_diagram_path": "results/spherical_per_diagram.jsonl",
+      "per_diagram_sha256": "62f43281e45af8b0870499551a9d8e705b9c833c3f12926e2299d00ef2c0f61e"
+    }
+  ]
+}

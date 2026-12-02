@@ -1,0 +1,329 @@
+{
+  "schema": "portable-knot-type-basecase-verification-v1",
+  "status": "verified",
+  "diagrams": 11,
+  "positive_operation_claims": 14,
+  "closure_checks": 22,
+  "direct_cyclic_code_cases": 3,
+  "rows": [
+    {
+      "space": "plane",
+      "id": "3_1",
+      "endpoint_region_arcs": [
+        0,
+        2,
+        3,
+        4,
+        6
+      ],
+      "source_bound": true,
+      "endpoint_hypothesis_checked": true,
+      "closure_consistency_checked": true
+    },
+    {
+      "space": "plane",
+      "id": "4_1",
+      "endpoint_region_arcs": [
+        0,
+        3,
+        4,
+        5,
+        8
+      ],
+      "source_bound": true,
+      "endpoint_hypothesis_checked": true,
+      "closure_consistency_checked": true
+    },
+    {
+      "space": "plane",
+      "id": "5_1",
+      "endpoint_region_arcs": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        8,
+        10
+      ],
+      "source_bound": true,
+      "endpoint_hypothesis_checked": true,
+      "closure_consistency_checked": true
+    },
+    {
+      "space": "plane",
+      "id": "5_2",
+      "endpoint_region_arcs": [
+        0,
+        3,
+        4,
+        5,
+        8,
+        10
+      ],
+      "source_bound": true,
+      "endpoint_hypothesis_checked": true,
+      "closure_consistency_checked": true
+    },
+    {
+      "space": "sphere",
+      "id": "3_1",
+      "endpoint_region_arcs": [
+        0,
+        2,
+        3,
+        4,
+        6
+      ],
+      "source_bound": true,
+      "endpoint_hypothesis_checked": true,
+      "closure_consistency_checked": true
+    },
+    {
+      "space": "sphere",
+      "id": "4_1",
+      "endpoint_region_arcs": [
+        0,
+        3,
+        4,
+        5,
+        8
+      ],
+      "source_bound": true,
+      "endpoint_hypothesis_checked": true,
+      "closure_consistency_checked": true
+    },
+    {
+      "space": "sphere",
+      "id": "5_1",
+      "endpoint_region_arcs": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        8,
+        10
+      ],
+      "source_bound": true,
+      "endpoint_hypothesis_checked": true,
+      "closure_consistency_checked": true
+    },
+    {
+      "space": "sphere",
+      "id": "5_2",
+      "endpoint_region_arcs": [
+        0,
+        3,
+        4,
+        5,
+        8,
+        10
+      ],
+      "source_bound": true,
+      "endpoint_hypothesis_checked": true,
+      "closure_consistency_checked": true
+    },
+    {
+      "space": "sphere",
+      "id": "6_1",
+      "endpoint_region_arcs": [
+        0,
+        3,
+        4,
+        5,
+        7,
+        10,
+        12
+      ],
+      "source_bound": true,
+      "endpoint_hypothesis_checked": true,
+      "closure_consistency_checked": true
+    },
+    {
+      "space": "sphere",
+      "id": "6_2",
+      "endpoint_region_arcs": [
+        0,
+        3,
+        4,
+        6,
+        7,
+        10,
+        12
+      ],
+      "source_bound": true,
+      "endpoint_hypothesis_checked": true,
+      "closure_consistency_checked": true
+    },
+    {
+      "space": "sphere",
+      "id": "6_3",
+      "endpoint_region_arcs": [
+        0,
+        3,
+        4,
+        8,
+        9,
+        12
+      ],
+      "source_bound": true,
+      "endpoint_hypothesis_checked": true,
+      "closure_consistency_checked": true
+    }
+  ],
+  "claims": [
+    {
+      "space": "planar",
+      "id": "3_1",
+      "operation": "rotation",
+      "basis": "Exact planar representative has both endpoints in the same designated exterior face (computed region check); its spherical image is knot-type. Turaev normal-diagram map is equivariant under the basic involutions, hence under rotation=mirror-after-symmetry."
+    },
+    {
+      "space": "planar",
+      "id": "4_1",
+      "operation": "rotation",
+      "basis": "Exact planar representative has both endpoints in the same designated exterior face (computed region check); its spherical image is knot-type. Turaev normal-diagram map is equivariant under the basic involutions, hence under rotation=mirror-after-symmetry."
+    },
+    {
+      "space": "planar",
+      "id": "4_1",
+      "operation": "mirror",
+      "basis": "KnotInfo/Knot Atlas lists this classical knot as fully amphicheiral, explicitly meaning equal to both its reverse and its oriented mirror; Turaev normal map is equivariant, and for knot-type knotoids mirror/symmetry coincide (Barbensi Remark 2.5 note)."
+    },
+    {
+      "space": "planar",
+      "id": "5_1",
+      "operation": "rotation",
+      "basis": "Exact planar representative has both endpoints in the same designated exterior face (computed region check); its spherical image is knot-type. Turaev normal-diagram map is equivariant under the basic involutions, hence under rotation=mirror-after-symmetry."
+    },
+    {
+      "space": "planar",
+      "id": "5_2",
+      "operation": "rotation",
+      "basis": "Exact planar representative has both endpoints in the same designated exterior face (computed region check); its spherical image is knot-type. Turaev normal-diagram map is equivariant under the basic involutions, hence under rotation=mirror-after-symmetry."
+    },
+    {
+      "space": "spherical",
+      "id": "3_1",
+      "operation": "rotation",
+      "basis": "Knot-type knotoid, so Barbensi et al. Remark 2.5; applies to this exact named row because its endpoint regions coincide."
+    },
+    {
+      "space": "spherical",
+      "id": "4_1",
+      "operation": "rotation",
+      "basis": "Knot-type knotoid, so Barbensi et al. Remark 2.5; applies to this exact named row because its endpoint regions coincide."
+    },
+    {
+      "space": "spherical",
+      "id": "4_1",
+      "operation": "mirror",
+      "basis": "KnotInfo/Knot Atlas lists this classical knot as fully amphicheiral, explicitly meaning equal to both its reverse and its oriented mirror; Turaev normal map is equivariant, and for knot-type knotoids mirror/symmetry coincide (Barbensi Remark 2.5 note)."
+    },
+    {
+      "space": "spherical",
+      "id": "5_1",
+      "operation": "rotation",
+      "basis": "Knot-type knotoid, so Barbensi et al. Remark 2.5; applies to this exact named row because its endpoint regions coincide."
+    },
+    {
+      "space": "spherical",
+      "id": "5_2",
+      "operation": "rotation",
+      "basis": "Knot-type knotoid, so Barbensi et al. Remark 2.5; applies to this exact named row because its endpoint regions coincide."
+    },
+    {
+      "space": "spherical",
+      "id": "6_1",
+      "operation": "rotation",
+      "basis": "Knot-type knotoid, so Barbensi et al. Remark 2.5; applies to this exact named row because its endpoint regions coincide."
+    },
+    {
+      "space": "spherical",
+      "id": "6_2",
+      "operation": "rotation",
+      "basis": "Knot-type knotoid, so Barbensi et al. Remark 2.5; applies to this exact named row because its endpoint regions coincide."
+    },
+    {
+      "space": "spherical",
+      "id": "6_3",
+      "operation": "rotation",
+      "basis": "Knot-type knotoid, so Barbensi et al. Remark 2.5; applies to this exact named row because its endpoint regions coincide."
+    },
+    {
+      "space": "spherical",
+      "id": "6_3",
+      "operation": "mirror",
+      "basis": "KnotInfo/Knot Atlas lists this classical knot as fully amphicheiral, explicitly meaning equal to both its reverse and its oriented mirror; Turaev normal map is equivariant, and for knot-type knotoids mirror/symmetry coincide (Barbensi Remark 2.5 note)."
+    }
+  ],
+  "cyclic_code_results": [
+    {
+      "space": "plane",
+      "id": "4_1",
+      "matches": {
+        "mirror_comparison": [],
+        "symmetry_comparison": [
+          2,
+          6
+        ],
+        "reversal_comparison": []
+      }
+    },
+    {
+      "space": "sphere",
+      "id": "4_1",
+      "matches": {
+        "mirror_comparison": [],
+        "symmetry_comparison": [
+          2,
+          6
+        ],
+        "reversal_comparison": []
+      }
+    },
+    {
+      "space": "sphere",
+      "id": "6_3",
+      "matches": {
+        "mirror_comparison": [],
+        "symmetry_comparison": [],
+        "reversal_comparison": []
+      }
+    }
+  ],
+  "mathematical_premises": [
+    {
+      "claim": "Every knot-type knotoid is rotatable; for knot-type knotoids symmetry and mirror reflection coincide.",
+      "source": "Barbensi, Buck, Harrington, Lackenby, Knotoids, Definition 2.4 and Remark 2.5.",
+      "url": "https://people.maths.ox.ac.uk/lackenby/knotoidsARXIVE.pdf#page=6"
+    },
+    {
+      "claim": "The normal representative map from spherical to planar knotoids is equivariant with respect to reversion, symmetry, and mirror involutions.",
+      "source": "Turaev, Knotoids, Osaka J. Math. 49 (2012), Section 10, near p. 222 (normal diagrams and maps iota/rho).",
+      "url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/10080/ojm49_01_195.pdf#page=29"
+    },
+    {
+      "claim": "Fully amphicheiral means K=K^r and K=K^m in the oriented-pair sense; KnotInfo/Sage lists 4_1 and 6_3 as fully amphicheiral.",
+      "source": "Sage Knot Theory reference, KnotInfo symmetry_type documentation and examples for K6_3; Knot Atlas symmetry type definitions.",
+      "url": "https://doc.sagemath.org/html/en/reference/knots/sage/knots/knotinfo.html"
+    },
+    {
+      "claim": "4_1 is fully amphicheiral (earliest example) under KnotTheory symmetry type.",
+      "source": "Knot Atlas, Three Dimensional Invariants, definition/examples.",
+      "url": "https://katlas.org/wiki/Three_Dimensional_Invariants"
+    },
+    {
+      "claim": "Named classical crossing-number table convention.",
+      "source": "Knot Atlas Rolfsen Table.",
+      "url": "https://katlas.org/wiki/Rolfsen_Table"
+    }
+  ],
+  "limitations": [
+    "The explicit Reidemeister/diagram identification of each CSV row with its standard Rolfsen knot is inherited from the named source catalogue; this artifact independently verifies exact row matching, the knot-type endpoint-region condition, and closure-polynomial consistency, but does not construct a fresh knot-isotopy sequence from each closure diagram.",
+    "The historical isotopy.class strings were not used as proof; they are source metadata, not a new symmetry certificate.",
+    "For planar entries, the conclusion is limited to the exact normal representatives checked here; it does not assert every planar diagram of a knot-type class has both endpoint regions in its chosen exterior."
+  ],
+  "interpretation": "Fresh source, endpoint-region and closure checks validate the stated hypotheses. Positive symmetry conclusions also use the recorded public results and named classical catalogue identification; polynomial equality is not used to recognize knots."
+}

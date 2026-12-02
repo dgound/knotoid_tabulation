@@ -1,0 +1,1138 @@
+gc1	gc2	gc3	status	name	is.knottype	is.knotoid.on.the.sphere	isotopy.class
+-1 1	-	1	prime	1_1	FALSE	FALSE	original=mirror_symmetric
+-1 2 1 -2	--	0 2 3	prime	2_1	FALSE	TRUE	original
+-1 -2 1 2	-+	1 3	prime	2_2	FALSE	FALSE	original=mirror
+-1 -2 2 1	--	2	prime	2_3	FALSE	FALSE	original=mirror_symmetric
+-1 2 1 -2	--	1 3	prime	2_4	FALSE	FALSE	original
+-1 2 -2 1	--	2	prime	2_5	FALSE	FALSE	original=mirror_symmetric
+-1 2 -2 1	-+	2	prime	2_6	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 1 -2 3	---	0 2 3 4 6	prime	3_1	TRUE	TRUE	original=mirror_symmetric
+-1 2 -3 1 3 -2	-++	0 3 4	prime	3_2	FALSE	TRUE	original
+-1 -2 1 -3 3 2	-+-	4	prime	3_3	FALSE	FALSE	original
+-1 -2 1 -3 3 2	-++	4	prime	3_4	FALSE	FALSE	original
+-1 -2 1 3 -3 2	-+-	4	prime	3_5	FALSE	FALSE	original
+-1 -2 1 3 -3 2	-++	4	prime	3_6	FALSE	FALSE	original
+-1 -2 2 3 1 -3	---	2	prime	3_7	FALSE	FALSE	original
+-1 -2 2 3 1 -3	-+-	2	prime	3_8	FALSE	FALSE	original
+-1 -2 -3 3 2 1	---	3	prime	3_9	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 1 -3 2	---	1 3 5	prime	3_10	FALSE	FALSE	original
+-1 -2 3 -3 2 1	---	3	prime	3_11	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 -3 2 1	--+	3	prime	3_12	FALSE	FALSE	original=mirror_symmetric
+-1 2 1 -3 3 -2	---	4	prime	3_13	FALSE	FALSE	original
+-1 2 1 -3 3 -2	--+	4	prime	3_14	FALSE	FALSE	original
+-1 2 -3 1 -2 3	---	1 4	prime	3_15	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 1 -2 3	---	1 3 5	prime	3_16	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 1 3 -2	-++	2 5	prime	3_17	FALSE	FALSE	original
+-1 2 -3 1 3 -2	-++	1 3 5	prime	3_18	FALSE	FALSE	original
+-1 2 -3 3 1 -2	---	3	prime	3_19	FALSE	FALSE	original
+-1 2 -3 3 1 -2	--+	3	prime	3_20	FALSE	FALSE	original
+-1 2 -3 3 -2 1	---	3	prime	3_21	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 3 -2 1	--+	3	prime	3_22	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 3 -2 1	-+-	3	prime	3_23	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 3 -2 1	-++	3	prime	3_24	FALSE	FALSE	original=mirror_symmetric
+-1 2 3 -3 -2 1	---	3	prime	3_25	FALSE	FALSE	original=mirror_symmetric
+-1 2 3 -3 -2 1	-++	3	prime	3_26	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 1 -4 3 -2 4	-++-	0 3 4 5 8	prime	4_1	TRUE	TRUE	original=mirror=symmetric=mirror_symmetric
+-1 -2 3 2 -4 1 4 -3	---+	0 5 6	prime	4_2	FALSE	TRUE	original
+-1 -2 3 2 4 1 -4 -3	----	0 5 6	prime	4_3	FALSE	TRUE	original
+-1 2 -3 1 4 -2 3 -4	----	0 3 4 7	prime	4_4	FALSE	TRUE	original
+-1 2 -3 -4 1 4 -2 3	-+++	0 4 5	prime	4_5	FALSE	TRUE	original
+-1 2 -3 4 1 -2 3 -4	----	0 2 4 5 7	prime	4_6	FALSE	TRUE	original
+-1 2 -3 4 1 -4 -2 3	-++-	0 4 5	prime	4_7	FALSE	TRUE	original
+-1 2 -3 4 1 -4 3 -2	----	0 4 5	prime	4_8	FALSE	TRUE	original
+-1 -2 1 -3 -4 4 3 2	-+--	5	prime	4_9	FALSE	FALSE	original
+-1 -2 1 -3 -4 4 3 2	-+++	5	prime	4_10	FALSE	FALSE	original
+-1 -2 1 -3 4 -4 3 2	-+--	5	prime	4_11	FALSE	FALSE	original
+-1 -2 1 -3 4 -4 3 2	-+-+	5	prime	4_12	FALSE	FALSE	original
+-1 -2 1 -3 4 -4 3 2	-++-	5	prime	4_13	FALSE	FALSE	original
+-1 -2 1 -3 4 -4 3 2	-+++	5	prime	4_14	FALSE	FALSE	original
+-1 -2 1 3 -4 4 -3 2	-+--	5	prime	4_15	FALSE	FALSE	original
+-1 -2 1 3 -4 4 -3 2	-+-+	5	prime	4_16	FALSE	FALSE	original
+-1 -2 1 3 -4 4 -3 2	-++-	5	prime	4_17	FALSE	FALSE	original
+-1 -2 1 3 -4 4 -3 2	-+++	5	prime	4_18	FALSE	FALSE	original
+-1 -2 1 3 4 -4 -3 2	-+--	5	prime	4_19	FALSE	FALSE	original
+-1 -2 1 3 4 -4 -3 2	-+++	5	prime	4_20	FALSE	FALSE	original
+-1 -2 2 -3 -4 3 1 4	--+-	2	prime	4_21	FALSE	FALSE	original
+-1 -2 2 -3 -4 3 1 4	-++-	2	prime	4_22	FALSE	FALSE	original=mirror
+-1 -2 2 -3 4 1 -4 3	----	2	prime	4_23	FALSE	FALSE	original
+-1 -2 2 -3 4 1 -4 3	-+--	2	prime	4_24	FALSE	FALSE	original
+-1 -2 2 -3 4 3 1 -4	--++	2	prime	4_25	FALSE	FALSE	original
+-1 -2 2 -3 4 3 1 -4	-+++	2	prime	4_26	FALSE	FALSE	original
+-1 -2 2 3 -4 1 -3 4	----	2	prime	4_27	FALSE	FALSE	original=mirror_symmetric
+-1 -2 2 3 -4 1 -3 4	-+--	2	prime	4_28	FALSE	FALSE	original=mirror_symmetric
+-1 -2 2 3 -4 1 4 -3	--++	2	prime	4_29	FALSE	FALSE	original
+-1 -2 2 3 -4 1 4 -3	-+++	2	prime	4_30	FALSE	FALSE	original
+-1 -2 2 3 -4 -3 1 4	----	2	prime	4_31	FALSE	FALSE	original
+-1 -2 2 3 -4 -3 1 4	-+--	2	prime	4_32	FALSE	FALSE	original
+-1 -2 2 3 4 -3 1 -4	---+	2	prime	4_33	FALSE	FALSE	original
+-1 -2 2 3 4 -3 1 -4	-+-+	2	prime	4_34	FALSE	FALSE	original
+-1 -2 -3 1 3 4 -4 2	--++	6	prime	4_35	FALSE	FALSE	original
+-1 -2 -3 2 -4 1 4 3	--++	1 4 6	prime	4_36	FALSE	FALSE	original
+-1 -2 -3 2 4 1 -4 3	--+-	1 4 6	prime	4_37	FALSE	FALSE	original
+-1 -2 -3 2 4 1 -4 3	--+-	2 4 7	prime	4_38	FALSE	FALSE	original
+-1 -2 -3 3 2 4 1 -4	----	3	prime	4_39	FALSE	FALSE	original
+-1 -2 -3 3 2 4 1 -4	-++-	3	prime	4_40	FALSE	FALSE	original
+-1 -2 -3 -4 4 3 2 1	----	4	prime	4_41	FALSE	FALSE	original=mirror_symmetric
+-1 -2 -3 4 -4 3 2 1	----	4	prime	4_42	FALSE	FALSE	original=mirror_symmetric
+-1 -2 -3 4 -4 3 2 1	---+	4	prime	4_43	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 1 -3 4 -4 2	----	6	prime	4_44	FALSE	FALSE	original
+-1 -2 3 1 -3 4 -4 2	---+	6	prime	4_45	FALSE	FALSE	original
+-1 -2 3 1 -4 2 -3 4	-+++	1 3 6	prime	4_46	FALSE	FALSE	original
+-1 -2 3 2 -4 1 4 -3	---+	1 4 6	prime	4_47	FALSE	FALSE	original
+-1 -2 3 2 -4 1 4 -3	---+	2 4 7	prime	4_48	FALSE	FALSE	original
+-1 -2 3 2 -4 1 4 -3	---+	1 3 5 7	prime	4_49	FALSE	FALSE	original
+-1 -2 3 2 4 1 -4 -3	----	1 4 6	prime	4_50	FALSE	FALSE	original
+-1 -2 3 2 4 1 -4 -3	----	1 3 5 7	prime	4_51	FALSE	FALSE	original
+-1 -2 3 -3 2 4 1 -4	----	3	prime	4_52	FALSE	FALSE	original
+-1 -2 3 -3 2 4 1 -4	--+-	3	prime	4_53	FALSE	FALSE	original
+-1 -2 3 -3 2 4 1 -4	-+--	3	prime	4_54	FALSE	FALSE	original
+-1 -2 3 -3 2 4 1 -4	-++-	3	prime	4_55	FALSE	FALSE	original
+-1 -2 3 -4 1 2 -3 4	-+++	1 5	prime	4_56	FALSE	FALSE	original
+-1 -2 3 -4 1 4 2 -3	---+	1 4 6	prime	4_57	FALSE	FALSE	original
+-1 -2 3 -4 1 4 -3 2	-+++	3 6	prime	4_58	FALSE	FALSE	original
+-1 -2 3 -4 1 4 -3 2	-+++	1 3 5 7	prime	4_59	FALSE	FALSE	original
+-1 -2 3 -4 4 1 -3 2	----	4	prime	4_60	FALSE	FALSE	original
+-1 -2 3 -4 4 1 -3 2	---+	4	prime	4_61	FALSE	FALSE	original
+-1 -2 3 -4 4 -3 2 1	----	4	prime	4_62	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 -4 4 -3 2 1	---+	4	prime	4_63	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 -4 4 -3 2 1	--+-	4	prime	4_64	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 -4 4 -3 2 1	--++	4	prime	4_65	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 4 1 -4 2 -3	----	1 4 6	prime	4_66	FALSE	FALSE	original
+-1 -2 3 4 1 -4 -3 2	-++-	3 6	prime	4_67	FALSE	FALSE	original
+-1 -2 3 4 -3 1 2 -4	-++-	1 6	prime	4_68	FALSE	FALSE	original
+-1 -2 3 4 -3 2 1 -4	-++-	1 6	prime	4_69	FALSE	FALSE	original
+-1 -2 3 4 -4 1 -3 2	----	4	prime	4_70	FALSE	FALSE	original
+-1 -2 3 4 -4 1 -3 2	---+	4	prime	4_71	FALSE	FALSE	original
+-1 -2 3 4 -4 -3 2 1	----	4	prime	4_72	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 4 -4 -3 2 1	--++	4	prime	4_73	FALSE	FALSE	original=mirror_symmetric
+-1 2 1 -3 -4 4 3 -2	----	5	prime	4_74	FALSE	FALSE	original
+-1 2 1 -3 -4 4 3 -2	--++	5	prime	4_75	FALSE	FALSE	original
+-1 2 1 -3 4 -4 3 -2	----	5	prime	4_76	FALSE	FALSE	original
+-1 2 1 -3 4 -4 3 -2	---+	5	prime	4_77	FALSE	FALSE	original
+-1 2 1 -3 4 -4 3 -2	--+-	5	prime	4_78	FALSE	FALSE	original
+-1 2 1 -3 4 -4 3 -2	--++	5	prime	4_79	FALSE	FALSE	original
+-1 2 -2 -3 4 1 3 -4	--++	2	prime	4_80	FALSE	FALSE	original
+-1 2 -2 -3 4 1 3 -4	-+++	2	prime	4_81	FALSE	FALSE	original=mirror_symmetric
+-1 2 -2 -3 4 1 -4 3	----	2	prime	4_82	FALSE	FALSE	original
+-1 2 -2 -3 4 1 -4 3	-+--	2	prime	4_83	FALSE	FALSE	original
+-1 2 -2 -3 4 3 1 -4	--++	2	prime	4_84	FALSE	FALSE	original=mirror
+-1 2 -2 -3 4 3 1 -4	-+++	2	prime	4_85	FALSE	FALSE	original
+-1 2 -2 3 -4 1 -3 4	----	2	prime	4_86	FALSE	FALSE	original
+-1 2 -2 3 -4 1 -3 4	-+--	2	prime	4_87	FALSE	FALSE	original
+-1 2 -2 3 -4 1 4 -3	--++	2	prime	4_88	FALSE	FALSE	original
+-1 2 -2 3 -4 1 4 -3	-+++	2	prime	4_89	FALSE	FALSE	original
+-1 2 -2 3 4 -3 1 -4	---+	2	prime	4_90	FALSE	FALSE	original
+-1 2 -2 3 4 -3 1 -4	-+-+	2	prime	4_91	FALSE	FALSE	original
+-1 2 -3 1 -4 3 -2 4	-++-	2 6	prime	4_92	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 1 -4 3 -2 4	-++-	1 3 6	prime	4_93	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 1 -4 3 -2 4	-++-	1 4 7	prime	4_94	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 1 -4 4 -2 3	----	5	prime	4_95	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 1 -4 4 -2 3	---+	5	prime	4_96	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 1 -4 4 3 -2	-++-	5	prime	4_97	FALSE	FALSE	original
+-1 2 -3 1 -4 4 3 -2	-+++	5	prime	4_98	FALSE	FALSE	original
+-1 2 -3 1 4 -2 3 -4	----	2 6	prime	4_99	FALSE	FALSE	original
+-1 2 -3 1 4 -2 3 -4	----	1 3 6	prime	4_100	FALSE	FALSE	original
+-1 2 -3 1 4 -4 -2 3	---+	5	prime	4_101	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 -2 4 1 -4 3	-++-	1 4 6	prime	4_102	FALSE	FALSE	original
+-1 2 -3 -2 4 1 -4 3	-++-	1 3 5 7	prime	4_103	FALSE	FALSE	original=mirror
+-1 2 -3 3 -4 1 4 -2	-+-+	3	prime	4_104	FALSE	FALSE	original
+-1 2 -3 3 -4 1 4 -2	-+++	3	prime	4_105	FALSE	FALSE	original
+-1 2 -3 -4 1 4 -2 3	-+++	2 7	prime	4_106	FALSE	FALSE	original
+-1 2 -3 -4 1 4 -2 3	-+++	1 4 6	prime	4_107	FALSE	FALSE	original
+-1 2 -3 -4 1 4 -2 3	-+++	1 3 5 7	prime	4_108	FALSE	FALSE	original
+-1 2 -3 -4 4 1 -2 3	----	4	prime	4_109	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 -4 4 1 3 -2	-++-	4	prime	4_110	FALSE	FALSE	original
+-1 2 -3 -4 4 3 1 -2	----	4	prime	4_111	FALSE	FALSE	original
+-1 2 -3 -4 4 3 1 -2	--++	4	prime	4_112	FALSE	FALSE	original
+-1 2 -3 -4 4 3 -2 1	----	4	prime	4_113	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 -4 4 3 -2 1	--++	4	prime	4_114	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 -4 4 3 -2 1	-+--	4	prime	4_115	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 -4 4 3 -2 1	-+++	4	prime	4_116	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 1 -2 3 -4	----	1 5	prime	4_117	FALSE	FALSE	original
+-1 2 -3 4 1 -2 3 -4	----	2 6	prime	4_118	FALSE	FALSE	original
+-1 2 -3 4 1 -2 -4 3	--++	1 5	prime	4_119	FALSE	FALSE	original
+-1 2 -3 4 1 -2 -4 3	--++	1 4 6	prime	4_120	FALSE	FALSE	original
+-1 2 -3 4 1 -4 -2 3	-++-	2 7	prime	4_121	FALSE	FALSE	original
+-1 2 -3 4 1 -4 -2 3	-++-	1 4 6	prime	4_122	FALSE	FALSE	original
+-1 2 -3 4 1 -4 -2 3	-++-	1 3 5 7	prime	4_123	FALSE	FALSE	original
+-1 2 -3 4 1 -4 3 -2	----	2 7	prime	4_124	FALSE	FALSE	original
+-1 2 -3 4 1 -4 3 -2	----	3 6	prime	4_125	FALSE	FALSE	original
+-1 2 -3 4 1 -4 3 -2	----	1 3 5 7	prime	4_126	FALSE	FALSE	original
+-1 2 -3 4 -2 1 3 -4	----	3 7	prime	4_127	FALSE	FALSE	original
+-1 2 -3 4 -2 1 3 -4	----	2 4 7	prime	4_128	FALSE	FALSE	original
+-1 2 -3 4 -2 3 -4 1	----	2 5	prime	4_129	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -2 3 -4 1	----	2 4 6	prime	4_130	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -2 3 -4 1	-+++	2 4 6	prime	4_131	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -4 1 -2 3	---+	4	prime	4_132	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -4 1 3 -2	-++-	4	prime	4_133	FALSE	FALSE	original
+-1 2 -3 4 -4 1 3 -2	-+++	4	prime	4_134	FALSE	FALSE	original
+-1 2 -3 4 -4 3 1 -2	----	4	prime	4_135	FALSE	FALSE	original
+-1 2 -3 4 -4 3 1 -2	---+	4	prime	4_136	FALSE	FALSE	original
+-1 2 -3 4 -4 3 1 -2	--+-	4	prime	4_137	FALSE	FALSE	original
+-1 2 -3 4 -4 3 1 -2	--++	4	prime	4_138	FALSE	FALSE	original
+-1 2 -3 4 -4 3 -2 1	----	4	prime	4_139	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -4 3 -2 1	---+	4	prime	4_140	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -4 3 -2 1	--+-	4	prime	4_141	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -4 3 -2 1	--++	4	prime	4_142	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -4 3 -2 1	-+--	4	prime	4_143	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -4 3 -2 1	-+-+	4	prime	4_144	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -4 3 -2 1	-++-	4	prime	4_145	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -4 3 -2 1	-+++	4	prime	4_146	FALSE	FALSE	original=mirror_symmetric
+-1 2 3 -2 -4 4 1 -3	--+-	5	prime	4_147	FALSE	FALSE	original
+-1 2 3 -4 1 -2 -3 4	--++	2 6	prime	4_148	FALSE	FALSE	original=mirror
+-1 2 3 -4 4 -3 -2 1	----	4	prime	4_149	FALSE	FALSE	original=mirror_symmetric
+-1 2 3 -4 4 -3 -2 1	---+	4	prime	4_150	FALSE	FALSE	original=mirror_symmetric
+-1 2 3 -4 4 -3 -2 1	-++-	4	prime	4_151	FALSE	FALSE	original=mirror_symmetric
+-1 2 3 -4 4 -3 -2 1	-+++	4	prime	4_152	FALSE	FALSE	original=mirror_symmetric
+-1 2 3 4 -4 -3 -2 1	----	4	prime	4_153	FALSE	FALSE	original=mirror_symmetric
+-1 2 3 4 -4 -3 -2 1	-+++	4	prime	4_154	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 1 -2 3 -4 5	-----	0 2 4 5 6 8 10	prime	5_1	TRUE	TRUE	original=mirror_symmetric
+-1 2 -3 1 -4 5 -2 3 -5 4	-----	0 3 4 5 8 10	prime	5_2	TRUE	TRUE	original=mirror_symmetric
+-1 -2 3 2 -4 5 1 -5 4 -3	-++--	0 6 7	prime	5_3	FALSE	TRUE	original
+-1 -2 3 2 4 -5 1 5 -4 -3	-++++	0 6 7	prime	5_4	FALSE	TRUE	original
+-1 -2 3 -4 1 4 5 -3 2 -5	-+++-	0 4 5	prime	5_5	FALSE	TRUE	original
+-1 -2 3 -4 2 5 1 -5 4 -3	--++-	0 6 7	prime	5_6	FALSE	TRUE	original
+-1 -2 3 4 -3 2 -5 1 5 -4	---++	0 7 8	candidate_prime	5_7	FALSE	TRUE	original
+-1 2 -3 1 -4 -5 4 3 -2 5	-++-+	5 6 10	prime	5_8	FALSE	TRUE	original
+-1 2 -3 1 -4 5 -2 3 4 -5	---++	0 3 4 8	candidate_prime	5_9	FALSE	TRUE	original
+-1 2 -3 1 -4 5 3 -2 4 -5	-++--	0 3 4 6 9	prime	5_10	FALSE	TRUE	original
+-1 2 -3 1 -4 5 4 -2 3 -5	---++	5 6 10	prime	5_11	FALSE	TRUE	original
+-1 2 -3 1 4 -5 -2 3 -4 5	-----	0 3 4 8	candidate_prime	5_12	FALSE	TRUE	original
+-1 2 -3 1 4 -5 3 -2 5 -4	-++--	0 3 4 6 9	prime	5_13	FALSE	TRUE	original
+-1 2 -3 1 4 -5 -4 3 -2 5	-++++	5 6 10	prime	5_14	FALSE	TRUE	original
+-1 2 -3 -4 3 -5 1 5 -2 4	-++-+	0 6 7	prime	5_15	FALSE	TRUE	original
+-1 2 -3 -4 5 1 -5 4 -2 3	-----	0 5 6	prime	5_16	FALSE	TRUE	original
+-1 2 -3 -4 5 -2 1 3 -5 4	-----	0 2 6 7	prime	5_17	FALSE	TRUE	original
+-1 2 -3 4 3 -2 -5 1 5 -4	-++++	0 7 8	prime	5_18	FALSE	TRUE	original
+-1 2 -3 4 -5 1 -2 3 5 -4	---++	3 4 8 10	candidate_prime	5_19	FALSE	TRUE	original
+-1 2 -3 4 -5 1 3 -4 5 -2	-++++	1 2 6 10	prime	5_20	FALSE	TRUE	original
+-1 2 -3 4 -5 1 5 -2 -4 3	-+--+	0 5 6	candidate_prime	5_21	FALSE	TRUE	original
+-1 2 -3 4 -5 1 5 -4 -2 3	---++	0 5 6	prime	5_22	FALSE	TRUE	original
+-1 2 -3 4 -5 1 5 -4 3 -2	-++++	0 5 6	prime	5_23	FALSE	TRUE	original
+-1 2 -3 4 5 -4 -2 1 3 -5	----+	4 5 10	candidate_prime	5_24	FALSE	TRUE	original
+-1 -2 1 -3 -4 -5 5 4 3 2	-+---	6	prime	5_25	FALSE	FALSE	original
+-1 -2 1 -3 -4 -5 5 4 3 2	-++++	6	prime	5_26	FALSE	FALSE	original
+-1 -2 1 -3 -4 5 -5 4 3 2	-+---	6	prime	5_27	FALSE	FALSE	original
+-1 -2 1 -3 -4 5 -5 4 3 2	-+--+	6	prime	5_28	FALSE	FALSE	original
+-1 -2 1 -3 -4 5 -5 4 3 2	-+++-	6	prime	5_29	FALSE	FALSE	original
+-1 -2 1 -3 -4 5 -5 4 3 2	-++++	6	prime	5_30	FALSE	FALSE	original
+-1 -2 1 -3 4 -5 3 -4 5 2	-+---	4 7	prime	5_31	FALSE	FALSE	original
+-1 -2 1 -3 4 -5 3 -4 5 2	-+---	4 6 8	prime	5_32	FALSE	FALSE	original
+-1 -2 1 -3 4 -5 3 -4 5 2	-++++	4 7	prime	5_33	FALSE	FALSE	original
+-1 -2 1 -3 4 -5 3 -4 5 2	-++++	4 6 8	prime	5_34	FALSE	FALSE	original
+-1 -2 1 -3 4 -5 5 -4 3 2	-+---	6	prime	5_35	FALSE	FALSE	original
+-1 -2 1 -3 4 -5 5 -4 3 2	-+--+	6	prime	5_36	FALSE	FALSE	original
+-1 -2 1 -3 4 -5 5 -4 3 2	-+-+-	6	prime	5_37	FALSE	FALSE	original
+-1 -2 1 -3 4 -5 5 -4 3 2	-+-++	6	prime	5_38	FALSE	FALSE	original
+-1 -2 1 -3 4 -5 5 -4 3 2	-++--	6	prime	5_39	FALSE	FALSE	original
+-1 -2 1 -3 4 -5 5 -4 3 2	-++-+	6	prime	5_40	FALSE	FALSE	original
+-1 -2 1 -3 4 -5 5 -4 3 2	-+++-	6	prime	5_41	FALSE	FALSE	original
+-1 -2 1 -3 4 -5 5 -4 3 2	-++++	6	prime	5_42	FALSE	FALSE	original
+-1 -2 1 -3 4 5 -5 -4 3 2	-+---	6	prime	5_43	FALSE	FALSE	original
+-1 -2 1 -3 4 5 -5 -4 3 2	-+-++	6	prime	5_44	FALSE	FALSE	original
+-1 -2 1 -3 4 5 -5 -4 3 2	-++--	6	prime	5_45	FALSE	FALSE	original
+-1 -2 1 -3 4 5 -5 -4 3 2	-++++	6	prime	5_46	FALSE	FALSE	original
+-1 -2 1 3 -4 -5 5 4 -3 2	-+---	6	prime	5_47	FALSE	FALSE	original
+-1 -2 1 3 -4 -5 5 4 -3 2	-+-++	6	prime	5_48	FALSE	FALSE	original
+-1 -2 1 3 -4 -5 5 4 -3 2	-++--	6	prime	5_49	FALSE	FALSE	original
+-1 -2 1 3 -4 -5 5 4 -3 2	-++++	6	prime	5_50	FALSE	FALSE	original
+-1 -2 1 3 -4 5 -3 4 -5 2	-+---	4 7	prime	5_51	FALSE	FALSE	original
+-1 -2 1 3 -4 5 -3 4 -5 2	-+---	4 6 8	prime	5_52	FALSE	FALSE	original
+-1 -2 1 3 -4 5 -3 4 -5 2	-++++	4 7	prime	5_53	FALSE	FALSE	original
+-1 -2 1 3 -4 5 -3 4 -5 2	-++++	4 6 8	prime	5_54	FALSE	FALSE	original
+-1 -2 1 3 -4 5 -5 4 -3 2	-+---	6	prime	5_55	FALSE	FALSE	original
+-1 -2 1 3 -4 5 -5 4 -3 2	-+--+	6	prime	5_56	FALSE	FALSE	original
+-1 -2 1 3 -4 5 -5 4 -3 2	-+-+-	6	prime	5_57	FALSE	FALSE	original
+-1 -2 1 3 -4 5 -5 4 -3 2	-+-++	6	prime	5_58	FALSE	FALSE	original
+-1 -2 1 3 -4 5 -5 4 -3 2	-++--	6	prime	5_59	FALSE	FALSE	original
+-1 -2 1 3 -4 5 -5 4 -3 2	-++-+	6	prime	5_60	FALSE	FALSE	original
+-1 -2 1 3 -4 5 -5 4 -3 2	-+++-	6	prime	5_61	FALSE	FALSE	original
+-1 -2 1 3 -4 5 -5 4 -3 2	-++++	6	prime	5_62	FALSE	FALSE	original
+-1 -2 1 3 4 -5 5 -4 -3 2	-+---	6	prime	5_63	FALSE	FALSE	original
+-1 -2 1 3 4 -5 5 -4 -3 2	-+--+	6	prime	5_64	FALSE	FALSE	original
+-1 -2 1 3 4 -5 5 -4 -3 2	-+++-	6	prime	5_65	FALSE	FALSE	original
+-1 -2 1 3 4 -5 5 -4 -3 2	-++++	6	prime	5_66	FALSE	FALSE	original
+-1 -2 1 3 4 5 -5 -4 -3 2	-+---	6	prime	5_67	FALSE	FALSE	original
+-1 -2 1 3 4 5 -5 -4 -3 2	-++++	6	prime	5_68	FALSE	FALSE	original
+-1 -2 2 -3 -4 3 -5 1 5 4	---++	2	prime	5_69	FALSE	FALSE	original
+-1 -2 2 -3 -4 3 -5 1 5 4	-+-++	2	prime	5_70	FALSE	FALSE	original
+-1 -2 2 -3 -4 3 5 1 -5 4	---+-	2	prime	5_71	FALSE	FALSE	original
+-1 -2 2 -3 -4 3 5 1 -5 4	-+-+-	2	prime	5_72	FALSE	FALSE	original
+-1 -2 2 -3 -4 5 1 3 -5 4	--+++	2	prime	5_73	FALSE	FALSE	original
+-1 -2 2 -3 -4 5 1 3 -5 4	-++++	2	prime	5_74	FALSE	FALSE	original
+-1 -2 2 -3 4 1 -5 3 -4 5	--+++	2	prime	5_75	FALSE	FALSE	original
+-1 -2 2 -3 4 1 -5 3 -4 5	-++++	2	prime	5_76	FALSE	FALSE	original
+-1 -2 2 -3 4 3 -5 1 5 -4	----+	2	prime	5_77	FALSE	FALSE	original
+-1 -2 2 -3 4 3 -5 1 5 -4	-+--+	2	prime	5_78	FALSE	FALSE	original
+-1 -2 2 -3 4 3 5 1 -5 -4	-----	2	prime	5_79	FALSE	FALSE	original
+-1 -2 2 -3 4 3 5 1 -5 -4	-+---	2	prime	5_80	FALSE	FALSE	original
+-1 -2 2 -3 4 -5 1 3 -4 5	--+++	2	prime	5_81	FALSE	FALSE	original
+-1 -2 2 -3 4 -5 1 3 -4 5	-++++	2	prime	5_82	FALSE	FALSE	original
+-1 -2 2 -3 4 -5 1 3 5 -4	--+--	2	prime	5_83	FALSE	FALSE	original
+-1 -2 2 -3 4 -5 1 3 5 -4	-++--	2	prime	5_84	FALSE	FALSE	original
+-1 -2 2 -3 4 -5 1 5 3 -4	----+	2	prime	5_85	FALSE	FALSE	original
+-1 -2 2 -3 4 -5 1 5 3 -4	-+--+	2	prime	5_86	FALSE	FALSE	original
+-1 -2 2 -3 4 -5 1 5 -4 3	--+++	2	prime	5_87	FALSE	FALSE	original
+-1 -2 2 -3 4 -5 1 5 -4 3	-++++	2	prime	5_88	FALSE	FALSE	original
+-1 -2 2 -3 4 -5 -4 1 3 5	--+++	2	prime	5_89	FALSE	FALSE	original
+-1 -2 2 -3 4 -5 -4 1 3 5	-++++	2	prime	5_90	FALSE	FALSE	original
+-1 -2 2 -3 4 -5 -4 3 1 5	--+++	2	prime	5_91	FALSE	FALSE	original
+-1 -2 2 -3 4 -5 -4 3 1 5	-++++	2	prime	5_92	FALSE	FALSE	original
+-1 -2 2 -3 4 5 1 -5 3 -4	-----	2	prime	5_93	FALSE	FALSE	original
+-1 -2 2 -3 4 5 1 -5 3 -4	-+---	2	prime	5_94	FALSE	FALSE	original
+-1 -2 2 -3 4 5 -4 1 3 -5	--++-	2	prime	5_95	FALSE	FALSE	original
+-1 -2 2 -3 4 5 -4 1 3 -5	-+++-	2	prime	5_96	FALSE	FALSE	original
+-1 -2 2 -3 4 5 -4 3 1 -5	--++-	2	prime	5_97	FALSE	FALSE	original
+-1 -2 2 -3 4 5 -4 3 1 -5	-+++-	2	prime	5_98	FALSE	FALSE	original
+-1 -2 2 3 -4 1 -5 4 -3 5	--++-	2	prime	5_99	FALSE	FALSE	original=mirror_symmetric
+-1 -2 2 3 -4 1 -5 4 -3 5	-+++-	2	prime	5_100	FALSE	FALSE	original=mirror_symmetric
+-1 -2 2 3 -4 1 5 -3 4 -5	-----	2	prime	5_101	FALSE	FALSE	original
+-1 -2 2 3 -4 1 5 -3 4 -5	-+---	2	prime	5_102	FALSE	FALSE	original
+-1 -2 2 3 -4 -3 5 1 -5 4	--++-	2	prime	5_103	FALSE	FALSE	original
+-1 -2 2 3 -4 -3 5 1 -5 4	-+++-	2	prime	5_104	FALSE	FALSE	original
+-1 -2 2 3 -4 -5 1 5 -3 4	--+++	2	prime	5_105	FALSE	FALSE	original
+-1 -2 2 3 -4 -5 1 5 -3 4	-++++	2	prime	5_106	FALSE	FALSE	original
+-1 -2 2 3 -4 -5 4 1 -3 5	----+	2	prime	5_107	FALSE	FALSE	original
+-1 -2 2 3 -4 -5 4 1 -3 5	-+--+	2	prime	5_108	FALSE	FALSE	original
+-1 -2 2 3 -4 -5 4 -3 1 5	----+	2	prime	5_109	FALSE	FALSE	original
+-1 -2 2 3 -4 -5 4 -3 1 5	-+--+	2	prime	5_110	FALSE	FALSE	original
+-1 -2 2 3 -4 5 1 -3 4 -5	-----	2	prime	5_111	FALSE	FALSE	original
+-1 -2 2 3 -4 5 1 -3 4 -5	-+---	2	prime	5_112	FALSE	FALSE	original
+-1 -2 2 3 -4 5 1 -3 -5 4	---++	2	prime	5_113	FALSE	FALSE	original
+-1 -2 2 3 -4 5 1 -3 -5 4	-+-++	2	prime	5_114	FALSE	FALSE	original
+-1 -2 2 3 -4 5 1 -5 -3 4	--++-	2	prime	5_115	FALSE	FALSE	original
+-1 -2 2 3 -4 5 1 -5 -3 4	-+++-	2	prime	5_116	FALSE	FALSE	original
+-1 -2 2 3 -4 5 1 -5 4 -3	-----	2	prime	5_117	FALSE	FALSE	original
+-1 -2 2 3 -4 5 1 -5 4 -3	-+---	2	prime	5_118	FALSE	FALSE	original
+-1 -2 2 3 -4 5 4 -3 1 -5	-----	2	prime	5_119	FALSE	FALSE	original
+-1 -2 2 3 -4 5 4 -3 1 -5	-+---	2	prime	5_120	FALSE	FALSE	original
+-1 -2 2 3 4 -3 -5 1 5 -4	--+-+	2	prime	5_121	FALSE	FALSE	original
+-1 -2 2 3 4 -3 -5 1 5 -4	-++-+	2	prime	5_122	FALSE	FALSE	original
+-1 -2 2 3 4 -3 5 1 -5 -4	--+--	2	prime	5_123	FALSE	FALSE	original
+-1 -2 2 3 4 -3 5 1 -5 -4	-++--	2	prime	5_124	FALSE	FALSE	original
+-1 -2 2 3 4 -5 1 -3 5 -4	-----	2	prime	5_125	FALSE	FALSE	original
+-1 -2 2 3 4 -5 1 -3 5 -4	-+---	2	prime	5_126	FALSE	FALSE	original
+-1 -2 -3 1 3 -4 -5 5 4 2	--+--	7	prime	5_127	FALSE	FALSE	original
+-1 -2 -3 1 3 -4 -5 5 4 2	--+++	7	prime	5_128	FALSE	FALSE	original
+-1 -2 -3 1 3 -4 5 -5 4 2	--+--	7	prime	5_129	FALSE	FALSE	original
+-1 -2 -3 1 3 -4 5 -5 4 2	--+-+	7	prime	5_130	FALSE	FALSE	original
+-1 -2 -3 1 3 -4 5 -5 4 2	--++-	7	prime	5_131	FALSE	FALSE	original
+-1 -2 -3 1 3 4 -5 5 -4 2	--+-+	7	prime	5_132	FALSE	FALSE	original
+-1 -2 -3 1 3 4 -5 5 -4 2	--++-	7	prime	5_133	FALSE	FALSE	original
+-1 -2 -3 1 3 4 -5 5 -4 2	--+++	7	prime	5_134	FALSE	FALSE	original
+-1 -2 -3 1 3 4 5 -5 -4 2	--+--	7	prime	5_135	FALSE	FALSE	original
+-1 -2 -3 1 3 4 5 -5 -4 2	--+++	7	prime	5_136	FALSE	FALSE	original
+-1 -2 -3 2 -4 1 4 5 -5 3	--++-	8	prime	5_137	FALSE	FALSE	original
+-1 -2 -3 2 -4 1 4 5 -5 3	--+++	8	prime	5_138	FALSE	FALSE	original
+-1 -2 -3 2 -4 1 -5 5 4 3	--++-	7	prime	5_139	FALSE	FALSE	original
+-1 -2 -3 2 -4 1 -5 5 4 3	--+++	7	prime	5_140	FALSE	FALSE	original
+-1 -2 -3 2 -4 1 5 -5 4 3	--++-	7	prime	5_141	FALSE	FALSE	original
+-1 -2 -3 2 -4 1 5 -5 4 3	--+++	7	prime	5_142	FALSE	FALSE	original
+-1 -2 -3 2 -4 4 -5 1 5 3	--+-+	5	prime	5_143	FALSE	FALSE	original
+-1 -2 -3 2 -4 4 5 1 -5 3	--+--	5	prime	5_144	FALSE	FALSE	original
+-1 -2 -3 2 -4 4 5 1 -5 3	--++-	5	prime	5_145	FALSE	FALSE	original
+-1 -2 -3 2 -4 -5 1 5 4 3	-+--+	5 8	prime	5_146	FALSE	FALSE	original=mirror_symmetric
+-1 -2 -3 2 -4 5 1 -5 4 3	-+---	5 8	prime	5_147	FALSE	FALSE	original
+-1 -2 -3 2 -4 5 1 -5 4 3	-+---	2 4 9	prime	5_148	FALSE	FALSE	original
+-1 -2 -3 2 -4 5 1 -5 4 3	-+---	1 4 6 8	prime	5_149	FALSE	FALSE	original
+-1 -2 -3 2 4 1 -4 5 -5 3	--+--	8	prime	5_150	FALSE	FALSE	original
+-1 -2 -3 2 4 1 -4 5 -5 3	--+-+	8	prime	5_151	FALSE	FALSE	original
+-1 -2 -3 2 4 1 -5 5 -4 3	--+--	7	prime	5_152	FALSE	FALSE	original
+-1 -2 -3 2 4 1 -5 5 -4 3	--+-+	7	prime	5_153	FALSE	FALSE	original
+-1 -2 -3 2 4 1 5 -5 -4 3	--+--	7	prime	5_154	FALSE	FALSE	original
+-1 -2 -3 2 4 1 5 -5 -4 3	--+-+	7	prime	5_155	FALSE	FALSE	original
+-1 -2 -3 2 4 -4 -5 1 5 3	--+-+	5	prime	5_156	FALSE	FALSE	original
+-1 -2 -3 2 4 -4 5 1 -5 3	--+--	5	prime	5_157	FALSE	FALSE	original
+-1 -2 -3 2 4 -4 5 1 -5 3	--++-	5	prime	5_158	FALSE	FALSE	original
+-1 -2 -3 2 4 -5 1 5 -4 3	-+-++	5 8	prime	5_159	FALSE	FALSE	original
+-1 -2 -3 2 4 -5 1 5 -4 3	-+-++	2 4 9	prime	5_160	FALSE	FALSE	original
+-1 -2 -3 2 4 -5 1 5 -4 3	-+-++	1 4 6 8	prime	5_161	FALSE	FALSE	original
+-1 -2 -3 2 4 5 1 -5 -4 3	-+-+-	5 8	prime	5_162	FALSE	FALSE	original
+-1 -2 -3 3 2 -4 5 1 -5 4	-----	3	prime	5_163	FALSE	FALSE	original
+-1 -2 -3 3 2 -4 5 1 -5 4	-++--	3	prime	5_164	FALSE	FALSE	original
+-1 -2 -3 3 2 -4 5 4 1 -5	---++	3	prime	5_165	FALSE	FALSE	original
+-1 -2 -3 3 2 -4 5 4 1 -5	-++++	3	prime	5_166	FALSE	FALSE	original
+-1 -2 -3 3 2 4 -5 1 -4 5	-----	3	prime	5_167	FALSE	FALSE	original=mirror_symmetric
+-1 -2 -3 3 2 4 -5 1 -4 5	-++--	3	prime	5_168	FALSE	FALSE	original=mirror_symmetric
+-1 -2 -3 3 2 4 -5 1 5 -4	---++	3	prime	5_169	FALSE	FALSE	original
+-1 -2 -3 3 2 4 -5 1 5 -4	-++++	3	prime	5_170	FALSE	FALSE	original
+-1 -2 -3 3 2 4 -5 -4 1 5	-----	3	prime	5_171	FALSE	FALSE	original
+-1 -2 -3 3 2 4 -5 -4 1 5	-++--	3	prime	5_172	FALSE	FALSE	original
+-1 -2 -3 3 2 4 5 -4 1 -5	----+	3	prime	5_173	FALSE	FALSE	original
+-1 -2 -3 3 2 4 5 -4 1 -5	-++-+	3	prime	5_174	FALSE	FALSE	original
+-1 -2 -3 3 -4 2 5 1 -5 4	---+-	3	prime	5_175	FALSE	FALSE	original
+-1 -2 -3 3 -4 2 5 1 -5 4	--++-	3	prime	5_176	FALSE	FALSE	original
+-1 -2 -3 3 4 2 -5 1 5 -4	----+	3	prime	5_177	FALSE	FALSE	original
+-1 -2 -3 3 4 2 -5 1 5 -4	--+-+	3	prime	5_178	FALSE	FALSE	original
+-1 -2 -3 3 4 2 5 1 -5 -4	-----	3	prime	5_179	FALSE	FALSE	original
+-1 -2 -3 3 4 2 5 1 -5 -4	--+--	3	prime	5_180	FALSE	FALSE	original
+-1 -2 -3 -4 4 3 2 5 1 -5	-----	4	prime	5_181	FALSE	FALSE	original
+-1 -2 -3 -4 4 3 2 5 1 -5	-+++-	4	prime	5_182	FALSE	FALSE	original
+-1 -2 -3 -4 -5 5 4 3 2 1	-----	5	prime	5_183	FALSE	FALSE	original=mirror_symmetric
+-1 -2 -3 -4 5 -5 4 3 2 1	-----	5	prime	5_184	FALSE	FALSE	original=mirror_symmetric
+-1 -2 -3 -4 5 -5 4 3 2 1	----+	5	prime	5_185	FALSE	FALSE	original=mirror_symmetric
+-1 -2 -3 4 1 -4 3 5 -5 2	-+---	8	prime	5_186	FALSE	FALSE	original
+-1 -2 -3 4 1 -4 3 5 -5 2	-+--+	8	prime	5_187	FALSE	FALSE	original
+-1 -2 -3 4 2 -5 1 5 -4 3	----+	2 4 9	prime	5_188	FALSE	FALSE	original
+-1 -2 -3 4 2 5 1 -5 -4 3	-----	2 4 9	prime	5_189	FALSE	FALSE	original
+-1 -2 -3 4 -4 3 2 5 1 -5	-----	4	prime	5_190	FALSE	FALSE	original
+-1 -2 -3 4 -4 3 2 5 1 -5	---+-	4	prime	5_191	FALSE	FALSE	original
+-1 -2 -3 4 -4 3 2 5 1 -5	-++--	4	prime	5_192	FALSE	FALSE	original
+-1 -2 -3 4 -4 3 2 5 1 -5	-+++-	4	prime	5_193	FALSE	FALSE	original
+-1 -2 -3 4 -5 1 5 2 -4 3	----+	1 5 7	prime	5_194	FALSE	FALSE	original
+-1 -2 -3 4 -5 5 -4 3 2 1	-----	5	prime	5_195	FALSE	FALSE	original=mirror_symmetric
+-1 -2 -3 4 -5 5 -4 3 2 1	----+	5	prime	5_196	FALSE	FALSE	original=mirror_symmetric
+-1 -2 -3 4 -5 5 -4 3 2 1	---+-	5	prime	5_197	FALSE	FALSE	original=mirror_symmetric
+-1 -2 -3 4 -5 5 -4 3 2 1	---++	5	prime	5_198	FALSE	FALSE	original=mirror_symmetric
+-1 -2 -3 4 5 1 -5 2 -4 3	-----	1 5 7	prime	5_199	FALSE	FALSE	original
+-1 -2 -3 4 5 -4 2 1 3 -5	-+--+	1 7	prime	5_200	FALSE	FALSE	original
+-1 -2 -3 4 5 -4 3 1 2 -5	-+--+	1 8	prime	5_201	FALSE	FALSE	original
+-1 -2 -3 4 5 -5 -4 3 2 1	-----	5	prime	5_202	FALSE	FALSE	original=mirror_symmetric
+-1 -2 -3 4 5 -5 -4 3 2 1	---++	5	prime	5_203	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 1 -3 -4 5 -5 4 2	-----	7	prime	5_204	FALSE	FALSE	original
+-1 -2 3 1 -3 -4 5 -5 4 2	----+	7	prime	5_205	FALSE	FALSE	original
+-1 -2 3 1 -3 -4 5 -5 4 2	---+-	7	prime	5_206	FALSE	FALSE	original
+-1 -2 3 1 -3 -4 5 -5 4 2	---++	7	prime	5_207	FALSE	FALSE	original
+-1 -2 3 1 -3 4 -5 5 -4 2	-----	7	prime	5_208	FALSE	FALSE	original
+-1 -2 3 1 -3 4 -5 5 -4 2	----+	7	prime	5_209	FALSE	FALSE	original
+-1 -2 3 1 -3 4 -5 5 -4 2	---+-	7	prime	5_210	FALSE	FALSE	original
+-1 -2 3 1 -3 4 -5 5 -4 2	---++	7	prime	5_211	FALSE	FALSE	original
+-1 -2 3 1 -3 4 5 -5 -4 2	-----	7	prime	5_212	FALSE	FALSE	original
+-1 -2 3 1 -3 4 5 -5 -4 2	---++	7	prime	5_213	FALSE	FALSE	original
+-1 -2 3 1 -4 2 -5 5 -3 4	-+++-	7	prime	5_214	FALSE	FALSE	original
+-1 -2 3 1 -4 2 -5 5 -3 4	-++++	7	prime	5_215	FALSE	FALSE	original
+-1 -2 3 1 -4 2 5 -5 -3 4	-+++-	7	prime	5_216	FALSE	FALSE	original
+-1 -2 3 1 -4 2 5 -5 -3 4	-++++	7	prime	5_217	FALSE	FALSE	original
+-1 -2 3 1 -4 -3 5 -5 2 4	-----	7	prime	5_218	FALSE	FALSE	original
+-1 -2 3 1 -4 -3 5 -5 2 4	----+	7	prime	5_219	FALSE	FALSE	original
+-1 -2 3 1 -4 -5 4 2 -3 5	-+++-	1 3 8	prime	5_220	FALSE	FALSE	original
+-1 -2 3 1 -4 -5 4 -3 2 5	----+	1 3 8	prime	5_221	FALSE	FALSE	original
+-1 -2 3 1 -4 5 2 -3 4 -5	-++++	1 3 7	prime	5_222	FALSE	FALSE	original
+-1 -2 3 1 -4 5 -3 2 4 -5	-----	1 3 7	prime	5_223	FALSE	FALSE	original
+-1 -2 3 1 -4 5 -3 2 -5 4	---++	1 3 7	prime	5_224	FALSE	FALSE	original
+-1 -2 3 1 -4 5 4 2 -3 -5	-++++	1 3 8	prime	5_225	FALSE	FALSE	original
+-1 -2 3 1 -4 5 4 -3 2 -5	-----	1 3 8	prime	5_226	FALSE	FALSE	original
+-1 -2 3 1 4 2 -5 5 -3 -4	-++--	7	prime	5_227	FALSE	FALSE	original
+-1 -2 3 1 4 2 -5 5 -3 -4	-++-+	7	prime	5_228	FALSE	FALSE	original
+-1 -2 3 1 4 -3 -5 5 2 -4	---+-	7	prime	5_229	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 1 4 -3 -5 5 2 -4	---++	7	prime	5_230	FALSE	FALSE	original
+-1 -2 3 1 4 -5 2 -3 -4 5	-++--	1 3 7	prime	5_231	FALSE	FALSE	original
+-1 -2 3 1 4 -5 -3 2 -4 5	---++	1 3 7	prime	5_232	FALSE	FALSE	original
+-1 -2 3 1 4 -5 -4 2 -3 5	-++--	1 3 8	prime	5_233	FALSE	FALSE	original
+-1 -2 3 1 4 -5 -4 -3 2 5	---++	1 3 8	prime	5_234	FALSE	FALSE	original
+-1 -2 3 2 -4 1 4 -5 5 -3	---+-	8	prime	5_235	FALSE	FALSE	original
+-1 -2 3 2 -4 1 4 -5 5 -3	---++	8	prime	5_236	FALSE	FALSE	original
+-1 -2 3 2 -4 1 -5 5 4 -3	---+-	7	prime	5_237	FALSE	FALSE	original
+-1 -2 3 2 -4 1 -5 5 4 -3	---++	7	prime	5_238	FALSE	FALSE	original
+-1 -2 3 2 -4 1 5 -5 4 -3	---+-	7	prime	5_239	FALSE	FALSE	original
+-1 -2 3 2 -4 1 5 -5 4 -3	---++	7	prime	5_240	FALSE	FALSE	original
+-1 -2 3 2 -4 4 -5 1 5 -3	----+	5	prime	5_241	FALSE	FALSE	original
+-1 -2 3 2 -4 4 -5 1 5 -3	---++	5	prime	5_242	FALSE	FALSE	original
+-1 -2 3 2 -4 4 5 1 -5 -3	-----	5	prime	5_243	FALSE	FALSE	original
+-1 -2 3 2 -4 4 5 1 -5 -3	---+-	5	prime	5_244	FALSE	FALSE	original
+-1 -2 3 2 -4 -5 1 5 4 -3	-++-+	5 8	prime	5_245	FALSE	FALSE	original
+-1 -2 3 2 -4 -5 5 1 4 -3	---+-	6	prime	5_246	FALSE	FALSE	original
+-1 -2 3 2 -4 -5 5 1 4 -3	---++	6	prime	5_247	FALSE	FALSE	original
+-1 -2 3 2 -4 5 1 -5 4 -3	-++--	5 8	prime	5_248	FALSE	FALSE	original
+-1 -2 3 2 -4 5 1 -5 4 -3	-++--	2 4 9	prime	5_249	FALSE	FALSE	original
+-1 -2 3 2 -4 5 1 -5 4 -3	-++--	1 4 6 8	prime	5_250	FALSE	FALSE	original
+-1 -2 3 2 -4 5 1 -5 4 -3	-++--	1 3 5 7 9	prime	5_251	FALSE	FALSE	original
+-1 -2 3 2 -4 5 -5 1 4 -3	---+-	6	prime	5_252	FALSE	FALSE	original
+-1 -2 3 2 -4 5 -5 1 4 -3	---++	6	prime	5_253	FALSE	FALSE	original
+-1 -2 3 2 4 1 -4 -5 5 -3	-----	8	prime	5_254	FALSE	FALSE	original
+-1 -2 3 2 4 1 -4 -5 5 -3	----+	8	prime	5_255	FALSE	FALSE	original
+-1 -2 3 2 4 1 -5 5 -4 -3	-----	7	prime	5_256	FALSE	FALSE	original
+-1 -2 3 2 4 1 -5 5 -4 -3	----+	7	prime	5_257	FALSE	FALSE	original
+-1 -2 3 2 4 -4 -5 1 5 -3	----+	5	prime	5_258	FALSE	FALSE	original
+-1 -2 3 2 4 -4 -5 1 5 -3	---++	5	prime	5_259	FALSE	FALSE	original
+-1 -2 3 2 4 -5 1 5 -4 -3	-++++	5 8	prime	5_260	FALSE	FALSE	original
+-1 -2 3 2 4 -5 1 5 -4 -3	-++++	2 4 9	prime	5_261	FALSE	FALSE	original
+-1 -2 3 2 4 -5 1 5 -4 -3	-++++	1 4 6 8	prime	5_262	FALSE	FALSE	original
+-1 -2 3 2 4 -5 1 5 -4 -3	-++++	1 3 5 7 9	prime	5_263	FALSE	FALSE	original
+-1 -2 3 2 4 -5 5 1 -4 -3	-----	6	prime	5_264	FALSE	FALSE	original
+-1 -2 3 2 4 -5 5 1 -4 -3	----+	6	prime	5_265	FALSE	FALSE	original
+-1 -2 3 2 4 5 -5 1 -4 -3	-----	6	prime	5_266	FALSE	FALSE	original
+-1 -2 3 2 4 5 -5 1 -4 -3	----+	6	prime	5_267	FALSE	FALSE	original
+-1 -2 3 -3 2 -4 5 1 4 -5	--+++	3	prime	5_268	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 -3 2 -4 5 1 4 -5	-+-++	3	prime	5_269	FALSE	FALSE	original
+-1 -2 3 -3 2 -4 5 1 4 -5	-++++	3	prime	5_270	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 -3 2 -4 5 1 -5 4	-----	3	prime	5_271	FALSE	FALSE	original
+-1 -2 3 -3 2 -4 5 1 -5 4	--+--	3	prime	5_272	FALSE	FALSE	original
+-1 -2 3 -3 2 -4 5 1 -5 4	-+---	3	prime	5_273	FALSE	FALSE	original
+-1 -2 3 -3 2 -4 5 1 -5 4	-++--	3	prime	5_274	FALSE	FALSE	original
+-1 -2 3 -3 2 -4 5 4 1 -5	---++	3	prime	5_275	FALSE	FALSE	original
+-1 -2 3 -3 2 -4 5 4 1 -5	--+++	3	prime	5_276	FALSE	FALSE	original
+-1 -2 3 -3 2 -4 5 4 1 -5	-+-++	3	prime	5_277	FALSE	FALSE	original
+-1 -2 3 -3 2 -4 5 4 1 -5	-++++	3	prime	5_278	FALSE	FALSE	original
+-1 -2 3 -3 2 4 -5 1 -4 5	-+---	3	prime	5_279	FALSE	FALSE	original
+-1 -2 3 -3 2 4 -5 1 -4 5	-++--	3	prime	5_280	FALSE	FALSE	original
+-1 -2 3 -3 2 4 -5 1 5 -4	---++	3	prime	5_281	FALSE	FALSE	original
+-1 -2 3 -3 2 4 -5 1 5 -4	--+++	3	prime	5_282	FALSE	FALSE	original
+-1 -2 3 -3 2 4 -5 1 5 -4	-+-++	3	prime	5_283	FALSE	FALSE	original
+-1 -2 3 -3 2 4 -5 1 5 -4	-++++	3	prime	5_284	FALSE	FALSE	original
+-1 -2 3 -3 2 4 5 -4 1 -5	----+	3	prime	5_285	FALSE	FALSE	original
+-1 -2 3 -3 2 4 5 -4 1 -5	--+-+	3	prime	5_286	FALSE	FALSE	original
+-1 -2 3 -3 -4 2 5 1 -5 4	---+-	3	prime	5_287	FALSE	FALSE	original
+-1 -2 3 -3 -4 2 5 1 -5 4	--++-	3	prime	5_288	FALSE	FALSE	original
+-1 -2 3 -3 4 2 -5 1 5 -4	----+	3	prime	5_289	FALSE	FALSE	original
+-1 -2 3 -3 4 2 -5 1 5 -4	--+-+	3	prime	5_290	FALSE	FALSE	original
+-1 -2 3 -4 1 2 -5 4 -3 5	-+--+	1 5	prime	5_291	FALSE	FALSE	original
+-1 -2 3 -4 1 4 -3 5 -5 2	-+++-	8	prime	5_292	FALSE	FALSE	original
+-1 -2 3 -4 1 4 -3 5 -5 2	-++++	8	prime	5_293	FALSE	FALSE	original
+-1 -2 3 -4 1 4 -5 2 -3 5	---+-	2 8	prime	5_294	FALSE	FALSE	original
+-1 -2 3 -4 1 4 -5 2 -3 5	---+-	2 7 9	prime	5_295	FALSE	FALSE	original
+-1 -2 3 -4 1 4 -5 2 -3 5	---+-	3 6 9	prime	5_296	FALSE	FALSE	original
+-1 -2 3 -4 1 4 -5 2 -3 5	---+-	1 3 5 8	prime	5_297	FALSE	FALSE	original
+-1 -2 3 -4 1 4 -5 5 2 -3	---+-	7	prime	5_298	FALSE	FALSE	original
+-1 -2 3 -4 1 4 -5 5 2 -3	---++	7	prime	5_299	FALSE	FALSE	original
+-1 -2 3 -4 1 4 -5 5 -3 2	-+++-	7	prime	5_300	FALSE	FALSE	original
+-1 -2 3 -4 1 4 -5 5 -3 2	-++++	7	prime	5_301	FALSE	FALSE	original
+-1 -2 3 -4 1 4 5 -3 2 -5	-+++-	2 8	prime	5_302	FALSE	FALSE	original
+-1 -2 3 -4 1 4 5 -3 2 -5	-+++-	2 7 9	prime	5_303	FALSE	FALSE	original
+-1 -2 3 -4 1 4 5 -3 2 -5	-+++-	1 3 5 8	prime	5_304	FALSE	FALSE	original
+-1 -2 3 -4 1 4 5 -3 2 -5	-+++-	1 4 6 9	prime	5_305	FALSE	FALSE	original
+-1 -2 3 -4 1 4 5 -5 2 -3	---+-	7	prime	5_306	FALSE	FALSE	original
+-1 -2 3 -4 1 4 5 -5 2 -3	---++	7	prime	5_307	FALSE	FALSE	original
+-1 -2 3 -4 1 4 5 -5 -3 2	-++++	7	prime	5_308	FALSE	FALSE	original
+-1 -2 3 -4 1 -5 5 2 -3 4	-+++-	6	prime	5_309	FALSE	FALSE	original
+-1 -2 3 -4 1 -5 5 2 -3 4	-++++	6	prime	5_310	FALSE	FALSE	original
+-1 -2 3 -4 1 -5 5 4 -3 2	-+++-	6	prime	5_311	FALSE	FALSE	original
+-1 -2 3 -4 1 -5 5 4 -3 2	-++++	6	prime	5_312	FALSE	FALSE	original
+-1 -2 3 -4 1 5 -3 2 -5 4	---++	2 6 8	prime	5_313	FALSE	FALSE	original
+-1 -2 3 -4 1 5 -3 4 -5 2	-+---	3 7	prime	5_314	FALSE	FALSE	original
+-1 -2 3 -4 1 5 -3 4 -5 2	-+---	3 6 8	prime	5_315	FALSE	FALSE	original
+-1 -2 3 -4 1 5 -5 2 -3 4	-+++-	6	prime	5_316	FALSE	FALSE	original
+-1 -2 3 -4 1 5 -5 2 -3 4	-++++	6	prime	5_317	FALSE	FALSE	original
+-1 -2 3 -4 1 5 -5 4 -3 2	-+++-	6	prime	5_318	FALSE	FALSE	original
+-1 -2 3 -4 1 5 -5 4 -3 2	-++++	6	prime	5_319	FALSE	FALSE	original
+-1 -2 3 -4 2 -3 4 5 1 -5	-----	2 5	prime	5_320	FALSE	FALSE	original
+-1 -2 3 -4 2 -3 4 5 1 -5	-----	2 4 6	prime	5_321	FALSE	FALSE	original
+-1 -2 3 -4 2 -3 4 5 1 -5	-+++-	2 5	prime	5_322	FALSE	FALSE	original
+-1 -2 3 -4 2 -3 4 5 1 -5	-+++-	2 4 6	prime	5_323	FALSE	FALSE	original
+-1 -2 3 -4 2 -5 1 5 -3 4	----+	3 9	prime	5_324	FALSE	FALSE	original
+-1 -2 3 -4 2 -5 1 5 -3 4	----+	2 4 9	prime	5_325	FALSE	FALSE	original
+-1 -2 3 -4 2 -5 1 5 4 -3	--+++	3 9	prime	5_326	FALSE	FALSE	original
+-1 -2 3 -4 2 -5 1 5 4 -3	--+++	2 4 9	prime	5_327	FALSE	FALSE	original
+-1 -2 3 -4 2 -5 4 -3 5 1	--++-	3 7	prime	5_328	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 -4 2 -5 4 -3 5 1	-+--+	3 7	prime	5_329	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 -4 2 -5 5 1 -3 4	-+++-	6	prime	5_330	FALSE	FALSE	original
+-1 -2 3 -4 2 -5 5 1 -3 4	-++++	6	prime	5_331	FALSE	FALSE	original
+-1 -2 3 -4 2 -5 5 -3 4 1	-+++-	6	prime	5_332	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 -4 2 -5 5 -3 4 1	-++++	6	prime	5_333	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 -4 2 5 1 -5 -3 4	-----	3 9	prime	5_334	FALSE	FALSE	original
+-1 -2 3 -4 2 5 1 -5 -3 4	-----	2 4 9	prime	5_335	FALSE	FALSE	original
+-1 -2 3 -4 2 5 1 -5 -3 4	-----	2 5 8	prime	5_336	FALSE	FALSE	original
+-1 -2 3 -4 2 5 1 -5 4 -3	--++-	3 9	prime	5_337	FALSE	FALSE	original
+-1 -2 3 -4 2 5 1 -5 4 -3	--++-	1 5 7	prime	5_338	FALSE	FALSE	original
+-1 -2 3 -4 2 5 1 -5 4 -3	--++-	2 4 9	prime	5_339	FALSE	FALSE	original
+-1 -2 3 -4 2 5 1 -5 4 -3	--++-	1 4 6 8	prime	5_340	FALSE	FALSE	original
+-1 -2 3 -4 2 5 -3 4 1 -5	-----	1 4 8	prime	5_341	FALSE	FALSE	original
+-1 -2 3 -4 2 5 -5 1 -3 4	-+++-	6	prime	5_342	FALSE	FALSE	original
+-1 -2 3 -4 2 5 -5 1 -3 4	-++++	6	prime	5_343	FALSE	FALSE	original
+-1 -2 3 -4 2 5 -5 -3 4 1	-+++-	6	prime	5_344	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 -4 -3 2 5 1 -5 4	-----	2 5	prime	5_345	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 -4 -3 2 5 1 -5 4	-----	1 6 8	prime	5_346	FALSE	FALSE	original
+-1 -2 3 -4 -3 2 5 1 -5 4	-----	2 4 6 9	prime	5_347	FALSE	FALSE	original
+-1 -2 3 -4 -3 2 5 1 -5 4	-----	1 3 5 7 9	prime	5_348	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 -4 4 2 -5 1 5 -3	----+	4	prime	5_349	FALSE	FALSE	original
+-1 -2 3 -4 4 2 -5 1 5 -3	---++	4	prime	5_350	FALSE	FALSE	original
+-1 -2 3 -4 4 -3 2 5 1 -5	-----	4	prime	5_351	FALSE	FALSE	original
+-1 -2 3 -4 4 -3 2 5 1 -5	---+-	4	prime	5_352	FALSE	FALSE	original
+-1 -2 3 -4 4 -3 2 5 1 -5	--+--	4	prime	5_353	FALSE	FALSE	original
+-1 -2 3 -4 4 -3 2 5 1 -5	--++-	4	prime	5_354	FALSE	FALSE	original
+-1 -2 3 -4 4 -3 2 5 1 -5	-+---	4	prime	5_355	FALSE	FALSE	original
+-1 -2 3 -4 4 -3 2 5 1 -5	-+-+-	4	prime	5_356	FALSE	FALSE	original
+-1 -2 3 -4 4 -3 2 5 1 -5	-++--	4	prime	5_357	FALSE	FALSE	original
+-1 -2 3 -4 4 -3 2 5 1 -5	-+++-	4	prime	5_358	FALSE	FALSE	original
+-1 -2 3 -4 4 -5 1 5 -3 2	-++-+	4	prime	5_359	FALSE	FALSE	original
+-1 -2 3 -4 4 -5 1 5 -3 2	-++++	4	prime	5_360	FALSE	FALSE	original
+-1 -2 3 -4 4 5 1 -5 -3 2	-++--	4	prime	5_361	FALSE	FALSE	original
+-1 -2 3 -4 -5 1 5 4 2 -3	-++-+	4 7	prime	5_362	FALSE	FALSE	original
+-1 -2 3 -4 -5 1 5 4 -3 2	----+	4 7	prime	5_363	FALSE	FALSE	original
+-1 -2 3 -4 -5 4 1 2 -3 5	-+++-	1 7	prime	5_364	FALSE	FALSE	original
+-1 -2 3 -4 -5 4 2 1 -3 5	-+++-	1 7	prime	5_365	FALSE	FALSE	original
+-1 -2 3 -4 -5 5 2 -3 4 1	-----	5	prime	5_366	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 -4 -5 5 4 1 -3 2	-----	5	prime	5_367	FALSE	FALSE	original
+-1 -2 3 -4 -5 5 4 1 -3 2	---++	5	prime	5_368	FALSE	FALSE	original
+-1 -2 3 -4 -5 5 4 -3 2 1	-----	5	prime	5_369	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 -4 -5 5 4 -3 2 1	---++	5	prime	5_370	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 -4 -5 5 4 -3 2 1	--+--	5	prime	5_371	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 -4 -5 5 4 -3 2 1	--+++	5	prime	5_372	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 -4 5 1 2 -3 -5 4	-++--	1 6	prime	5_373	FALSE	FALSE	original
+-1 -2 3 -4 5 1 -3 4 -5 2	-----	1 5 9	prime	5_374	FALSE	FALSE	original
+-1 -2 3 -4 5 1 -5 2 4 -3	--++-	1 5 7	prime	5_375	FALSE	FALSE	original
+-1 -2 3 -4 5 1 -5 4 2 -3	-++--	4 7	prime	5_376	FALSE	FALSE	original
+-1 -2 3 -4 5 1 -5 4 2 -3	-++--	1 4 6 8	prime	5_377	FALSE	FALSE	original
+-1 -2 3 -4 5 1 -5 4 -3 2	-----	3 8	prime	5_378	FALSE	FALSE	original
+-1 -2 3 -4 5 1 -5 4 -3 2	-----	4 7	prime	5_379	FALSE	FALSE	original
+-1 -2 3 -4 5 1 -5 4 -3 2	-----	1 3 5 7 9	prime	5_380	FALSE	FALSE	original
+-1 -2 3 -4 5 2 1 -3 -5 4	-++--	1 6	prime	5_381	FALSE	FALSE	original
+-1 -2 3 -4 5 -3 1 4 -5 2	-+---	4 8	prime	5_382	FALSE	FALSE	original
+-1 -2 3 -4 5 -3 4 -5 2 1	-----	3 6	prime	5_383	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 -4 5 -3 4 -5 2 1	-----	3 5 7	prime	5_384	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 -4 5 -3 4 -5 2 1	--+++	3 5 7	prime	5_385	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 -4 5 4 -3 1 2 -5	-++++	1 8	prime	5_386	FALSE	FALSE	original
+-1 -2 3 -4 5 4 -3 2 1 -5	-++++	1 8	prime	5_387	FALSE	FALSE	original
+-1 -2 3 -4 5 -5 2 -3 4 1	----+	5	prime	5_388	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 -4 5 -5 4 1 -3 2	-----	5	prime	5_389	FALSE	FALSE	original
+-1 -2 3 -4 5 -5 4 1 -3 2	----+	5	prime	5_390	FALSE	FALSE	original
+-1 -2 3 -4 5 -5 4 1 -3 2	---+-	5	prime	5_391	FALSE	FALSE	original
+-1 -2 3 -4 5 -5 4 1 -3 2	---++	5	prime	5_392	FALSE	FALSE	original
+-1 -2 3 -4 5 -5 4 -3 2 1	-----	5	prime	5_393	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 -4 5 -5 4 -3 2 1	----+	5	prime	5_394	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 -4 5 -5 4 -3 2 1	---+-	5	prime	5_395	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 -4 5 -5 4 -3 2 1	---++	5	prime	5_396	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 -4 5 -5 4 -3 2 1	--+--	5	prime	5_397	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 -4 5 -5 4 -3 2 1	--+-+	5	prime	5_398	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 -4 5 -5 4 -3 2 1	--++-	5	prime	5_399	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 -4 5 -5 4 -3 2 1	--+++	5	prime	5_400	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 4 1 -4 -5 2 -3 5	-----	2 8	prime	5_401	FALSE	FALSE	original
+-1 -2 3 4 1 -4 -5 2 -3 5	-----	2 7 9	prime	5_402	FALSE	FALSE	original
+-1 -2 3 4 1 -4 -5 5 2 -3	-----	7	prime	5_403	FALSE	FALSE	original
+-1 -2 3 4 1 -4 -5 5 2 -3	----+	7	prime	5_404	FALSE	FALSE	original
+-1 -2 3 4 1 -4 -5 5 -3 2	-++--	7	prime	5_405	FALSE	FALSE	original
+-1 -2 3 4 1 -4 5 -3 2 -5	-++--	2 8	prime	5_406	FALSE	FALSE	original
+-1 -2 3 4 1 -4 5 -3 2 -5	-++--	2 7 9	prime	5_407	FALSE	FALSE	original
+-1 -2 3 4 1 -4 5 -5 2 -3	-----	7	prime	5_408	FALSE	FALSE	original
+-1 -2 3 4 1 -4 5 -5 2 -3	----+	7	prime	5_409	FALSE	FALSE	original
+-1 -2 3 4 1 -4 5 -5 -3 2	-++--	7	prime	5_410	FALSE	FALSE	original
+-1 -2 3 4 1 -4 5 -5 -3 2	-++-+	7	prime	5_411	FALSE	FALSE	original
+-1 -2 3 4 2 -3 -5 5 -4 1	-++--	7	prime	5_412	FALSE	FALSE	original
+-1 -2 3 4 2 -3 -5 5 -4 1	-++-+	7	prime	5_413	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 4 2 -5 1 5 -3 -4	---++	3 9	prime	5_414	FALSE	FALSE	original
+-1 -2 3 4 2 -5 1 5 -4 -3	--+-+	3 9	prime	5_415	FALSE	FALSE	original
+-1 -2 3 4 -3 1 -5 5 2 -4	-++--	7	prime	5_416	FALSE	FALSE	original
+-1 -2 3 4 -3 1 -5 5 2 -4	-++-+	7	prime	5_417	FALSE	FALSE	original
+-1 -2 3 4 -3 1 5 -5 2 -4	-++-+	7	prime	5_418	FALSE	FALSE	original
+-1 -2 3 4 -3 2 -5 1 5 -4	---++	2 5	prime	5_419	FALSE	FALSE	original
+-1 -2 3 4 -3 2 -5 1 5 -4	---++	1 6 8	prime	5_420	FALSE	FALSE	original
+-1 -2 3 4 -3 2 -5 1 5 -4	---++	3 4 10	candidate_prime	5_421	FALSE	FALSE	original
+-1 -2 3 4 -3 2 -5 1 5 -4	---++	2 4 6 9	prime	5_422	FALSE	FALSE	original
+-1 -2 3 4 -3 2 -5 1 5 -4	---++	1 3 5 7 9	prime	5_423	FALSE	FALSE	original
+-1 -2 3 4 -3 2 -5 5 1 -4	-++--	7	prime	5_424	FALSE	FALSE	original
+-1 -2 3 4 -3 2 -5 5 1 -4	-++-+	7	prime	5_425	FALSE	FALSE	original
+-1 -2 3 4 -3 2 5 -5 1 -4	-++-+	7	prime	5_426	FALSE	FALSE	original
+-1 -2 3 4 -3 -5 1 5 2 -4	---++	1 6 8	prime	5_427	FALSE	FALSE	original
+-1 -2 3 4 -3 5 1 -5 2 -4	---+-	1 6 8	prime	5_428	FALSE	FALSE	original
+-1 -2 3 4 -4 2 -5 1 5 -3	----+	4	prime	5_429	FALSE	FALSE	original
+-1 -2 3 4 -4 2 -5 1 5 -3	---++	4	prime	5_430	FALSE	FALSE	original
+-1 -2 3 4 -4 -3 2 5 1 -5	-----	4	prime	5_431	FALSE	FALSE	original
+-1 -2 3 4 -4 -3 2 5 1 -5	--++-	4	prime	5_432	FALSE	FALSE	original
+-1 -2 3 4 -4 -3 2 5 1 -5	-+---	4	prime	5_433	FALSE	FALSE	original
+-1 -2 3 4 -4 -3 2 5 1 -5	-+++-	4	prime	5_434	FALSE	FALSE	original
+-1 -2 3 4 -4 -5 1 5 -3 2	-++++	4	prime	5_435	FALSE	FALSE	original
+-1 -2 3 4 -4 5 1 -5 -3 2	-++--	4	prime	5_436	FALSE	FALSE	original
+-1 -2 3 4 -4 5 1 -5 -3 2	-+++-	4	prime	5_437	FALSE	FALSE	original
+-1 -2 3 4 -5 1 2 -3 5 -4	-++++	1 6	prime	5_438	FALSE	FALSE	original
+-1 -2 3 4 -5 1 5 -4 2 -3	-++++	4 7	prime	5_439	FALSE	FALSE	original
+-1 -2 3 4 -5 1 5 -4 2 -3	-++++	1 4 6 8	prime	5_440	FALSE	FALSE	original
+-1 -2 3 4 -5 1 5 -4 -3 2	---++	3 8	prime	5_441	FALSE	FALSE	original
+-1 -2 3 4 -5 2 1 -3 5 -4	-++++	1 6	prime	5_442	FALSE	FALSE	original
+-1 -2 3 4 -5 5 1 -4 2 -3	-----	5	prime	5_443	FALSE	FALSE	original
+-1 -2 3 4 -5 5 1 -4 2 -3	----+	5	prime	5_444	FALSE	FALSE	original
+-1 -2 3 4 -5 5 -4 1 -3 2	-----	5	prime	5_445	FALSE	FALSE	original
+-1 -2 3 4 -5 5 -4 1 -3 2	----+	5	prime	5_446	FALSE	FALSE	original
+-1 -2 3 4 -5 5 -4 1 -3 2	---+-	5	prime	5_447	FALSE	FALSE	original
+-1 -2 3 4 -5 5 -4 1 -3 2	---++	5	prime	5_448	FALSE	FALSE	original
+-1 -2 3 4 -5 5 -4 -3 2 1	-----	5	prime	5_449	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 4 -5 5 -4 -3 2 1	----+	5	prime	5_450	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 4 -5 5 -4 -3 2 1	--++-	5	prime	5_451	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 4 -5 5 -4 -3 2 1	--+++	5	prime	5_452	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 4 5 1 -5 -4 2 -3	-+++-	4 7	prime	5_453	FALSE	FALSE	original
+-1 -2 3 4 5 -5 1 -4 2 -3	-----	5	prime	5_454	FALSE	FALSE	original
+-1 -2 3 4 5 -5 1 -4 2 -3	----+	5	prime	5_455	FALSE	FALSE	original
+-1 -2 3 4 5 -5 -4 1 -3 2	-----	5	prime	5_456	FALSE	FALSE	original
+-1 -2 3 4 5 -5 -4 1 -3 2	---++	5	prime	5_457	FALSE	FALSE	original
+-1 -2 3 4 5 -5 -4 -3 2 1	-----	5	prime	5_458	FALSE	FALSE	original=mirror_symmetric
+-1 -2 3 4 5 -5 -4 -3 2 1	--+++	5	prime	5_459	FALSE	FALSE	original=mirror_symmetric
+-1 2 1 -3 -4 -5 5 4 3 -2	-----	6	prime	5_460	FALSE	FALSE	original
+-1 2 1 -3 -4 -5 5 4 3 -2	--+++	6	prime	5_461	FALSE	FALSE	original
+-1 2 1 -3 -4 5 -5 4 3 -2	-----	6	prime	5_462	FALSE	FALSE	original
+-1 2 1 -3 -4 5 -5 4 3 -2	----+	6	prime	5_463	FALSE	FALSE	original
+-1 2 1 -3 -4 5 -5 4 3 -2	--++-	6	prime	5_464	FALSE	FALSE	original
+-1 2 1 -3 -4 5 -5 4 3 -2	--+++	6	prime	5_465	FALSE	FALSE	original
+-1 2 1 -3 4 -5 3 -4 5 -2	-----	4 7	prime	5_466	FALSE	FALSE	original
+-1 2 1 -3 4 -5 3 -4 5 -2	-----	4 6 8	prime	5_467	FALSE	FALSE	original
+-1 2 1 -3 4 -5 3 -4 5 -2	--+++	4 7	prime	5_468	FALSE	FALSE	original
+-1 2 1 -3 4 -5 3 -4 5 -2	--+++	4 6 8	prime	5_469	FALSE	FALSE	original
+-1 2 1 -3 4 -5 5 -4 3 -2	-----	6	prime	5_470	FALSE	FALSE	original
+-1 2 1 -3 4 -5 5 -4 3 -2	----+	6	prime	5_471	FALSE	FALSE	original
+-1 2 1 -3 4 -5 5 -4 3 -2	---+-	6	prime	5_472	FALSE	FALSE	original
+-1 2 1 -3 4 -5 5 -4 3 -2	---++	6	prime	5_473	FALSE	FALSE	original
+-1 2 1 -3 4 -5 5 -4 3 -2	--+--	6	prime	5_474	FALSE	FALSE	original
+-1 2 1 -3 4 -5 5 -4 3 -2	--+-+	6	prime	5_475	FALSE	FALSE	original
+-1 2 1 -3 4 -5 5 -4 3 -2	--++-	6	prime	5_476	FALSE	FALSE	original
+-1 2 1 -3 4 -5 5 -4 3 -2	--+++	6	prime	5_477	FALSE	FALSE	original
+-1 2 1 -3 4 5 -5 -4 3 -2	-----	6	prime	5_478	FALSE	FALSE	original
+-1 2 1 -3 4 5 -5 -4 3 -2	---++	6	prime	5_479	FALSE	FALSE	original
+-1 2 1 -3 4 5 -5 -4 3 -2	--+--	6	prime	5_480	FALSE	FALSE	original
+-1 2 1 -3 4 5 -5 -4 3 -2	--+++	6	prime	5_481	FALSE	FALSE	original
+-1 2 -2 -3 -4 3 5 1 -5 4	---+-	2	prime	5_482	FALSE	FALSE	original
+-1 2 -2 -3 -4 3 5 1 -5 4	-+-+-	2	prime	5_483	FALSE	FALSE	original
+-1 2 -2 -3 -4 5 1 3 -5 4	--+++	2	prime	5_484	FALSE	FALSE	original
+-1 2 -2 -3 4 1 -5 3 -4 5	--+++	2	prime	5_485	FALSE	FALSE	original
+-1 2 -2 -3 4 1 -5 3 -4 5	-++++	2	prime	5_486	FALSE	FALSE	original
+-1 2 -2 -3 4 1 5 -4 3 -5	----+	2	prime	5_487	FALSE	FALSE	original
+-1 2 -2 -3 4 1 5 -4 3 -5	-+--+	2	prime	5_488	FALSE	FALSE	original
+-1 2 -2 -3 4 3 -5 1 5 -4	----+	2	prime	5_489	FALSE	FALSE	original
+-1 2 -2 -3 4 3 -5 1 5 -4	-+--+	2	prime	5_490	FALSE	FALSE	original
+-1 2 -2 -3 4 -5 1 3 -4 5	--+++	2	prime	5_491	FALSE	FALSE	original
+-1 2 -2 -3 4 -5 1 3 -4 5	-++++	2	prime	5_492	FALSE	FALSE	original
+-1 2 -2 -3 4 -5 1 3 5 -4	--+--	2	prime	5_493	FALSE	FALSE	original
+-1 2 -2 -3 4 -5 1 3 5 -4	-++--	2	prime	5_494	FALSE	FALSE	original
+-1 2 -2 -3 4 -5 1 5 3 -4	----+	2	prime	5_495	FALSE	FALSE	original
+-1 2 -2 -3 4 -5 1 5 3 -4	-+--+	2	prime	5_496	FALSE	FALSE	original
+-1 2 -2 -3 4 -5 1 5 -4 3	--+++	2	prime	5_497	FALSE	FALSE	original
+-1 2 -2 -3 4 -5 1 5 -4 3	-++++	2	prime	5_498	FALSE	FALSE	original
+-1 2 -2 -3 4 5 1 -5 3 -4	-----	2	prime	5_499	FALSE	FALSE	original
+-1 2 -2 -3 4 5 1 -5 3 -4	-+---	2	prime	5_500	FALSE	FALSE	original
+-1 2 -2 -3 4 5 -4 1 3 -5	--++-	2	prime	5_501	FALSE	FALSE	original
+-1 2 -2 -3 4 5 -4 1 3 -5	-+++-	2	prime	5_502	FALSE	FALSE	original
+-1 2 -2 -3 4 5 -4 3 1 -5	--++-	2	prime	5_503	FALSE	FALSE	original
+-1 2 -2 -3 4 5 -4 3 1 -5	-+++-	2	prime	5_504	FALSE	FALSE	original
+-1 2 -2 3 -4 1 -5 4 -3 5	--++-	2	prime	5_505	FALSE	FALSE	original
+-1 2 -2 3 -4 1 -5 4 -3 5	-+++-	2	prime	5_506	FALSE	FALSE	original
+-1 2 -2 3 -4 1 5 -3 4 -5	-----	2	prime	5_507	FALSE	FALSE	original
+-1 2 -2 3 -4 1 5 -3 4 -5	-+---	2	prime	5_508	FALSE	FALSE	original
+-1 2 -2 3 -4 -3 5 1 -5 4	--++-	2	prime	5_509	FALSE	FALSE	original
+-1 2 -2 3 -4 -3 5 1 -5 4	-+++-	2	prime	5_510	FALSE	FALSE	original
+-1 2 -2 3 -4 -5 1 5 -3 4	--+++	2	prime	5_511	FALSE	FALSE	original
+-1 2 -2 3 -4 -5 1 5 -3 4	-++++	2	prime	5_512	FALSE	FALSE	original
+-1 2 -2 3 -4 -5 4 1 -3 5	----+	2	prime	5_513	FALSE	FALSE	original
+-1 2 -2 3 -4 -5 4 1 -3 5	-+--+	2	prime	5_514	FALSE	FALSE	original
+-1 2 -2 3 -4 5 1 -3 4 -5	-----	2	prime	5_515	FALSE	FALSE	original
+-1 2 -2 3 -4 5 1 -3 4 -5	-+---	2	prime	5_516	FALSE	FALSE	original
+-1 2 -2 3 -4 5 1 -3 -5 4	---++	2	prime	5_517	FALSE	FALSE	original
+-1 2 -2 3 -4 5 1 -3 -5 4	-+-++	2	prime	5_518	FALSE	FALSE	original
+-1 2 -2 3 -4 5 1 -5 -3 4	--++-	2	prime	5_519	FALSE	FALSE	original
+-1 2 -2 3 -4 5 1 -5 -3 4	-+++-	2	prime	5_520	FALSE	FALSE	original
+-1 2 -2 3 -4 5 1 -5 4 -3	-----	2	prime	5_521	FALSE	FALSE	original
+-1 2 -2 3 -4 5 1 -5 4 -3	-+---	2	prime	5_522	FALSE	FALSE	original
+-1 2 -2 3 -4 5 4 -3 1 -5	-----	2	prime	5_523	FALSE	FALSE	original
+-1 2 -2 3 -4 5 4 -3 1 -5	-+---	2	prime	5_524	FALSE	FALSE	original
+-1 2 -2 3 4 -3 -5 1 5 -4	--+-+	2	prime	5_525	FALSE	FALSE	original
+-1 2 -2 3 4 -3 -5 1 5 -4	-++-+	2	prime	5_526	FALSE	FALSE	original
+-1 2 -2 3 4 -5 1 -3 5 -4	-----	2	prime	5_527	FALSE	FALSE	original
+-1 2 -2 3 4 -5 1 -3 5 -4	-+---	2	prime	5_528	FALSE	FALSE	original
+-1 2 -3 1 -2 4 -5 5 -4 3	-----	7	prime	5_529	FALSE	FALSE	original
+-1 2 -3 1 -2 4 -5 5 -4 3	----+	7	prime	5_530	FALSE	FALSE	original
+-1 2 -3 1 -2 4 -5 5 -4 3	---+-	7	prime	5_531	FALSE	FALSE	original
+-1 2 -3 1 -2 4 -5 5 -4 3	---++	7	prime	5_532	FALSE	FALSE	original
+-1 2 -3 1 -2 4 5 -5 -4 3	-----	7	prime	5_533	FALSE	FALSE	original
+-1 2 -3 1 -2 4 5 -5 -4 3	---++	7	prime	5_534	FALSE	FALSE	original
+-1 2 -3 1 3 -4 -5 5 4 -2	-++--	7	prime	5_535	FALSE	FALSE	original
+-1 2 -3 1 3 -4 -5 5 4 -2	-++++	7	prime	5_536	FALSE	FALSE	original
+-1 2 -3 1 3 -4 5 -5 4 -2	-++--	7	prime	5_537	FALSE	FALSE	original
+-1 2 -3 1 3 -4 5 -5 4 -2	-++-+	7	prime	5_538	FALSE	FALSE	original
+-1 2 -3 1 3 -4 5 -5 4 -2	-+++-	7	prime	5_539	FALSE	FALSE	original
+-1 2 -3 1 3 -4 5 -5 4 -2	-++++	7	prime	5_540	FALSE	FALSE	original
+-1 2 -3 1 -4 3 -5 5 -2 4	-++--	7	prime	5_541	FALSE	FALSE	original
+-1 2 -3 1 -4 3 -5 5 -2 4	-++-+	7	prime	5_542	FALSE	FALSE	original
+-1 2 -3 1 -4 3 5 -5 -2 4	-++-+	7	prime	5_543	FALSE	FALSE	original
+-1 2 -3 1 -4 4 -5 3 -2 5	-++--	5	prime	5_544	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 1 -4 4 -5 3 -2 5	-+++-	5	prime	5_545	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 1 -4 4 5 -2 3 -5	-----	5	prime	5_546	FALSE	FALSE	original
+-1 2 -3 1 -4 4 5 -2 3 -5	---+-	5	prime	5_547	FALSE	FALSE	original
+-1 2 -3 1 -4 -5 4 3 -2 5	-++-+	2 8	prime	5_548	FALSE	FALSE	original
+-1 2 -3 1 -4 -5 4 3 -2 5	-++-+	1 3 8	prime	5_549	FALSE	FALSE	original
+-1 2 -3 1 -4 -5 4 3 -2 5	-++-+	1 4 6 9	prime	5_550	FALSE	FALSE	original
+-1 2 -3 1 -4 -5 4 3 -2 5	-++-+	2 5 7 9	prime	5_551	FALSE	FALSE	original
+-1 2 -3 1 -4 -5 5 3 -2 4	-++--	6	prime	5_552	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 1 -4 -5 5 4 -2 3	-----	6	prime	5_553	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 1 -4 -5 5 4 -2 3	---++	6	prime	5_554	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 1 -4 -5 5 4 3 -2	-++--	6	prime	5_555	FALSE	FALSE	original
+-1 2 -3 1 -4 -5 5 4 3 -2	-++++	6	prime	5_556	FALSE	FALSE	original
+-1 2 -3 1 -4 5 -2 3 4 -5	---++	2 7	prime	5_557	FALSE	FALSE	original
+-1 2 -3 1 -4 5 -2 3 4 -5	---++	5 9	prime	5_558	FALSE	FALSE	original
+-1 2 -3 1 -4 5 -2 3 4 -5	---++	1 3 7	prime	5_559	FALSE	FALSE	original
+-1 2 -3 1 -4 5 -2 3 4 -5	---++	1 4 6 9	prime	5_560	FALSE	FALSE	original
+-1 2 -3 1 -4 5 -2 3 4 -5	---++	2 5 6 8 10	candidate_prime	5_561	FALSE	FALSE	original
+-1 2 -3 1 -4 5 -2 3 -5 4	-----	2 7	prime	5_562	FALSE	FALSE	original
+-1 2 -3 1 -4 5 -2 3 -5 4	-----	5 9	prime	5_563	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 1 -4 5 -2 3 -5 4	-----	2 6 8	prime	5_564	FALSE	FALSE	original
+-1 2 -3 1 -4 5 -2 3 -5 4	-----	1 4 6 9	prime	5_565	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 1 -4 5 3 -2 4 -5	-++--	2 7	prime	5_566	FALSE	FALSE	original
+-1 2 -3 1 -4 5 3 -2 4 -5	-++--	5 9	prime	5_567	FALSE	FALSE	original
+-1 2 -3 1 -4 5 3 -2 4 -5	-++--	1 3 7	prime	5_568	FALSE	FALSE	original
+-1 2 -3 1 -4 5 3 -2 4 -5	-++--	1 4 8	prime	5_569	FALSE	FALSE	original
+-1 2 -3 1 -4 5 3 -2 -5 4	-++++	2 6 8	prime	5_570	FALSE	FALSE	original
+-1 2 -3 1 -4 5 4 -2 3 -5	---++	2 8	prime	5_571	FALSE	FALSE	original
+-1 2 -3 1 -4 5 4 -2 3 -5	---++	1 3 8	prime	5_572	FALSE	FALSE	original
+-1 2 -3 1 -4 5 4 -2 3 -5	---++	1 4 7	prime	5_573	FALSE	FALSE	original
+-1 2 -3 1 -4 5 4 -2 3 -5	---++	2 5 7 9	prime	5_574	FALSE	FALSE	original
+-1 2 -3 1 -4 5 -5 3 -2 4	-++--	6	prime	5_575	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 1 -4 5 -5 3 -2 4	-++-+	6	prime	5_576	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 1 -4 5 -5 4 -2 3	-----	6	prime	5_577	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 1 -4 5 -5 4 -2 3	----+	6	prime	5_578	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 1 -4 5 -5 4 -2 3	---+-	6	prime	5_579	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 1 -4 5 -5 4 -2 3	---++	6	prime	5_580	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 1 -4 5 -5 4 3 -2	-++--	6	prime	5_581	FALSE	FALSE	original
+-1 2 -3 1 -4 5 -5 4 3 -2	-++-+	6	prime	5_582	FALSE	FALSE	original
+-1 2 -3 1 -4 5 -5 4 3 -2	-+++-	6	prime	5_583	FALSE	FALSE	original
+-1 2 -3 1 -4 5 -5 4 3 -2	-++++	6	prime	5_584	FALSE	FALSE	original
+-1 2 -3 1 4 -2 -5 5 3 -4	----+	7	prime	5_585	FALSE	FALSE	original
+-1 2 -3 1 4 -2 5 -5 3 -4	-----	7	prime	5_586	FALSE	FALSE	original
+-1 2 -3 1 4 -2 5 -5 3 -4	----+	7	prime	5_587	FALSE	FALSE	original
+-1 2 -3 1 4 -4 -5 3 -2 5	-+++-	5	prime	5_588	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 1 4 -5 -2 3 -4 5	-----	2 7	prime	5_589	FALSE	FALSE	original
+-1 2 -3 1 4 -5 -2 3 -4 5	-----	5 9	prime	5_590	FALSE	FALSE	original
+-1 2 -3 1 4 -5 -2 3 -4 5	-----	1 3 7	prime	5_591	FALSE	FALSE	original
+-1 2 -3 1 4 -5 -2 3 -4 5	-----	1 4 6 9	prime	5_592	FALSE	FALSE	original
+-1 2 -3 1 4 -5 -2 3 -4 5	-----	2 5 6 8 10	candidate_prime	5_593	FALSE	FALSE	original
+-1 2 -3 1 4 -5 -2 3 5 -4	---++	2 6 8	prime	5_594	FALSE	FALSE	original
+-1 2 -3 1 4 -5 3 -2 -4 5	-++++	2 7	prime	5_595	FALSE	FALSE	original
+-1 2 -3 1 4 -5 3 -2 -4 5	-++++	1 3 7	prime	5_596	FALSE	FALSE	original
+-1 2 -3 1 4 -5 3 -2 -4 5	-++++	1 4 8	prime	5_597	FALSE	FALSE	original
+-1 2 -3 1 4 -5 3 -2 5 -4	-++--	2 7	prime	5_598	FALSE	FALSE	original
+-1 2 -3 1 4 -5 3 -2 5 -4	-++--	5 9	prime	5_599	FALSE	FALSE	original
+-1 2 -3 1 4 -5 3 -2 5 -4	-++--	2 6 8	prime	5_600	FALSE	FALSE	original
+-1 2 -3 1 4 -5 -4 3 -2 5	-++++	2 8	prime	5_601	FALSE	FALSE	original
+-1 2 -3 1 4 -5 -4 3 -2 5	-++++	1 3 8	prime	5_602	FALSE	FALSE	original
+-1 2 -3 1 4 -5 -4 3 -2 5	-++++	1 4 6 9	prime	5_603	FALSE	FALSE	original
+-1 2 -3 1 4 -5 -4 3 -2 5	-++++	2 5 7 9	prime	5_604	FALSE	FALSE	original
+-1 2 -3 1 4 -5 5 -2 3 -4	-----	6	prime	5_605	FALSE	FALSE	original
+-1 2 -3 1 4 -5 5 -2 3 -4	----+	6	prime	5_606	FALSE	FALSE	original
+-1 2 -3 1 4 -5 5 -4 -2 3	---+-	6	prime	5_607	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 1 4 -5 5 -4 -2 3	---++	6	prime	5_608	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 1 4 5 -4 -2 3 -5	----+	2 8	prime	5_609	FALSE	FALSE	original
+-1 2 -3 1 4 5 -5 -2 3 -4	-----	6	prime	5_610	FALSE	FALSE	original
+-1 2 -3 1 4 5 -5 -4 -2 3	---++	6	prime	5_611	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 -2 1 4 -5 5 -4 3	-----	7	prime	5_612	FALSE	FALSE	original
+-1 2 -3 -2 1 4 -5 5 -4 3	----+	7	prime	5_613	FALSE	FALSE	original
+-1 2 -3 -2 1 4 -5 5 -4 3	---+-	7	prime	5_614	FALSE	FALSE	original
+-1 2 -3 -2 1 4 -5 5 -4 3	---++	7	prime	5_615	FALSE	FALSE	original
+-1 2 -3 -2 1 4 5 -5 -4 3	-----	7	prime	5_616	FALSE	FALSE	original
+-1 2 -3 -2 1 4 5 -5 -4 3	---++	7	prime	5_617	FALSE	FALSE	original
+-1 2 -3 -2 -4 4 5 1 -5 3	-++--	5	prime	5_618	FALSE	FALSE	original
+-1 2 -3 -2 4 1 -5 5 -4 3	-++--	7	prime	5_619	FALSE	FALSE	original
+-1 2 -3 -2 4 1 -5 5 -4 3	-++-+	7	prime	5_620	FALSE	FALSE	original
+-1 2 -3 -2 4 1 5 -5 -4 3	-++--	7	prime	5_621	FALSE	FALSE	original
+-1 2 -3 -2 4 1 5 -5 -4 3	-++-+	7	prime	5_622	FALSE	FALSE	original
+-1 2 -3 -2 4 -4 5 1 -5 3	-++--	5	prime	5_623	FALSE	FALSE	original
+-1 2 -3 -2 4 -5 1 5 -4 3	---++	5 8	prime	5_624	FALSE	FALSE	original
+-1 2 -3 -2 4 -5 1 5 -4 3	---++	2 4 9	prime	5_625	FALSE	FALSE	original
+-1 2 -3 -2 4 -5 1 5 -4 3	---++	1 4 6 8	prime	5_626	FALSE	FALSE	original
+-1 2 -3 -2 4 -5 1 5 -4 3	---++	1 3 5 7 9	prime	5_627	FALSE	FALSE	original
+-1 2 -3 -2 4 -5 5 1 -4 3	-++--	6	prime	5_628	FALSE	FALSE	original
+-1 2 -3 -2 4 -5 5 1 -4 3	-++-+	6	prime	5_629	FALSE	FALSE	original
+-1 2 -3 -2 4 5 1 -5 -4 3	---+-	5 8	prime	5_630	FALSE	FALSE	original
+-1 2 -3 -2 4 5 -5 1 -4 3	-++--	6	prime	5_631	FALSE	FALSE	original
+-1 2 -3 -2 4 5 -5 1 -4 3	-++-+	6	prime	5_632	FALSE	FALSE	original
+-1 2 -3 3 -2 -4 5 1 4 -5	---++	3	prime	5_633	FALSE	FALSE	original
+-1 2 -3 3 -2 -4 5 1 4 -5	--+++	3	prime	5_634	FALSE	FALSE	original
+-1 2 -3 3 -2 -4 5 1 4 -5	-+-++	3	prime	5_635	FALSE	FALSE	original
+-1 2 -3 3 -2 -4 5 4 1 -5	--+++	3	prime	5_636	FALSE	FALSE	original
+-1 2 -3 3 -2 -4 5 4 1 -5	-+-++	3	prime	5_637	FALSE	FALSE	original
+-1 2 -3 3 -2 -4 5 4 1 -5	-++++	3	prime	5_638	FALSE	FALSE	original
+-1 2 -3 3 -2 4 -5 1 5 -4	---++	3	prime	5_639	FALSE	FALSE	original
+-1 2 -3 3 -2 4 -5 1 5 -4	--+++	3	prime	5_640	FALSE	FALSE	original
+-1 2 -3 3 -2 4 -5 1 5 -4	-+-++	3	prime	5_641	FALSE	FALSE	original
+-1 2 -3 3 -2 4 -5 1 5 -4	-++++	3	prime	5_642	FALSE	FALSE	original
+-1 2 -3 3 -4 -5 1 5 -2 4	-+-++	3	prime	5_643	FALSE	FALSE	original
+-1 2 -3 3 -4 -5 1 5 -2 4	-++++	3	prime	5_644	FALSE	FALSE	original
+-1 2 -3 3 -4 -5 4 1 -2 5	----+	3	prime	5_645	FALSE	FALSE	original
+-1 2 -3 3 -4 -5 4 1 -2 5	--+-+	3	prime	5_646	FALSE	FALSE	original
+-1 2 -3 3 -4 5 1 -2 4 -5	-----	3	prime	5_647	FALSE	FALSE	original
+-1 2 -3 3 -4 5 1 -2 4 -5	--+--	3	prime	5_648	FALSE	FALSE	original
+-1 2 -3 3 -4 5 1 -5 -2 4	-+-+-	3	prime	5_649	FALSE	FALSE	original
+-1 2 -3 3 -4 5 1 -5 -2 4	-+++-	3	prime	5_650	FALSE	FALSE	original
+-1 2 -3 3 -4 5 1 -5 4 -2	-----	3	prime	5_651	FALSE	FALSE	original
+-1 2 -3 3 -4 5 1 -5 4 -2	--+--	3	prime	5_652	FALSE	FALSE	original
+-1 2 -3 3 -4 5 -2 1 4 -5	-----	3	prime	5_653	FALSE	FALSE	original
+-1 2 -3 3 -4 5 -2 1 4 -5	--+--	3	prime	5_654	FALSE	FALSE	original
+-1 2 -3 3 -4 5 -2 4 -5 1	-----	3	prime	5_655	FALSE	FALSE	original
+-1 2 -3 3 -4 5 -2 4 -5 1	--+--	3	prime	5_656	FALSE	FALSE	original
+-1 2 -3 3 -4 5 -2 4 -5 1	-+-++	3	prime	5_657	FALSE	FALSE	original
+-1 2 -3 3 -4 5 -2 4 -5 1	-++++	3	prime	5_658	FALSE	FALSE	original
+-1 2 -3 3 -4 5 4 -2 1 -5	-----	3	prime	5_659	FALSE	FALSE	original
+-1 2 -3 3 -4 5 4 -2 1 -5	--+--	3	prime	5_660	FALSE	FALSE	original
+-1 2 -3 3 4 1 -5 -2 -4 5	---++	3	prime	5_661	FALSE	FALSE	original
+-1 2 -3 3 4 1 -5 -4 -2 5	-+---	3	prime	5_662	FALSE	FALSE	original
+-1 2 -3 3 4 -2 -5 1 5 -4	-+--+	3	prime	5_663	FALSE	FALSE	original
+-1 2 -3 3 4 -2 -5 1 5 -4	-++-+	3	prime	5_664	FALSE	FALSE	original
+-1 2 -3 3 4 -5 1 -2 -4 5	---++	3	prime	5_665	FALSE	FALSE	original
+-1 2 -3 3 4 -5 -2 1 -4 5	---++	3	prime	5_666	FALSE	FALSE	original
+-1 2 -3 3 4 -5 -2 1 -4 5	--+++	3	prime	5_667	FALSE	FALSE	original
+-1 2 -3 3 4 -5 -4 1 -2 5	---++	3	prime	5_668	FALSE	FALSE	original
+-1 2 -3 3 4 -5 -4 1 -2 5	--+++	3	prime	5_669	FALSE	FALSE	original
+-1 2 -3 -4 1 4 5 -5 -2 3	-+++-	7	prime	5_670	FALSE	FALSE	original
+-1 2 -3 -4 1 4 5 -5 -2 3	-++++	7	prime	5_671	FALSE	FALSE	original
+-1 2 -3 -4 1 -5 5 4 -2 3	-+++-	6	prime	5_672	FALSE	FALSE	original
+-1 2 -3 -4 1 -5 5 4 -2 3	-++++	6	prime	5_673	FALSE	FALSE	original
+-1 2 -3 -4 1 5 -5 4 -2 3	-+++-	6	prime	5_674	FALSE	FALSE	original
+-1 2 -3 -4 1 5 -5 4 -2 3	-++++	6	prime	5_675	FALSE	FALSE	original
+-1 2 -3 -4 3 1 5 -5 -2 4	---+-	7	prime	5_676	FALSE	FALSE	original
+-1 2 -3 -4 3 1 5 -5 -2 4	---++	7	prime	5_677	FALSE	FALSE	original
+-1 2 -3 -4 3 -5 1 5 -2 4	-++-+	1 6 8	prime	5_678	FALSE	FALSE	original
+-1 2 -3 -4 3 -5 1 5 -2 4	-++-+	2 5 8	prime	5_679	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 -4 3 -5 1 5 -2 4	-++-+	1 3 5 7 9	prime	5_680	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 -4 3 -5 5 1 -2 4	---+-	6	prime	5_681	FALSE	FALSE	original
+-1 2 -3 -4 3 -5 5 1 -2 4	---++	6	prime	5_682	FALSE	FALSE	original
+-1 2 -3 -4 3 5 1 -5 -2 4	-++--	2 5 8	prime	5_683	FALSE	FALSE	original
+-1 2 -3 -4 3 5 -2 1 -5 4	--+-+	1 7	prime	5_684	FALSE	FALSE	original
+-1 2 -3 -4 3 5 -2 1 -5 4	--+-+	1 6 8	prime	5_685	FALSE	FALSE	original
+-1 2 -3 -4 3 5 -5 1 -2 4	---+-	6	prime	5_686	FALSE	FALSE	original
+-1 2 -3 -4 3 5 -5 1 -2 4	---++	6	prime	5_687	FALSE	FALSE	original
+-1 2 -3 -4 4 3 -5 1 5 -2	-+--+	4	prime	5_688	FALSE	FALSE	original
+-1 2 -3 -4 4 3 -5 1 5 -2	-++++	4	prime	5_689	FALSE	FALSE	original
+-1 2 -3 -4 4 -5 1 5 3 -2	----+	4	prime	5_690	FALSE	FALSE	original
+-1 2 -3 -4 4 -5 1 5 3 -2	---++	4	prime	5_691	FALSE	FALSE	original
+-1 2 -3 -4 4 5 1 -2 3 -5	---+-	4	prime	5_692	FALSE	FALSE	original
+-1 2 -3 -4 4 5 1 -5 -2 3	-++--	4	prime	5_693	FALSE	FALSE	original
+-1 2 -3 -4 4 5 1 -5 -2 3	-+++-	4	prime	5_694	FALSE	FALSE	original
+-1 2 -3 -4 4 5 1 -5 3 -2	-----	4	prime	5_695	FALSE	FALSE	original
+-1 2 -3 -4 4 5 -2 1 3 -5	-----	4	prime	5_696	FALSE	FALSE	original
+-1 2 -3 -4 4 5 -2 1 3 -5	---+-	4	prime	5_697	FALSE	FALSE	original
+-1 2 -3 -4 4 5 -2 3 -5 1	---+-	4	prime	5_698	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 -4 4 5 3 -2 1 -5	---+-	4	prime	5_699	FALSE	FALSE	original
+-1 2 -3 -4 -5 1 4 3 -2 5	---+-	3 7	prime	5_700	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 -4 -5 1 5 4 -2 3	----+	4 7	prime	5_701	FALSE	FALSE	original
+-1 2 -3 -4 -5 5 4 1 -2 3	-----	5	prime	5_702	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 -4 -5 5 4 1 3 -2	-++--	5	prime	5_703	FALSE	FALSE	original
+-1 2 -3 -4 -5 5 4 3 1 -2	-----	5	prime	5_704	FALSE	FALSE	original
+-1 2 -3 -4 -5 5 4 3 1 -2	--+++	5	prime	5_705	FALSE	FALSE	original
+-1 2 -3 -4 -5 5 4 3 -2 1	-----	5	prime	5_706	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 -4 -5 5 4 3 -2 1	--+++	5	prime	5_707	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 -4 -5 5 4 3 -2 1	-+---	5	prime	5_708	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 -4 -5 5 4 3 -2 1	-++++	5	prime	5_709	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 -4 5 1 -2 3 -5 4	-----	1 6	prime	5_710	FALSE	FALSE	original
+-1 2 -3 -4 5 1 -2 3 -5 4	-----	2 7	prime	5_711	FALSE	FALSE	original
+-1 2 -3 -4 5 1 -2 3 -5 4	-----	4 9	prime	5_712	FALSE	FALSE	original
+-1 2 -3 -4 5 1 -2 3 -5 4	-----	1 3 5 7 9	prime	5_713	FALSE	FALSE	original
+-1 2 -3 -4 5 1 -5 4 -2 3	-----	2 9	prime	5_714	FALSE	FALSE	original
+-1 2 -3 -4 5 1 -5 4 -2 3	-----	4 7	prime	5_715	FALSE	FALSE	original
+-1 2 -3 -4 5 1 -5 4 -2 3	-----	1 4 6 8	prime	5_716	FALSE	FALSE	original
+-1 2 -3 -4 5 1 -5 4 -2 3	-----	1 3 5 7 9	prime	5_717	FALSE	FALSE	original
+-1 2 -3 -4 5 1 -5 4 3 -2	-++--	3 8	prime	5_718	FALSE	FALSE	original
+-1 2 -3 -4 5 -2 1 3 4 -5	---++	3 8	prime	5_719	FALSE	FALSE	original
+-1 2 -3 -4 5 -2 1 3 -5 4	-----	1 6	prime	5_720	FALSE	FALSE	original
+-1 2 -3 -4 5 -2 1 3 -5 4	-----	2 5 8	prime	5_721	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 -4 5 -2 1 3 -5 4	-----	1 3 5 7 9	prime	5_722	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 -4 5 -2 3 4 1 -5	---++	3 7	prime	5_723	FALSE	FALSE	original
+-1 2 -3 -4 5 3 -2 1 -5 4	-----	3 5 9	prime	5_724	FALSE	FALSE	original
+-1 2 -3 -4 5 -5 4 1 -2 3	-----	5	prime	5_725	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 -4 5 -5 4 1 -2 3	----+	5	prime	5_726	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 -4 5 -5 4 1 3 -2	-++--	5	prime	5_727	FALSE	FALSE	original
+-1 2 -3 -4 5 -5 4 1 3 -2	-++-+	5	prime	5_728	FALSE	FALSE	original
+-1 2 -3 -4 5 -5 4 3 1 -2	-----	5	prime	5_729	FALSE	FALSE	original
+-1 2 -3 -4 5 -5 4 3 1 -2	----+	5	prime	5_730	FALSE	FALSE	original
+-1 2 -3 -4 5 -5 4 3 1 -2	--++-	5	prime	5_731	FALSE	FALSE	original
+-1 2 -3 -4 5 -5 4 3 1 -2	--+++	5	prime	5_732	FALSE	FALSE	original
+-1 2 -3 -4 5 -5 4 3 -2 1	-----	5	prime	5_733	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 -4 5 -5 4 3 -2 1	----+	5	prime	5_734	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 -4 5 -5 4 3 -2 1	--++-	5	prime	5_735	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 -4 5 -5 4 3 -2 1	--+++	5	prime	5_736	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 -4 5 -5 4 3 -2 1	-+---	5	prime	5_737	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 -4 5 -5 4 3 -2 1	-+--+	5	prime	5_738	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 -4 5 -5 4 3 -2 1	-+++-	5	prime	5_739	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 -4 5 -5 4 3 -2 1	-++++	5	prime	5_740	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 1 -2 -5 5 3 -4	----+	7	prime	5_741	FALSE	FALSE	original
+-1 2 -3 4 1 -2 5 -5 -4 3	--+++	7	prime	5_742	FALSE	FALSE	original
+-1 2 -3 4 1 -4 -5 5 3 -2	-----	7	prime	5_743	FALSE	FALSE	original
+-1 2 -3 4 1 -4 5 -5 -2 3	-++--	7	prime	5_744	FALSE	FALSE	original
+-1 2 -3 4 1 -4 5 -5 -2 3	-++-+	7	prime	5_745	FALSE	FALSE	original
+-1 2 -3 4 1 -5 3 -2 5 -4	-++--	2 7	prime	5_746	FALSE	FALSE	original
+-1 2 -3 4 1 -5 3 -2 5 -4	-++--	2 6 8	prime	5_747	FALSE	FALSE	original
+-1 2 -3 4 1 -5 3 -4 5 -2	--+++	3 7	prime	5_748	FALSE	FALSE	original
+-1 2 -3 4 1 -5 3 -4 5 -2	--+++	2 6 9	prime	5_749	FALSE	FALSE	original
+-1 2 -3 4 1 -5 3 -4 5 -2	--+++	3 6 8	prime	5_750	FALSE	FALSE	original
+-1 2 -3 4 1 -5 5 -2 3 -4	-----	6	prime	5_751	FALSE	FALSE	original
+-1 2 -3 4 1 -5 5 -2 3 -4	----+	6	prime	5_752	FALSE	FALSE	original
+-1 2 -3 4 1 -5 5 -2 -4 3	--++-	6	prime	5_753	FALSE	FALSE	original
+-1 2 -3 4 1 -5 5 -2 -4 3	--+++	6	prime	5_754	FALSE	FALSE	original
+-1 2 -3 4 1 -5 5 -4 -2 3	-++--	6	prime	5_755	FALSE	FALSE	original
+-1 2 -3 4 1 -5 5 -4 -2 3	-++-+	6	prime	5_756	FALSE	FALSE	original
+-1 2 -3 4 1 -5 5 -4 3 -2	-----	6	prime	5_757	FALSE	FALSE	original
+-1 2 -3 4 1 -5 5 -4 3 -2	----+	6	prime	5_758	FALSE	FALSE	original
+-1 2 -3 4 1 5 -5 -2 -4 3	--+++	6	prime	5_759	FALSE	FALSE	original
+-1 2 -3 4 -2 3 5 -5 -4 1	-----	7	prime	5_760	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -2 3 5 -5 -4 1	----+	7	prime	5_761	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -2 3 5 -5 -4 1	-+++-	7	prime	5_762	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -2 3 5 -5 -4 1	-++++	7	prime	5_763	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -2 5 1 -5 3 -4	-+++-	3 9	prime	5_764	FALSE	FALSE	original
+-1 2 -3 4 -2 5 1 -5 3 -4	-+++-	2 4 9	prime	5_765	FALSE	FALSE	original
+-1 2 -3 4 -2 5 1 -5 -4 3	-+---	3 9	prime	5_766	FALSE	FALSE	original
+-1 2 -3 4 -2 5 1 -5 -4 3	-+---	2 4 9	prime	5_767	FALSE	FALSE	original
+-1 2 -3 4 -2 5 -4 3 -5 1	--++-	3 7	prime	5_768	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -2 5 -4 3 -5 1	--++-	2 5 8	prime	5_769	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -2 5 -4 3 -5 1	-+--+	3 7	prime	5_770	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -2 5 -4 3 -5 1	-+--+	2 4 7	prime	5_771	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -2 5 -5 3 -4 1	-----	6	prime	5_772	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -2 5 -5 3 -4 1	----+	6	prime	5_773	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 3 -2 -5 1 5 -4	-++++	2 5	prime	5_774	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 3 -2 -5 1 5 -4	-++++	1 6 8	prime	5_775	FALSE	FALSE	original
+-1 2 -3 4 3 -2 -5 1 5 -4	-++++	2 4 6 9	prime	5_776	FALSE	FALSE	original
+-1 2 -3 4 3 -2 -5 1 5 -4	-++++	1 3 5 7 9	prime	5_777	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 3 -2 -5 5 1 -4	-----	7	prime	5_778	FALSE	FALSE	original
+-1 2 -3 4 3 -2 -5 5 1 -4	----+	7	prime	5_779	FALSE	FALSE	original
+-1 2 -3 4 3 -5 -2 1 5 -4	--++-	1 6 8	prime	5_780	FALSE	FALSE	original
+-1 2 -3 4 3 -5 5 -2 1 -4	-----	6	prime	5_781	FALSE	FALSE	original
+-1 2 -3 4 3 -5 5 -2 1 -4	----+	6	prime	5_782	FALSE	FALSE	original
+-1 2 -3 4 -4 3 -5 1 5 -2	-+--+	4	prime	5_783	FALSE	FALSE	original
+-1 2 -3 4 -4 3 -5 1 5 -2	-+-++	4	prime	5_784	FALSE	FALSE	original
+-1 2 -3 4 -4 3 -5 1 5 -2	-++-+	4	prime	5_785	FALSE	FALSE	original
+-1 2 -3 4 -4 3 -5 1 5 -2	-++++	4	prime	5_786	FALSE	FALSE	original
+-1 2 -3 4 -4 -5 1 5 3 -2	---++	4	prime	5_787	FALSE	FALSE	original
+-1 2 -3 4 -4 5 -2 1 3 -5	-----	4	prime	5_788	FALSE	FALSE	original
+-1 2 -3 4 -4 5 -2 1 3 -5	---+-	4	prime	5_789	FALSE	FALSE	original
+-1 2 -3 4 -5 1 -2 3 -4 5	-----	1 6	prime	5_790	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 1 -2 3 -4 5	-----	2 7	prime	5_791	FALSE	FALSE	original
+-1 2 -3 4 -5 1 -2 3 -4 5	-----	1 3 5 7 9	prime	5_792	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 1 -2 3 5 -4	---++	1 6	prime	5_793	FALSE	FALSE	original
+-1 2 -3 4 -5 1 -2 3 5 -4	---++	2 7	prime	5_794	FALSE	FALSE	original
+-1 2 -3 4 -5 1 -2 3 5 -4	---++	4 9	prime	5_795	FALSE	FALSE	original
+-1 2 -3 4 -5 1 -2 3 5 -4	---++	0 2 5 6 8	candidate_prime	5_796	FALSE	FALSE	original
+-1 2 -3 4 -5 1 -2 3 5 -4	---++	1 3 5 7 9	prime	5_797	FALSE	FALSE	original
+-1 2 -3 4 -5 1 -2 5 3 -4	--++-	1 6	prime	5_798	FALSE	FALSE	original
+-1 2 -3 4 -5 1 -2 5 3 -4	--++-	1 5 7	prime	5_799	FALSE	FALSE	original
+-1 2 -3 4 -5 1 -2 5 -4 3	-----	1 6	prime	5_800	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 1 -2 5 -4 3	-----	1 5 7	prime	5_801	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 1 3 -4 5 -2	-++++	3 7	prime	5_802	FALSE	FALSE	original
+-1 2 -3 4 -5 1 3 -4 5 -2	-++++	4 8	prime	5_803	FALSE	FALSE	original
+-1 2 -3 4 -5 1 3 -4 5 -2	-++++	1 5 9	prime	5_804	FALSE	FALSE	original
+-1 2 -3 4 -5 1 3 -4 5 -2	-++++	2 4 7 9	prime	5_805	FALSE	FALSE	original
+-1 2 -3 4 -5 1 -4 3 -2 5	-----	2 8	prime	5_806	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 1 -4 3 -2 5	-----	3 7	prime	5_807	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 1 5 -2 3 -4	-++++	2 8	prime	5_808	FALSE	FALSE	original
+-1 2 -3 4 -5 1 5 -2 3 -4	-++++	3 9	prime	5_809	FALSE	FALSE	original
+-1 2 -3 4 -5 1 5 -2 3 -4	-++++	2 4 7 9	prime	5_810	FALSE	FALSE	original
+-1 2 -3 4 -5 1 5 -2 -4 3	-+--+	3 9	prime	5_811	FALSE	FALSE	original
+-1 2 -3 4 -5 1 5 -2 -4 3	-+--+	1 5 7	prime	5_812	FALSE	FALSE	original
+-1 2 -3 4 -5 1 5 -2 -4 3	-+--+	1 4 6 8	prime	5_813	FALSE	FALSE	original
+-1 2 -3 4 -5 1 5 -2 -4 3	-+--+	2 3 8 10	candidate_prime	5_814	FALSE	FALSE	original
+-1 2 -3 4 -5 1 5 -2 -4 3	-+--+	2 4 7 9	prime	5_815	FALSE	FALSE	original
+-1 2 -3 4 -5 1 5 -4 -2 3	---++	2 9	prime	5_816	FALSE	FALSE	original
+-1 2 -3 4 -5 1 5 -4 -2 3	---++	4 7	prime	5_817	FALSE	FALSE	original
+-1 2 -3 4 -5 1 5 -4 -2 3	---++	1 4 6 8	prime	5_818	FALSE	FALSE	original
+-1 2 -3 4 -5 1 5 -4 -2 3	---++	1 3 5 7 9	prime	5_819	FALSE	FALSE	original
+-1 2 -3 4 -5 1 5 -4 3 -2	-++++	2 9	prime	5_820	FALSE	FALSE	original
+-1 2 -3 4 -5 1 5 -4 3 -2	-++++	3 8	prime	5_821	FALSE	FALSE	original
+-1 2 -3 4 -5 1 5 -4 3 -2	-++++	4 7	prime	5_822	FALSE	FALSE	original
+-1 2 -3 4 -5 1 5 -4 3 -2	-++++	1 3 5 7 9	prime	5_823	FALSE	FALSE	original
+-1 2 -3 4 -5 -2 1 3 5 -4	---++	2 5 8	prime	5_824	FALSE	FALSE	original
+-1 2 -3 4 -5 -2 3 5 1 -4	-++--	2 5 7	prime	5_825	FALSE	FALSE	original
+-1 2 -3 4 -5 3 1 -2 -4 5	-----	4 9	prime	5_826	FALSE	FALSE	original
+-1 2 -3 4 -5 3 1 -2 -4 5	-----	3 5 9	prime	5_827	FALSE	FALSE	original
+-1 2 -3 4 -5 3 1 -2 5 -4	---++	4 9	prime	5_828	FALSE	FALSE	original
+-1 2 -3 4 -5 3 1 -2 5 -4	---++	3 5 9	prime	5_829	FALSE	FALSE	original
+-1 2 -3 4 -5 3 1 -4 5 -2	--+++	4 8	prime	5_830	FALSE	FALSE	original
+-1 2 -3 4 -5 3 1 -4 5 -2	--+++	3 5 8	prime	5_831	FALSE	FALSE	original
+-1 2 -3 4 -5 3 -2 1 5 -4	---++	4 9	prime	5_832	FALSE	FALSE	original
+-1 2 -3 4 -5 3 -2 1 5 -4	---++	3 5 9	prime	5_833	FALSE	FALSE	original
+-1 2 -3 4 -5 3 -4 5 1 -2	-----	3 6	prime	5_834	FALSE	FALSE	original
+-1 2 -3 4 -5 3 -4 5 1 -2	-----	3 5 7	prime	5_835	FALSE	FALSE	original
+-1 2 -3 4 -5 3 -4 5 1 -2	--+++	3 6	prime	5_836	FALSE	FALSE	original
+-1 2 -3 4 -5 3 -4 5 1 -2	--+++	3 5 7	prime	5_837	FALSE	FALSE	original
+-1 2 -3 4 -5 3 -4 5 -2 1	-----	3 6	prime	5_838	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 3 -4 5 -2 1	-----	3 5 7	prime	5_839	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 3 -4 5 -2 1	--+++	3 5 7	prime	5_840	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 3 -4 5 -2 1	-+---	3 5 7	prime	5_841	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 3 -4 5 -2 1	-++++	3 6	prime	5_842	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 3 -4 5 -2 1	-++++	3 5 7	prime	5_843	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 5 1 -2 3 -4	-----	5	prime	5_844	FALSE	FALSE	original
+-1 2 -3 4 -5 5 1 -2 3 -4	----+	5	prime	5_845	FALSE	FALSE	original
+-1 2 -3 4 -5 5 1 -2 -4 3	--++-	5	prime	5_846	FALSE	FALSE	original
+-1 2 -3 4 -5 5 1 -2 -4 3	--+++	5	prime	5_847	FALSE	FALSE	original
+-1 2 -3 4 -5 5 1 -4 -2 3	-++--	5	prime	5_848	FALSE	FALSE	original
+-1 2 -3 4 -5 5 1 -4 -2 3	-++-+	5	prime	5_849	FALSE	FALSE	original
+-1 2 -3 4 -5 5 1 -4 3 -2	-----	5	prime	5_850	FALSE	FALSE	original
+-1 2 -3 4 -5 5 1 -4 3 -2	----+	5	prime	5_851	FALSE	FALSE	original
+-1 2 -3 4 -5 5 -2 1 3 -4	-----	5	prime	5_852	FALSE	FALSE	original
+-1 2 -3 4 -5 5 -2 1 3 -4	----+	5	prime	5_853	FALSE	FALSE	original
+-1 2 -3 4 -5 5 -2 1 -4 3	--++-	5	prime	5_854	FALSE	FALSE	original
+-1 2 -3 4 -5 5 -2 3 -4 1	----+	5	prime	5_855	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 5 -2 3 -4 1	-+++-	5	prime	5_856	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 5 -4 1 -2 3	---+-	5	prime	5_857	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 5 -4 1 -2 3	---++	5	prime	5_858	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 5 -4 1 3 -2	-++--	5	prime	5_859	FALSE	FALSE	original
+-1 2 -3 4 -5 5 -4 1 3 -2	-++-+	5	prime	5_860	FALSE	FALSE	original
+-1 2 -3 4 -5 5 -4 1 3 -2	-+++-	5	prime	5_861	FALSE	FALSE	original
+-1 2 -3 4 -5 5 -4 1 3 -2	-++++	5	prime	5_862	FALSE	FALSE	original
+-1 2 -3 4 -5 5 -4 3 1 -2	-----	5	prime	5_863	FALSE	FALSE	original
+-1 2 -3 4 -5 5 -4 3 1 -2	----+	5	prime	5_864	FALSE	FALSE	original
+-1 2 -3 4 -5 5 -4 3 1 -2	---+-	5	prime	5_865	FALSE	FALSE	original
+-1 2 -3 4 -5 5 -4 3 1 -2	---++	5	prime	5_866	FALSE	FALSE	original
+-1 2 -3 4 -5 5 -4 3 1 -2	--+--	5	prime	5_867	FALSE	FALSE	original
+-1 2 -3 4 -5 5 -4 3 1 -2	--+-+	5	prime	5_868	FALSE	FALSE	original
+-1 2 -3 4 -5 5 -4 3 1 -2	--++-	5	prime	5_869	FALSE	FALSE	original
+-1 2 -3 4 -5 5 -4 3 1 -2	--+++	5	prime	5_870	FALSE	FALSE	original
+-1 2 -3 4 -5 5 -4 3 -2 1	-----	5	prime	5_871	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 5 -4 3 -2 1	----+	5	prime	5_872	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 5 -4 3 -2 1	---+-	5	prime	5_873	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 5 -4 3 -2 1	---++	5	prime	5_874	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 5 -4 3 -2 1	--+--	5	prime	5_875	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 5 -4 3 -2 1	--+-+	5	prime	5_876	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 5 -4 3 -2 1	--++-	5	prime	5_877	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 5 -4 3 -2 1	--+++	5	prime	5_878	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 5 -4 3 -2 1	-+---	5	prime	5_879	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 5 -4 3 -2 1	-+--+	5	prime	5_880	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 5 -4 3 -2 1	-+-+-	5	prime	5_881	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 5 -4 3 -2 1	-+-++	5	prime	5_882	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 5 -4 3 -2 1	-++--	5	prime	5_883	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 5 -4 3 -2 1	-++-+	5	prime	5_884	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 5 -4 3 -2 1	-+++-	5	prime	5_885	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 -5 5 -4 3 -2 1	-++++	5	prime	5_886	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 5 1 -5 -2 -4 3	-+---	2 4 7 9	prime	5_887	FALSE	FALSE	original
+-1 2 -3 4 5 1 -5 -4 -2 3	---+-	4 7	prime	5_888	FALSE	FALSE	original
+-1 2 -3 4 5 -4 -2 1 3 -5	----+	1 7	prime	5_889	FALSE	FALSE	original
+-1 2 -3 4 5 -4 -2 1 3 -5	----+	3 5 9	prime	5_890	FALSE	FALSE	original
+-1 2 -3 4 5 -4 -2 1 3 -5	----+	0 2 7 8	candidate_prime	5_891	FALSE	FALSE	original
+-1 2 -3 4 5 -4 -2 1 3 -5	----+	1 3 6 8	prime	5_892	FALSE	FALSE	original
+-1 2 -3 4 5 -4 -2 1 3 -5	----+	2 4 6 9	prime	5_893	FALSE	FALSE	original
+-1 2 -3 4 5 -5 1 -2 -4 3	--+++	5	prime	5_894	FALSE	FALSE	original
+-1 2 -3 4 5 -5 1 -4 -2 3	-++--	5	prime	5_895	FALSE	FALSE	original
+-1 2 -3 4 5 -5 1 -4 -2 3	-++-+	5	prime	5_896	FALSE	FALSE	original
+-1 2 -3 4 5 -5 -2 1 3 -4	-----	5	prime	5_897	FALSE	FALSE	original
+-1 2 -3 4 5 -5 -2 3 -4 1	-----	5	prime	5_898	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 5 -5 -2 3 -4 1	-++++	5	prime	5_899	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 5 -5 -4 1 -2 3	---++	5	prime	5_900	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 5 -5 -4 1 3 -2	-++--	5	prime	5_901	FALSE	FALSE	original
+-1 2 -3 4 5 -5 -4 1 3 -2	-++++	5	prime	5_902	FALSE	FALSE	original
+-1 2 -3 4 5 -5 -4 3 1 -2	-----	5	prime	5_903	FALSE	FALSE	original
+-1 2 -3 4 5 -5 -4 3 1 -2	---++	5	prime	5_904	FALSE	FALSE	original
+-1 2 -3 4 5 -5 -4 3 1 -2	--+--	5	prime	5_905	FALSE	FALSE	original
+-1 2 -3 4 5 -5 -4 3 1 -2	--+++	5	prime	5_906	FALSE	FALSE	original
+-1 2 -3 4 5 -5 -4 3 -2 1	-----	5	prime	5_907	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 5 -5 -4 3 -2 1	---++	5	prime	5_908	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 5 -5 -4 3 -2 1	--+--	5	prime	5_909	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 5 -5 -4 3 -2 1	--+++	5	prime	5_910	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 5 -5 -4 3 -2 1	-+---	5	prime	5_911	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 5 -5 -4 3 -2 1	-+-++	5	prime	5_912	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 5 -5 -4 3 -2 1	-++--	5	prime	5_913	FALSE	FALSE	original=mirror_symmetric
+-1 2 -3 4 5 -5 -4 3 -2 1	-++++	5	prime	5_914	FALSE	FALSE	original=mirror_symmetric
+-1 2 3 1 -2 -4 -5 5 4 -3	--+++	7	prime	5_915	FALSE	FALSE	original
+-1 2 3 1 -3 -4 -5 5 4 -2	-+---	7	prime	5_916	FALSE	FALSE	original
+-1 2 3 -2 1 -4 -5 5 4 -3	--+--	7	prime	5_917	FALSE	FALSE	original
+-1 2 3 -2 1 -4 -5 5 4 -3	--+++	7	prime	5_918	FALSE	FALSE	original
+-1 2 3 -2 -4 4 -5 1 5 -3	-+--+	5	prime	5_919	FALSE	FALSE	original
+-1 2 3 -2 -4 4 -5 1 5 -3	-+-++	5	prime	5_920	FALSE	FALSE	original
+-1 2 3 -2 -4 -5 5 4 1 -3	--+--	6	prime	5_921	FALSE	FALSE	original
+-1 2 3 -2 -4 5 -5 4 1 -3	--+--	6	prime	5_922	FALSE	FALSE	original
+-1 2 3 -2 -4 5 -5 4 1 -3	--+-+	6	prime	5_923	FALSE	FALSE	original
+-1 2 3 -3 -4 5 -2 1 4 -5	-----	3	prime	5_924	FALSE	FALSE	original
+-1 2 3 -3 4 -5 1 -2 -4 5	--+++	3	prime	5_925	FALSE	FALSE	original
+-1 2 3 -4 -2 5 1 -5 -3 4	-+---	2 4 9	prime	5_926	FALSE	FALSE	original
+-1 2 3 -4 -5 1 -3 4 5 -2	-+--+	4 8	prime	5_927	FALSE	FALSE	original
+-1 2 3 -4 -5 1 4 -3 -2 5	--++-	2 8	prime	5_928	FALSE	FALSE	original=mirror_symmetric
+-1 2 3 -4 -5 1 5 -2 -3 4	-+--+	2 8	prime	5_929	FALSE	FALSE	original
+-1 2 3 -4 -5 5 -2 1 4 -3	-----	5	prime	5_930	FALSE	FALSE	original
+-1 2 3 -4 -5 5 4 -3 -2 1	-----	5	prime	5_931	FALSE	FALSE	original=mirror_symmetric
+-1 2 3 -4 -5 5 4 -3 -2 1	---++	5	prime	5_932	FALSE	FALSE	original=mirror_symmetric
+-1 2 3 -4 -5 5 4 -3 -2 1	-++--	5	prime	5_933	FALSE	FALSE	original=mirror_symmetric
+-1 2 3 -4 -5 5 4 -3 -2 1	-++++	5	prime	5_934	FALSE	FALSE	original=mirror_symmetric
+-1 2 3 -4 5 1 -2 -3 -5 4	--+--	2 7	prime	5_935	FALSE	FALSE	original
+-1 2 3 -4 5 -2 1 -3 -5 4	--+--	2 5 8	prime	5_936	FALSE	FALSE	original=mirror_symmetric
+-1 2 3 -4 5 -5 4 -3 -2 1	-----	5	prime	5_937	FALSE	FALSE	original=mirror_symmetric
+-1 2 3 -4 5 -5 4 -3 -2 1	----+	5	prime	5_938	FALSE	FALSE	original=mirror_symmetric
+-1 2 3 -4 5 -5 4 -3 -2 1	---+-	5	prime	5_939	FALSE	FALSE	original=mirror_symmetric
+-1 2 3 -4 5 -5 4 -3 -2 1	---++	5	prime	5_940	FALSE	FALSE	original=mirror_symmetric
+-1 2 3 -4 5 -5 4 -3 -2 1	-++--	5	prime	5_941	FALSE	FALSE	original=mirror_symmetric
+-1 2 3 -4 5 -5 4 -3 -2 1	-++-+	5	prime	5_942	FALSE	FALSE	original=mirror_symmetric
+-1 2 3 -4 5 -5 4 -3 -2 1	-+++-	5	prime	5_943	FALSE	FALSE	original=mirror_symmetric
+-1 2 3 -4 5 -5 4 -3 -2 1	-++++	5	prime	5_944	FALSE	FALSE	original=mirror_symmetric
+-1 2 3 4 -5 5 -4 -3 -2 1	-----	5	prime	5_945	FALSE	FALSE	original=mirror_symmetric
+-1 2 3 4 -5 5 -4 -3 -2 1	----+	5	prime	5_946	FALSE	FALSE	original=mirror_symmetric
+-1 2 3 4 -5 5 -4 -3 -2 1	-+++-	5	prime	5_947	FALSE	FALSE	original=mirror_symmetric
+-1 2 3 4 -5 5 -4 -3 -2 1	-++++	5	prime	5_948	FALSE	FALSE	original=mirror_symmetric
+-1 2 3 4 5 -5 -4 -3 -2 1	-----	5	prime	5_949	FALSE	FALSE	original=mirror_symmetric
+-1 2 3 4 5 -5 -4 -3 -2 1	-++++	5	prime	5_950	FALSE	FALSE	original=mirror_symmetric

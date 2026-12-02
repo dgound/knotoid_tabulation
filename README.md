@@ -68,6 +68,7 @@ standard-library solver and published input records are in
 The portable proof packages and their verification record are in
 [`proofs/planar_up_to_five/README.md`](proofs/planar_up_to_five/README.md) and
 [`proofs/planar_up_to_five/VALIDATION.md`](proofs/planar_up_to_five/VALIDATION.md).
+
 Run the complete suite with:
 
 ```sh
@@ -81,6 +82,14 @@ distinct isotopy classes. Each stage has a hard 256 MiB address-space limit;
 see the package validation record for the observed counts and the proof notes
 for claim boundaries. These finite computations are not machine-checked formal
 proofs.
+
+The symmetry-table calculations are in [`proofs/symmetry_up_to_reversal/README.md`](proofs/symmetry_up_to_reversal/README.md). The package checks the earlier symmetry evidence, replays the move certificates, reconstructs the H-curve presentations and recomputes the finite permutation counts.
+
+Run the symmetry checks with Python, NumPy/SciPy and Knoto-ID 1.4.0:
+
+```sh
+python3 proofs/symmetry_up_to_reversal/verify.py --knotoid-binary /path/to/polynomial_invariant
+```
 
 ## Provenance and licensing
 

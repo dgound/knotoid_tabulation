@@ -1,0 +1,27 @@
+{
+  "schema": "up-to-reversal-oriented-search-input-v1",
+  "jobs": 97,
+  "by_space": {
+    "planar": 93,
+    "spherical": 4
+  },
+  "by_bit": {
+    "5": 2,
+    "7": 95
+  },
+  "unresolved_snapshot": {
+    "path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/search/unresolved_jobs_snapshot.jsonl",
+    "sha256": "fab3454f0393324d2bf86cb2b0a95567126b4346ab4e3ef73b17fc9666c8191f"
+  },
+  "catalogue_pins": {
+    "planar": {
+      "path": "/Users/dimos/Documents/GitHub/knotoid_tabulation/site/data/planar-through-5.json",
+      "sha256": "2ad0ee553caae73cb9993c040255c542f2d3f328c5b2579f0a112c0c73cbed7e"
+    },
+    "spherical": {
+      "path": "/Users/dimos/Documents/GitHub/knotoid_tabulation/site/data/spherical-through-6.json",
+      "sha256": "bf78b445292e3c8f517327cab6bf29a1a1724893abd7ef4a217a29553ad6020d"
+    }
+  },
+  "source_binding": "catalogue records by (space,id); transformed target codes copied exactly from unresolved snapshot"
+}

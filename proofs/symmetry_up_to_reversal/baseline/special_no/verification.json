@@ -1,0 +1,526 @@
+{
+  "schema": "fresh-special-bit7-obstruction-check-v1",
+  "status": "verified",
+  "case_count": 4,
+  "closure_case_count": 2,
+  "full_boundary_alexander_case_count": 2,
+  "native_tool": "/Users/dimos/Documents/GitHub/Knoto-ID/build-speed/src/polynomial_invariant",
+  "native_tool_sha256": "7ded7792bb039c4a96b506ea3100ad012a6c47d6413c0526b63f4eb633c6ec06",
+  "source_sha256": {
+    "baseline/inputs/spherical-through-6.json": "bf78b445292e3c8f517327cab6bf29a1a1724893abd7ef4a217a29553ad6020d",
+    "baseline/inputs/planar-through-5.json": "2ad0ee553caae73cb9993c040255c542f2d3f328c5b2579f0a112c0c73cbed7e",
+    "baseline/inputs/source_snapshot/up_to_reversal/closure_checks/independent_spherical_rotation_closure_check.json": "5df9625f0744dbc894c1451d2a0b4668597e074ebb7f12d0fcbad85c0700905f",
+    "baseline/inputs/source_snapshot/up_to_reversal/closure_checks/reviewed_negatives.jsonl": "c6e41a8a93a4f8034689fddac34590fd097bb2a17255e597066fc961b772e32d",
+    "baseline/inputs/source_snapshot/up_to_reversal/linear_screen/reviewed_negatives.jsonl": "4242b7161addeaa447bd5360db8f5ba8be5e9458b486ba6eda6df8dac04dedfe",
+    "baseline/positive_basecases/sources/signed_height.py": "ca1b5b2fc654a7e846373992771095a5d68fadfa35dad72ab60b219eb7150dd5",
+    "baseline/inputs/source_snapshot/invariants/recompute_alexander_two_parameter.py": "ebb55388c845ee62e93ee1dd8abf816a864bf9a9e79abc1d5a37e41f4723615e",
+    "baseline/inputs/source_snapshot/invariants/recompute_alexander_family.py": "2253a80c8dde25c284412962f309ee7b4c9e0f1e9d8d313e3559de6f2f24f9e7",
+    "baseline/inputs/source_snapshot/invariants/recompute_symmetry_screen.py": "4290ab5697615376798925acf76d4c0b87c1f5e53813de2364004273d2b2612f",
+    "baseline/inputs/source_snapshot/invariants/pinned_solver/affine_orbit_audit.py": "d62e08464007260012279963a2ebbb899a05d76fb3df6a3f5054b6ca430c67be",
+    "baseline/inputs/source_snapshot/invariants/pinned_solver/conversion_audit.py": "fc40c6a38a4cedf7b95e851fdc76c607e951c7596c98d5cb43db96683d194e55"
+  },
+  "bindings": [
+    {
+      "space": "spherical",
+      "id": "6_35",
+      "bit": 7,
+      "status": "no",
+      "method": "unequal_ordered_over_under_closure_jones",
+      "source_code": {
+        "visits": [
+          -1,
+          -2,
+          3,
+          4,
+          1,
+          -4,
+          5,
+          -6,
+          -5,
+          2,
+          -3,
+          6
+        ],
+        "signs": "----++",
+        "exterior": [
+          0,
+          4,
+          5
+        ]
+      },
+      "target_code": {
+        "visits": [
+          -1,
+          2,
+          -3,
+          4,
+          1,
+          -4,
+          5,
+          -6,
+          -5,
+          -2,
+          3,
+          6
+        ],
+        "signs": "+--+--",
+        "exterior": [
+          7,
+          8,
+          12
+        ]
+      }
+    },
+    {
+      "space": "spherical",
+      "id": "6_39",
+      "bit": 7,
+      "status": "no",
+      "method": "unequal_ordered_over_under_closure_jones",
+      "source_code": {
+        "visits": [
+          -1,
+          -2,
+          3,
+          4,
+          -5,
+          2,
+          -6,
+          1,
+          6,
+          -3,
+          5,
+          -4
+        ],
+        "signs": "-----+",
+        "exterior": [
+          0,
+          7,
+          8
+        ]
+      },
+      "target_code": {
+        "visits": [
+          1,
+          -2,
+          3,
+          -4,
+          -5,
+          4,
+          -6,
+          2,
+          -1,
+          -3,
+          6,
+          5
+        ],
+        "signs": "---+--",
+        "exterior": [
+          4,
+          5,
+          12
+        ]
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_541",
+      "bit": 7,
+      "status": "no",
+      "method": "full_boundary_alexander_shadow_F11_s1_t5",
+      "source_code": "-1 2 -3 1 -4 3 -5 5 -2 4|-++--|7",
+      "target_code": "-1 2 -3 3 -4 1 -5 4 -2 5|-+-+-|3"
+    },
+    {
+      "space": "planar",
+      "id": "5_543",
+      "bit": 7,
+      "status": "no",
+      "method": "full_boundary_alexander_shadow_F11_s1_t5",
+      "source_code": "-1 2 -3 1 -4 3 5 -5 -2 4|-++-+|7",
+      "target_code": "-1 2 3 -3 -4 1 -5 4 -2 5|-+++-|3"
+    }
+  ],
+  "cases": [
+    {
+      "space": "spherical",
+      "id": "6_35",
+      "bit": 7,
+      "status": "no",
+      "method": "unequal_ordered_over_under_closure_jones",
+      "source_code": {
+        "visits": [
+          -1,
+          -2,
+          3,
+          4,
+          1,
+          -4,
+          5,
+          -6,
+          -5,
+          2,
+          -3,
+          6
+        ],
+        "signs": "----++",
+        "exterior": [
+          0,
+          4,
+          5
+        ]
+      },
+      "target_code": {
+        "visits": [
+          -1,
+          2,
+          -3,
+          4,
+          1,
+          -4,
+          5,
+          -6,
+          -5,
+          -2,
+          3,
+          6
+        ],
+        "signs": "+--+--",
+        "exterior": [
+          7,
+          8,
+          12
+        ]
+      },
+      "shortcut_count": 3,
+      "shortcut": [
+        [
+          4,
+          -1
+        ],
+        [
+          6,
+          -1
+        ],
+        [
+          8,
+          -1
+        ]
+      ],
+      "closures": {
+        "over": {
+          "code": "-1 -2 3 4 -5 1 -4 -6 7 -8 -9 -7 2 -3 8 9 6 5 ------++-",
+          "native_jones_terms": {
+            "8": 1,
+            "16": 1,
+            "20": -1,
+            "24": 1,
+            "28": -1
+          },
+          "helper_normalized_bracket_terms": {
+            "-28": -1,
+            "-24": 1,
+            "-20": -1,
+            "-16": 1,
+            "-8": 1
+          },
+          "native_stderr_confirms_classical_jones": true
+        },
+        "under": {
+          "code": "-1 -2 3 4 5 1 -4 6 7 -8 9 -7 2 -3 8 -9 -6 -5 ----+++++",
+          "native_jones_terms": {
+            "0": 1
+          },
+          "helper_normalized_bracket_terms": {
+            "0": 1
+          },
+          "native_stderr_confirms_classical_jones": true
+        }
+      },
+      "over_under_jones_differ": true
+    },
+    {
+      "space": "spherical",
+      "id": "6_39",
+      "bit": 7,
+      "status": "no",
+      "method": "unequal_ordered_over_under_closure_jones",
+      "source_code": {
+        "visits": [
+          -1,
+          -2,
+          3,
+          4,
+          -5,
+          2,
+          -6,
+          1,
+          6,
+          -3,
+          5,
+          -4
+        ],
+        "signs": "-----+",
+        "exterior": [
+          0,
+          7,
+          8
+        ]
+      },
+      "target_code": {
+        "visits": [
+          1,
+          -2,
+          3,
+          -4,
+          -5,
+          4,
+          -6,
+          2,
+          -1,
+          -3,
+          6,
+          5
+        ],
+        "signs": "---+--",
+        "exterior": [
+          4,
+          5,
+          12
+        ]
+      },
+      "shortcut_count": 1,
+      "shortcut": [
+        [
+          7,
+          -1
+        ],
+        [
+          3,
+          -1
+        ]
+      ],
+      "closures": {
+        "over": {
+          "code": "-1 -2 3 -4 5 -6 2 -7 -8 1 7 -3 6 -5 4 8 ------+-",
+          "native_jones_terms": {
+            "4": 1,
+            "8": -2,
+            "12": 3,
+            "16": -2,
+            "20": 3,
+            "24": -2,
+            "28": 1,
+            "32": -1
+          },
+          "helper_normalized_bracket_terms": {
+            "-32": -1,
+            "-28": 1,
+            "-24": -2,
+            "-20": 3,
+            "-16": -2,
+            "-12": 3,
+            "-8": -2,
+            "-4": 1
+          },
+          "native_stderr_confirms_classical_jones": true
+        },
+        "under": {
+          "code": "-1 -2 3 4 5 -6 2 -7 8 1 7 -3 6 -5 -4 -8 ---+--++",
+          "native_jones_terms": {
+            "4": 1,
+            "12": 1,
+            "16": -1
+          },
+          "helper_normalized_bracket_terms": {
+            "-16": -1,
+            "-12": 1,
+            "-4": 1
+          },
+          "native_stderr_confirms_classical_jones": true
+        }
+      },
+      "over_under_jones_differ": true
+    },
+    {
+      "space": "planar",
+      "id": "5_541",
+      "bit": 7,
+      "status": "no",
+      "method": "full_boundary_alexander_shadow_F11_s1_t5",
+      "source_code": "-1 2 -3 1 -4 3 -5 5 -2 4|-++--|7",
+      "target_code": "-1 2 -3 3 -4 1 -5 4 -2 5|-+-+-|3",
+      "field": 11,
+      "parameters": {
+        "s": 1,
+        "t": 5
+      },
+      "boundary_coordinates": [
+        "outer_region",
+        "tail_region",
+        "initial_arc_color",
+        "head_region",
+        "final_arc_color"
+      ],
+      "profile_source": {
+        "empty": false,
+        "offset": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "basis": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            7,
+            1,
+            7
+          ]
+        ],
+        "basis_pivots": [
+          0,
+          1
+        ],
+        "profile_dimension": 2,
+        "fiber_dimension": 0,
+        "ambient_dimension": 5
+      },
+      "profile_target": {
+        "empty": false,
+        "offset": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "basis": [
+          [
+            1,
+            1,
+            7,
+            1,
+            7
+          ]
+        ],
+        "basis_pivots": [
+          0
+        ],
+        "profile_dimension": 1,
+        "fiber_dimension": 1,
+        "ambient_dimension": 5
+      },
+      "witness": {
+        "tuple": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "count_a": 1,
+        "count_b": 0
+      }
+    },
+    {
+      "space": "planar",
+      "id": "5_543",
+      "bit": 7,
+      "status": "no",
+      "method": "full_boundary_alexander_shadow_F11_s1_t5",
+      "source_code": "-1 2 -3 1 -4 3 5 -5 -2 4|-++-+|7",
+      "target_code": "-1 2 3 -3 -4 1 -5 4 -2 5|-+++-|3",
+      "field": 11,
+      "parameters": {
+        "s": 1,
+        "t": 5
+      },
+      "boundary_coordinates": [
+        "outer_region",
+        "tail_region",
+        "initial_arc_color",
+        "head_region",
+        "final_arc_color"
+      ],
+      "profile_source": {
+        "empty": false,
+        "offset": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "basis": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            7,
+            1,
+            7
+          ]
+        ],
+        "basis_pivots": [
+          0,
+          1
+        ],
+        "profile_dimension": 2,
+        "fiber_dimension": 0,
+        "ambient_dimension": 5
+      },
+      "profile_target": {
+        "empty": false,
+        "offset": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "basis": [
+          [
+            1,
+            1,
+            7,
+            1,
+            7
+          ]
+        ],
+        "basis_pivots": [
+          0
+        ],
+        "profile_dimension": 1,
+        "fiber_dimension": 1,
+        "ambient_dimension": 5
+      },
+      "witness": {
+        "tuple": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "count_a": 1,
+        "count_b": 0
+      }
+    }
+  ]
+}

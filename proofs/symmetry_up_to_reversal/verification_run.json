@@ -1,0 +1,50 @@
+{
+  "schema": "complete-symmetry-package-verification-v1",
+  "status": "verified",
+  "s5_mode": "fresh enumeration",
+  "elapsed_seconds": 69.233,
+  "stages": [
+    {
+      "stage": "earlier symmetry evidence",
+      "script": "baseline/verify.py",
+      "arguments": [],
+      "returncode": 0,
+      "elapsed_seconds": 7.599
+    },
+    {
+      "stage": "the final table reconstruction",
+      "script": "aggregate/build_final_aggregate.py",
+      "arguments": [],
+      "returncode": 0,
+      "elapsed_seconds": 0.096
+    },
+    {
+      "stage": "the 5_99 move certificate",
+      "script": "proofs/5_99/replay_5_99.py",
+      "arguments": [],
+      "returncode": 0,
+      "elapsed_seconds": 0.135
+    },
+    {
+      "stage": "fresh H-curve presentations and S5 counts",
+      "script": "proofs/bit7_s5/full_recompute/run_full36.py",
+      "arguments": [],
+      "returncode": 0,
+      "elapsed_seconds": 61.402
+    }
+  ],
+  "final_table_sha256": "50f19304acde450a34fe9a2d0c63630eda412798fc2067ed36790b666ede9244",
+  "unknown_count": 0,
+  "totals": {
+    "planar": {
+      "rotatable": 220,
+      "mirror": 5,
+      "strong": 1
+    },
+    "spherical": {
+      "rotatable": 13,
+      "mirror": 3,
+      "strong": 2
+    }
+  }
+}

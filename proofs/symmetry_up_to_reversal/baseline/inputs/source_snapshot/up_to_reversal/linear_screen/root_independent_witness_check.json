@@ -1,0 +1,29 @@
+{
+  "results": [
+    {
+      "id": "5_541",
+      "source_count": 1,
+      "bit7_count": 0
+    },
+    {
+      "id": "5_543",
+      "source_count": 1,
+      "bit7_count": 0
+    }
+  ],
+  "coordinates": [
+    "outer",
+    "tail",
+    "initial_arc",
+    "head",
+    "final_arc"
+  ],
+  "tuple": [
+    1,
+    0,
+    0,
+    0,
+    0
+  ],
+  "method": "Independently assembled s=1 Alexander quandle/shadow equations and own modular elimination; shared previously audited planar geometry only. Explicit solution substituted in original equations. Exhaustive quandle/shadow identities for p11,t5 passed."
+}

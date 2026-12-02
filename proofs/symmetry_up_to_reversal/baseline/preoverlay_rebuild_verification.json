@@ -1,0 +1,213 @@
+{
+  "schema": "portable-preoverlay-baseline-rebuild-v1",
+  "status": "verified",
+  "records": 1293,
+  "statuses_and_primitive_targets_equal_to_pinned_historical_baseline": true,
+  "unknown_property_count": 37,
+  "primitive_operation_counts": {
+    "1": {
+      "yes": 3,
+      "no": 1290,
+      "unknown": 0
+    },
+    "3": {
+      "yes": 11,
+      "no": 1282,
+      "unknown": 0
+    },
+    "5": {
+      "yes": 9,
+      "no": 1282,
+      "unknown": 2
+    },
+    "7": {
+      "yes": 230,
+      "no": 1021,
+      "unknown": 42
+    }
+  },
+  "unknown_properties": [
+    [
+      "planar",
+      "4_80"
+    ],
+    [
+      "planar",
+      "4_86"
+    ],
+    [
+      "planar",
+      "4_87"
+    ],
+    [
+      "planar",
+      "5_99"
+    ],
+    [
+      "planar",
+      "5_218"
+    ],
+    [
+      "planar",
+      "5_219"
+    ],
+    [
+      "planar",
+      "5_230"
+    ],
+    [
+      "planar",
+      "5_269"
+    ],
+    [
+      "planar",
+      "5_279"
+    ],
+    [
+      "planar",
+      "5_280"
+    ],
+    [
+      "planar",
+      "5_412"
+    ],
+    [
+      "planar",
+      "5_487"
+    ],
+    [
+      "planar",
+      "5_488"
+    ],
+    [
+      "planar",
+      "5_505"
+    ],
+    [
+      "planar",
+      "5_506"
+    ],
+    [
+      "planar",
+      "5_529"
+    ],
+    [
+      "planar",
+      "5_530"
+    ],
+    [
+      "planar",
+      "5_531"
+    ],
+    [
+      "planar",
+      "5_532"
+    ],
+    [
+      "planar",
+      "5_533"
+    ],
+    [
+      "planar",
+      "5_534"
+    ],
+    [
+      "planar",
+      "5_542"
+    ],
+    [
+      "planar",
+      "5_562"
+    ],
+    [
+      "planar",
+      "5_564"
+    ],
+    [
+      "planar",
+      "5_594"
+    ],
+    [
+      "planar",
+      "5_633"
+    ],
+    [
+      "planar",
+      "5_634"
+    ],
+    [
+      "planar",
+      "5_635"
+    ],
+    [
+      "planar",
+      "5_655"
+    ],
+    [
+      "planar",
+      "5_656"
+    ],
+    [
+      "planar",
+      "5_657"
+    ],
+    [
+      "planar",
+      "5_658"
+    ],
+    [
+      "planar",
+      "5_662"
+    ],
+    [
+      "planar",
+      "5_791"
+    ],
+    [
+      "planar",
+      "5_854"
+    ],
+    [
+      "planar",
+      "5_915"
+    ],
+    [
+      "planar",
+      "5_930"
+    ]
+  ],
+  "counts_by_space": {
+    "planar": {
+      "mirror_up_to_reversal": {
+        "yes": 6,
+        "no": 1131,
+        "unknown": 0
+      },
+      "rotation_up_to_reversal": {
+        "yes": 220,
+        "no": 880,
+        "unknown": 37
+      }
+    },
+    "spherical": {
+      "mirror_up_to_reversal": {
+        "yes": 5,
+        "no": 151,
+        "unknown": 0
+      },
+      "rotation_up_to_reversal": {
+        "yes": 15,
+        "no": 141,
+        "unknown": 0
+      }
+    }
+  },
+  "rebuild_sources": {
+    "oriented_columns": "b15041f2962317dbfcbae49b6ac53f852fbef69dda8badabb5b3ee00c353b883",
+    "historical_aggregator_source": "19d6a20a48fd0d0276328513cc86670059ca5ebae5f1e8cbb3bf7b4450e74f83",
+    "positive_search_manifest": "953302580c4d53866a8b842aab37b5e5168cfea8966919ff8e25a0777c668f60",
+    "closure_reviews": "da1961745a105db99d9f920439f3becd15d5fe4c085894eedcec3b7bb297e822",
+    "linear_reviews": "a967c5460a53956224c161b9dd299c2f1b8193f9ab013ed57907c77b7d1dec4d"
+  },
+  "result_sha256": "0de76b925cbdfd84428f6d2591ff1e65cda155a6b9cd9b3b8bb6de1c31b0d143"
+}

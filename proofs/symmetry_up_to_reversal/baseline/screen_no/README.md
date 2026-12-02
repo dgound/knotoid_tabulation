@@ -1,0 +1,7 @@
+# Baseline screen-NO witness replay
+
+Run `python3 verify.py` with `KNOTOID_POLYNOMIAL_INVARIANT` pointing to Knoto-ID 1.4.0. The checker reads only package-relative catalogue, evidence, and producer snapshots. It recomputes chosen witnesses using the vendored affine solver, Alexander/W1/two-parameter profiles, constant-biquandle coloring implementation, and native Knoto-ID arrow polynomial. It does not classify by invariant equality: every reported `no` binding is backed by a freshly reproduced inequality.
+
+The JSON report `verification.json` contains one `{space,id,bit,status,method}` binding for every screen-based primitive NO in the pinned earlier aggregate. It asserts 1,293 records, 4,811 exact screen-NO keys, and the expected 60 extra-rotation plus four special-NO exclusions. It reports method-by-operation counts and the external arrow executable version/hash. Helper computations choose one stored decisive witness per row and screen family; for affine screens they use the first recorded obstructing q=3 or q=5 witness, and for parameter families the first obstructing parameter. Arrow work is limited to rows where the affine q=3/q=5 screen did not already obstruct.
+
+The 4,811 binding split is bit 1: 1,290; bit 3: 1,222; bit 5: 1,282; bit 7: 1,017. Bit 3's 60 additional reviewed negative certificates and bit 7's four special closure/full-boundary Alexander obstructions are independently checked by their dedicated baseline verifiers and are excluded from this screen-binding list.

@@ -1,0 +1,1350 @@
+{
+  "schema": "independent-s3-s4-golden-profile-check-v1",
+  "scope": "36 source H presentations; native profile helper rerun at full conjugacy-normalized assignment counts; compare every profile key/count with saved S3 and S4 golden screens",
+  "helper": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+  "helper_sha256": "9afb3eddf8108d3da7fd16776681fc66843d94e9d594a9c7946a713bd10d913c",
+  "preflight": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/preflight.json",
+  "preflight_sha256": "93ffe946000f30f74571f7f66a9198eb0e5e213b8b569d7df7d158c18318ea43",
+  "golden_s3": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/resolution_37/structure/hgraph_s3_batch.json",
+  "golden_s3_sha256": "1922aa8e0e757e9422ae6d5c45a98307328ecb18743f65560b154b9d55f60995",
+  "golden_s4": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/resolution_37/structure/hgraph_s4_all.json",
+  "golden_s4_sha256": "22a8d7abc5ec6056926bbfe275296f07a71cb1d8038b3613d661650e8f496ee6",
+  "records": [
+    {
+      "id": "4_80",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/4_80.txt",
+      "input_sha256": "be0b91f7c402cf9e693ffc90b98adab780bc7383a88a00f58adbc3be2aec4354",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 39,
+          "weighted_homomorphisms": 324,
+          "profile_count_sum": 324,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "ce1d9f9b4ae9454037d32ea86e6d77d3bf3d66f151ae5968150849106dd4bbcc",
+          "computed_profile_sha256": "ce1d9f9b4ae9454037d32ea86e6d77d3bf3d66f151ae5968150849106dd4bbcc",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/4_80_S3.tsv",
+          "output_sha256": "0e50f23af22a9198679a86eb9f46a34989b7b7246511fa4d4a76f2707af16d54",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 347,
+          "weighted_homomorphisms": 29952,
+          "profile_count_sum": 29952,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "f6d778193660c133db883104d6f83f7ef435757527b856fc34245f6175837de7",
+          "computed_profile_sha256": "f6d778193660c133db883104d6f83f7ef435757527b856fc34245f6175837de7",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/4_80_S4.tsv",
+          "output_sha256": "1c24d0eb41faec53052c1886d0f26a45c4157bf185e4e34c5e7c05fb7cf10681",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "4_86",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/4_86.txt",
+      "input_sha256": "747bc99a8da7119e0bff490c8b51ea41525b8bfa7c57b63d3c4ae6084ae73c71",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 35,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "771a48396d66be5e8e486f7deeeebd040353c51ba2ec4189ea13ea268eecf0db",
+          "computed_profile_sha256": "771a48396d66be5e8e486f7deeeebd040353c51ba2ec4189ea13ea268eecf0db",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/4_86_S3.tsv",
+          "output_sha256": "13af3b5cd349e036ac2662bc855e7de54521cd1bd51d0d014421f6b6ae769d9f",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 301,
+          "weighted_homomorphisms": 16128,
+          "profile_count_sum": 16128,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "77212b1775c49896e591139da8a07d0d74231496338f11affea4d4d738adceac",
+          "computed_profile_sha256": "77212b1775c49896e591139da8a07d0d74231496338f11affea4d4d738adceac",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/4_86_S4.tsv",
+          "output_sha256": "87593f41fe947663a197c36caf7068fa1e3bfcbe275eac617d4507f05607298b",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "4_87",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/4_87.txt",
+      "input_sha256": "ce7fa87cb0daef66a7d1be5037530c525d2e399cca59d08c1c1a4a3bc8021e20",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 35,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "771a48396d66be5e8e486f7deeeebd040353c51ba2ec4189ea13ea268eecf0db",
+          "computed_profile_sha256": "771a48396d66be5e8e486f7deeeebd040353c51ba2ec4189ea13ea268eecf0db",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/4_87_S3.tsv",
+          "output_sha256": "a2c16b44008ec8a85aee1bf4e84a9cca61f192e9e4dcabf8609f55597df083ea",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 301,
+          "weighted_homomorphisms": 16128,
+          "profile_count_sum": 16128,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "77212b1775c49896e591139da8a07d0d74231496338f11affea4d4d738adceac",
+          "computed_profile_sha256": "77212b1775c49896e591139da8a07d0d74231496338f11affea4d4d738adceac",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/4_87_S4.tsv",
+          "output_sha256": "f2cdf2592ce5df94a0250d0b5b45df867ea8f35fe7e7288288cefe65812feaf7",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_218",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_218.txt",
+      "input_sha256": "030375817fd4d53a2ad85f1d80f5054189809bc10888d2737b0505ccbc1e7165",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 35,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "771a48396d66be5e8e486f7deeeebd040353c51ba2ec4189ea13ea268eecf0db",
+          "computed_profile_sha256": "771a48396d66be5e8e486f7deeeebd040353c51ba2ec4189ea13ea268eecf0db",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_218_S3.tsv",
+          "output_sha256": "a6be31a24239e775523f51bd489d5c7fd999f4a9801be0140c6d0bdda7049271",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 297,
+          "weighted_homomorphisms": 16128,
+          "profile_count_sum": 16128,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "fa5a403c94a75c04d30565ddfb53a477760fccf6480f82717d8f87585ac57804",
+          "computed_profile_sha256": "fa5a403c94a75c04d30565ddfb53a477760fccf6480f82717d8f87585ac57804",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_218_S4.tsv",
+          "output_sha256": "d9065ce87210b8430815bda3068c44864dd5d481f079402edb3c11562bbba4d5",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_219",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_219.txt",
+      "input_sha256": "eeef4baddcd38c7507dc0dea9a0ecb726ba42739ce8779016412828c41c24c4e",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 35,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "771a48396d66be5e8e486f7deeeebd040353c51ba2ec4189ea13ea268eecf0db",
+          "computed_profile_sha256": "771a48396d66be5e8e486f7deeeebd040353c51ba2ec4189ea13ea268eecf0db",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_219_S3.tsv",
+          "output_sha256": "12457053e45bd8fcc8acc3e0b970be635263931413542c08e8765d02c785a23a",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 301,
+          "weighted_homomorphisms": 16128,
+          "profile_count_sum": 16128,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "77212b1775c49896e591139da8a07d0d74231496338f11affea4d4d738adceac",
+          "computed_profile_sha256": "77212b1775c49896e591139da8a07d0d74231496338f11affea4d4d738adceac",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_219_S4.tsv",
+          "output_sha256": "93f119134107605394cd8c1071ae16b165415e2fe5712c267d0380d5d5dd3d25",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_230",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_230.txt",
+      "input_sha256": "eb5da38daf9059329933d947e100bd56e05f009d26938f142c2bdc725323cc5f",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 41,
+          "weighted_homomorphisms": 324,
+          "profile_count_sum": 324,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "033765f9149275a8a05b7a4fd58f0a942e11164a0cfd2143c848d75b3984776f",
+          "computed_profile_sha256": "033765f9149275a8a05b7a4fd58f0a942e11164a0cfd2143c848d75b3984776f",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_230_S3.tsv",
+          "output_sha256": "300c18e86f54703793417f842db4a859fcfe6ece136cb03b2d07fd195fe4f77b",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 373,
+          "weighted_homomorphisms": 29952,
+          "profile_count_sum": 29952,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "37c25291b61de1e08795e99587c58e1e1e7ee039dbb60ad2b2a5d84770ccaa62",
+          "computed_profile_sha256": "37c25291b61de1e08795e99587c58e1e1e7ee039dbb60ad2b2a5d84770ccaa62",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_230_S4.tsv",
+          "output_sha256": "bcc80981ab1d2323543611a9ea38a8a428f28327c818c93c535d5863580651b9",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_269",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_269.txt",
+      "input_sha256": "4b6f3acecd8e8941716e8ca76cc1533ec60e48aa378eca888de4d62421b42021",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 39,
+          "weighted_homomorphisms": 324,
+          "profile_count_sum": 324,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "ce1d9f9b4ae9454037d32ea86e6d77d3bf3d66f151ae5968150849106dd4bbcc",
+          "computed_profile_sha256": "ce1d9f9b4ae9454037d32ea86e6d77d3bf3d66f151ae5968150849106dd4bbcc",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_269_S3.tsv",
+          "output_sha256": "e04f47fba31f50d459c3497ae00111af72be428d5fb3d5b4037717086100ccd5",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 335,
+          "weighted_homomorphisms": 29952,
+          "profile_count_sum": 29952,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "ceaa8ae77cf73f5c35f32dd999e722e946cb37f7272e1362cd6dd8eed405d9c3",
+          "computed_profile_sha256": "ceaa8ae77cf73f5c35f32dd999e722e946cb37f7272e1362cd6dd8eed405d9c3",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_269_S4.tsv",
+          "output_sha256": "85748a0d55582d407a105c00e3b1ddd131eedb17b365b32870e1f9a24c8f435b",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_279",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_279.txt",
+      "input_sha256": "f348990a458a0767c0bbd4eeae3d82c6c710c44aabe20c925cd80a4ba4366d3e",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 35,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "771a48396d66be5e8e486f7deeeebd040353c51ba2ec4189ea13ea268eecf0db",
+          "computed_profile_sha256": "771a48396d66be5e8e486f7deeeebd040353c51ba2ec4189ea13ea268eecf0db",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_279_S3.tsv",
+          "output_sha256": "609d07757f9f7af86b4ed8ac978e8f1ae8f46034c5796c8b727aadcccba55d11",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 293,
+          "weighted_homomorphisms": 16128,
+          "profile_count_sum": 16128,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "8b278d5efe6bccd39db18d323212150aeac5efa93e95bdf80d72e12bfad70c72",
+          "computed_profile_sha256": "8b278d5efe6bccd39db18d323212150aeac5efa93e95bdf80d72e12bfad70c72",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_279_S4.tsv",
+          "output_sha256": "7f9e0a4385ab25f897625e132e3a3c0a810a35764df1690f146f42c4e2eda72c",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_280",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_280.txt",
+      "input_sha256": "8741a1ca425e5970eb4cae41d971e39fddc704847622af766dcd92f0e39bd920",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 35,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "771a48396d66be5e8e486f7deeeebd040353c51ba2ec4189ea13ea268eecf0db",
+          "computed_profile_sha256": "771a48396d66be5e8e486f7deeeebd040353c51ba2ec4189ea13ea268eecf0db",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_280_S3.tsv",
+          "output_sha256": "043450167d1eb29a9aaf43f6bdd454723df83f01b86ecbc082c97652f0098b72",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 289,
+          "weighted_homomorphisms": 16128,
+          "profile_count_sum": 16128,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "6b5a3c54d13a84b104ac2029d906720b09aee3c878d77e5a6855dfa1de5d0ebe",
+          "computed_profile_sha256": "6b5a3c54d13a84b104ac2029d906720b09aee3c878d77e5a6855dfa1de5d0ebe",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_280_S4.tsv",
+          "output_sha256": "fc6b7de23e37d6019964e4cbf0e906412456b66f26ca50c49e2dfb01503f0443",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_412",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_412.txt",
+      "input_sha256": "c89d92926b5386615d1b93f22463a30d1138a1b41d57227c54875255fb546b93",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 41,
+          "weighted_homomorphisms": 324,
+          "profile_count_sum": 324,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "033765f9149275a8a05b7a4fd58f0a942e11164a0cfd2143c848d75b3984776f",
+          "computed_profile_sha256": "033765f9149275a8a05b7a4fd58f0a942e11164a0cfd2143c848d75b3984776f",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_412_S3.tsv",
+          "output_sha256": "5fb447f62b22348ab0e28c1208edcf4a4d065f549d58ca725e2cbf39aa20b08f",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 379,
+          "weighted_homomorphisms": 29952,
+          "profile_count_sum": 29952,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "49a7247322e738cccf8d3acd9ec1a5dce2714ad4eceba7a94c795d50594ff7a6",
+          "computed_profile_sha256": "49a7247322e738cccf8d3acd9ec1a5dce2714ad4eceba7a94c795d50594ff7a6",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_412_S4.tsv",
+          "output_sha256": "1886085cbb20ae9f654da801425a744b77392eea8dcd750e52ed6b0210915a0f",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_487",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_487.txt",
+      "input_sha256": "c387e8e6460f65a4d7015e437d863d6059a9e026bb89f5bd2761f539f79b99df",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 39,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "0356f8aed6cbbfcfd170b5f616417f363421aba391931f649a34d92a8c08845f",
+          "computed_profile_sha256": "0356f8aed6cbbfcfd170b5f616417f363421aba391931f649a34d92a8c08845f",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_487_S3.tsv",
+          "output_sha256": "b38873d2f591312cb6ca62c939b9e3e00e997dae503603f7e5bf4a436b115630",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 347,
+          "weighted_homomorphisms": 16128,
+          "profile_count_sum": 16128,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "d3c379266c5a417bcee01a85ce97643595e20e6b51efe9590f90f7249b43138f",
+          "computed_profile_sha256": "d3c379266c5a417bcee01a85ce97643595e20e6b51efe9590f90f7249b43138f",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_487_S4.tsv",
+          "output_sha256": "10f1ea72933afd6daad22528f9e7a77269cf64e1419f03ceb02e00926d5353a8",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_488",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_488.txt",
+      "input_sha256": "e15beb6a66686d14393332608b6e32a31c48069b00ea5421fbd34079bec67682",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 39,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "0356f8aed6cbbfcfd170b5f616417f363421aba391931f649a34d92a8c08845f",
+          "computed_profile_sha256": "0356f8aed6cbbfcfd170b5f616417f363421aba391931f649a34d92a8c08845f",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_488_S3.tsv",
+          "output_sha256": "2ea2e0a9c479dfa4e3205daf0bd4dcd054a683f384754dbd467960ff3f09ba39",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 345,
+          "weighted_homomorphisms": 16128,
+          "profile_count_sum": 16128,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "8726c875a3d7ec4eb9a859679a4e20711a680d6548348542be9f97645eb8d4a0",
+          "computed_profile_sha256": "8726c875a3d7ec4eb9a859679a4e20711a680d6548348542be9f97645eb8d4a0",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_488_S4.tsv",
+          "output_sha256": "464e3d5af94e7cd169dd4deac206461d6a6b4125cd90fa05862877d9dd44378f",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_505",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_505.txt",
+      "input_sha256": "c2eca06b09b4c63f82c7f075bd5f250bb9951aa57007b015be7deef04b2a4eb8",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 39,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "0356f8aed6cbbfcfd170b5f616417f363421aba391931f649a34d92a8c08845f",
+          "computed_profile_sha256": "0356f8aed6cbbfcfd170b5f616417f363421aba391931f649a34d92a8c08845f",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_505_S3.tsv",
+          "output_sha256": "2006bbbed8ca5e0f05fee28e143049fc1be7142481fdecc97cc06c2444b996f8",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 341,
+          "weighted_homomorphisms": 13824,
+          "profile_count_sum": 13824,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "3f40f38b1578b539be1cae9e8df8583713af4755184dc0a1d4133c207f2eb9c1",
+          "computed_profile_sha256": "3f40f38b1578b539be1cae9e8df8583713af4755184dc0a1d4133c207f2eb9c1",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_505_S4.tsv",
+          "output_sha256": "ee01ea42282757e9e2f00dd64d07fd2fc1d7962f2d0aba4611ae12eb0a5510e8",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_506",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_506.txt",
+      "input_sha256": "7c9674cef7ef29b724bf14cd579461cea00f94a777fbf9a1e5c22fb60fa54164",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 39,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "0356f8aed6cbbfcfd170b5f616417f363421aba391931f649a34d92a8c08845f",
+          "computed_profile_sha256": "0356f8aed6cbbfcfd170b5f616417f363421aba391931f649a34d92a8c08845f",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_506_S3.tsv",
+          "output_sha256": "c8dd4f1baac7e2facfc3283012d85879be5d91f5c7c78e3127d06e759edf49b0",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 341,
+          "weighted_homomorphisms": 13824,
+          "profile_count_sum": 13824,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "3f40f38b1578b539be1cae9e8df8583713af4755184dc0a1d4133c207f2eb9c1",
+          "computed_profile_sha256": "3f40f38b1578b539be1cae9e8df8583713af4755184dc0a1d4133c207f2eb9c1",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_506_S4.tsv",
+          "output_sha256": "f14107079b2747093ffe2593e3aac1f2141af73f93cb4160e24fdc616206039e",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_529",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_529.txt",
+      "input_sha256": "d0143a7a3a6a8ee713a2b71837e610354a2074c0ed8703b801d33e182e990593",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 35,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "cbd567091d062da1d82927acf8924ffdede68d8b62b98340bff5ff2fdcc35cf2",
+          "computed_profile_sha256": "cbd567091d062da1d82927acf8924ffdede68d8b62b98340bff5ff2fdcc35cf2",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_529_S3.tsv",
+          "output_sha256": "55750076e7c6c666b172f67fd2d076d1acde7ba539f74fb27a468e6898899342",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 277,
+          "weighted_homomorphisms": 13824,
+          "profile_count_sum": 13824,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "fde97cafd252a6792e96485a419dc6831c368a3086473a05c9c02930cd52748d",
+          "computed_profile_sha256": "fde97cafd252a6792e96485a419dc6831c368a3086473a05c9c02930cd52748d",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_529_S4.tsv",
+          "output_sha256": "2493be327e2777e29cb867743806dfb48a420f12928b5eb444311a7aea3e50bb",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_530",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_530.txt",
+      "input_sha256": "84602b435490761c5fce8d21d2cf8b9d8cbb4cec5507474cb102257323e924ab",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 35,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "cbd567091d062da1d82927acf8924ffdede68d8b62b98340bff5ff2fdcc35cf2",
+          "computed_profile_sha256": "cbd567091d062da1d82927acf8924ffdede68d8b62b98340bff5ff2fdcc35cf2",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_530_S3.tsv",
+          "output_sha256": "57bbc93fdc93178be8d79e4efd311ce9ea568dddae48d04bae7ebbab42681431",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 281,
+          "weighted_homomorphisms": 13824,
+          "profile_count_sum": 13824,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "f80e0afa9119516673e122925cc5ff77eade4fb97f3ef71e1ed3fe107d0a556f",
+          "computed_profile_sha256": "f80e0afa9119516673e122925cc5ff77eade4fb97f3ef71e1ed3fe107d0a556f",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_530_S4.tsv",
+          "output_sha256": "52a963e4d358ec12aa29ed764d629aa9bf37733ccc555cfbd90996bd63dd4f02",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_531",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_531.txt",
+      "input_sha256": "8912df2df16d1676bd39a821e07bc72c057dd357346bedf60d7c439c465f6520",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 35,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "cbd567091d062da1d82927acf8924ffdede68d8b62b98340bff5ff2fdcc35cf2",
+          "computed_profile_sha256": "cbd567091d062da1d82927acf8924ffdede68d8b62b98340bff5ff2fdcc35cf2",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_531_S3.tsv",
+          "output_sha256": "b8e51d7adf65c4a0932d5464024e8d263a63df075a62ea7e18be9bc9048d0d95",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 289,
+          "weighted_homomorphisms": 13824,
+          "profile_count_sum": 13824,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "388f6f80b54dbe8948cbb9388d70add2fcd3e67c6909d0eef7fc2390bedeb28a",
+          "computed_profile_sha256": "388f6f80b54dbe8948cbb9388d70add2fcd3e67c6909d0eef7fc2390bedeb28a",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_531_S4.tsv",
+          "output_sha256": "f30c34b311df72d45cac709405b1685f4f4de473116d4cf157c0fd387260c868",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_532",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_532.txt",
+      "input_sha256": "c18e10e635bae1c5af67ef8553315a01fc47151aac9bf3f3338db7851014a18e",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 35,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "cbd567091d062da1d82927acf8924ffdede68d8b62b98340bff5ff2fdcc35cf2",
+          "computed_profile_sha256": "cbd567091d062da1d82927acf8924ffdede68d8b62b98340bff5ff2fdcc35cf2",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_532_S3.tsv",
+          "output_sha256": "71ab29c7d325754d7ff2f3e2b90c720273e34e5edde82617220cff80c89ecaa5",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 285,
+          "weighted_homomorphisms": 13824,
+          "profile_count_sum": 13824,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "6131dc02ec20e1dc4b92ec2aa2eb5cbab44982e497098dd3675ad96106548893",
+          "computed_profile_sha256": "6131dc02ec20e1dc4b92ec2aa2eb5cbab44982e497098dd3675ad96106548893",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_532_S4.tsv",
+          "output_sha256": "0b30a1836b3cf757ba70586efaccb4c5ba3070ba19174e92936d5109abfec4ae",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_533",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_533.txt",
+      "input_sha256": "52e9dbb3ed1af68e76d92128c0ed8657ea620c568a9fe0f893b934269113a43b",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 37,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "f865b4a8251c70a1099f4ab6d9bd6f8b4049a7f995215109b0fb47a1f6890547",
+          "computed_profile_sha256": "f865b4a8251c70a1099f4ab6d9bd6f8b4049a7f995215109b0fb47a1f6890547",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_533_S3.tsv",
+          "output_sha256": "9c1002cdbba77a3cb936b192ac7c0427d3ada140677925002fab7f411fda0d35",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 303,
+          "weighted_homomorphisms": 16128,
+          "profile_count_sum": 16128,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "88cfd9561ce2ef35fa64213644c5ecfaab1d352776ee632dc8094bbdc472765d",
+          "computed_profile_sha256": "88cfd9561ce2ef35fa64213644c5ecfaab1d352776ee632dc8094bbdc472765d",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_533_S4.tsv",
+          "output_sha256": "6a52bc2e5f85af51b32cc4a29e14bda044cb3ff5f74e876b3d047bad82e71412",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_534",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_534.txt",
+      "input_sha256": "4f3dfa30fc9c712f555e584d3ed1eaba663590fc3b81e68d9f60c0ba41ac6be2",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 37,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "f865b4a8251c70a1099f4ab6d9bd6f8b4049a7f995215109b0fb47a1f6890547",
+          "computed_profile_sha256": "f865b4a8251c70a1099f4ab6d9bd6f8b4049a7f995215109b0fb47a1f6890547",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_534_S3.tsv",
+          "output_sha256": "9d52173bf63bd7460f343bd325d66bec3488dbe726326f0903d426a5e35fe92c",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 311,
+          "weighted_homomorphisms": 16128,
+          "profile_count_sum": 16128,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "a15a24cbd811e45c5477b4381410b931c334c1b75617656cf2ec256528c7091c",
+          "computed_profile_sha256": "a15a24cbd811e45c5477b4381410b931c334c1b75617656cf2ec256528c7091c",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_534_S4.tsv",
+          "output_sha256": "cbba875209a0d506c2aa31c8333f6d3f8b1c75fdc8a3723f8e77e54caf9c16ea",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_542",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_542.txt",
+      "input_sha256": "6c9f3ba9d15832315506f4a6493e470b4b3eb39c8d27ab6fea26213ccb693d8e",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 41,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "a17378913fe532f4d665d3aad7e660ff5475a98fc22019f79f77e4c6c38a86fb",
+          "computed_profile_sha256": "a17378913fe532f4d665d3aad7e660ff5475a98fc22019f79f77e4c6c38a86fb",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_542_S3.tsv",
+          "output_sha256": "22d213c68e0c8dbb6fc197fe31d2fb3fec40c5919f056ceb03d23665c33a8862",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 365,
+          "weighted_homomorphisms": 13824,
+          "profile_count_sum": 13824,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "c8c09879f3fa10959fab67427105588b442bcd424e130fd940056b5a6c9f5f42",
+          "computed_profile_sha256": "c8c09879f3fa10959fab67427105588b442bcd424e130fd940056b5a6c9f5f42",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_542_S4.tsv",
+          "output_sha256": "09414b50b1998050a98bfa0c7f5ac1a6a8f8caee7d003d89dfa98a72b7c397fd",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_562",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_562.txt",
+      "input_sha256": "f37ef98850deac12fb8c590dafb7deae101f4dfc00716235174b1c2c6a3c1dca",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 41,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "a17378913fe532f4d665d3aad7e660ff5475a98fc22019f79f77e4c6c38a86fb",
+          "computed_profile_sha256": "a17378913fe532f4d665d3aad7e660ff5475a98fc22019f79f77e4c6c38a86fb",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_562_S3.tsv",
+          "output_sha256": "64f008c8f08b28bffbd7dc840efeb0e9d388354a598611763cbb41cd58eb5936",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 357,
+          "weighted_homomorphisms": 16128,
+          "profile_count_sum": 16128,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "ff5a5788e7b43049679376947cb8149cd4efe5d3a684ea3340f50ca16f4ab838",
+          "computed_profile_sha256": "ff5a5788e7b43049679376947cb8149cd4efe5d3a684ea3340f50ca16f4ab838",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_562_S4.tsv",
+          "output_sha256": "fba8ddc178fbd1df98f15a432a91c5fc38ce07c49f3a24acfca64a9622949ada",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_564",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_564.txt",
+      "input_sha256": "7509301b5ad3f4a2ab373451db7d05f542033016c276037a4f01d48648e8b25d",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 41,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "a17378913fe532f4d665d3aad7e660ff5475a98fc22019f79f77e4c6c38a86fb",
+          "computed_profile_sha256": "a17378913fe532f4d665d3aad7e660ff5475a98fc22019f79f77e4c6c38a86fb",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_564_S3.tsv",
+          "output_sha256": "94ce293b0e755f6f717818156630729f079e928350a3efa54f54ee511c68297f",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 389,
+          "weighted_homomorphisms": 18432,
+          "profile_count_sum": 18432,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "fb109095c13d32b5e27aaa5231dccf870494754772b3f1bfe211504955482cbc",
+          "computed_profile_sha256": "fb109095c13d32b5e27aaa5231dccf870494754772b3f1bfe211504955482cbc",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_564_S4.tsv",
+          "output_sha256": "a4f866bcac8769e72e32621f947346dbfa4f19c6619a5959715f33a3b09a6bea",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_594",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_594.txt",
+      "input_sha256": "962aa335a595240bfae4f5bce37fcb66a7784aed9e2b0341f2e6526130605156",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 41,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "a17378913fe532f4d665d3aad7e660ff5475a98fc22019f79f77e4c6c38a86fb",
+          "computed_profile_sha256": "a17378913fe532f4d665d3aad7e660ff5475a98fc22019f79f77e4c6c38a86fb",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_594_S3.tsv",
+          "output_sha256": "243f860d7e82f7c42e308c8e432cdd7bbe563cd85e9652b0a3ed433724cda28a",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 389,
+          "weighted_homomorphisms": 18432,
+          "profile_count_sum": 18432,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "fb109095c13d32b5e27aaa5231dccf870494754772b3f1bfe211504955482cbc",
+          "computed_profile_sha256": "fb109095c13d32b5e27aaa5231dccf870494754772b3f1bfe211504955482cbc",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_594_S4.tsv",
+          "output_sha256": "252111daaa9668d3cdaf1a7e54fe7e63afef6ab12dc4b427fe63a31c952b8692",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_633",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_633.txt",
+      "input_sha256": "349fd46c0a8e0d452dea80bbaa43c005d76959a1752518b923454821df2b7c56",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 39,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "0356f8aed6cbbfcfd170b5f616417f363421aba391931f649a34d92a8c08845f",
+          "computed_profile_sha256": "0356f8aed6cbbfcfd170b5f616417f363421aba391931f649a34d92a8c08845f",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_633_S3.tsv",
+          "output_sha256": "b91f7a55ebe108219327dc3edc725d5344ab8fe1f6d32fc8a5a896d0f5da90f1",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 337,
+          "weighted_homomorphisms": 16128,
+          "profile_count_sum": 16128,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "8c87e287e4afcd25a0e03b3141b146e0fc6c6c356741438aabd7d3ba9ecf41ee",
+          "computed_profile_sha256": "8c87e287e4afcd25a0e03b3141b146e0fc6c6c356741438aabd7d3ba9ecf41ee",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_633_S4.tsv",
+          "output_sha256": "7d8d77e8ebdd3a7bf9f31374cba44542c973bf2abc642c8df33d118e488ada73",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_634",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_634.txt",
+      "input_sha256": "f5d31558c2fb208d3012f60863aba1d237e77b8f858352f01ff8fddcdacc0eab",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 39,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "0356f8aed6cbbfcfd170b5f616417f363421aba391931f649a34d92a8c08845f",
+          "computed_profile_sha256": "0356f8aed6cbbfcfd170b5f616417f363421aba391931f649a34d92a8c08845f",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_634_S3.tsv",
+          "output_sha256": "634fa44211adaff0405fe7fcec197669532d2d7ef99c7c9020ea2a63166d2d3f",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 337,
+          "weighted_homomorphisms": 13824,
+          "profile_count_sum": 13824,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "8b0bb2f0bfeea7c13c3a08817415b051b2eaf56d1037e7f5b3fd895fb9c5195d",
+          "computed_profile_sha256": "8b0bb2f0bfeea7c13c3a08817415b051b2eaf56d1037e7f5b3fd895fb9c5195d",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_634_S4.tsv",
+          "output_sha256": "58eda2fd78af1c375100382c0a4b4306f9e8fa3fc8eceed7c6e9966b5eb04e16",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_635",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_635.txt",
+      "input_sha256": "4b2578a3ef223aafed3a8e267b0301ae2639ff6f9f60de71b5a7d866e48af96f",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 39,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "0356f8aed6cbbfcfd170b5f616417f363421aba391931f649a34d92a8c08845f",
+          "computed_profile_sha256": "0356f8aed6cbbfcfd170b5f616417f363421aba391931f649a34d92a8c08845f",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_635_S3.tsv",
+          "output_sha256": "147795194a15752c27c07193eebf2cfabb0fb9b678e8c1953eb0fcc40c3bb837",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 347,
+          "weighted_homomorphisms": 13824,
+          "profile_count_sum": 13824,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "fe42462008291060cfc5583e9b7b8b03e099e20a3af20836d98e340146219be3",
+          "computed_profile_sha256": "fe42462008291060cfc5583e9b7b8b03e099e20a3af20836d98e340146219be3",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_635_S4.tsv",
+          "output_sha256": "35b708e77036262f88b4789c84c8f80e58c3b91314ca86be6f3b13dd3f5686e8",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_655",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_655.txt",
+      "input_sha256": "a88ec72e6174a47a44e41b4127ab4fe103524ccc13d0e44c01e7a580882488bb",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 37,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "f865b4a8251c70a1099f4ab6d9bd6f8b4049a7f995215109b0fb47a1f6890547",
+          "computed_profile_sha256": "f865b4a8251c70a1099f4ab6d9bd6f8b4049a7f995215109b0fb47a1f6890547",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_655_S3.tsv",
+          "output_sha256": "1e6db75235524d8c415762a447356b2e3c1434c8e3c05c25b7b8eccdd97add1f",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 327,
+          "weighted_homomorphisms": 16128,
+          "profile_count_sum": 16128,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "d438d2046f496e0b31de3c833d5580899ab11e732ed309c0841097c5aff9a587",
+          "computed_profile_sha256": "d438d2046f496e0b31de3c833d5580899ab11e732ed309c0841097c5aff9a587",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_655_S4.tsv",
+          "output_sha256": "004c48adf976efe57bc23e51f888b3f2132a1d2f51226a4d85524a4cbbeca9c2",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_656",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_656.txt",
+      "input_sha256": "0ab2314f0d8110a14e9216042fc127b05fa6ebbd3e6988a64b1816f99777382d",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 37,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "f865b4a8251c70a1099f4ab6d9bd6f8b4049a7f995215109b0fb47a1f6890547",
+          "computed_profile_sha256": "f865b4a8251c70a1099f4ab6d9bd6f8b4049a7f995215109b0fb47a1f6890547",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_656_S3.tsv",
+          "output_sha256": "990a12adf347149c51f10e77a6af367c4ce8e1f122867e976f3b109ba2eadc29",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 319,
+          "weighted_homomorphisms": 16128,
+          "profile_count_sum": 16128,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "20a58b49cd68774db14aa401d27ed11704b2e5e57f0874375ef8c277841cfbbd",
+          "computed_profile_sha256": "20a58b49cd68774db14aa401d27ed11704b2e5e57f0874375ef8c277841cfbbd",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_656_S4.tsv",
+          "output_sha256": "583b318d397afaad5e723fde4a5d07a818902425c75b3d6cc50f68b74204a9c4",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_657",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_657.txt",
+      "input_sha256": "e25ff4f0776e84440539d5d42b293a4f357746a3211eddb56f7d3580e6637b1d",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 37,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "f865b4a8251c70a1099f4ab6d9bd6f8b4049a7f995215109b0fb47a1f6890547",
+          "computed_profile_sha256": "f865b4a8251c70a1099f4ab6d9bd6f8b4049a7f995215109b0fb47a1f6890547",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_657_S3.tsv",
+          "output_sha256": "fb594980ba8f64f6a63fb9e7530847a3ef43aa11b7326ed67f916d09fee2e119",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 335,
+          "weighted_homomorphisms": 16128,
+          "profile_count_sum": 16128,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "63ce7ead8e3950c012d72351c57b0e44ef3f7025b2756d868a165f6fe7010c8d",
+          "computed_profile_sha256": "63ce7ead8e3950c012d72351c57b0e44ef3f7025b2756d868a165f6fe7010c8d",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_657_S4.tsv",
+          "output_sha256": "525a0b15b94eb8e49c49fcfbb938198ec29155b77da518d11dc17f008c73ba9a",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_658",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_658.txt",
+      "input_sha256": "4bc09c86b73e5428cd819cb6f083abf5ce7215717b060645516bcf2688076821",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 37,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "f865b4a8251c70a1099f4ab6d9bd6f8b4049a7f995215109b0fb47a1f6890547",
+          "computed_profile_sha256": "f865b4a8251c70a1099f4ab6d9bd6f8b4049a7f995215109b0fb47a1f6890547",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_658_S3.tsv",
+          "output_sha256": "319badc1a3014e94ec542782692a4154ceba322e28b1945af3ffe36189bdfbbd",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 327,
+          "weighted_homomorphisms": 16128,
+          "profile_count_sum": 16128,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "5c319c01df2a2d8092dd6e1373ae53b7815de4d167e746e13d925f34f6e12574",
+          "computed_profile_sha256": "5c319c01df2a2d8092dd6e1373ae53b7815de4d167e746e13d925f34f6e12574",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_658_S4.tsv",
+          "output_sha256": "dc0b3ca2e90cfc5928170003d1bdd02a938ddadd35b6beddb53f3d6901888d01",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_662",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_662.txt",
+      "input_sha256": "cf1e926846dae909c5966d9a961bb6fc70dc9a46531a45a4dc0ae4dbc49ee3a3",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 39,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "d2821f4eb38def018c008cc26f0847dd7a054c623be378522082991234a8b6ad",
+          "computed_profile_sha256": "d2821f4eb38def018c008cc26f0847dd7a054c623be378522082991234a8b6ad",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_662_S3.tsv",
+          "output_sha256": "86302d687f75b5af2485eb7984e823df716c9881097c6da7e06329c439cc782f",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 347,
+          "weighted_homomorphisms": 18432,
+          "profile_count_sum": 18432,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "46d46a6e866be158b85fb1e1a8a6c187b2defc01e12b3446dc9b4506911280fc",
+          "computed_profile_sha256": "46d46a6e866be158b85fb1e1a8a6c187b2defc01e12b3446dc9b4506911280fc",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_662_S4.tsv",
+          "output_sha256": "810205d405c21ae4321e8e945078a08ae04c2bce98e2c35af4c5047bf7a6100a",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_791",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_791.txt",
+      "input_sha256": "e4f313c054bae5a3d3df67539da5bb70a9c972b461ca86a2709cc9ea4db96f76",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 41,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "a17378913fe532f4d665d3aad7e660ff5475a98fc22019f79f77e4c6c38a86fb",
+          "computed_profile_sha256": "a17378913fe532f4d665d3aad7e660ff5475a98fc22019f79f77e4c6c38a86fb",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_791_S3.tsv",
+          "output_sha256": "0bbd6a76af6577d38739d5e5bec6fcaee9311a0939abbf64dd11582fdaa885d8",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 389,
+          "weighted_homomorphisms": 18432,
+          "profile_count_sum": 18432,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "fb109095c13d32b5e27aaa5231dccf870494754772b3f1bfe211504955482cbc",
+          "computed_profile_sha256": "fb109095c13d32b5e27aaa5231dccf870494754772b3f1bfe211504955482cbc",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_791_S4.tsv",
+          "output_sha256": "ff27d85aa249b177cc3d09d4f22aa7ce2c84d2eade214beccc8fd177a813428e",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_854",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_854.txt",
+      "input_sha256": "49538a13d9fd8e9c596c3b35c76689c8458f2b09e8a931929472232bbeb6176c",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 39,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "d2821f4eb38def018c008cc26f0847dd7a054c623be378522082991234a8b6ad",
+          "computed_profile_sha256": "d2821f4eb38def018c008cc26f0847dd7a054c623be378522082991234a8b6ad",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_854_S3.tsv",
+          "output_sha256": "2b1a2888cf341eb3f9196c983d5af0847f361d6b7d83f1057fc2c6e88b88a6ef",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 337,
+          "weighted_homomorphisms": 16128,
+          "profile_count_sum": 16128,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "ef4b4f4117e840a618d2c6360e4376d3e2aaa9276ae10e5671c06b0ce2f93b64",
+          "computed_profile_sha256": "ef4b4f4117e840a618d2c6360e4376d3e2aaa9276ae10e5671c06b0ce2f93b64",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_854_S4.tsv",
+          "output_sha256": "12ea01540aa5c0826eca332e55be50efcca6991ff897ec1daf79c057906a1e57",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_915",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_915.txt",
+      "input_sha256": "baca8ed245bd08cd56a4d54bf70e5f7205e280ad424715eb9214dfae1ecba9e8",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 39,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "d2821f4eb38def018c008cc26f0847dd7a054c623be378522082991234a8b6ad",
+          "computed_profile_sha256": "d2821f4eb38def018c008cc26f0847dd7a054c623be378522082991234a8b6ad",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_915_S3.tsv",
+          "output_sha256": "f17d68a2c03ab854d87dbbf0fe8adc76fd48483eb0874e3dc03cae685b8b5027",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 335,
+          "weighted_homomorphisms": 18432,
+          "profile_count_sum": 18432,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "b81e9a7b130160af524033c965976f972fd1467a226684cb2a1d116b0bb81551",
+          "computed_profile_sha256": "b81e9a7b130160af524033c965976f972fd1467a226684cb2a1d116b0bb81551",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_915_S4.tsv",
+          "output_sha256": "04323a2210e2d0a70f71c0cb4898e8a759e88db53bad64a653f5c86265cc970e",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    },
+    {
+      "id": "5_930",
+      "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/5_930.txt",
+      "input_sha256": "65c6191e700985c2c721180b00ff6c8b5c03faca15577a698e535f124afad6e5",
+      "group_checks": [
+        {
+          "degree": 3,
+          "status": "complete",
+          "profile_entries": 35,
+          "weighted_homomorphisms": 216,
+          "profile_count_sum": 216,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "771a48396d66be5e8e486f7deeeebd040353c51ba2ec4189ea13ea268eecf0db",
+          "computed_profile_sha256": "771a48396d66be5e8e486f7deeeebd040353c51ba2ec4189ea13ea268eecf0db",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_930_S3.tsv",
+          "output_sha256": "a2f996e1cf162ce12f4e4a751608830350c953f32e5c5a0bc5689ff378b90e12",
+          "normalized_assignment_count": 648
+        },
+        {
+          "degree": 4,
+          "status": "complete",
+          "profile_entries": 297,
+          "weighted_homomorphisms": 16128,
+          "profile_count_sum": 16128,
+          "profile_sum_matches_weighted_total": true,
+          "golden_profile_sha256": "f9ad2bcb0bce5af9e0a30c5130b4e6825b219ce1a1c7a810537a6d409d890c9d",
+          "computed_profile_sha256": "f9ad2bcb0bce5af9e0a30c5130b4e6825b219ce1a1c7a810537a6d409d890c9d",
+          "golden_mismatch_keys": 0,
+          "first_mismatch": null,
+          "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/source_s3_s4_profiles/5_930_S4.tsv",
+          "output_sha256": "474200ea1b346054223715e582f1fac41a49e1cfcb58e94deec4c4686c774a15",
+          "normalized_assignment_count": 69120
+        }
+      ]
+    }
+  ],
+  "case_count": 36,
+  "s3_mismatches": 0,
+  "s4_mismatches": 0,
+  "profile_sum_failures": 0
+}

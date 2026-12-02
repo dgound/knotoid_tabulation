@@ -1,0 +1,742 @@
+{
+  "schema": "direct-native-arrow-symmetry-screen-v1",
+  "interpretation": "Necessary-invariant screen only; an exact polynomial mismatch obstructs the operation if the polynomial is invariant for the stated category. Equal polynomial vectors are UNKNOWN, never positive evidence.",
+  "comparison": "For operation shift s, compare all eight directly computed exact parsed polynomials P(bit=g) and P(bit=g XOR s), for every g=0..7.",
+  "engine": {
+    "path": "/Users/dimos/Documents/GitHub/Knoto-ID/build-speed/src/polynomial_invariant",
+    "sha256": "7ded7792bb039c4a96b506ea3100ad012a6c47d6413c0526b63f4eb633c6ec06",
+    "version_output": "Knoto-ID version: 1.4.0\n\nCopyright (C) 2017 by SIB Swiss Institute of Bioinformatics, Julien Dorier and Dimos Goundaroulis.\n\nKnoto-ID is free software: you can redistribute it and/or modify\nit under the terms of the GNU General Public License as published by\nthe Free Software Foundation, either version 2 of the License, or\n(at your option) any later version.\n\nKnoto-ID is distributed in the hope that it will be useful,\nbut WITHOUT ANY WARRANTY; without even the implied warranty of\nMERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\nGNU General Public License for more details.\n\nYou should have received a copy of the GNU General Public License\nalong with Knoto-ID.  If not, see <http://www.gnu.org/licenses/>.\n\nIf you use this software for a publication, please cite:\nJ. Dorier, D. Goundaroulis, F. Benedetti and A. Stasiak, \"Knoto-ID: a tool to study the entanglement of open protein chains using the concept of knotoids\", Bioinformatics 34, 3402-3404 (2018).\n\nIf you use the knotoid classification from the internal database (with --names-db=internal)\nor from files examples/knotoid_names_sphere.txt, examples/knotoid_names_planar.txt,\nexamples/knotoid_names_sphere_arrow.txt or examples/knotoid_names_planar_arrow.txt\nplease cite:\nD. Goundaroulis, J. Dorier and A. Stasiak, \"A systematic classification of knotoids on the plane and on the sphere\", arXiv:1902.07277 [math.GT]",
+    "cli_flags": [
+      "--input-format=gauss",
+      "--closure-method=open",
+      "--arrow-polynomial",
+      "--nb-moves-III=0",
+      "--nb-unsuccessfull-moves-III=0",
+      "--seed=1",
+      "--planar for plane only"
+    ],
+    "formula_transform_implementation": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/recompute_symmetry_screen.py",
+    "direct_per_transform": true
+  },
+  "polynomial_parser": {
+    "path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/pinned_solver/arrow_polynomial.py",
+    "sha256": "660145af01895cd804d14344396ffd37dc075b57c1f80ce4f8504a89f787ea92",
+    "format": "exact sorted Laurent monomial/numerator/denominator tuples; L-variable names preserved."
+  },
+  "datasets": [
+    {
+      "dataset": "planar",
+      "source_path": "/Users/dimos/Documents/GitHub/knotoid_tabulation/site/data/planar-through-5.json",
+      "source_sha256": "2ad0ee553caae73cb9993c040255c542f2d3f328c5b2579f0a112c0c73cbed7e",
+      "record_count": 1137,
+      "polynomial_source": "native Knoto-ID direct CLI output for each transformed signed extended Gauss code; exact parsed Laurent polynomial key comparison.",
+      "all_base_values_match_catalogue": true,
+      "base_catalogue_mismatches": [],
+      "engine_runs": [
+        {
+          "bit": 0,
+          "command": [
+            "/Users/dimos/Documents/GitHub/Knoto-ID/build-speed/src/polynomial_invariant",
+            "--input-format=gauss",
+            "--closure-method=open",
+            "--arrow-polynomial",
+            "--nb-moves-III=0",
+            "--nb-unsuccessfull-moves-III=0",
+            "--seed=1",
+            "--planar",
+            "results/engine_io/planar_bit0.gauss"
+          ],
+          "input_path": "results/engine_io/planar_bit0.gauss",
+          "input_sha256": "d79d6aadcab73ec42a2608d44ea37993f0f8196f0216ea18d5a6b9ba884e7945",
+          "log_path": "results/engine_io/planar_bit0.log",
+          "log_sha256": "660608c25eff982fdf1eba41dccd07b1d4ee920a79d059e43acfd1c09e726456",
+          "record_count": 1137,
+          "wall_seconds": 0.234
+        },
+        {
+          "bit": 1,
+          "command": [
+            "/Users/dimos/Documents/GitHub/Knoto-ID/build-speed/src/polynomial_invariant",
+            "--input-format=gauss",
+            "--closure-method=open",
+            "--arrow-polynomial",
+            "--nb-moves-III=0",
+            "--nb-unsuccessfull-moves-III=0",
+            "--seed=1",
+            "--planar",
+            "results/engine_io/planar_bit1.gauss"
+          ],
+          "input_path": "results/engine_io/planar_bit1.gauss",
+          "input_sha256": "9624c2f604cd4f04dcdbc39594a3fd3c08977df7434ee02410dd6e628fffca7d",
+          "log_path": "results/engine_io/planar_bit1.log",
+          "log_sha256": "7ad77a6981ec2f6e358d87a5f464604ae93e2ebe813f7171e7fb32b7e704df6f",
+          "record_count": 1137,
+          "wall_seconds": 0.242
+        },
+        {
+          "bit": 2,
+          "command": [
+            "/Users/dimos/Documents/GitHub/Knoto-ID/build-speed/src/polynomial_invariant",
+            "--input-format=gauss",
+            "--closure-method=open",
+            "--arrow-polynomial",
+            "--nb-moves-III=0",
+            "--nb-unsuccessfull-moves-III=0",
+            "--seed=1",
+            "--planar",
+            "results/engine_io/planar_bit2.gauss"
+          ],
+          "input_path": "results/engine_io/planar_bit2.gauss",
+          "input_sha256": "a4b822a9329972af35e3ede11d44febab8e1a9e153b0ad814f04361e5b322ed8",
+          "log_path": "results/engine_io/planar_bit2.log",
+          "log_sha256": "59f5047d32bad8442ad675f49a02423cef5bb59c7bdec6957297dea4b3b8f648",
+          "record_count": 1137,
+          "wall_seconds": 0.246
+        },
+        {
+          "bit": 3,
+          "command": [
+            "/Users/dimos/Documents/GitHub/Knoto-ID/build-speed/src/polynomial_invariant",
+            "--input-format=gauss",
+            "--closure-method=open",
+            "--arrow-polynomial",
+            "--nb-moves-III=0",
+            "--nb-unsuccessfull-moves-III=0",
+            "--seed=1",
+            "--planar",
+            "results/engine_io/planar_bit3.gauss"
+          ],
+          "input_path": "results/engine_io/planar_bit3.gauss",
+          "input_sha256": "33e66097a7f03e6d1317e642a8dbb4dc4afc04fa5f9db8a1ceda36ef58e520ca",
+          "log_path": "results/engine_io/planar_bit3.log",
+          "log_sha256": "ce7e37570ddb1935b5d3141cefe4bbdf2e9cd4ef525f026fcf323095e659220a",
+          "record_count": 1137,
+          "wall_seconds": 0.25
+        },
+        {
+          "bit": 4,
+          "command": [
+            "/Users/dimos/Documents/GitHub/Knoto-ID/build-speed/src/polynomial_invariant",
+            "--input-format=gauss",
+            "--closure-method=open",
+            "--arrow-polynomial",
+            "--nb-moves-III=0",
+            "--nb-unsuccessfull-moves-III=0",
+            "--seed=1",
+            "--planar",
+            "results/engine_io/planar_bit4.gauss"
+          ],
+          "input_path": "results/engine_io/planar_bit4.gauss",
+          "input_sha256": "aba81f01e8e4d52ad9c2b5b078d67a33a0b863f6f3e57e7a513b881c4a450bbb",
+          "log_path": "results/engine_io/planar_bit4.log",
+          "log_sha256": "660608c25eff982fdf1eba41dccd07b1d4ee920a79d059e43acfd1c09e726456",
+          "record_count": 1137,
+          "wall_seconds": 0.251
+        },
+        {
+          "bit": 5,
+          "command": [
+            "/Users/dimos/Documents/GitHub/Knoto-ID/build-speed/src/polynomial_invariant",
+            "--input-format=gauss",
+            "--closure-method=open",
+            "--arrow-polynomial",
+            "--nb-moves-III=0",
+            "--nb-unsuccessfull-moves-III=0",
+            "--seed=1",
+            "--planar",
+            "results/engine_io/planar_bit5.gauss"
+          ],
+          "input_path": "results/engine_io/planar_bit5.gauss",
+          "input_sha256": "fb905d7757fad42dc059bfd81d80c4634c091a8d10bc45a6d1d416f250b29047",
+          "log_path": "results/engine_io/planar_bit5.log",
+          "log_sha256": "7ad77a6981ec2f6e358d87a5f464604ae93e2ebe813f7171e7fb32b7e704df6f",
+          "record_count": 1137,
+          "wall_seconds": 0.246
+        },
+        {
+          "bit": 6,
+          "command": [
+            "/Users/dimos/Documents/GitHub/Knoto-ID/build-speed/src/polynomial_invariant",
+            "--input-format=gauss",
+            "--closure-method=open",
+            "--arrow-polynomial",
+            "--nb-moves-III=0",
+            "--nb-unsuccessfull-moves-III=0",
+            "--seed=1",
+            "--planar",
+            "results/engine_io/planar_bit6.gauss"
+          ],
+          "input_path": "results/engine_io/planar_bit6.gauss",
+          "input_sha256": "e7b66792e94456f38bb411994d2ec118d1cde9722cc65eac61bd0dac2cc8d2c1",
+          "log_path": "results/engine_io/planar_bit6.log",
+          "log_sha256": "59f5047d32bad8442ad675f49a02423cef5bb59c7bdec6957297dea4b3b8f648",
+          "record_count": 1137,
+          "wall_seconds": 0.234
+        },
+        {
+          "bit": 7,
+          "command": [
+            "/Users/dimos/Documents/GitHub/Knoto-ID/build-speed/src/polynomial_invariant",
+            "--input-format=gauss",
+            "--closure-method=open",
+            "--arrow-polynomial",
+            "--nb-moves-III=0",
+            "--nb-unsuccessfull-moves-III=0",
+            "--seed=1",
+            "--planar",
+            "results/engine_io/planar_bit7.gauss"
+          ],
+          "input_path": "results/engine_io/planar_bit7.gauss",
+          "input_sha256": "f56e4a782ca591f84aa7c9dde73ae9c7c2979c0b4a0f4ce541dfccdc58bf87c1",
+          "log_path": "results/engine_io/planar_bit7.log",
+          "log_sha256": "ce7e37570ddb1935b5d3141cefe4bbdf2e9cd4ef525f026fcf323095e659220a",
+          "record_count": 1137,
+          "wall_seconds": 0.236
+        }
+      ],
+      "engine_runtime_seconds": 2.107,
+      "crossing_operation_summary": {
+        "1": {
+          "1": {
+            "name": "mirror",
+            "obstructed": 1,
+            "unknown": 0
+          },
+          "2": {
+            "name": "projection_reflection",
+            "obstructed": 1,
+            "unknown": 0
+          },
+          "3": {
+            "name": "rotation",
+            "obstructed": 0,
+            "unknown": 1
+          },
+          "4": {
+            "name": "reversal",
+            "obstructed": 0,
+            "unknown": 1
+          },
+          "5": {
+            "name": "reversal_mirror",
+            "obstructed": 1,
+            "unknown": 0
+          },
+          "6": {
+            "name": "reversal_projection_reflection",
+            "obstructed": 1,
+            "unknown": 0
+          },
+          "7": {
+            "name": "reversal_rotation",
+            "obstructed": 0,
+            "unknown": 1
+          }
+        },
+        "2": {
+          "1": {
+            "name": "mirror",
+            "obstructed": 5,
+            "unknown": 1
+          },
+          "2": {
+            "name": "projection_reflection",
+            "obstructed": 6,
+            "unknown": 0
+          },
+          "3": {
+            "name": "rotation",
+            "obstructed": 3,
+            "unknown": 3
+          },
+          "4": {
+            "name": "reversal",
+            "obstructed": 0,
+            "unknown": 6
+          },
+          "5": {
+            "name": "reversal_mirror",
+            "obstructed": 5,
+            "unknown": 1
+          },
+          "6": {
+            "name": "reversal_projection_reflection",
+            "obstructed": 6,
+            "unknown": 0
+          },
+          "7": {
+            "name": "reversal_rotation",
+            "obstructed": 3,
+            "unknown": 3
+          }
+        },
+        "3": {
+          "1": {
+            "name": "mirror",
+            "obstructed": 26,
+            "unknown": 0
+          },
+          "2": {
+            "name": "projection_reflection",
+            "obstructed": 26,
+            "unknown": 0
+          },
+          "3": {
+            "name": "rotation",
+            "obstructed": 14,
+            "unknown": 12
+          },
+          "4": {
+            "name": "reversal",
+            "obstructed": 0,
+            "unknown": 26
+          },
+          "5": {
+            "name": "reversal_mirror",
+            "obstructed": 26,
+            "unknown": 0
+          },
+          "6": {
+            "name": "reversal_projection_reflection",
+            "obstructed": 26,
+            "unknown": 0
+          },
+          "7": {
+            "name": "reversal_rotation",
+            "obstructed": 14,
+            "unknown": 12
+          }
+        },
+        "4": {
+          "1": {
+            "name": "mirror",
+            "obstructed": 149,
+            "unknown": 5
+          },
+          "2": {
+            "name": "projection_reflection",
+            "obstructed": 153,
+            "unknown": 1
+          },
+          "3": {
+            "name": "rotation",
+            "obstructed": 109,
+            "unknown": 45
+          },
+          "4": {
+            "name": "reversal",
+            "obstructed": 0,
+            "unknown": 154
+          },
+          "5": {
+            "name": "reversal_mirror",
+            "obstructed": 149,
+            "unknown": 5
+          },
+          "6": {
+            "name": "reversal_projection_reflection",
+            "obstructed": 153,
+            "unknown": 1
+          },
+          "7": {
+            "name": "reversal_rotation",
+            "obstructed": 109,
+            "unknown": 45
+          }
+        },
+        "5": {
+          "1": {
+            "name": "mirror",
+            "obstructed": 950,
+            "unknown": 0
+          },
+          "2": {
+            "name": "projection_reflection",
+            "obstructed": 950,
+            "unknown": 0
+          },
+          "3": {
+            "name": "rotation",
+            "obstructed": 749,
+            "unknown": 201
+          },
+          "4": {
+            "name": "reversal",
+            "obstructed": 0,
+            "unknown": 950
+          },
+          "5": {
+            "name": "reversal_mirror",
+            "obstructed": 950,
+            "unknown": 0
+          },
+          "6": {
+            "name": "reversal_projection_reflection",
+            "obstructed": 950,
+            "unknown": 0
+          },
+          "7": {
+            "name": "reversal_rotation",
+            "obstructed": 749,
+            "unknown": 201
+          }
+        }
+      },
+      "per_diagram_path": "results/planar_arrow_per_diagram.jsonl",
+      "per_diagram_sha256": "5a97436f814b06c013c3bf96ad6feb116e793b40c0195cc3a3e9944c076fffbf"
+    },
+    {
+      "dataset": "spherical",
+      "source_path": "/Users/dimos/Documents/GitHub/knotoid_tabulation/site/data/spherical-through-6.json",
+      "source_sha256": "bf78b445292e3c8f517327cab6bf29a1a1724893abd7ef4a217a29553ad6020d",
+      "record_count": 156,
+      "polynomial_source": "native Knoto-ID direct CLI output for each transformed signed extended Gauss code; exact parsed Laurent polynomial key comparison.",
+      "all_base_values_match_catalogue": true,
+      "base_catalogue_mismatches": [],
+      "engine_runs": [
+        {
+          "bit": 0,
+          "command": [
+            "/Users/dimos/Documents/GitHub/Knoto-ID/build-speed/src/polynomial_invariant",
+            "--input-format=gauss",
+            "--closure-method=open",
+            "--arrow-polynomial",
+            "--nb-moves-III=0",
+            "--nb-unsuccessfull-moves-III=0",
+            "--seed=1",
+            "results/engine_io/spherical_bit0.gauss"
+          ],
+          "input_path": "results/engine_io/spherical_bit0.gauss",
+          "input_sha256": "6c547b5e558e0a8b40e31f8e601d38efe688a3eb340bea3e82cd836cdd0af46d",
+          "log_path": "results/engine_io/spherical_bit0.log",
+          "log_sha256": "7921bc64b922995fa95285bb1ee2082802dce18c1933931197051704ee2e5470",
+          "record_count": 156,
+          "wall_seconds": 0.027
+        },
+        {
+          "bit": 1,
+          "command": [
+            "/Users/dimos/Documents/GitHub/Knoto-ID/build-speed/src/polynomial_invariant",
+            "--input-format=gauss",
+            "--closure-method=open",
+            "--arrow-polynomial",
+            "--nb-moves-III=0",
+            "--nb-unsuccessfull-moves-III=0",
+            "--seed=1",
+            "results/engine_io/spherical_bit1.gauss"
+          ],
+          "input_path": "results/engine_io/spherical_bit1.gauss",
+          "input_sha256": "8c15b68fe802b41d6c805fa3d081fdd04bae0143555e525ab46f54e181ff2352",
+          "log_path": "results/engine_io/spherical_bit1.log",
+          "log_sha256": "4550311e0f769ec6208b4a043dd9b17b3f8445430ec3b9c8c8185cf5ba4a9945",
+          "record_count": 156,
+          "wall_seconds": 0.027
+        },
+        {
+          "bit": 2,
+          "command": [
+            "/Users/dimos/Documents/GitHub/Knoto-ID/build-speed/src/polynomial_invariant",
+            "--input-format=gauss",
+            "--closure-method=open",
+            "--arrow-polynomial",
+            "--nb-moves-III=0",
+            "--nb-unsuccessfull-moves-III=0",
+            "--seed=1",
+            "results/engine_io/spherical_bit2.gauss"
+          ],
+          "input_path": "results/engine_io/spherical_bit2.gauss",
+          "input_sha256": "e6c5c46ef8c63544b51393ef1e78ad30390d0a1a16ef53d9b9a68052cd215307",
+          "log_path": "results/engine_io/spherical_bit2.log",
+          "log_sha256": "4550311e0f769ec6208b4a043dd9b17b3f8445430ec3b9c8c8185cf5ba4a9945",
+          "record_count": 156,
+          "wall_seconds": 0.027
+        },
+        {
+          "bit": 3,
+          "command": [
+            "/Users/dimos/Documents/GitHub/Knoto-ID/build-speed/src/polynomial_invariant",
+            "--input-format=gauss",
+            "--closure-method=open",
+            "--arrow-polynomial",
+            "--nb-moves-III=0",
+            "--nb-unsuccessfull-moves-III=0",
+            "--seed=1",
+            "results/engine_io/spherical_bit3.gauss"
+          ],
+          "input_path": "results/engine_io/spherical_bit3.gauss",
+          "input_sha256": "fe1379b057b38524ecd0b9ff2b3e565e89809362443c57884ef1b36768f9c04a",
+          "log_path": "results/engine_io/spherical_bit3.log",
+          "log_sha256": "7921bc64b922995fa95285bb1ee2082802dce18c1933931197051704ee2e5470",
+          "record_count": 156,
+          "wall_seconds": 0.028
+        },
+        {
+          "bit": 4,
+          "command": [
+            "/Users/dimos/Documents/GitHub/Knoto-ID/build-speed/src/polynomial_invariant",
+            "--input-format=gauss",
+            "--closure-method=open",
+            "--arrow-polynomial",
+            "--nb-moves-III=0",
+            "--nb-unsuccessfull-moves-III=0",
+            "--seed=1",
+            "results/engine_io/spherical_bit4.gauss"
+          ],
+          "input_path": "results/engine_io/spherical_bit4.gauss",
+          "input_sha256": "75163c7f809951bc9dad1b0841468811fadd70f32fea867d9669e9c2fe20e7a6",
+          "log_path": "results/engine_io/spherical_bit4.log",
+          "log_sha256": "7921bc64b922995fa95285bb1ee2082802dce18c1933931197051704ee2e5470",
+          "record_count": 156,
+          "wall_seconds": 0.029
+        },
+        {
+          "bit": 5,
+          "command": [
+            "/Users/dimos/Documents/GitHub/Knoto-ID/build-speed/src/polynomial_invariant",
+            "--input-format=gauss",
+            "--closure-method=open",
+            "--arrow-polynomial",
+            "--nb-moves-III=0",
+            "--nb-unsuccessfull-moves-III=0",
+            "--seed=1",
+            "results/engine_io/spherical_bit5.gauss"
+          ],
+          "input_path": "results/engine_io/spherical_bit5.gauss",
+          "input_sha256": "711f198e617ac6a903e2bc566b3e2fe43510f1b165481c471f00769cc2676c9d",
+          "log_path": "results/engine_io/spherical_bit5.log",
+          "log_sha256": "4550311e0f769ec6208b4a043dd9b17b3f8445430ec3b9c8c8185cf5ba4a9945",
+          "record_count": 156,
+          "wall_seconds": 0.029
+        },
+        {
+          "bit": 6,
+          "command": [
+            "/Users/dimos/Documents/GitHub/Knoto-ID/build-speed/src/polynomial_invariant",
+            "--input-format=gauss",
+            "--closure-method=open",
+            "--arrow-polynomial",
+            "--nb-moves-III=0",
+            "--nb-unsuccessfull-moves-III=0",
+            "--seed=1",
+            "results/engine_io/spherical_bit6.gauss"
+          ],
+          "input_path": "results/engine_io/spherical_bit6.gauss",
+          "input_sha256": "070bf829d5f131958f905ff2461dcc7e4c5709f9ef6ea5689c042432d7a75a03",
+          "log_path": "results/engine_io/spherical_bit6.log",
+          "log_sha256": "4550311e0f769ec6208b4a043dd9b17b3f8445430ec3b9c8c8185cf5ba4a9945",
+          "record_count": 156,
+          "wall_seconds": 0.028
+        },
+        {
+          "bit": 7,
+          "command": [
+            "/Users/dimos/Documents/GitHub/Knoto-ID/build-speed/src/polynomial_invariant",
+            "--input-format=gauss",
+            "--closure-method=open",
+            "--arrow-polynomial",
+            "--nb-moves-III=0",
+            "--nb-unsuccessfull-moves-III=0",
+            "--seed=1",
+            "results/engine_io/spherical_bit7.gauss"
+          ],
+          "input_path": "results/engine_io/spherical_bit7.gauss",
+          "input_sha256": "9974dc234f0ed145e0c7e46e571fb89d5d4b9a59fe2f37c4b61f6d999e7344a9",
+          "log_path": "results/engine_io/spherical_bit7.log",
+          "log_sha256": "7921bc64b922995fa95285bb1ee2082802dce18c1933931197051704ee2e5470",
+          "record_count": 156,
+          "wall_seconds": 0.027
+        }
+      ],
+      "engine_runtime_seconds": 0.243,
+      "crossing_operation_summary": {
+        "2": {
+          "1": {
+            "name": "mirror",
+            "obstructed": 1,
+            "unknown": 0
+          },
+          "2": {
+            "name": "projection_reflection",
+            "obstructed": 1,
+            "unknown": 0
+          },
+          "3": {
+            "name": "rotation",
+            "obstructed": 0,
+            "unknown": 1
+          },
+          "4": {
+            "name": "reversal",
+            "obstructed": 0,
+            "unknown": 1
+          },
+          "5": {
+            "name": "reversal_mirror",
+            "obstructed": 1,
+            "unknown": 0
+          },
+          "6": {
+            "name": "reversal_projection_reflection",
+            "obstructed": 1,
+            "unknown": 0
+          },
+          "7": {
+            "name": "reversal_rotation",
+            "obstructed": 0,
+            "unknown": 1
+          }
+        },
+        "3": {
+          "1": {
+            "name": "mirror",
+            "obstructed": 2,
+            "unknown": 0
+          },
+          "2": {
+            "name": "projection_reflection",
+            "obstructed": 2,
+            "unknown": 0
+          },
+          "3": {
+            "name": "rotation",
+            "obstructed": 0,
+            "unknown": 2
+          },
+          "4": {
+            "name": "reversal",
+            "obstructed": 0,
+            "unknown": 2
+          },
+          "5": {
+            "name": "reversal_mirror",
+            "obstructed": 2,
+            "unknown": 0
+          },
+          "6": {
+            "name": "reversal_projection_reflection",
+            "obstructed": 2,
+            "unknown": 0
+          },
+          "7": {
+            "name": "reversal_rotation",
+            "obstructed": 0,
+            "unknown": 2
+          }
+        },
+        "4": {
+          "1": {
+            "name": "mirror",
+            "obstructed": 7,
+            "unknown": 1
+          },
+          "2": {
+            "name": "projection_reflection",
+            "obstructed": 7,
+            "unknown": 1
+          },
+          "3": {
+            "name": "rotation",
+            "obstructed": 0,
+            "unknown": 8
+          },
+          "4": {
+            "name": "reversal",
+            "obstructed": 0,
+            "unknown": 8
+          },
+          "5": {
+            "name": "reversal_mirror",
+            "obstructed": 7,
+            "unknown": 1
+          },
+          "6": {
+            "name": "reversal_projection_reflection",
+            "obstructed": 7,
+            "unknown": 1
+          },
+          "7": {
+            "name": "reversal_rotation",
+            "obstructed": 0,
+            "unknown": 8
+          }
+        },
+        "5": {
+          "1": {
+            "name": "mirror",
+            "obstructed": 24,
+            "unknown": 0
+          },
+          "2": {
+            "name": "projection_reflection",
+            "obstructed": 24,
+            "unknown": 0
+          },
+          "3": {
+            "name": "rotation",
+            "obstructed": 0,
+            "unknown": 24
+          },
+          "4": {
+            "name": "reversal",
+            "obstructed": 0,
+            "unknown": 24
+          },
+          "5": {
+            "name": "reversal_mirror",
+            "obstructed": 24,
+            "unknown": 0
+          },
+          "6": {
+            "name": "reversal_projection_reflection",
+            "obstructed": 24,
+            "unknown": 0
+          },
+          "7": {
+            "name": "reversal_rotation",
+            "obstructed": 0,
+            "unknown": 24
+          }
+        },
+        "6": {
+          "1": {
+            "name": "mirror",
+            "obstructed": 117,
+            "unknown": 4
+          },
+          "2": {
+            "name": "projection_reflection",
+            "obstructed": 117,
+            "unknown": 4
+          },
+          "3": {
+            "name": "rotation",
+            "obstructed": 0,
+            "unknown": 121
+          },
+          "4": {
+            "name": "reversal",
+            "obstructed": 0,
+            "unknown": 121
+          },
+          "5": {
+            "name": "reversal_mirror",
+            "obstructed": 117,
+            "unknown": 4
+          },
+          "6": {
+            "name": "reversal_projection_reflection",
+            "obstructed": 117,
+            "unknown": 4
+          },
+          "7": {
+            "name": "reversal_rotation",
+            "obstructed": 0,
+            "unknown": 121
+          }
+        }
+      },
+      "per_diagram_path": "results/spherical_arrow_per_diagram.jsonl",
+      "per_diagram_sha256": "ebbfbcd594d731787e8ed35c19f2c21846e4e516f0d057bb9d37d7289f1d95d2"
+    }
+  ]
+}

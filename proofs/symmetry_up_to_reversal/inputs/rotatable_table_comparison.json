@@ -1,0 +1,30 @@
+{
+  "planar": {
+    "old_rotatable_count": 220,
+    "current_status_counts": {
+      "yes": 219,
+      "no": 0,
+      "unknown": 1
+    },
+    "unknown_ids": [
+      "5_99"
+    ],
+    "no_ids": []
+  },
+  "spherical": {
+    "old_rotatable_count": 13,
+    "current_status_counts": {
+      "yes": 13,
+      "no": 0,
+      "unknown": 0
+    },
+    "unknown_ids": [],
+    "no_ids": []
+  },
+  "sources": {
+    "old_parsed_tables_path": "symmetry_recomputation_20261201/up_to_reversal/old_tables/old_tables.json",
+    "old_parsed_tables_sha256": "65dbde0e3dc6b00f2516442102ef15d48efdf71ed75858232c8990e44cd47242",
+    "old_manuscript_sha256": "75acba436f0e3cbebe0e7e3a8ac911c03cca1a0bf551442ff684987cc1a3558d",
+    "current_columns_sha256": "2b50028659d25a7b0e9fa42b8a2ae9755a3baea4a8a8ebde611a4744bba48f09"
+  }
+}

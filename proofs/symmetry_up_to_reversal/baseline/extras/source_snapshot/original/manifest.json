@@ -1,0 +1,41 @@
+{
+  "schema": "baseline-extra-verifier-source-snapshots-v1",
+  "files": [
+    {
+      "snapshot": "nonabelian/check_extended_h.py",
+      "original_source_label": "symmetry_recomputation_20261201/remaining_analysis/nonabelian_rays/check_extended_h.py",
+      "sha256": "ddc72120baffce5cd88f8e05126f53feaafce2300e204b41375cdea8952443bb",
+      "bytes": 14982
+    },
+    {
+      "snapshot": "homotopy/homotopy_index.py",
+      "original_source_label": "symmetry_recomputation_20261201/remaining_analysis/homotopy_index/homotopy_index.py",
+      "sha256": "a4278198bfa3205de02b15b172baa1743d7e8a7097fc53bde804de3e4f7f9079",
+      "bytes": 7827
+    },
+    {
+      "snapshot": "finite/independent_q15_verification.py",
+      "original_source_label": "symmetry_recomputation_20261201/remaining_analysis/finite_residuals/q15_q20_q24/independent_q15_verification.py",
+      "sha256": "8efb7f7bd68e15a67b1de07e38043c26f715ff0a754ed90fe5d62741b08f4ead",
+      "bytes": 10978
+    },
+    {
+      "snapshot": "geometry/theta_groups.py",
+      "original_source_label": "knotoid_classification_code/tools/unresolved_obstructions/theta_groups.py",
+      "sha256": "45c1486ad3e224efc17378727a2e0d46dc2e706927dca8fc82f7fdb56d4a7b40",
+      "bytes": 24733
+    },
+    {
+      "snapshot": "layout/model.py",
+      "original_source_label": "knotoid_classification_code/tools/knotoid_plot/model.py",
+      "sha256": "e69d071fa70339b30228d1c9af725916bdbc89aa25dea995ad933d7edf4c96e5",
+      "bytes": 6538
+    },
+    {
+      "snapshot": "layout/layout.py",
+      "original_source_label": "knotoid_classification_code/tools/knotoid_plot/layout.py",
+      "sha256": "cee65649c715bd692829a75a37061271d891e384f4bdc8f4bbe16504f1b14dcc",
+      "bytes": 17596
+    }
+  ]
+}

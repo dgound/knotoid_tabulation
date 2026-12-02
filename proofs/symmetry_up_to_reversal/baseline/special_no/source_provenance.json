@@ -1,0 +1,79 @@
+{
+  "schema": "special-no-source-provenance-v1",
+  "note": "Original source snapshots and portable dependencies used by the fresh four-case checks. The checker adapts paths/interfaces; the preserved snapshot files are unmodified.",
+  "sources": [
+    {
+      "packaged_path": "baseline/inputs/source_snapshot/up_to_reversal/closure_checks/check_spherical_rotation_unknowns.py",
+      "upstream_relative_path": "symmetry_recomputation_20261201/up_to_reversal/closure_checks/check_spherical_rotation_unknowns.py",
+      "sha256": "182ad072b9640c5ebe33a3cf3b1402ff9e1bd367aff35bdee69fba591de6c291",
+      "bytes": 8318
+    },
+    {
+      "packaged_path": "baseline/inputs/source_snapshot/up_to_reversal/closure_checks/independent_spherical_rotation_closure_check.json",
+      "upstream_relative_path": "symmetry_recomputation_20261201/up_to_reversal/closure_checks/independent_spherical_rotation_closure_check.json",
+      "sha256": "5df9625f0744dbc894c1451d2a0b4668597e074ebb7f12d0fcbad85c0700905f",
+      "bytes": 13622
+    },
+    {
+      "packaged_path": "baseline/inputs/source_snapshot/up_to_reversal/closure_checks/reviewed_negatives.jsonl",
+      "upstream_relative_path": "symmetry_recomputation_20261201/up_to_reversal/closure_checks/reviewed_negatives.jsonl",
+      "sha256": "c6e41a8a93a4f8034689fddac34590fd097bb2a17255e597066fc961b772e32d",
+      "bytes": 9784
+    },
+    {
+      "packaged_path": "baseline/inputs/source_snapshot/up_to_reversal/linear_screen/run_full_boundary_screen.py",
+      "upstream_relative_path": "symmetry_recomputation_20261201/up_to_reversal/linear_screen/run_full_boundary_screen.py",
+      "sha256": "b234d5db901ff972d66330fdb3def5032a9e6d9dd5216b52da8fd7e6937f2303",
+      "bytes": 8585
+    },
+    {
+      "packaged_path": "baseline/inputs/source_snapshot/up_to_reversal/linear_screen/root_independent_witness_check.json",
+      "upstream_relative_path": "symmetry_recomputation_20261201/up_to_reversal/linear_screen/root_independent_witness_check.json",
+      "sha256": "b1ec83883c419e5d5090f51995ae8b2c22cc61e8f70b59b33804ec0701176439",
+      "bytes": 596
+    },
+    {
+      "packaged_path": "baseline/inputs/source_snapshot/up_to_reversal/linear_screen/reviewed_negatives.jsonl",
+      "upstream_relative_path": "symmetry_recomputation_20261201/up_to_reversal/linear_screen/reviewed_negatives.jsonl",
+      "sha256": "4242b7161addeaa447bd5360db8f5ba8be5e9458b486ba6eda6df8dac04dedfe",
+      "bytes": 6054
+    },
+    {
+      "packaged_path": "baseline/inputs/source_snapshot/invariants/recompute_alexander_family.py",
+      "upstream_relative_path": "symmetry_recomputation_20261201/invariants/recompute_alexander_family.py",
+      "sha256": "2253a80c8dde25c284412962f309ee7b4c9e0f1e9d8d313e3559de6f2f24f9e7",
+      "bytes": 11870
+    },
+    {
+      "packaged_path": "baseline/inputs/source_snapshot/invariants/recompute_alexander_two_parameter.py",
+      "upstream_relative_path": "symmetry_recomputation_20261201/invariants/recompute_alexander_two_parameter.py",
+      "sha256": "ebb55388c845ee62e93ee1dd8abf816a864bf9a9e79abc1d5a37e41f4723615e",
+      "bytes": 10834
+    },
+    {
+      "packaged_path": "baseline/inputs/source_snapshot/invariants/recompute_symmetry_screen.py",
+      "upstream_relative_path": "symmetry_recomputation_20261201/invariants/recompute_symmetry_screen.py",
+      "sha256": "4290ab5697615376798925acf76d4c0b87c1f5e53813de2364004273d2b2612f",
+      "bytes": 6605
+    },
+    {
+      "packaged_path": "baseline/inputs/source_snapshot/invariants/pinned_solver/affine_orbit_audit.py",
+      "upstream_relative_path": "symmetry_recomputation_20261201/invariants/pinned_solver/affine_orbit_audit.py",
+      "sha256": "d62e08464007260012279963a2ebbb899a05d76fb3df6a3f5054b6ca430c67be",
+      "bytes": 4341
+    },
+    {
+      "packaged_path": "baseline/inputs/source_snapshot/invariants/pinned_solver/conversion_audit.py",
+      "upstream_relative_path": "symmetry_recomputation_20261201/invariants/pinned_solver/conversion_audit.py",
+      "sha256": "fc40c6a38a4cedf7b95e851fdc76c607e951c7596c98d5cb43db96683d194e55",
+      "bytes": 9019
+    },
+    {
+      "packaged_path": "baseline/positive_basecases/sources/signed_height.py",
+      "upstream_relative_path": "proof_repro_staging/primeness/vendor/tools/unresolved_obstructions/signed_height.py",
+      "sha256": "ca1b5b2fc654a7e846373992771095a5d68fadfa35dad72ab60b219eb7150dd5",
+      "bytes": 18724
+    }
+  ],
+  "upstream_path_base": "The workspace root containing this package (its sibling symmetry_recomputation_20261201 and proof_repro_staging directories)."
+}

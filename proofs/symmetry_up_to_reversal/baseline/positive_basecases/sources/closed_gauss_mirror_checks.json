@@ -1,0 +1,206 @@
+{
+  "schema": "closed-signed-gauss-mirror-checks-v2",
+  "method": "The tail and head lie in a common region, so close by an arc in that face with no added crossings. Equality of normalized oriented cyclic signed Gauss codes is sufficient for oriented diagram equivalence; failure to match is inconclusive because knot isotopy can require Reidemeister moves. Sphere comparisons use no designated exterior.",
+  "normalization": "Cyclic shift along the oriented closed curve; relabel crossings by first occurrence, with crossing sign transported from the old label. Under this repository convention mir negates each visit (swapping over/under) and each crossing sign; sym negates crossing signs and retains visits. Reversal reverses cyclic traversal and retains crossing signs on old labels.",
+  "cases": [
+    {
+      "space": "plane",
+      "name": "4_1",
+      "source_file": "/Users/dimos/Documents/GitHub/knotoid_classification_code/output/manuscript_integration_20261002/figures/plane/primes_5_crossings_plane.txt",
+      "source_sha256": "4b71a6985dced62aec558ef7bc37c172c080e950fc86baaed8347683d33ad823",
+      "source_gauss_word": [
+        -1,
+        2,
+        -3,
+        1,
+        -4,
+        3,
+        -2,
+        4
+      ],
+      "source_signs": "-++-",
+      "source_exterior_arcs": [
+        0,
+        3,
+        4,
+        5,
+        8
+      ],
+      "knot_type_flag": "TRUE",
+      "canonical_oriented_cyclic_code": {
+        "word": [
+          -1,
+          2,
+          -3,
+          1,
+          -4,
+          3,
+          -2,
+          4
+        ],
+        "signs": "-++-"
+      },
+      "mirror_comparison": {
+        "operation": "mir",
+        "transformation": "negate every visit (swap over/under) and negate every crossing sign; allow all cyclic basepoint shifts and first-appearance crossing relabeling",
+        "matching_cyclic_shifts_zero_based": [],
+        "exact_code_match": false,
+        "witness": null
+      },
+      "symmetry_comparison": {
+        "operation": "sym",
+        "transformation": "retain visits and negate crossing signs; allow all cyclic basepoint shifts and first-appearance crossing relabeling",
+        "matching_cyclic_shifts_zero_based": [
+          2,
+          6
+        ],
+        "exact_code_match": true
+      },
+      "reversal_comparison": {
+        "transformation": "reverse cyclic traversal; retain old-label crossing signs; allow all cyclic shifts and first-appearance relabeling",
+        "matching_cyclic_shifts_zero_based": [],
+        "exact_code_match": false
+      }
+    },
+    {
+      "space": "sphere",
+      "name": "4_1",
+      "source_file": "/Users/dimos/Documents/GitHub/knotoid_classification_code/output/manuscript_integration_20261002/figures/sphere/primes_6_crossings_sphere_with_external_region.txt",
+      "source_sha256": "21c77d579128531816b9d20c09f4855a53af56b2ae26e415beb1f35111679850",
+      "source_gauss_word": [
+        -1,
+        2,
+        -3,
+        1,
+        -4,
+        3,
+        -2,
+        4
+      ],
+      "source_signs": "-++-",
+      "source_exterior_arcs": [
+        0,
+        3,
+        4,
+        5,
+        8
+      ],
+      "knot_type_flag": "TRUE",
+      "canonical_oriented_cyclic_code": {
+        "word": [
+          -1,
+          2,
+          -3,
+          1,
+          -4,
+          3,
+          -2,
+          4
+        ],
+        "signs": "-++-"
+      },
+      "mirror_comparison": {
+        "operation": "mir",
+        "transformation": "negate every visit (swap over/under) and negate every crossing sign; allow all cyclic basepoint shifts and first-appearance crossing relabeling",
+        "matching_cyclic_shifts_zero_based": [],
+        "exact_code_match": false,
+        "witness": null
+      },
+      "symmetry_comparison": {
+        "operation": "sym",
+        "transformation": "retain visits and negate crossing signs; allow all cyclic basepoint shifts and first-appearance crossing relabeling",
+        "matching_cyclic_shifts_zero_based": [
+          2,
+          6
+        ],
+        "exact_code_match": true
+      },
+      "reversal_comparison": {
+        "transformation": "reverse cyclic traversal; retain old-label crossing signs; allow all cyclic shifts and first-appearance relabeling",
+        "matching_cyclic_shifts_zero_based": [],
+        "exact_code_match": false
+      }
+    },
+    {
+      "space": "sphere",
+      "name": "6_3",
+      "source_file": "/Users/dimos/Documents/GitHub/knotoid_classification_code/output/manuscript_integration_20261002/figures/sphere/primes_6_crossings_sphere_with_external_region.txt",
+      "source_sha256": "21c77d579128531816b9d20c09f4855a53af56b2ae26e415beb1f35111679850",
+      "source_gauss_word": [
+        -1,
+        2,
+        -3,
+        1,
+        -4,
+        5,
+        -2,
+        3,
+        -6,
+        4,
+        -5,
+        6
+      ],
+      "source_signs": "---+++",
+      "source_exterior_arcs": [
+        0,
+        3,
+        4,
+        8,
+        9,
+        12
+      ],
+      "knot_type_flag": "TRUE",
+      "canonical_oriented_cyclic_code": {
+        "word": [
+          -1,
+          2,
+          -3,
+          1,
+          -4,
+          5,
+          -2,
+          3,
+          -6,
+          4,
+          -5,
+          6
+        ],
+        "signs": "---+++"
+      },
+      "mirror_comparison": {
+        "operation": "mir",
+        "transformation": "negate every visit (swap over/under) and negate every crossing sign; allow all cyclic basepoint shifts and first-appearance crossing relabeling",
+        "matching_cyclic_shifts_zero_based": [],
+        "exact_code_match": false,
+        "witness": null
+      },
+      "symmetry_comparison": {
+        "operation": "sym",
+        "transformation": "retain visits and negate crossing signs; allow all cyclic basepoint shifts and first-appearance crossing relabeling",
+        "matching_cyclic_shifts_zero_based": [],
+        "exact_code_match": false
+      },
+      "reversal_comparison": {
+        "transformation": "reverse cyclic traversal; retain old-label crossing signs; allow all cyclic shifts and first-appearance relabeling",
+        "matching_cyclic_shifts_zero_based": [],
+        "exact_code_match": false
+      }
+    }
+  ],
+  "summary": {
+    "mirror_exact_matches": [],
+    "mirror_inconclusive": [
+      "plane:4_1",
+      "sphere:4_1",
+      "sphere:6_3"
+    ],
+    "sym_exact_matches": [
+      "plane:4_1",
+      "sphere:4_1"
+    ],
+    "sym_inconclusive": [
+      "sphere:6_3"
+    ],
+    "reversal_exact_matches": []
+  }
+}

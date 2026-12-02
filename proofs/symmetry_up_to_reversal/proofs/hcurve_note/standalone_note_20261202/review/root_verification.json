@@ -1,0 +1,56 @@
+{
+  "manuscript_and_authoritative_table": [
+    {
+      "path": "/Users/dimos/switchdrive/research/current research/classification/arxiv/knotoid_class.tex",
+      "sha256": "6c91d8f457269ce3b2289bc6e6357c59686c444b446f64f8ca301aaee762aba0",
+      "unchanged": true
+    },
+    {
+      "path": "/Users/dimos/switchdrive/research/current research/classification/arxiv/knotoid_class.pdf",
+      "sha256": "8108b1b4f56189500d0444f6aebcd2e396e589753d653a66b464c2c1c8c1f12c",
+      "unchanged": true
+    },
+    {
+      "path": "/Users/dimos/switchdrive/research/current research/classification/arxiv/proofs_calculations.tex",
+      "sha256": "335b3a308f63900bbd3e08e9ac7cb4adefde7c30821110fcc415d939dff6ceb2",
+      "unchanged": true
+    },
+    {
+      "path": "/Users/dimos/Documents/GitHub/knotoid_classification_code/output/manuscript_integration_20261002/figures/plane/primes_5_crossings_plane.txt",
+      "sha256": "4b71a6985dced62aec558ef7bc37c172c080e950fc86baaed8347683d33ad823",
+      "unchanged": true
+    }
+  ],
+  "root_independent_4_80_counts": {
+    "lambda": {
+      "fixed_pair_count": 60,
+      "enumerated_pairs": 300,
+      "survivors": 4,
+      "raw_count": 240
+    },
+    "Tlambda": {
+      "fixed_pair_count": 60,
+      "enumerated_pairs": 450,
+      "survivors": 6,
+      "raw_count": 360
+    }
+  },
+  "root_independent_grouped_count_check": {
+    "source": "original S5 TSV profiles, summed over endpoint subgroup orders",
+    "all_36_exact_count_pairs_verified": true
+  },
+  "geometry_review": "review/geometry_review.md",
+  "final_note_table": {
+    "rows": 11,
+    "cases": 35,
+    "exactly_once": true,
+    "condition_and_difference_checked_against_profiles": true
+  },
+  "final_pdf": {
+    "pages": 4,
+    "visual_review_all_pages": "passed",
+    "sign_word_ligature_corrected": true,
+    "sha256": "63796caa33ae14ef3cd8ebc7d23e937b1cb7cc8c91b5a4651c08c0cf9fa56bc3"
+  },
+  "final_tex_sha256": "dc003c1e33973f7a20453191f3f8454b3cbeca55050e9cda9e3c7d5fa49c14c9"
+}

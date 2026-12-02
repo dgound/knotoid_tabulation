@@ -1,0 +1,5 @@
+# Recreated by the documented portable build/replay scripts.
+proofs/5_99/.build/
+proofs/5_99/verifier_source/target/
+proofs/bit7_s5/full_recompute/.build/
+__pycache__/

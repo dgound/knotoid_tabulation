@@ -1,0 +1,1977 @@
+{
+  "schema": "target-hgraph-s5-validation-v1",
+  "scope": "36 exact bit7 targets; each H extraction independently exterior/genus checked; S5 target profiles for transformed edge-profile validation",
+  "source_root_input": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/saved_representatives_remaining36/root_input_verification.json",
+  "source_root_sha256": "dbd328f95fe6078ff667620137b3ffee3f8d10f266f4d906a281beb667aa0873",
+  "helper": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+  "helper_sha256": "9afb3eddf8108d3da7fd16776681fc66843d94e9d594a9c7946a713bd10d913c",
+  "cases": [
+    {
+      "id": "4_80",
+      "status": "target_profile_complete",
+      "checks": {
+        "zero_restricts_to_exact_target": true,
+        "sign_prefix_matches_target": true,
+        "outer_boundary_equals_exact_target_exterior": true,
+        "genus_zero": true,
+        "face_count_matches_builder": true,
+        "independent_original_relators_match_serialized": true
+      },
+      "target_input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_4_80.txt",
+      "target_input_sha256": "0e3cb6b0282a38220f61e2f27d0c4333e97f48f753e7cf9e70d9ba80f769e582",
+      "target_profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_4_80_S5.tsv",
+      "target_profile_sha256": "c125e4933c884cea4960074dd20dceccb00444ff38552aa31cde469da8442a10",
+      "target_profile_summary": "TARGET_4_80\tS5\tcomplete\t12096000/12096000\tweighted=3139200\tprofiles=2810\tmismatch=306\telapsed=0.265626\tmaxrss=2310144",
+      "source_profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/regression_outputs/4_80_S5.tsv",
+      "source_profile_sha256": "8457476146888bac6b20de41732cc6f6c311d6986ba774a512df8a77da17d4b9",
+      "profile_transform_mismatch_keys": 0,
+      "profile_transform_matches": true,
+      "command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_4_80.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_4_80_S5.tsv",
+        "60",
+        "12096000"
+      ],
+      "extraction": {
+        "status": "unique_embedding",
+        "lane_orders": 4,
+        "embedding_faces": 16,
+        "merged_outer_boundary": [
+          6
+        ],
+        "edge_words": {
+          "zero": [
+            1,
+            -2,
+            6,
+            -5,
+            -11,
+            12,
+            -3,
+            -1,
+            2,
+            4,
+            10,
+            -9,
+            -7,
+            8,
+            -4,
+            3
+          ],
+          "plus_tail": [
+            5,
+            7
+          ],
+          "plus_head": [
+            9,
+            11
+          ],
+          "minus_tail": [
+            -6,
+            -8
+          ],
+          "minus_head": [
+            -10,
+            -12
+          ]
+        },
+        "crossing_signs": "++--+--++--+"
+      }
+    },
+    {
+      "id": "4_86",
+      "status": "target_profile_complete",
+      "checks": {
+        "zero_restricts_to_exact_target": true,
+        "sign_prefix_matches_target": true,
+        "outer_boundary_equals_exact_target_exterior": true,
+        "genus_zero": true,
+        "face_count_matches_builder": true,
+        "independent_original_relators_match_serialized": true
+      },
+      "target_input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_4_86.txt",
+      "target_input_sha256": "ad50d53dab2d6cffe2616585f6120d53ce113abb90e626714ed67d65fd2e80ab",
+      "target_profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_4_86_S5.tsv",
+      "target_profile_sha256": "2391e9accda2c5e79d21b394b3a21af62b410086f1c56492d515ed347ce66e18",
+      "target_profile_summary": "TARGET_4_86\tS5\tcomplete\t12096000/12096000\tweighted=2188800\tprofiles=2678\tmismatch=116\telapsed=0.335955\tmaxrss=2342912",
+      "source_profile_path": null,
+      "source_profile_sha256": null,
+      "profile_transform_mismatch_keys": null,
+      "profile_transform_matches": null,
+      "command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_4_86.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_4_86_S5.tsv",
+        "60",
+        "12096000"
+      ],
+      "extraction": {
+        "status": "unique_embedding",
+        "lane_orders": 4,
+        "embedding_faces": 16,
+        "merged_outer_boundary": [
+          6
+        ],
+        "edge_words": {
+          "zero": [
+            -1,
+            2,
+            6,
+            -5,
+            -11,
+            12,
+            -3,
+            1,
+            -2,
+            4,
+            10,
+            -9,
+            -7,
+            8,
+            -4,
+            3
+          ],
+          "plus_tail": [
+            5,
+            7
+          ],
+          "plus_head": [
+            9,
+            11
+          ],
+          "minus_tail": [
+            -6,
+            -8
+          ],
+          "minus_head": [
+            -10,
+            -12
+          ]
+        },
+        "crossing_signs": "----+--++--+"
+      }
+    },
+    {
+      "id": "4_87",
+      "status": "target_profile_complete",
+      "checks": {
+        "zero_restricts_to_exact_target": true,
+        "sign_prefix_matches_target": true,
+        "outer_boundary_equals_exact_target_exterior": true,
+        "genus_zero": true,
+        "face_count_matches_builder": true,
+        "independent_original_relators_match_serialized": true
+      },
+      "target_input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_4_87.txt",
+      "target_input_sha256": "958710b2f9c065280bb5edd4a7da85b2b7a11906af0463767f428547f8e9088f",
+      "target_profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_4_87_S5.tsv",
+      "target_profile_sha256": "894efcc55dcde20c99f0423a881bbb4e8675d5989282d8338391bc91101aabce",
+      "target_profile_summary": "TARGET_4_87\tS5\tcomplete\t12096000/12096000\tweighted=2188800\tprofiles=2696\tmismatch=72\telapsed=0.578012\tmaxrss=2342912",
+      "source_profile_path": null,
+      "source_profile_sha256": null,
+      "profile_transform_mismatch_keys": null,
+      "profile_transform_matches": null,
+      "command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_4_87.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_4_87_S5.tsv",
+        "60",
+        "12096000"
+      ],
+      "extraction": {
+        "status": "unique_embedding",
+        "lane_orders": 4,
+        "embedding_faces": 16,
+        "merged_outer_boundary": [
+          6
+        ],
+        "edge_words": {
+          "zero": [
+            -1,
+            2,
+            -3,
+            -11,
+            12,
+            6,
+            -5,
+            1,
+            -2,
+            4,
+            -9,
+            10,
+            8,
+            -7,
+            -4,
+            3
+          ],
+          "plus_tail": [
+            5,
+            7
+          ],
+          "plus_head": [
+            9,
+            11
+          ],
+          "minus_tail": [
+            -6,
+            -8
+          ],
+          "minus_head": [
+            -10,
+            -12
+          ]
+        },
+        "crossing_signs": "---++-+--+-+"
+      }
+    },
+    {
+      "id": "5_218",
+      "status": "target_profile_complete",
+      "checks": {
+        "zero_restricts_to_exact_target": true,
+        "sign_prefix_matches_target": true,
+        "outer_boundary_equals_exact_target_exterior": true,
+        "genus_zero": true,
+        "face_count_matches_builder": true,
+        "independent_original_relators_match_serialized": true
+      },
+      "target_input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_218.txt",
+      "target_input_sha256": "706b846634b58bd8b469a04d1aa0fdfe3fbbcb02c9c7e37f613480960c35fddd",
+      "target_profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_218_S5.tsv",
+      "target_profile_sha256": "9293847e2654560981d5548a4aed705e565248a67ff50181c419e2edaa5c9623",
+      "target_profile_summary": "TARGET_5_218\tS5\tcomplete\t12096000/12096000\tweighted=2188800\tprofiles=2656\tmismatch=144\telapsed=0.441432\tmaxrss=2359296",
+      "source_profile_path": null,
+      "source_profile_sha256": null,
+      "profile_transform_mismatch_keys": null,
+      "profile_transform_matches": null,
+      "command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_218.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_218_S5.tsv",
+        "60",
+        "12096000"
+      ],
+      "extraction": {
+        "status": "unique_embedding",
+        "lane_orders": 4,
+        "embedding_faces": 17,
+        "merged_outer_boundary": [
+          3
+        ],
+        "edge_words": {
+          "zero": [
+            -1,
+            -2,
+            3,
+            -8,
+            9,
+            11,
+            -10,
+            -3,
+            4,
+            1,
+            -5,
+            -12,
+            13,
+            7,
+            -6,
+            -4,
+            2,
+            5
+          ],
+          "plus_tail": [
+            6,
+            8
+          ],
+          "plus_head": [
+            10,
+            12
+          ],
+          "minus_tail": [
+            -7,
+            -9
+          ],
+          "minus_head": [
+            -11,
+            -13
+          ]
+        },
+        "crossing_signs": "-----+--++--+"
+      }
+    },
+    {
+      "id": "5_219",
+      "status": "target_profile_complete",
+      "checks": {
+        "zero_restricts_to_exact_target": true,
+        "sign_prefix_matches_target": true,
+        "outer_boundary_equals_exact_target_exterior": true,
+        "genus_zero": true,
+        "face_count_matches_builder": true,
+        "independent_original_relators_match_serialized": true
+      },
+      "target_input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_219.txt",
+      "target_input_sha256": "824c47217bdbbd6140bc49530947f68a6b43da7e6e7104c04cd8a0de3590b263",
+      "target_profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_219_S5.tsv",
+      "target_profile_sha256": "715e198a9ef36e7558d120242c4443618a6e36e87076913f60ee9404c1644fcf",
+      "target_profile_summary": "TARGET_5_219\tS5\tcomplete\t12096000/12096000\tweighted=2188800\tprofiles=2684\tmismatch=92\telapsed=0.592515\tmaxrss=2392064",
+      "source_profile_path": null,
+      "source_profile_sha256": null,
+      "profile_transform_mismatch_keys": null,
+      "profile_transform_matches": null,
+      "command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_219.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_219_S5.tsv",
+        "60",
+        "12096000"
+      ],
+      "extraction": {
+        "status": "unique_embedding",
+        "lane_orders": 8,
+        "embedding_faces": 21,
+        "merged_outer_boundary": [
+          3
+        ],
+        "edge_words": {
+          "zero": [
+            -1,
+            -2,
+            3,
+            -12,
+            13,
+            11,
+            -10,
+            -3,
+            4,
+            -16,
+            17,
+            7,
+            -6,
+            1,
+            -5,
+            -4,
+            -14,
+            15,
+            9,
+            -8,
+            2,
+            5
+          ],
+          "plus_tail": [
+            6,
+            8,
+            10
+          ],
+          "plus_head": [
+            12,
+            14,
+            16
+          ],
+          "minus_tail": [
+            -7,
+            -9,
+            -11
+          ],
+          "minus_head": [
+            -13,
+            -15,
+            -17
+          ]
+        },
+        "crossing_signs": "--+--+-+-+--+-+-+"
+      }
+    },
+    {
+      "id": "5_230",
+      "status": "target_profile_2",
+      "input_sha256": "3f81a4c01dc4728665d973548fc52764b3adba8f34ac1139402309c1430fbea8",
+      "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_230_S5.tsv",
+      "stdout": "TARGET_5_230\tS5\tpartial\t12096000/1451520000\tweighted=840\tprofiles=21\tmismatch=unknown\telapsed=0.330992\tmaxrss=2064384\n",
+      "stderr": ""
+    },
+    {
+      "id": "5_269",
+      "status": "target_profile_complete",
+      "checks": {
+        "zero_restricts_to_exact_target": true,
+        "sign_prefix_matches_target": true,
+        "outer_boundary_equals_exact_target_exterior": true,
+        "genus_zero": true,
+        "face_count_matches_builder": true,
+        "independent_original_relators_match_serialized": true
+      },
+      "target_input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_269.txt",
+      "target_input_sha256": "5bcf951151c9c4ede259d8d3e01444d0448077991ae7a5fe71b11ed7ce02caad",
+      "target_profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_269_S5.tsv",
+      "target_profile_sha256": "bd086c0c68eac81e6ba2e34d6af13da82bd39e4792993444e85f8828729f109a",
+      "target_profile_summary": "TARGET_5_269\tS5\tcomplete\t12096000/12096000\tweighted=3139200\tprofiles=2742\tmismatch=354\telapsed=0.950932\tmaxrss=2392064",
+      "source_profile_path": null,
+      "source_profile_sha256": null,
+      "profile_transform_mismatch_keys": null,
+      "profile_transform_matches": null,
+      "command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_269.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_269_S5.tsv",
+        "60",
+        "12096000"
+      ],
+      "extraction": {
+        "status": "unique_embedding",
+        "lane_orders": 8,
+        "embedding_faces": 21,
+        "merged_outer_boundary": [
+          7
+        ],
+        "edge_words": {
+          "zero": [
+            1,
+            -2,
+            7,
+            -6,
+            -16,
+            17,
+            -3,
+            -1,
+            2,
+            -4,
+            15,
+            -14,
+            -8,
+            9,
+            5,
+            13,
+            -12,
+            -10,
+            11,
+            -5,
+            4,
+            3
+          ],
+          "plus_tail": [
+            6,
+            8,
+            10
+          ],
+          "plus_head": [
+            12,
+            14,
+            16
+          ],
+          "minus_tail": [
+            -7,
+            -9,
+            -11
+          ],
+          "minus_head": [
+            -13,
+            -15,
+            -17
+          ]
+        },
+        "crossing_signs": "++-+-+--+-++-+--+"
+      }
+    },
+    {
+      "id": "5_279",
+      "status": "target_profile_complete",
+      "checks": {
+        "zero_restricts_to_exact_target": true,
+        "sign_prefix_matches_target": true,
+        "outer_boundary_equals_exact_target_exterior": true,
+        "genus_zero": true,
+        "face_count_matches_builder": true,
+        "independent_original_relators_match_serialized": true
+      },
+      "target_input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_279.txt",
+      "target_input_sha256": "a14ca483f942496e125b86246a8ff42bb65e84aae4a3284f11d14fa50384b9b7",
+      "target_profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_279_S5.tsv",
+      "target_profile_sha256": "1d769ba3785b4efe1094e1933f2a1d5c9420e53575816d6b09ee92ec9110b195",
+      "target_profile_summary": "TARGET_5_279\tS5\tcomplete\t12096000/12096000\tweighted=2188800\tprofiles=2664\tmismatch=116\telapsed=0.75644\tmaxrss=2359296",
+      "source_profile_path": null,
+      "source_profile_sha256": null,
+      "profile_transform_mismatch_keys": null,
+      "profile_transform_matches": null,
+      "command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_279.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_279_S5.tsv",
+        "60",
+        "12096000"
+      ],
+      "extraction": {
+        "status": "unique_embedding",
+        "lane_orders": 8,
+        "embedding_faces": 21,
+        "merged_outer_boundary": [
+          7
+        ],
+        "edge_words": {
+          "zero": [
+            -1,
+            2,
+            7,
+            -6,
+            -16,
+            17,
+            -3,
+            1,
+            -2,
+            -4,
+            15,
+            -14,
+            -8,
+            9,
+            5,
+            13,
+            -12,
+            -10,
+            11,
+            -5,
+            4,
+            3
+          ],
+          "plus_tail": [
+            6,
+            8,
+            10
+          ],
+          "plus_head": [
+            12,
+            14,
+            16
+          ],
+          "minus_tail": [
+            -7,
+            -9,
+            -11
+          ],
+          "minus_head": [
+            -13,
+            -15,
+            -17
+          ]
+        },
+        "crossing_signs": "---+-+--+-++-+--+"
+      }
+    },
+    {
+      "id": "5_280",
+      "status": "target_profile_complete",
+      "checks": {
+        "zero_restricts_to_exact_target": true,
+        "sign_prefix_matches_target": true,
+        "outer_boundary_equals_exact_target_exterior": true,
+        "genus_zero": true,
+        "face_count_matches_builder": true,
+        "independent_original_relators_match_serialized": true
+      },
+      "target_input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_280.txt",
+      "target_input_sha256": "242dc5475bee1ed727609fd2d04aedd00a246eb02f45b3306a985a831296b8dc",
+      "target_profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_280_S5.tsv",
+      "target_profile_sha256": "73887737a4475533f7e018a4d97914ac4ef68071d60d7f2dc413c15d66a04d39",
+      "target_profile_summary": "TARGET_5_280\tS5\tcomplete\t12096000/12096000\tweighted=2188800\tprofiles=2688\tmismatch=72\telapsed=0.55023\tmaxrss=2310144",
+      "source_profile_path": null,
+      "source_profile_sha256": null,
+      "profile_transform_mismatch_keys": null,
+      "profile_transform_matches": null,
+      "command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_280.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_280_S5.tsv",
+        "60",
+        "12096000"
+      ],
+      "extraction": {
+        "status": "unique_embedding",
+        "lane_orders": 4,
+        "embedding_faces": 17,
+        "merged_outer_boundary": [
+          7
+        ],
+        "edge_words": {
+          "zero": [
+            -1,
+            2,
+            7,
+            -6,
+            -12,
+            13,
+            -3,
+            1,
+            -2,
+            -4,
+            5,
+            9,
+            -8,
+            -10,
+            11,
+            -5,
+            4,
+            3
+          ],
+          "plus_tail": [
+            6,
+            8
+          ],
+          "plus_head": [
+            10,
+            12
+          ],
+          "minus_tail": [
+            -7,
+            -9
+          ],
+          "minus_head": [
+            -11,
+            -13
+          ]
+        },
+        "crossing_signs": "---+++-+--+-+"
+      }
+    },
+    {
+      "id": "5_412",
+      "status": "target_profile_complete",
+      "checks": {
+        "zero_restricts_to_exact_target": true,
+        "sign_prefix_matches_target": true,
+        "outer_boundary_equals_exact_target_exterior": true,
+        "genus_zero": true,
+        "face_count_matches_builder": true,
+        "independent_original_relators_match_serialized": true
+      },
+      "target_input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_412.txt",
+      "target_input_sha256": "0f9e4e2393b8d2481c67d13d61ffdddbd0d94d3411d9ceedcf8f30f77ec7e68f",
+      "target_profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_412_S5.tsv",
+      "target_profile_sha256": "d83f60175d5d466cad628bf2092f5983facbd023f63b2bb1a17e251b1e62fc42",
+      "target_profile_summary": "TARGET_5_412\tS5\tcomplete\t12096000/12096000\tweighted=3139200\tprofiles=2776\tmismatch=372\telapsed=0.42288\tmaxrss=2310144",
+      "source_profile_path": null,
+      "source_profile_sha256": null,
+      "profile_transform_mismatch_keys": null,
+      "profile_transform_matches": null,
+      "command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_412.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_412_S5.tsv",
+        "60",
+        "12096000"
+      ],
+      "extraction": {
+        "status": "unique_embedding",
+        "lane_orders": 8,
+        "embedding_faces": 21,
+        "merged_outer_boundary": [
+          3
+        ],
+        "edge_words": {
+          "zero": [
+            -1,
+            -16,
+            17,
+            7,
+            -6,
+            2,
+            -3,
+            -12,
+            13,
+            11,
+            -10,
+            3,
+            4,
+            -5,
+            -2,
+            -8,
+            9,
+            15,
+            -14,
+            -4,
+            5,
+            1
+          ],
+          "plus_tail": [
+            6,
+            8,
+            10
+          ],
+          "plus_head": [
+            12,
+            14,
+            16
+          ],
+          "minus_tail": [
+            -7,
+            -9,
+            -11
+          ],
+          "minus_head": [
+            -13,
+            -15,
+            -17
+          ]
+        },
+        "crossing_signs": "---+++--++--++--+"
+      }
+    },
+    {
+      "id": "5_487",
+      "status": "target_profile_complete",
+      "checks": {
+        "zero_restricts_to_exact_target": true,
+        "sign_prefix_matches_target": true,
+        "outer_boundary_equals_exact_target_exterior": true,
+        "genus_zero": true,
+        "face_count_matches_builder": true,
+        "independent_original_relators_match_serialized": true
+      },
+      "target_input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_487.txt",
+      "target_input_sha256": "f291955cb9fe759f0677bd21b75794d0c2fec6a13162830754a8ec4739ae6e4c",
+      "target_profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_487_S5.tsv",
+      "target_profile_sha256": "c428110ed507736a3e84808b9bf830c20a8b660c7faaf8cd480e6b75c02971f8",
+      "target_profile_summary": "TARGET_5_487\tS5\tcomplete\t12096000/12096000\tweighted=2188800\tprofiles=2719\tmismatch=351\telapsed=0.325076\tmaxrss=2375680",
+      "source_profile_path": null,
+      "source_profile_sha256": null,
+      "profile_transform_mismatch_keys": null,
+      "profile_transform_matches": null,
+      "command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_487.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_487_S5.tsv",
+        "60",
+        "12096000"
+      ],
+      "extraction": {
+        "status": "unique_embedding",
+        "lane_orders": 4,
+        "embedding_faces": 17,
+        "merged_outer_boundary": [
+          8
+        ],
+        "edge_words": {
+          "zero": [
+            1,
+            -2,
+            3,
+            -1,
+            7,
+            -6,
+            -12,
+            13,
+            -4,
+            -3,
+            2,
+            5,
+            11,
+            -10,
+            -8,
+            9,
+            -5,
+            4
+          ],
+          "plus_tail": [
+            6,
+            8
+          ],
+          "plus_head": [
+            10,
+            12
+          ],
+          "minus_tail": [
+            -7,
+            -9
+          ],
+          "minus_head": [
+            -11,
+            -13
+          ]
+        },
+        "crossing_signs": "+----+--++--+"
+      }
+    },
+    {
+      "id": "5_488",
+      "status": "target_profile_complete",
+      "checks": {
+        "zero_restricts_to_exact_target": true,
+        "sign_prefix_matches_target": true,
+        "outer_boundary_equals_exact_target_exterior": true,
+        "genus_zero": true,
+        "face_count_matches_builder": true,
+        "independent_original_relators_match_serialized": true
+      },
+      "target_input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_488.txt",
+      "target_input_sha256": "b1425eb6e848a5e7eb7513f4aa098572e75f24e61d5951877e08dd395f11cfc8",
+      "target_profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_488_S5.tsv",
+      "target_profile_sha256": "669eac07041ff1e2806bcb23b090453b09df30c8045df2a855d8ef1b5d732d4d",
+      "target_profile_summary": "TARGET_5_488\tS5\tcomplete\t12096000/12096000\tweighted=2188800\tprofiles=2702\tmismatch=332\telapsed=0.394387\tmaxrss=2392064",
+      "source_profile_path": null,
+      "source_profile_sha256": null,
+      "profile_transform_mismatch_keys": null,
+      "profile_transform_matches": null,
+      "command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_488.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_488_S5.tsv",
+        "60",
+        "12096000"
+      ],
+      "extraction": {
+        "status": "unique_embedding",
+        "lane_orders": 4,
+        "embedding_faces": 17,
+        "merged_outer_boundary": [
+          8
+        ],
+        "edge_words": {
+          "zero": [
+            1,
+            -2,
+            3,
+            -1,
+            -4,
+            -12,
+            13,
+            7,
+            -6,
+            -3,
+            2,
+            5,
+            -10,
+            11,
+            9,
+            -8,
+            -5,
+            4
+          ],
+          "plus_tail": [
+            6,
+            8
+          ],
+          "plus_head": [
+            10,
+            12
+          ],
+          "minus_tail": [
+            -7,
+            -9
+          ],
+          "minus_head": [
+            -11,
+            -13
+          ]
+        },
+        "crossing_signs": "+---++-+--+-+"
+      }
+    },
+    {
+      "id": "5_505",
+      "status": "target_profile_complete",
+      "checks": {
+        "zero_restricts_to_exact_target": true,
+        "sign_prefix_matches_target": true,
+        "outer_boundary_equals_exact_target_exterior": true,
+        "genus_zero": true,
+        "face_count_matches_builder": true,
+        "independent_original_relators_match_serialized": true
+      },
+      "target_input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_505.txt",
+      "target_input_sha256": "5bde0016f207cd178f08f6586577d7e4a5965b1fea090f0ed9a9718205051969",
+      "target_profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_505_S5.tsv",
+      "target_profile_sha256": "20ab4276cb53bec451e6145adf854219c2657f2093f13a06c48cefa7abae1fbb",
+      "target_profile_summary": "TARGET_5_505\tS5\tcomplete\t12096000/12096000\tweighted=2016000\tprofiles=2676\tmismatch=246\telapsed=0.360346\tmaxrss=2326528",
+      "source_profile_path": null,
+      "source_profile_sha256": null,
+      "profile_transform_mismatch_keys": null,
+      "profile_transform_matches": null,
+      "command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_505.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_505_S5.tsv",
+        "60",
+        "12096000"
+      ],
+      "extraction": {
+        "status": "unique_embedding",
+        "lane_orders": 4,
+        "embedding_faces": 17,
+        "merged_outer_boundary": [
+          8
+        ],
+        "edge_words": {
+          "zero": [
+            -1,
+            2,
+            -3,
+            1,
+            7,
+            -6,
+            -12,
+            13,
+            -4,
+            3,
+            -2,
+            5,
+            11,
+            -10,
+            -8,
+            9,
+            -5,
+            4
+          ],
+          "plus_tail": [
+            6,
+            8
+          ],
+          "plus_head": [
+            10,
+            12
+          ],
+          "minus_tail": [
+            -7,
+            -9
+          ],
+          "minus_head": [
+            -11,
+            -13
+          ]
+        },
+        "crossing_signs": "-++--+--++--+"
+      }
+    },
+    {
+      "id": "5_506",
+      "status": "target_profile_complete",
+      "checks": {
+        "zero_restricts_to_exact_target": true,
+        "sign_prefix_matches_target": true,
+        "outer_boundary_equals_exact_target_exterior": true,
+        "genus_zero": true,
+        "face_count_matches_builder": true,
+        "independent_original_relators_match_serialized": true
+      },
+      "target_input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_506.txt",
+      "target_input_sha256": "e0e2023a6c125bd89d546d66c8207818b6861840926d4313354d1d5bb9d89ce3",
+      "target_profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_506_S5.tsv",
+      "target_profile_sha256": "1824d50553fc74e72c9ec7307193b457acb9f3bb4d55492845bfa458fef7200f",
+      "target_profile_summary": "TARGET_5_506\tS5\tcomplete\t12096000/12096000\tweighted=2016000\tprofiles=2654\tmismatch=216\telapsed=0.359143\tmaxrss=2359296",
+      "source_profile_path": null,
+      "source_profile_sha256": null,
+      "profile_transform_mismatch_keys": null,
+      "profile_transform_matches": null,
+      "command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_506.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_506_S5.tsv",
+        "60",
+        "12096000"
+      ],
+      "extraction": {
+        "status": "unique_embedding",
+        "lane_orders": 4,
+        "embedding_faces": 17,
+        "merged_outer_boundary": [
+          8
+        ],
+        "edge_words": {
+          "zero": [
+            -1,
+            2,
+            -3,
+            1,
+            -4,
+            -12,
+            13,
+            7,
+            -6,
+            3,
+            -2,
+            5,
+            -10,
+            11,
+            9,
+            -8,
+            -5,
+            4
+          ],
+          "plus_tail": [
+            6,
+            8
+          ],
+          "plus_head": [
+            10,
+            12
+          ],
+          "minus_tail": [
+            -7,
+            -9
+          ],
+          "minus_head": [
+            -11,
+            -13
+          ]
+        },
+        "crossing_signs": "-++-++-+--+-+"
+      }
+    },
+    {
+      "id": "5_529",
+      "status": "target_profile_2",
+      "input_sha256": "21ca8c0b544ebb887eb443f4c9d94648707db7043321cc8faabb8cdce102d31f",
+      "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_529_S5.tsv",
+      "stdout": "TARGET_5_529\tS5\tpartial\t12096000/1451520000\tweighted=840\tprofiles=21\tmismatch=unknown\telapsed=0.398836\tmaxrss=2097152\n",
+      "stderr": ""
+    },
+    {
+      "id": "5_530",
+      "status": "target_profile_2",
+      "input_sha256": "b8db40a55a2646613414d0bf61de697592f57e060321e36e4f2bb12bcb4235ba",
+      "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_530_S5.tsv",
+      "stdout": "TARGET_5_530\tS5\tpartial\t12096000/1451520000\tweighted=840\tprofiles=21\tmismatch=unknown\telapsed=0.530989\tmaxrss=2080768\n",
+      "stderr": ""
+    },
+    {
+      "id": "5_531",
+      "status": "target_profile_2",
+      "input_sha256": "5b6ccc0e1547855860fe98c1314915923be3b2c832d2592793201e46c83d9dcf",
+      "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_531_S5.tsv",
+      "stdout": "TARGET_5_531\tS5\tpartial\t12096000/1451520000\tweighted=840\tprofiles=21\tmismatch=unknown\telapsed=0.396333\tmaxrss=2080768\n",
+      "stderr": ""
+    },
+    {
+      "id": "5_532",
+      "status": "target_profile_2",
+      "input_sha256": "f49eadc233f0a482c1b68bd90d59f0c20c7f6cea59f188521772c11707747ea1",
+      "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_532_S5.tsv",
+      "stdout": "TARGET_5_532\tS5\tpartial\t12096000/1451520000\tweighted=840\tprofiles=21\tmismatch=unknown\telapsed=0.298469\tmaxrss=2097152\n",
+      "stderr": ""
+    },
+    {
+      "id": "5_533",
+      "status": "target_profile_complete",
+      "checks": {
+        "zero_restricts_to_exact_target": true,
+        "sign_prefix_matches_target": true,
+        "outer_boundary_equals_exact_target_exterior": true,
+        "genus_zero": true,
+        "face_count_matches_builder": true,
+        "independent_original_relators_match_serialized": true
+      },
+      "target_input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_533.txt",
+      "target_input_sha256": "adc7e04b04dec54e0217faed6c894eadd594b743c4c1518df0ea0338a6c5a2d7",
+      "target_profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_533_S5.tsv",
+      "target_profile_sha256": "0b6753d6bfb651baecce1026e0f2c1c37212dc1b455d797a49668137a7eddd6d",
+      "target_profile_summary": "TARGET_5_533\tS5\tcomplete\t12096000/12096000\tweighted=1958400\tprofiles=2635\tmismatch=337\telapsed=0.967967\tmaxrss=2408448",
+      "source_profile_path": null,
+      "source_profile_sha256": null,
+      "profile_transform_mismatch_keys": null,
+      "profile_transform_matches": null,
+      "command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_533.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_533_S5.tsv",
+        "60",
+        "12096000"
+      ],
+      "extraction": {
+        "status": "unique_embedding",
+        "lane_orders": 8,
+        "embedding_faces": 21,
+        "merged_outer_boundary": [
+          3
+        ],
+        "edge_words": {
+          "zero": [
+            -1,
+            2,
+            15,
+            -14,
+            -8,
+            9,
+            3,
+            13,
+            -12,
+            -10,
+            11,
+            -3,
+            -2,
+            4,
+            -5,
+            1,
+            7,
+            -6,
+            -16,
+            17,
+            -4,
+            5
+          ],
+          "plus_tail": [
+            6,
+            8,
+            10
+          ],
+          "plus_head": [
+            12,
+            14,
+            16
+          ],
+          "minus_tail": [
+            -7,
+            -9,
+            -11
+          ],
+          "minus_head": [
+            -13,
+            -15,
+            -17
+          ]
+        },
+        "crossing_signs": "-----+--+-++-+--+"
+      }
+    },
+    {
+      "id": "5_534",
+      "status": "target_profile_complete",
+      "checks": {
+        "zero_restricts_to_exact_target": true,
+        "sign_prefix_matches_target": true,
+        "outer_boundary_equals_exact_target_exterior": true,
+        "genus_zero": true,
+        "face_count_matches_builder": true,
+        "independent_original_relators_match_serialized": true
+      },
+      "target_input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_534.txt",
+      "target_input_sha256": "eb22ca84359ecb536705795172727171090eddcdac906bab9aa997f1e08938ed",
+      "target_profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_534_S5.tsv",
+      "target_profile_sha256": "0577002d3b772b13e62d39acf1ad2d54a5e2dc6ae0ace570da69cc7aebe53d5a",
+      "target_profile_summary": "TARGET_5_534\tS5\tcomplete\t12096000/12096000\tweighted=1958400\tprofiles=2630\tmismatch=368\telapsed=1.05688\tmaxrss=2375680",
+      "source_profile_path": null,
+      "source_profile_sha256": null,
+      "profile_transform_mismatch_keys": null,
+      "profile_transform_matches": null,
+      "command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_534.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_534_S5.tsv",
+        "60",
+        "12096000"
+      ],
+      "extraction": {
+        "status": "unique_embedding",
+        "lane_orders": 8,
+        "embedding_faces": 21,
+        "merged_outer_boundary": [
+          3
+        ],
+        "edge_words": {
+          "zero": [
+            -1,
+            2,
+            -14,
+            15,
+            9,
+            -8,
+            3,
+            -12,
+            13,
+            11,
+            -10,
+            -3,
+            -2,
+            4,
+            -5,
+            -16,
+            17,
+            7,
+            -6,
+            1,
+            -4,
+            5
+          ],
+          "plus_tail": [
+            6,
+            8,
+            10
+          ],
+          "plus_head": [
+            12,
+            14,
+            16
+          ],
+          "minus_tail": [
+            -7,
+            -9,
+            -11
+          ],
+          "minus_head": [
+            -13,
+            -15,
+            -17
+          ]
+        },
+        "crossing_signs": "-++--+-+-+--+-+-+"
+      }
+    },
+    {
+      "id": "5_542",
+      "status": "target_profile_complete",
+      "checks": {
+        "zero_restricts_to_exact_target": true,
+        "sign_prefix_matches_target": true,
+        "outer_boundary_equals_exact_target_exterior": true,
+        "genus_zero": true,
+        "face_count_matches_builder": true,
+        "independent_original_relators_match_serialized": true
+      },
+      "target_input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_542.txt",
+      "target_input_sha256": "3194b318180ea2b7f0cee905758a3c7d1a2d5595b45cf75b9eea0a4e76b60880",
+      "target_profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_542_S5.tsv",
+      "target_profile_sha256": "4a8b9fbe50a1277c735a017ff45354c3885e90b82564c27b91015f02f9be0aeb",
+      "target_profile_summary": "TARGET_5_542\tS5\tcomplete\t12096000/12096000\tweighted=2073600\tprofiles=2702\tmismatch=200\telapsed=0.924904\tmaxrss=2359296",
+      "source_profile_path": null,
+      "source_profile_sha256": null,
+      "profile_transform_mismatch_keys": null,
+      "profile_transform_matches": null,
+      "command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_542.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_542_S5.tsv",
+        "60",
+        "12096000"
+      ],
+      "extraction": {
+        "status": "unique_embedding",
+        "lane_orders": 4,
+        "embedding_faces": 17,
+        "merged_outer_boundary": [
+          3
+        ],
+        "edge_words": {
+          "zero": [
+            -1,
+            2,
+            -3,
+            -8,
+            9,
+            11,
+            -10,
+            3,
+            -4,
+            1,
+            -5,
+            -12,
+            13,
+            7,
+            -6,
+            4,
+            -2,
+            5
+          ],
+          "plus_tail": [
+            6,
+            8
+          ],
+          "plus_head": [
+            10,
+            12
+          ],
+          "minus_tail": [
+            -7,
+            -9
+          ],
+          "minus_head": [
+            -11,
+            -13
+          ]
+        },
+        "crossing_signs": "-+++-+--++--+"
+      }
+    },
+    {
+      "id": "5_562",
+      "status": "target_profile_2",
+      "input_sha256": "e95b5a595843c64ab49dc853af3326650af6197069322cf368d799a8e7e808d5",
+      "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_562_S5.tsv",
+      "stdout": "TARGET_5_562\tS5\tpartial\t12096000/1451520000\tweighted=840\tprofiles=21\tmismatch=unknown\telapsed=0.307665\tmaxrss=2064384\n",
+      "stderr": ""
+    },
+    {
+      "id": "5_564",
+      "status": "target_profile_complete",
+      "checks": {
+        "zero_restricts_to_exact_target": true,
+        "sign_prefix_matches_target": true,
+        "outer_boundary_equals_exact_target_exterior": true,
+        "genus_zero": true,
+        "face_count_matches_builder": true,
+        "independent_original_relators_match_serialized": true
+      },
+      "target_input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_564.txt",
+      "target_input_sha256": "19f3cb84654418e8bb9a1452bdbdf9772fe1c0bb04bdfd6b5de35eedd4eceeee",
+      "target_profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_564_S5.tsv",
+      "target_profile_sha256": "7a6e62392222d73fb632b1985c2a1beb6dff09bd55a7223175b7a0e89c963f48",
+      "target_profile_summary": "TARGET_5_564\tS5\tcomplete\t12096000/12096000\tweighted=2448000\tprofiles=2807\tmismatch=301\telapsed=0.280907\tmaxrss=2359296",
+      "source_profile_path": null,
+      "source_profile_sha256": null,
+      "profile_transform_mismatch_keys": null,
+      "profile_transform_matches": null,
+      "command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_564.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_564_S5.tsv",
+        "60",
+        "12096000"
+      ],
+      "extraction": {
+        "status": "unique_embedding",
+        "lane_orders": 2,
+        "embedding_faces": 13,
+        "merged_outer_boundary": [
+          2,
+          4,
+          8
+        ],
+        "edge_words": {
+          "zero": [
+            -1,
+            2,
+            -6,
+            7,
+            9,
+            -8,
+            -3,
+            4,
+            -2,
+            1,
+            -5,
+            3,
+            -4,
+            5
+          ],
+          "plus_tail": [
+            6
+          ],
+          "plus_head": [
+            8
+          ],
+          "minus_tail": [
+            -7
+          ],
+          "minus_head": [
+            -9
+          ]
+        },
+        "crossing_signs": "------++-"
+      }
+    },
+    {
+      "id": "5_594",
+      "status": "target_profile_complete",
+      "checks": {
+        "zero_restricts_to_exact_target": true,
+        "sign_prefix_matches_target": true,
+        "outer_boundary_equals_exact_target_exterior": true,
+        "genus_zero": true,
+        "face_count_matches_builder": true,
+        "independent_original_relators_match_serialized": true
+      },
+      "target_input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_594.txt",
+      "target_input_sha256": "93faecf83358d29ce2eab99cc04cb54b27188d1f77a689709513ff6cf645613e",
+      "target_profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_594_S5.tsv",
+      "target_profile_sha256": "5b30d64fd347ea45e0f5a283d8d7a795bb1ad7d724970ef279ebf52108f8d7f2",
+      "target_profile_summary": "TARGET_5_594\tS5\tcomplete\t12096000/12096000\tweighted=2448000\tprofiles=2825\tmismatch=309\telapsed=0.522882\tmaxrss=2342912",
+      "source_profile_path": null,
+      "source_profile_sha256": null,
+      "profile_transform_mismatch_keys": null,
+      "profile_transform_matches": null,
+      "command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_594.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_594_S5.tsv",
+        "60",
+        "12096000"
+      ],
+      "extraction": {
+        "status": "unique_embedding",
+        "lane_orders": 2,
+        "embedding_faces": 13,
+        "merged_outer_boundary": [
+          2,
+          4,
+          8
+        ],
+        "edge_words": {
+          "zero": [
+            1,
+            -2,
+            -6,
+            7,
+            9,
+            -8,
+            -3,
+            4,
+            2,
+            -1,
+            -5,
+            3,
+            -4,
+            5
+          ],
+          "plus_tail": [
+            6
+          ],
+          "plus_head": [
+            8
+          ],
+          "minus_tail": [
+            -7
+          ],
+          "minus_head": [
+            -9
+          ]
+        },
+        "crossing_signs": "++----++-"
+      }
+    },
+    {
+      "id": "5_633",
+      "status": "target_profile_2",
+      "input_sha256": "ea7a6cffb96f068f191cf47fb5f17a45b9997c1bbeb665a1bb5fa60286431eb0",
+      "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_633_S5.tsv",
+      "stdout": "TARGET_5_633\tS5\tpartial\t12096000/1451520000\tweighted=840\tprofiles=21\tmismatch=unknown\telapsed=0.156805\tmaxrss=2080768\n",
+      "stderr": ""
+    },
+    {
+      "id": "5_634",
+      "status": "target_profile_2",
+      "input_sha256": "8bc2575bfb42874f8518cbd71338a892c8567408165551af4b64774ced5a5f9c",
+      "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_634_S5.tsv",
+      "stdout": "TARGET_5_634\tS5\tpartial\t12096000/1451520000\tweighted=840\tprofiles=21\tmismatch=unknown\telapsed=0.249156\tmaxrss=2064384\n",
+      "stderr": ""
+    },
+    {
+      "id": "5_635",
+      "status": "target_profile_2",
+      "input_sha256": "8ffbbe782d168dea7120a6b8d6fa7b4c29d97b63916af08b51cba97b1bd48b35",
+      "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_635_S5.tsv",
+      "stdout": "TARGET_5_635\tS5\tpartial\t12096000/1451520000\tweighted=840\tprofiles=21\tmismatch=unknown\telapsed=0.247457\tmaxrss=2080768\n",
+      "stderr": ""
+    },
+    {
+      "id": "5_655",
+      "status": "target_profile_2",
+      "input_sha256": "7bd0fec3af66207cd1de8209083bb38e92b9d413067584278b349773cbd08712",
+      "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_655_S5.tsv",
+      "stdout": "TARGET_5_655\tS5\tpartial\t12096000/1451520000\tweighted=840\tprofiles=21\tmismatch=unknown\telapsed=1.11203\tmaxrss=2080768\n",
+      "stderr": ""
+    },
+    {
+      "id": "5_656",
+      "status": "target_profile_complete",
+      "checks": {
+        "zero_restricts_to_exact_target": true,
+        "sign_prefix_matches_target": true,
+        "outer_boundary_equals_exact_target_exterior": true,
+        "genus_zero": true,
+        "face_count_matches_builder": true,
+        "independent_original_relators_match_serialized": true
+      },
+      "target_input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_656.txt",
+      "target_input_sha256": "4c20a86b1c06fe4a96bc2ef5b8bc1fd2d47ae90659fb88cf79c3d9a9ebfb16d8",
+      "target_profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_656_S5.tsv",
+      "target_profile_sha256": "b8244177cd37c41cfc1fe9a30401907c948664a9aa0d952fe4c0367990765b13",
+      "target_profile_summary": "TARGET_5_656\tS5\tcomplete\t12096000/12096000\tweighted=2188800\tprofiles=2754\tmismatch=72\telapsed=1.33799\tmaxrss=2392064",
+      "source_profile_path": null,
+      "source_profile_sha256": null,
+      "profile_transform_mismatch_keys": null,
+      "profile_transform_matches": null,
+      "command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_656.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_656_S5.tsv",
+        "60",
+        "12096000"
+      ],
+      "extraction": {
+        "status": "unique_embedding",
+        "lane_orders": 4,
+        "embedding_faces": 17,
+        "merged_outer_boundary": [
+          7
+        ],
+        "edge_words": {
+          "zero": [
+            -1,
+            2,
+            -3,
+            4,
+            -6,
+            7,
+            13,
+            -12,
+            -2,
+            3,
+            -5,
+            -8,
+            9,
+            11,
+            -10,
+            5,
+            -4,
+            1
+          ],
+          "plus_tail": [
+            6,
+            8
+          ],
+          "plus_head": [
+            10,
+            12
+          ],
+          "minus_tail": [
+            -7,
+            -9
+          ],
+          "minus_head": [
+            -11,
+            -13
+          ]
+        },
+        "crossing_signs": "----+-+-++-+-"
+      }
+    },
+    {
+      "id": "5_657",
+      "status": "target_profile_complete",
+      "checks": {
+        "zero_restricts_to_exact_target": true,
+        "sign_prefix_matches_target": true,
+        "outer_boundary_equals_exact_target_exterior": true,
+        "genus_zero": true,
+        "face_count_matches_builder": true,
+        "independent_original_relators_match_serialized": true
+      },
+      "target_input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_657.txt",
+      "target_input_sha256": "6a2994cf5521d99738752c01d2a70a1696cdc82b228d0803e0c5a04295a18fe6",
+      "target_profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_657_S5.tsv",
+      "target_profile_sha256": "93e378e0154bddd65da396bb6c2d206ee8290d7deec9ffa18f911229bf17ca1d",
+      "target_profile_summary": "TARGET_5_657\tS5\tcomplete\t12096000/12096000\tweighted=2188800\tprofiles=2772\tmismatch=92\telapsed=0.949725\tmaxrss=2359296",
+      "source_profile_path": null,
+      "source_profile_sha256": null,
+      "profile_transform_mismatch_keys": null,
+      "profile_transform_matches": null,
+      "command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_657.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_657_S5.tsv",
+        "60",
+        "12096000"
+      ],
+      "extraction": {
+        "status": "unique_embedding",
+        "lane_orders": 8,
+        "embedding_faces": 21,
+        "merged_outer_boundary": [
+          7
+        ],
+        "edge_words": {
+          "zero": [
+            -1,
+            -16,
+            17,
+            7,
+            -6,
+            2,
+            -3,
+            4,
+            -14,
+            15,
+            9,
+            -8,
+            -2,
+            3,
+            -5,
+            -12,
+            13,
+            11,
+            -10,
+            5,
+            -4,
+            1
+          ],
+          "plus_tail": [
+            6,
+            8,
+            10
+          ],
+          "plus_head": [
+            12,
+            14,
+            16
+          ],
+          "minus_tail": [
+            -7,
+            -9,
+            -11
+          ],
+          "minus_head": [
+            -13,
+            -15,
+            -17
+          ]
+        },
+        "crossing_signs": "-+++-+-+-+--+-+-+"
+      }
+    },
+    {
+      "id": "5_658",
+      "status": "target_profile_2",
+      "input_sha256": "0ac473aaef98751a7049fa3689ed10b4daef4f9f64b114a755a37af44e62dd43",
+      "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_658_S5.tsv",
+      "stdout": "TARGET_5_658\tS5\tpartial\t12096000/1451520000\tweighted=840\tprofiles=21\tmismatch=unknown\telapsed=0.578323\tmaxrss=2080768\n",
+      "stderr": ""
+    },
+    {
+      "id": "5_662",
+      "status": "target_profile_complete",
+      "checks": {
+        "zero_restricts_to_exact_target": true,
+        "sign_prefix_matches_target": true,
+        "outer_boundary_equals_exact_target_exterior": true,
+        "genus_zero": true,
+        "face_count_matches_builder": true,
+        "independent_original_relators_match_serialized": true
+      },
+      "target_input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_662.txt",
+      "target_input_sha256": "31a9bbe19db756a68aecc19e3fa83933bd92805a529473a73128afffae687901",
+      "target_profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_662_S5.tsv",
+      "target_profile_sha256": "2164cd986fa1de4fbb6c4954d7a81c72094915ddc34683dd058ec46f4f3515d6",
+      "target_profile_summary": "TARGET_5_662\tS5\tcomplete\t12096000/12096000\tweighted=2448000\tprofiles=2696\tmismatch=356\telapsed=0.57208\tmaxrss=2375680",
+      "source_profile_path": null,
+      "source_profile_sha256": null,
+      "profile_transform_mismatch_keys": null,
+      "profile_transform_matches": null,
+      "command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_662.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_662_S5.tsv",
+        "60",
+        "12096000"
+      ],
+      "extraction": {
+        "status": "unique_embedding",
+        "lane_orders": 8,
+        "embedding_faces": 21,
+        "merged_outer_boundary": [
+          7
+        ],
+        "edge_words": {
+          "zero": [
+            -1,
+            2,
+            3,
+            -16,
+            17,
+            7,
+            -6,
+            1,
+            -4,
+            -3,
+            -14,
+            15,
+            9,
+            -8,
+            -5,
+            -12,
+            13,
+            11,
+            -10,
+            5,
+            -2,
+            4
+          ],
+          "plus_tail": [
+            6,
+            8,
+            10
+          ],
+          "plus_head": [
+            12,
+            14,
+            16
+          ],
+          "minus_tail": [
+            -7,
+            -9,
+            -11
+          ],
+          "minus_head": [
+            -13,
+            -15,
+            -17
+          ]
+        },
+        "crossing_signs": "-+---+-+-+--+-+-+"
+      }
+    },
+    {
+      "id": "5_791",
+      "status": "target_profile_complete",
+      "checks": {
+        "zero_restricts_to_exact_target": true,
+        "sign_prefix_matches_target": true,
+        "outer_boundary_equals_exact_target_exterior": true,
+        "genus_zero": true,
+        "face_count_matches_builder": true,
+        "independent_original_relators_match_serialized": true
+      },
+      "target_input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_791.txt",
+      "target_input_sha256": "4366eb19d12ba7d15e3a9d0fcbfd8a659243fa1ff7776bbbddb2dc2ae6c0ee40",
+      "target_profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_791_S5.tsv",
+      "target_profile_sha256": "608d6b9c69aa2981db0e7a05cf0f38432783a14ffc24440ca668c705fe076ac2",
+      "target_profile_summary": "TARGET_5_791\tS5\tcomplete\t12096000/12096000\tweighted=2448000\tprofiles=2806\tmismatch=320\telapsed=0.461847\tmaxrss=2359296",
+      "source_profile_path": null,
+      "source_profile_sha256": null,
+      "profile_transform_mismatch_keys": null,
+      "profile_transform_matches": null,
+      "command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_791.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_791_S5.tsv",
+        "60",
+        "12096000"
+      ],
+      "extraction": {
+        "status": "unique_embedding",
+        "lane_orders": 2,
+        "embedding_faces": 13,
+        "merged_outer_boundary": [
+          3,
+          8
+        ],
+        "edge_words": {
+          "zero": [
+            -1,
+            2,
+            -3,
+            4,
+            -5,
+            1,
+            -2,
+            3,
+            7,
+            -6,
+            -8,
+            9,
+            -4,
+            5
+          ],
+          "plus_tail": [
+            6
+          ],
+          "plus_head": [
+            8
+          ],
+          "minus_tail": [
+            -7
+          ],
+          "minus_head": [
+            -9
+          ]
+        },
+        "crossing_signs": "-----+--+"
+      }
+    },
+    {
+      "id": "5_854",
+      "status": "target_profile_complete",
+      "checks": {
+        "zero_restricts_to_exact_target": true,
+        "sign_prefix_matches_target": true,
+        "outer_boundary_equals_exact_target_exterior": true,
+        "genus_zero": true,
+        "face_count_matches_builder": true,
+        "independent_original_relators_match_serialized": true
+      },
+      "target_input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_854.txt",
+      "target_input_sha256": "6a58be86c28f7b635c6f17bd068d1266f78a9a47135422437375c658e0d67e48",
+      "target_profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_854_S5.tsv",
+      "target_profile_sha256": "57d2afbea0898151ebd6904746544a05c63ae4368cb7dcc419795ac604d3c964",
+      "target_profile_summary": "TARGET_5_854\tS5\tcomplete\t12096000/12096000\tweighted=2188800\tprofiles=2732\tmismatch=192\telapsed=1.17636\tmaxrss=2424832",
+      "source_profile_path": null,
+      "source_profile_sha256": null,
+      "profile_transform_mismatch_keys": null,
+      "profile_transform_matches": null,
+      "command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_854.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_854_S5.tsv",
+        "60",
+        "12096000"
+      ],
+      "extraction": {
+        "status": "unique_embedding",
+        "lane_orders": 4,
+        "embedding_faces": 17,
+        "merged_outer_boundary": [
+          5
+        ],
+        "edge_words": {
+          "zero": [
+            -1,
+            2,
+            7,
+            -6,
+            -12,
+            13,
+            -3,
+            4,
+            -5,
+            9,
+            -8,
+            -10,
+            11,
+            5,
+            -2,
+            1,
+            -4,
+            3
+          ],
+          "plus_tail": [
+            6,
+            8
+          ],
+          "plus_head": [
+            10,
+            12
+          ],
+          "minus_tail": [
+            -7,
+            -9
+          ],
+          "minus_head": [
+            -11,
+            -13
+          ]
+        },
+        "crossing_signs": "++---+-+--+-+"
+      }
+    },
+    {
+      "id": "5_915",
+      "status": "target_profile_complete",
+      "checks": {
+        "zero_restricts_to_exact_target": true,
+        "sign_prefix_matches_target": true,
+        "outer_boundary_equals_exact_target_exterior": true,
+        "genus_zero": true,
+        "face_count_matches_builder": true,
+        "independent_original_relators_match_serialized": true
+      },
+      "target_input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_915.txt",
+      "target_input_sha256": "734b7355d5b75e5a6f952e7fd27c3c2ca26d15149845372e5cba9c26f6fe9ae5",
+      "target_profile_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_915_S5.tsv",
+      "target_profile_sha256": "ab47c833ac311698193c72c3ddb49ab3c50de11de910dc32061b127add37b00e",
+      "target_profile_summary": "TARGET_5_915\tS5\tcomplete\t12096000/12096000\tweighted=2448000\tprofiles=2726\tmismatch=416\telapsed=0.659136\tmaxrss=2359296",
+      "source_profile_path": null,
+      "source_profile_sha256": null,
+      "profile_transform_mismatch_keys": null,
+      "profile_transform_matches": null,
+      "command": [
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/symmetric_group_profile",
+        "5",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/s5/inputs/TARGET_5_915.txt",
+        "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_915_S5.tsv",
+        "60",
+        "12096000"
+      ],
+      "extraction": {
+        "status": "unique_embedding",
+        "lane_orders": 8,
+        "embedding_faces": 21,
+        "merged_outer_boundary": [
+          3
+        ],
+        "edge_words": {
+          "zero": [
+            1,
+            -2,
+            15,
+            -14,
+            -8,
+            9,
+            -3,
+            13,
+            -12,
+            -10,
+            11,
+            3,
+            2,
+            4,
+            -5,
+            -1,
+            7,
+            -6,
+            -16,
+            17,
+            -4,
+            5
+          ],
+          "plus_tail": [
+            6,
+            8,
+            10
+          ],
+          "plus_head": [
+            12,
+            14,
+            16
+          ],
+          "minus_tail": [
+            -7,
+            -9,
+            -11
+          ],
+          "minus_head": [
+            -13,
+            -15,
+            -17
+          ]
+        },
+        "crossing_signs": "+++--+--+-++-+--+"
+      }
+    },
+    {
+      "id": "5_930",
+      "status": "target_profile_2",
+      "input_sha256": "21604e1488e3a6c7d14a452eb584d1d2dfdff1115d2a8d84e45e0599ca55e1c2",
+      "output_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/root_checks/target_profiles/TARGET_5_930_S5.tsv",
+      "stdout": "TARGET_5_930\tS5\tpartial\t12096000/1451520000\tweighted=840\tprofiles=21\tmismatch=unknown\telapsed=0.277893\tmaxrss=2064384\n",
+      "stderr": ""
+    }
+  ]
+}

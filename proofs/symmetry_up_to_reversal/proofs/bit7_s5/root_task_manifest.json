@@ -1,0 +1,17 @@
+{
+  "scope": "Track original planar exterior through spherical K-to-revrot(K) certificates; then bounded S5 labeled H-graph screen on remaining cases. No manuscript/catalog edits.",
+  "input36_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/saved_representatives_remaining36/root_input_verification.json",
+  "input36_sha256": "dbd328f95fe6078ff667620137b3ffee3f8d10f266f4d906a281beb667aa0873",
+  "manuscript_baseline": {
+    "knotoid_class.tex": "6c91d8f457269ce3b2289bc6e6357c59686c444b446f64f8ca301aaee762aba0",
+    "knotoid_class.pdf": "8108b1b4f56189500d0444f6aebcd2e396e589753d653a66b464c2c1c8c1f12c",
+    "proofs_calculations.tex": "335b3a308f63900bbd3e08e9ac7cb4adefde7c30821110fcc415d939dff6ceb2"
+  },
+  "catalogue": "/Users/dimos/Documents/GitHub/knotoid_classification_code/output/manuscript_integration_20261002/figures/plane/primes_5_crossings_plane.txt",
+  "catalogue_sha256": "4b71a6985dced62aec558ef7bc37c172c080e950fc86baaed8347683d33ad823",
+  "limits": {
+    "sphere_path_completion_max_states_per_case": 50000,
+    "sphere_path_completion_crossing_cap": "n+2",
+    "s5_limits": "pending preflight; streaming, at most two workers, at most 1GiB per process"
+  }
+}

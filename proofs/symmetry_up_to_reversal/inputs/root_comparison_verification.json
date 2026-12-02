@@ -1,0 +1,77 @@
+{
+  "rows": 1293,
+  "independent_boolean_aggregation_checked": true,
+  "comparison": {
+    "planar": {
+      "records": 1137,
+      "old_rotation_only": 220,
+      "confirmed_rotation_only": 219,
+      "confirmed_achiral_only": 5,
+      "confirmed_strongly_achiral": 1,
+      "old_positive_not_verified": [
+        "5_99"
+      ],
+      "confirmed_additions": [],
+      "undecided_rotation": [
+        "4_80",
+        "4_86",
+        "4_87",
+        "5_99",
+        "5_218",
+        "5_219",
+        "5_230",
+        "5_269",
+        "5_279",
+        "5_280",
+        "5_412",
+        "5_487",
+        "5_488",
+        "5_505",
+        "5_506",
+        "5_529",
+        "5_530",
+        "5_531",
+        "5_532",
+        "5_533",
+        "5_534",
+        "5_542",
+        "5_562",
+        "5_564",
+        "5_594",
+        "5_633",
+        "5_634",
+        "5_635",
+        "5_655",
+        "5_656",
+        "5_657",
+        "5_658",
+        "5_662",
+        "5_791",
+        "5_854",
+        "5_915",
+        "5_930"
+      ],
+      "mirror_and_strongly_achiral_sets_match_old": true
+    },
+    "spherical": {
+      "records": 156,
+      "old_rotation_only": 13,
+      "confirmed_rotation_only": 13,
+      "confirmed_achiral_only": 3,
+      "confirmed_strongly_achiral": 2,
+      "old_positive_not_verified": [],
+      "confirmed_additions": [],
+      "undecided_rotation": [],
+      "mirror_and_strongly_achiral_sets_match_old": true
+    }
+  },
+  "manuscript_unchanged": {
+    "knotoid_class.tex": "6c91d8f457269ce3b2289bc6e6357c59686c444b446f64f8ca301aaee762aba0",
+    "knotoid_class.pdf": "8108b1b4f56189500d0444f6aebcd2e396e589753d653a66b464c2c1c8c1f12c",
+    "proofs_calculations.tex": "335b3a308f63900bbd3e08e9ac7cb4adefde7c30821110fcc415d939dff6ceb2"
+  },
+  "input_hashes": {
+    "up_to_reversal_per_diagram.jsonl": "2b50028659d25a7b0e9fa42b8a2ae9755a3baea4a8a8ebde611a4744bba48f09",
+    "old_tables/old_tables.json": "65dbde0e3dc6b00f2516442102ef15d48efdf71ed75858232c8990e44cd47242"
+  }
+}

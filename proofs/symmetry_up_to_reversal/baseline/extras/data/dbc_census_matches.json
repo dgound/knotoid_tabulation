@@ -1,0 +1,126 @@
+{
+  "schema": "dbc-exact-census-triangulation-isomorphism-v1",
+  "snappy": "3.3.2",
+  "spherogram": "2.4.1",
+  "source_lift_inputs_sha256": "fe77c3a9f10001ae54072c58490d3f858500fd16bc2b2e48150e12fdb2a71245",
+  "method": "For each identified census candidate, test exact isomorphisms_to on original triangulations; then at most 100 independent paired copies randomized by Pachner moves and simplified, stopping at the first exact combinatorial triangulation isomorphism. Numerical identify/volume are not used as proof.",
+  "max_randomize_trials": 100,
+  "checks": [
+    {
+      "diagram": "5_15",
+      "candidate": "K10n39",
+      "source_lift": {
+        "triangulation": "unnamed link(0,0)",
+        "isosig": "kvLALPQkdcehigjhijjbvvtcccgbkv_baaB",
+        "tetrahedra": 10
+      },
+      "census_candidate": {
+        "triangulation": "K10n39(0,0)",
+        "isosig": "kvLALPQkdcehigjhijjbvvtcccgbkv_baab",
+        "tetrahedra": 10
+      },
+      "randomization_trials": 0,
+      "exact_combinatorial_match": true,
+      "seconds": 0.001,
+      "matching_pair": {
+        "source_triangulation": "unnamed link(0,0)",
+        "source_isosig": "kvLALPQkdcehigjhijjbvvtcccgbkv_baaB",
+        "source_tetrahedra": 10,
+        "census_triangulation": "K10n39(0,0)",
+        "census_isosig": "kvLALPQkdcehigjhijjbvvtcccgbkv_baab",
+        "census_tetrahedra": 10,
+        "isomorphism_count": 1,
+        "isomorphisms": [
+          "0 -> 0\n[1  0]\n[0 -1]\nExtends to link"
+        ]
+      }
+    },
+    {
+      "diagram": "5_17",
+      "candidate": "10_157",
+      "source_lift": {
+        "triangulation": "unnamed link(0,0)",
+        "isosig": "oLvvLMLQQQcbgkhjnjilnlmmlnpmowspgomppiipv_baJb",
+        "tetrahedra": 14
+      },
+      "census_candidate": {
+        "triangulation": "10_157(0,0)",
+        "isosig": "oLLvvLMQQQccekgmmnjlmjnlnliivfmaefimoieie_BbgH",
+        "tetrahedra": 14
+      },
+      "randomization_trials": 6,
+      "exact_combinatorial_match": true,
+      "seconds": 0.005,
+      "matching_pair": {
+        "source_triangulation": "unnamed link(0,0)",
+        "source_isosig": "oLLvLLPAQQccehjgllmnmjknnmiiivjaitatvhbkf_Balb",
+        "source_tetrahedra": 14,
+        "census_triangulation": "10_157(0,0)",
+        "census_isosig": "oLLvLLPAQQccehjgllmnmjknnmiiivjaitatvhbkf_Balb",
+        "census_tetrahedra": 14,
+        "isomorphism_count": 1,
+        "isomorphisms": [
+          "0 -> 0\n[1 0]\n[0 1]\nExtends to link"
+        ]
+      }
+    },
+    {
+      "diagram": "6_62",
+      "candidate": "K12n403",
+      "source_lift": {
+        "triangulation": "unnamed link(0,0)",
+        "isosig": "kLvALAQkbefiighhjjjlalinnjgeaa_bagB",
+        "tetrahedra": 10
+      },
+      "census_candidate": {
+        "triangulation": "K12n403(0,0)",
+        "isosig": "kLvALAQkbefiighhjjjlalinnjgeaa_bagB",
+        "tetrahedra": 10
+      },
+      "randomization_trials": 0,
+      "exact_combinatorial_match": true,
+      "seconds": 0.001,
+      "matching_pair": {
+        "source_triangulation": "unnamed link(0,0)",
+        "source_isosig": "kLvALAQkbefiighhjjjlalinnjgeaa_bagB",
+        "source_tetrahedra": 10,
+        "census_triangulation": "K12n403(0,0)",
+        "census_isosig": "kLvALAQkbefiighhjjjlalinnjgeaa_bagB",
+        "census_tetrahedra": 10,
+        "isomorphism_count": 1,
+        "isomorphisms": [
+          "0 -> 0\n[1 0]\n[0 1]\nExtends to link"
+        ]
+      }
+    },
+    {
+      "diagram": "6_87",
+      "candidate": "K12n837",
+      "source_lift": {
+        "triangulation": "unnamed link(0,0)",
+        "isosig": "wLvLAwvMMALMAQPkceghfimlkopqoqsrttuuvvviaaacgapcbmafaadgottamr_baCB",
+        "tetrahedra": 22
+      },
+      "census_candidate": {
+        "triangulation": "K12n837(0,0)",
+        "isosig": "wLvvLAvwzMQMMQQkcifgmqlolmpopusqvuvstvuiiccaeaaaiicgaogaaabouu_baab",
+        "tetrahedra": 22
+      },
+      "randomization_trials": 9,
+      "exact_combinatorial_match": true,
+      "seconds": 0.01,
+      "matching_pair": {
+        "source_triangulation": "unnamed link(0,0)",
+        "source_isosig": "wvLLvwMLzLPQQPQkdfhghpnqmpsrsqouuvttvtvcatggaaabtuxudgccivcmci_BaBB",
+        "source_tetrahedra": 22,
+        "census_triangulation": "K12n837(0,0)",
+        "census_isosig": "wvLLvwMLzLPQQPQkdfhghpnqmpsrsqouuvttvtvcatggaaabtuxudgccivcmci_babb",
+        "census_tetrahedra": 22,
+        "isomorphism_count": 1,
+        "isomorphisms": [
+          "0 -> 0\n[-1  0]\n[ 0 -1]\nExtends to link"
+        ]
+      }
+    }
+  ]
+}

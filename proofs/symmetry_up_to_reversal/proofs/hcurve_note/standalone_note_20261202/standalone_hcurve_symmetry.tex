@@ -1,0 +1,144 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\usepackage{booktabs,longtable,array}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{url}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\newcommand{\revrot}{\operatorname{revrot}}
+\title{An H-curve obstruction to reverse-rotation symmetry for planar knotoids}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+A finite-group invariant of the labeled spatial graph associated to a planar knotoid distinguishes each of 36 diagrams from its reverse-rotation. The invariant records, for every homomorphism of the graph-complement group to $S_5$, the cycle types of five edge meridians. The proof combines a geometric compactification argument with an exhaustive finite enumeration. 
+\end{abstract}
+
+\section{Statement and geometric model}
+
+Let $K$ be an oriented planar knotoid diagram, with its tail and head labeled. We use the standard H-curve/rail model: the central knotoid arc lies in the slab $\mathbb R^2\times[-h,h]$, and the two auxiliary lines through its endpoint vertices extend as rails in both height directions. Moltmaker and van der Veen show that planar knotoids correspond to simple H-curves and that extending the auxiliary lines gives the rail-knotoid model [1, §2.1, Definition 4 and Proposition 2]. Compactifying this model in $S^3$ gives a spatial graph with labeled tail and head trivalent vertices, one central edge, four rail half-edges, and a marked common vertex at infinity.
+
+Using the selected exterior region, routes from the tail and head to the exterior point $A$ are placed in the auxiliary branches with their successive crossings ordered monotonically in height. The resulting genus-zero graph diagrams have four auxiliary branches and no auxiliary--auxiliary crossings: the two upper branches cross only over the central edge, and the two lower branches only under it. In the planar chart with the exterior vertex $A$ in the prescribed unbounded region, the two upper routes give embedded lanes $\gamma_i:[0,1]\to\mathbb R^2$ from their respective endpoints to $A$, disjoint except at $A$; the lower routes have the same property. The 72-embedding auxiliary-crossing and exterior audits verify the routes and their recovery of the selected planar exterior.
+
+Round the lane corners and choose smooth $\tau:[0,\infty)\to[0,1)$, equal to $0$ on $[0,h]$ and tending to $1$ at infinity. Parameterize each upper lane by $q_i(z)=\gamma_i(\tau(z))$ and each lower lane by $q_i(z)=\gamma_i(\tau(|z|))$. The pair stays distinct at every finite height and lies in a common bounded planar disk. The homotopy $q_{i,s}(z)=q_i(sz)$ straightens both lane pairs simultaneously and is stationary in the slab collar. For each $z$, extend this motion to plane homeomorphisms $\phi_{s,z}$ satisfying $\phi_{0,z}=\mathrm{id}$ and $\phi_{s,z}(p_i)=q_i(sz)$, where $p_i=q_i(0)$. Integrating vector fields supported in disjoint small disks about the moving points, with the prescribed velocities at their centers, gives $\phi_{s,z}$; the supports lie in a common compact disk and vanish in the collar. Then
+\[
+F_s(p,z)=(\phi_{s,z}(p),z)
+\]
+is a proper height-preserving ambient isotopy with inverse $(p,z)\mapsto(\phi_{s,z}^{-1}(p),z)$. Uniformly bounded support and fixed height make it extend over the one-point compactification, fixing its single infinity point. Thus the routed graph is label-preserving isotopic to the standard compactified H-curve graph. In particular this argument does not treat four separate points at infinity as marked data.
+
+\section{Restricted representation counts}
+
+We use $\operatorname{revrot}=\operatorname{rev}\circ\operatorname{rot}$. Here $\operatorname{rot}$ is reflection of the projection plane in its vertical axis followed by switching every crossing, so it preserves the endpoint labels and interchanges upper and lower rails; $\operatorname{rev}$ reverses orientation and swaps tail with head. Let $\Gamma_K$ be the compactified labeled graph and $\pi_K=\pi_1(S^3\setminus\Gamma_K)$. Order its five edge meridians as $(m_0,m_t^+,m_h^+,m_t^-,m_h^-)$: the central edge, plus-tail, plus-head, minus-tail, minus-head. Write $\operatorname{ct}(g)$ for the cycle type of $g$ and let $E=\{0,t^+,h^+,t^-,h^-\}$. For $\lambda=(\lambda_e)_{e\in E}$, define
+\[
+C_K(\lambda)=\#\{\rho\in\operatorname{Hom}(\pi_K,S_5):\operatorname{ct}(\rho(m_e))=\lambda_e\text{ for every }e\in E\}.
+\]
+These are raw homomorphism counts, without quotient by conjugacy.
+
+A label-preserving graph isotopy induces a complement-group isomorphism taking each meridian to a conjugate of the corresponding meridian or its inverse. Precomposition preserves $C_K$, since inversion preserves cycle type in $S_5$. Reverse-rotation permutes coordinates by
+\[T(\lambda_0,\lambda_t^+,\lambda_h^+,\lambda_t^-,\lambda_h^-)=(\lambda_0,\lambda_h^-,\lambda_t^-,\lambda_h^+,\lambda_t^+).\]
+Thus $C_K$ is invariant under planar equivalence, and $K\simeq\operatorname{revrot}(K)$ requires $C_K(\lambda)=C_K(T\lambda)$ for every tuple $\lambda$. Equality of these counts is not a sufficient condition for equivalence.
+
+\section{A worked count condition: $4_{80}$}
+
+We write cycle types by concatenating their lengths, including fixed points; for example, $(2,2,1)$ is written $221$. The extended Gauss code and exterior choice for $4_{80}$ are
+\[\texttt{-1,2,-2,-3,4,1,3,-4}\mid\texttt{-{}-++}\mid2.\]
+Use the count condition
+\[
+\lambda_{80}=((2,2,1),(2,1,1,1),(3,1,1),(4,1),(2,2,1)).
+\]
+Its reverse-rotation image is $T\lambda_{80}=((2,2,1),(2,2,1),(4,1),(3,1,1),(2,1,1,1))$. In the reduced presentation, let $a,b,c,d$ denote the four remaining generators, and put
+\[
+p=cbc^{-1},\qquad q=dbd^{-1},\qquad u=p^{-1}ap,\qquad v=p^{-1}qp,\qquad a=pup^{-1}.
+\]
+The two reduced relators are exact inverses, so it suffices to impose
+\[
+d^{-1}ad=c^{-1}a^{-1}q p q^{-1}a c.
+\]
+The five meridian classes $(m_0,m_t^+,m_h^+,m_t^-,m_h^-)$ are represented, for cycle-type purposes, by
+\[
+(u,\ c,\ d,\ u^{-1}c^{-1},\ v^{-1}d^{-1}).
+\]
+For $\lambda_{80}$, the pair conditions are $\operatorname{ct}(u)=221$, $\operatorname{ct}(c)=2111$, and $\operatorname{ct}(u^{-1}c^{-1})=41$. They give 60 ordered pairs $(u,c)$, one orbit under simultaneous conjugation; a representative is $u=(12)(34)$, $c=(13)$. The relators give $a$ conjugate to $p$, while $u$ is conjugate to $a$ and $p$ to $b$; hence $b$ is a double transposition. For this representative, test the 15 double transpositions $b$ and 20 choices of $d$ of type $(3,1,1)$ against the relator and the remaining types. The four solutions are
+\[\begin{aligned}
+(b,d)&=((24)(35),(354)),\ ((25)(34),(234)),\\
+&\quad ((12)(45),(124)),\ ((15)(24),(152)).
+\end{aligned}\]
+The 60 pairs arise from 15 choices of $u$ and four compatible $c$ per choice. Thus $C_{4_{80}}(\lambda_{80})=4\cdot60=240$.
+
+For $T\lambda_{80}$, the pair conditions are $\operatorname{ct}(u)=221$, $\operatorname{ct}(c)=221$, and $\operatorname{ct}(u^{-1}c^{-1})=311$. They again give 60 ordered pairs in one orbit under simultaneous conjugation; take representatives $u=(12)(45)$ and $c=(23)(45)$. Again $b$ is a double transposition by the same conjugacy relations; testing the 15 double transpositions $b$ and 30 choices of $d$ of type $(4,1)$ against the relator and the remaining types gives six solutions:
+\[\begin{aligned}
+(b,d)&=((12)(34),(1245)),\ ((12)(35),(1254)),\\
+&((13)(45),(1324)),\ ((13)(45),(1325)),\\
+&((14)(23),(1453)),\ ((15)(23),(1543)).
+\end{aligned}\]
+The same 15-by-four count gives 60 pairs. Hence $C_{4_{80}}(T\lambda_{80})=6\cdot60=360$. The unequal counts rule out equivalence. This enumeration is an exact finite check: the candidate sets have sizes $300$ and $450$, respectively, and the full reconstruction and inverse-relator checks are recorded separately.
+
+The cycle notation uses right-to-left composition. The full original relator and elimination records are in the separate verification artifacts listed in the README.
+
+
+\section{Finite enumeration and results}
+
+For each diagram, the input is its extended Gauss code with the planar exterior choice. The standard Wirtinger construction gives a complement-group presentation. Generator elimination reduces the presentations to four remaining generators and two relators. To enumerate homomorphisms to $S_5$, conjugate the first remaining-generator image into one representative of each of the seven conjugacy classes, enumerate the remaining images, test the reduced relators, reconstruct the five edge meridians, and weight by the conjugacy-class size. Each accepted homomorphism is classified by the five edge-meridian cycle types. The reverse-rotation target is separately extracted and enumerated; an independent audit checks the coordinate permutation $T$ against the actual target presentation.
+
+For each case, all 12,096,000 normalized assignments were examined, and the reduced relators and reconstructed original relators were checked. Independent alternate-generator normalizations agree. The full five-edge count functions differ for all 36 cases. The worked $4_{80}$ coordinate and grouped count differences below separate the cases.
+
+For the 35 remaining cases, the following four prescribed cycle-type tuples give separating conditions.
+\[
+\begin{array}{c|c}
+\text{Condition}&(m_0,m_t^+,m_h^+,m_t^-,m_h^-)\\\hline
+\lambda_1&(41,5,221,41,2111)\\
+\lambda_2&(221,2111,311,41,221)\\
+\lambda_3&(5,311,32,311,32)\\
+\lambda_4&(41,2111,5,221,2111)
+\end{array}
+\]
+Assign each diagram to the first of $\lambda_1,\lambda_2,\lambda_3,\lambda_4$ for which the count difference
+\[\Delta_K=C_K(\lambda_i)-C_{\operatorname{revrot}(K)}(\lambda_i)\]
+is nonzero. The disjoint groups are:
+
+{\small
+\begin{longtable}{@{}c r p{0.70\linewidth}@{}}
+\caption{Cycle-type count differences for the 35 diagrams other than $4_{80}$.}\label{tab:cases}\\
+\toprule Condition & $\Delta_K$ & Cases \\
+\midrule
+\endhead
+$\lambda_1$ & $-360$ & $5_{915}$ \\
+$\lambda_1$ & $-240$ & $5_{487}, 5_{594}, 5_{791}$ \\
+$\lambda_1$ & $-120$ & $5_{218}, 5_{269}, 5_{279}, 5_{412}, 5_{658}$ \\
+$\lambda_1$ & $120$ & $4_{86}, 5_{230}, 5_{505}, 5_{533}, 5_{542}, 5_{562}, 5_{634}, 5_{635}, 5_{655}, 5_{662}, 5_{854}, 5_{930}$ \\
+$\lambda_1$ & $240$ & $5_{488}, 5_{633}$ \\
+$\lambda_2$ & $-120$ & $5_{219}, 4_{87}, 5_{534}$ \\
+$\lambda_2$ & $120$ & $5_{280}, 5_{656}, 5_{657}$ \\
+$\lambda_3$ & $-240$ & $5_{506}$ \\
+$\lambda_3$ & $120$ & $5_{530}, 5_{531}$ \\
+$\lambda_3$ & $240$ & $5_{529}, 5_{532}$ \\
+$\lambda_4$ & $-120$ & $5_{564}$ \\
+\bottomrule
+\end{longtable}}
+
+\begin{theorem}
+The diagram $4_{80}$ and the 35 diagrams in Table~\ref{tab:cases} are not equivalent to their reverse-rotations.
+\end{theorem}
+
+\begin{proof}
+The route construction gives the standard compactified H-curve graph, and the five-edge cycle-type counts are invariant under labeled graph isotopy. Reverse-rotation acts by $T$. The worked $4_{80}$ calculation and Table~\ref{tab:cases} show a nonzero count difference in every case.
+\end{proof}
+
+\paragraph{Rotation.} The rotation-only exclusions for these diagrams are in the accompanying verification material. Together with the theorem they give non-rotatability up to reversal; rotation-only proofs are not repeated here.
+
+\section*{Reproducibility and scope}
+
+The computation is computer-assisted. Complete count tables, elimination traces, per-case records, and geometric audits are retained in the verification artifacts listed in the README.
+
+\begin{thebibliography}{9}
+\bibitem{MV23} W. Moltmaker and R. van der Veen, \emph{New Quantum Invariants of Planar Knotoids}, Communications in Mathematical Physics \textbf{402} (2023), 695--722. \url{https://doi.org/10.1007/s00220-023-04738-1}.
+\end{thebibliography}
+\end{document}

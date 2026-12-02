@@ -1,0 +1,79 @@
+{
+  "result": "independent_python_replay_verified",
+  "saved_route": "original path is K (planar 5_99) -> D in 59 moves, as recorded in the checkpoint TSV.",
+  "independent_replay": "Converted only the workspace copy to the existing gauss-move-trace-v1 schema with the 59 moves reversed; the existing independent planar rotation-system verifier replayed D -> K successfully, checking each move and exterior face transport. Because R1/R2/R3 moves are reversible and additions are checked via inverse removals, this validates the reverse of the saved route.",
+  "verifier_result": {
+    "status": "complete",
+    "counts": {
+      "verified": 1,
+      "failed": 0,
+      "inconclusive": 0
+    },
+    "steps": 59,
+    "input_crossings": 6,
+    "terminal_crossings": 5,
+    "target_transform": "identity"
+  },
+  "terminal_D": {
+    "visits": [
+      -1,
+      -2,
+      -3,
+      4,
+      -5,
+      -6,
+      2,
+      5,
+      -4,
+      3,
+      6,
+      1
+    ],
+    "signs": "--+++-",
+    "exterior": [
+      2,
+      6,
+      10
+    ]
+  },
+  "self_symmetry": "Existing tools.lower_crossing.polynomials.involution_images gives reverse_mir_sym(D) with identical visits and crossing signs and exterior arc set {2,6,10}; fixed-code check passes.",
+  "scope_limit": "This is independent Python replay of the path in reverse, not an independent search. It uses maintained repository verifier/model read-only; no repository or manuscript files were changed.",
+  "files": {
+    "certificate": {
+      "path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/original_5_99_audit/checkpoint_states/fixed_point_depth59_certificate.tsv",
+      "sha256": "b468b0af42c82fe6e2ce5af8add094c614b304ba0783b0305cf14bcade96d6d4"
+    },
+    "provenance": {
+      "path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/original_5_99_audit/checkpoint_states/fixed_point_depth59_provenance.json",
+      "sha256": "883edfd1499ebf9e5c929f7e51d3a6e6f74eb0c8bbf7e36a573db200fe74c293"
+    },
+    "converter": {
+      "path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/original_5_99_audit/checkpoint_states/convert_for_independent_replay.py",
+      "sha256": "bb34675a1924f47b311558e1a548a6286052e1eabe06f4e5129f0f7c5b59bc85"
+    },
+    "replay_trace": {
+      "path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/original_5_99_audit/checkpoint_states/fixed_point_depth59_reverse_replay.jsonl",
+      "sha256": "1a399a8609d8532563105369896eab1ad93eb885f3af4348dc4e91242109db30"
+    },
+    "verification_report": {
+      "path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/original_5_99_audit/checkpoint_states/fixed_point_depth59_independent_verification.json",
+      "sha256": "d054bdad5bc3ce243fd3cae0b636e987de57e8b8876823b337dad817213c8222"
+    },
+    "fixed_code_check": {
+      "path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/original_5_99_audit/checkpoint_states/check_fixed_involution.py",
+      "sha256": "ef30e5d58a21a416d38bc25c1e90488c3c7e769743241f5f1cadabfd592cfff8"
+    },
+    "independent_verifier": {
+      "path": "/Users/dimos/Documents/GitHub/knotoid_classification_code/tools/gauss_rules/verify.py",
+      "sha256": "ac5b265d9ce45a265c765e7a64171850de7186a7c4b3738365ab7f15111723ad"
+    },
+    "rotation_system_model": {
+      "path": "/Users/dimos/Documents/GitHub/knotoid_classification_code/tools/knotoid_plot/model.py",
+      "sha256": "e69d071fa70339b30228d1c9af725916bdbc89aa25dea995ad933d7edf4c96e5"
+    },
+    "existing_involution_helper": {
+      "path": "/Users/dimos/Documents/GitHub/knotoid_classification_code/tools/lower_crossing/polynomials.py",
+      "sha256": "d5ae71aa1bf14dfdd926217b4a42157927983df91a00a607685a26e60308ae00"
+    }
+  }
+}

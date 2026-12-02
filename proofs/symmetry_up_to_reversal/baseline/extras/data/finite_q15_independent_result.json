@@ -1,0 +1,906 @@
+{
+  "schema": "independent-q15-gac-mrv-verification-v1",
+  "meaning": "Exact finite CSP counts for fixed boundary profiles; independent GAC/MRV enumeration, with every solution rechecked in crossing and region equations. Equal invariant profiles are not an equivalence proof.",
+  "sources": {
+    "q15_profile_json": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_package_completion_20261202/package/baseline/extras/data/finite_q15_profiles.json",
+    "q15_profile_sha256": "7910fb6847e1aadb23b6c909a50bea15a5f3302b0d74005622d11700406643e2",
+    "source_planar_dataset": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_package_completion_20261202/package/baseline/inputs/planar-through-5.json",
+    "source_planar_dataset_sha256": "2ad0ee553caae73cb9993c040255c542f2d3f328c5b2579f0a112c0c73cbed7e",
+    "independent_region_geometry": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_package_completion_20261202/package/baseline/extras/vendor/theta_groups.py",
+    "independent_region_geometry_sha256": "45c1486ad3e224efc17378727a2e0d46dc2e706927dca8fc82f7fdb56d4a7b40",
+    "source_geometry_function": "theta_groups.source_regions",
+    "prior_screen_script": "not-used; this verifier independently reconstructs its CSP",
+    "prior_engine_sha256": "5a768d56e5eac9f22629cf721c269dd04312f1486f11bb5a00a7f637c22e5e00"
+  },
+  "algebra": {
+    "carrier": "S5 double transpositions, sorted lexicographically as 0-based permutation tuples",
+    "carrier_elements": [
+      [
+        0,
+        2,
+        1,
+        4,
+        3
+      ],
+      [
+        0,
+        3,
+        4,
+        1,
+        2
+      ],
+      [
+        0,
+        4,
+        3,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2,
+        4,
+        3
+      ],
+      [
+        1,
+        0,
+        3,
+        2,
+        4
+      ],
+      [
+        1,
+        0,
+        4,
+        3,
+        2
+      ],
+      [
+        2,
+        1,
+        0,
+        4,
+        3
+      ],
+      [
+        2,
+        3,
+        0,
+        1,
+        4
+      ],
+      [
+        2,
+        4,
+        0,
+        3,
+        1
+      ],
+      [
+        3,
+        1,
+        4,
+        0,
+        2
+      ],
+      [
+        3,
+        2,
+        1,
+        0,
+        4
+      ],
+      [
+        3,
+        4,
+        2,
+        0,
+        1
+      ],
+      [
+        4,
+        1,
+        3,
+        2,
+        0
+      ],
+      [
+        4,
+        2,
+        1,
+        3,
+        0
+      ],
+      [
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    ],
+    "conjugation_quandle": "x \u25b7 y = y^-1 x y",
+    "automorphism": "f(x)=c^-1 x c for c=(0 1 2), corresponding to (123)",
+    "f_image_indices": [
+      3,
+      11,
+      14,
+      6,
+      7,
+      8,
+      0,
+      10,
+      13,
+      2,
+      4,
+      12,
+      1,
+      5,
+      9
+    ],
+    "positive_crossing_map": "F(x,y)=(f(x \u25b7 f^-1(y)), f^-1(y))",
+    "negative_crossing_map": "independently tabulated inverse F^-1",
+    "region_rule": "Rright,arc,Rleft with Rleft=f(Rright \u25b7 arc)"
+  },
+  "solver": {
+    "variables": "one variable per each 11 arcs followed by one per each 6 regions",
+    "constraints": "five allowed crossing tables and eleven allowed region-action tables; each table has at most 225 rows",
+    "propagation": "generalized arc consistency until fixed point; repeated-variable table rows are prefiltered for equality; deterministic MRV branching",
+    "boundary_tuple_order": [
+      "exterior region",
+      "tail-tip region",
+      "arc 0 (optional)",
+      "head-tip region",
+      "last arc (optional)"
+    ],
+    "boundary_profiles": {
+      "regions_and_endpoint_arcs": [
+        0,
+        3,
+        6,
+        3,
+        6
+      ],
+      "regions_only": [
+        0,
+        3,
+        null,
+        3,
+        null
+      ]
+    },
+    "solutions_rechecked": true
+  },
+  "expected_profile_counts": {
+    "regions_and_endpoint_arcs": {
+      "5_542": {
+        "original": 2,
+        "rotation": 0
+      },
+      "5_575": {
+        "original": 0,
+        "rotation": 2
+      }
+    },
+    "regions_only": {
+      "5_542": {
+        "original": 2,
+        "rotation": 0
+      },
+      "5_575": {
+        "original": 0,
+        "rotation": 2
+      }
+    }
+  },
+  "independent_counts": {
+    "regions_and_endpoint_arcs": {
+      "5_542": {
+        "original": 2,
+        "rotation": 0
+      },
+      "5_575": {
+        "original": 0,
+        "rotation": 2
+      }
+    },
+    "regions_only": {
+      "5_542": {
+        "original": 2,
+        "rotation": 0
+      },
+      "5_575": {
+        "original": 0,
+        "rotation": 2
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "5_542",
+      "diagram": "original",
+      "boundary_profile": "regions_and_endpoint_arcs",
+      "gauss_code": {
+        "visits": [
+          -1,
+          2,
+          -3,
+          1,
+          -4,
+          3,
+          -5,
+          5,
+          -2,
+          4
+        ],
+        "signs": [
+          -1,
+          1,
+          1,
+          -1,
+          1
+        ],
+        "exterior": [
+          7
+        ]
+      },
+      "fixed_boundary_tuple": [
+        0,
+        3,
+        6,
+        3,
+        6
+      ],
+      "elapsed_seconds": 0.014881,
+      "count": 2,
+      "solutions": [
+        {
+          "boundary_recomputed": [
+            0,
+            3,
+            6,
+            3,
+            6
+          ],
+          "region_projection_recomputed": [
+            0,
+            3,
+            3
+          ],
+          "boundary_matches": true,
+          "crossing_equations": true,
+          "region_equations": true,
+          "arc_colors": [
+            6,
+            2,
+            9,
+            7,
+            10,
+            13,
+            8,
+            13,
+            8,
+            3,
+            6
+          ],
+          "region_colors": [
+            3,
+            11,
+            13,
+            3,
+            10,
+            0
+          ]
+        },
+        {
+          "boundary_recomputed": [
+            0,
+            3,
+            6,
+            3,
+            6
+          ],
+          "region_projection_recomputed": [
+            0,
+            3,
+            3
+          ],
+          "boundary_matches": true,
+          "crossing_equations": true,
+          "region_equations": true,
+          "arc_colors": [
+            6,
+            1,
+            12,
+            8,
+            13,
+            10,
+            7,
+            10,
+            7,
+            3,
+            6
+          ],
+          "region_colors": [
+            3,
+            14,
+            10,
+            3,
+            13,
+            0
+          ]
+        }
+      ],
+      "search_nodes": 10,
+      "constraint_count": 16,
+      "crossing_constraint_count": 5,
+      "region_constraint_count": 11,
+      "face_count": 6,
+      "exterior_region_index": 5,
+      "tail_region_index": 0,
+      "head_region_index": 0
+    },
+    {
+      "id": "5_542",
+      "diagram": "rotation",
+      "boundary_profile": "regions_and_endpoint_arcs",
+      "gauss_code": {
+        "visits": [
+          1,
+          -2,
+          3,
+          -1,
+          4,
+          -3,
+          5,
+          -5,
+          2,
+          -4
+        ],
+        "signs": [
+          -1,
+          1,
+          1,
+          -1,
+          1
+        ],
+        "exterior": [
+          7
+        ]
+      },
+      "fixed_boundary_tuple": [
+        0,
+        3,
+        6,
+        3,
+        6
+      ],
+      "elapsed_seconds": 0.007855,
+      "count": 0,
+      "solutions": [],
+      "search_nodes": 6,
+      "constraint_count": 16,
+      "crossing_constraint_count": 5,
+      "region_constraint_count": 11,
+      "face_count": 6,
+      "exterior_region_index": 5,
+      "tail_region_index": 0,
+      "head_region_index": 0
+    },
+    {
+      "id": "5_542",
+      "diagram": "original",
+      "boundary_profile": "regions_only",
+      "gauss_code": {
+        "visits": [
+          -1,
+          2,
+          -3,
+          1,
+          -4,
+          3,
+          -5,
+          5,
+          -2,
+          4
+        ],
+        "signs": [
+          -1,
+          1,
+          1,
+          -1,
+          1
+        ],
+        "exterior": [
+          7
+        ]
+      },
+      "fixed_boundary_tuple": [
+        0,
+        3,
+        null,
+        3,
+        null
+      ],
+      "elapsed_seconds": 0.015518,
+      "count": 2,
+      "solutions": [
+        {
+          "boundary_recomputed": [
+            0,
+            3,
+            6,
+            3,
+            6
+          ],
+          "region_projection_recomputed": [
+            0,
+            3,
+            3
+          ],
+          "boundary_matches": true,
+          "crossing_equations": true,
+          "region_equations": true,
+          "arc_colors": [
+            6,
+            2,
+            9,
+            7,
+            10,
+            13,
+            8,
+            13,
+            8,
+            3,
+            6
+          ],
+          "region_colors": [
+            3,
+            11,
+            13,
+            3,
+            10,
+            0
+          ]
+        },
+        {
+          "boundary_recomputed": [
+            0,
+            3,
+            6,
+            3,
+            6
+          ],
+          "region_projection_recomputed": [
+            0,
+            3,
+            3
+          ],
+          "boundary_matches": true,
+          "crossing_equations": true,
+          "region_equations": true,
+          "arc_colors": [
+            6,
+            1,
+            12,
+            8,
+            13,
+            10,
+            7,
+            10,
+            7,
+            3,
+            6
+          ],
+          "region_colors": [
+            3,
+            14,
+            10,
+            3,
+            13,
+            0
+          ]
+        }
+      ],
+      "search_nodes": 10,
+      "constraint_count": 16,
+      "crossing_constraint_count": 5,
+      "region_constraint_count": 11,
+      "face_count": 6,
+      "exterior_region_index": 5,
+      "tail_region_index": 0,
+      "head_region_index": 0
+    },
+    {
+      "id": "5_542",
+      "diagram": "rotation",
+      "boundary_profile": "regions_only",
+      "gauss_code": {
+        "visits": [
+          1,
+          -2,
+          3,
+          -1,
+          4,
+          -3,
+          5,
+          -5,
+          2,
+          -4
+        ],
+        "signs": [
+          -1,
+          1,
+          1,
+          -1,
+          1
+        ],
+        "exterior": [
+          7
+        ]
+      },
+      "fixed_boundary_tuple": [
+        0,
+        3,
+        null,
+        3,
+        null
+      ],
+      "elapsed_seconds": 0.008685,
+      "count": 0,
+      "solutions": [],
+      "search_nodes": 6,
+      "constraint_count": 16,
+      "crossing_constraint_count": 5,
+      "region_constraint_count": 11,
+      "face_count": 6,
+      "exterior_region_index": 5,
+      "tail_region_index": 0,
+      "head_region_index": 0
+    },
+    {
+      "id": "5_575",
+      "diagram": "original",
+      "boundary_profile": "regions_and_endpoint_arcs",
+      "gauss_code": {
+        "visits": [
+          -1,
+          2,
+          -3,
+          1,
+          -4,
+          5,
+          -5,
+          3,
+          -2,
+          4
+        ],
+        "signs": [
+          -1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "exterior": [
+          6
+        ]
+      },
+      "fixed_boundary_tuple": [
+        0,
+        3,
+        6,
+        3,
+        6
+      ],
+      "elapsed_seconds": 0.003456,
+      "count": 0,
+      "solutions": [],
+      "search_nodes": 1,
+      "constraint_count": 16,
+      "crossing_constraint_count": 5,
+      "region_constraint_count": 11,
+      "face_count": 6,
+      "exterior_region_index": 5,
+      "tail_region_index": 0,
+      "head_region_index": 0
+    },
+    {
+      "id": "5_575",
+      "diagram": "rotation",
+      "boundary_profile": "regions_and_endpoint_arcs",
+      "gauss_code": {
+        "visits": [
+          1,
+          -2,
+          3,
+          -1,
+          4,
+          -5,
+          5,
+          -3,
+          2,
+          -4
+        ],
+        "signs": [
+          -1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "exterior": [
+          6
+        ]
+      },
+      "fixed_boundary_tuple": [
+        0,
+        3,
+        6,
+        3,
+        6
+      ],
+      "elapsed_seconds": 0.007213,
+      "count": 2,
+      "solutions": [
+        {
+          "boundary_recomputed": [
+            0,
+            3,
+            6,
+            3,
+            6
+          ],
+          "region_projection_recomputed": [
+            0,
+            3,
+            3
+          ],
+          "boundary_matches": true,
+          "crossing_equations": true,
+          "region_equations": true,
+          "arc_colors": [
+            6,
+            0,
+            1,
+            12,
+            1,
+            11,
+            1,
+            11,
+            8,
+            5,
+            6
+          ],
+          "region_colors": [
+            3,
+            4,
+            13,
+            6,
+            5,
+            0
+          ]
+        },
+        {
+          "boundary_recomputed": [
+            0,
+            3,
+            6,
+            3,
+            6
+          ],
+          "region_projection_recomputed": [
+            0,
+            3,
+            3
+          ],
+          "boundary_matches": true,
+          "crossing_equations": true,
+          "region_equations": true,
+          "arc_colors": [
+            6,
+            0,
+            2,
+            9,
+            2,
+            14,
+            2,
+            14,
+            7,
+            4,
+            6
+          ],
+          "region_colors": [
+            3,
+            5,
+            10,
+            6,
+            4,
+            0
+          ]
+        }
+      ],
+      "search_nodes": 3,
+      "constraint_count": 16,
+      "crossing_constraint_count": 5,
+      "region_constraint_count": 11,
+      "face_count": 6,
+      "exterior_region_index": 5,
+      "tail_region_index": 0,
+      "head_region_index": 0
+    },
+    {
+      "id": "5_575",
+      "diagram": "original",
+      "boundary_profile": "regions_only",
+      "gauss_code": {
+        "visits": [
+          -1,
+          2,
+          -3,
+          1,
+          -4,
+          5,
+          -5,
+          3,
+          -2,
+          4
+        ],
+        "signs": [
+          -1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "exterior": [
+          6
+        ]
+      },
+      "fixed_boundary_tuple": [
+        0,
+        3,
+        null,
+        3,
+        null
+      ],
+      "elapsed_seconds": 0.003317,
+      "count": 0,
+      "solutions": [],
+      "search_nodes": 1,
+      "constraint_count": 16,
+      "crossing_constraint_count": 5,
+      "region_constraint_count": 11,
+      "face_count": 6,
+      "exterior_region_index": 5,
+      "tail_region_index": 0,
+      "head_region_index": 0
+    },
+    {
+      "id": "5_575",
+      "diagram": "rotation",
+      "boundary_profile": "regions_only",
+      "gauss_code": {
+        "visits": [
+          1,
+          -2,
+          3,
+          -1,
+          4,
+          -5,
+          5,
+          -3,
+          2,
+          -4
+        ],
+        "signs": [
+          -1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "exterior": [
+          6
+        ]
+      },
+      "fixed_boundary_tuple": [
+        0,
+        3,
+        null,
+        3,
+        null
+      ],
+      "elapsed_seconds": 0.007488,
+      "count": 2,
+      "solutions": [
+        {
+          "boundary_recomputed": [
+            0,
+            3,
+            6,
+            3,
+            6
+          ],
+          "region_projection_recomputed": [
+            0,
+            3,
+            3
+          ],
+          "boundary_matches": true,
+          "crossing_equations": true,
+          "region_equations": true,
+          "arc_colors": [
+            6,
+            0,
+            1,
+            12,
+            1,
+            11,
+            1,
+            11,
+            8,
+            5,
+            6
+          ],
+          "region_colors": [
+            3,
+            4,
+            13,
+            6,
+            5,
+            0
+          ]
+        },
+        {
+          "boundary_recomputed": [
+            0,
+            3,
+            6,
+            3,
+            6
+          ],
+          "region_projection_recomputed": [
+            0,
+            3,
+            3
+          ],
+          "boundary_matches": true,
+          "crossing_equations": true,
+          "region_equations": true,
+          "arc_colors": [
+            6,
+            0,
+            2,
+            9,
+            2,
+            14,
+            2,
+            14,
+            7,
+            4,
+            6
+          ],
+          "region_colors": [
+            3,
+            5,
+            10,
+            6,
+            4,
+            0
+          ]
+        }
+      ],
+      "search_nodes": 3,
+      "constraint_count": 16,
+      "crossing_constraint_count": 5,
+      "region_constraint_count": 11,
+      "face_count": 6,
+      "exterior_region_index": 5,
+      "tail_region_index": 0,
+      "head_region_index": 0
+    }
+  ]
+}

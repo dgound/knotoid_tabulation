@@ -1,0 +1,26 @@
+{
+  "schema": "portable-oriented-column-rebuild-v1",
+  "status": "verified",
+  "rows": 1293,
+  "status_comparison": "All 1,293 (space,id,crossings,mirror,rotation) values equal the historical pinned oriented baseline.",
+  "pinned_baseline_sha256": "158b751a48860437bdbe19a4bc7b4aeb6be2b74dcc3415e97bbd1a4a41e21270",
+  "rebuilt_sha256": "b15041f2962317dbfcbae49b6ac53f852fbef69dda8badabb5b3ee00c353b883",
+  "reviewed_extra_ledgers": {
+    "homotopy_46.jsonl": "86bd04be312ac01d3eba9b25f0ccaca200b431eececfb81da3bb25f81cdf1611",
+    "dbc_8_reviewed.jsonl": "3263d1fe7a7687b2d3b02a992ab93c4a1b0c487d317148007e9542009fdffc74",
+    "nonabelian_4_reviewed.jsonl": "432ff41ba47e8bf47fae8a3853d2e1b041da3e4c0d813f46f3f2346daf8b3505",
+    "finite_2_reviewed.jsonl": "54fd33270f3e59bfb88b37fbd3d7eac082a670a3db5da8b2a9920194e094c546"
+  },
+  "counts": {
+    "mirror": {
+      "yes": 3,
+      "no": 1290,
+      "unknown": 0
+    },
+    "rotation": {
+      "yes": 11,
+      "no": 1282,
+      "unknown": 0
+    }
+  }
+}

@@ -1,0 +1,381 @@
+{
+  "schema": "fresh-profile-full-reference-and-five-type-check-v2",
+  "status": "verified",
+  "case_count": 36,
+  "presentation_count": 72,
+  "exact_full_profile_matches": 36,
+  "exact_target_permutation_matches": 36,
+  "exact_saved_target_reference_matches": 36,
+  "five_type_marginal_obstructions": 36,
+  "worked_4_80_counts": [
+    240,
+    360
+  ],
+  "disjoint_table_cases": 35,
+  "disjoint_group_count": 11,
+  "grouped_table_matches_grouping_json": true,
+  "cases": {
+    "4_80": {
+      "reference_profile_exact": true,
+      "profile_entries": 2810,
+      "five_type_mismatched_tuples": 216
+    },
+    "4_86": {
+      "reference_profile_exact": true,
+      "profile_entries": 2678,
+      "five_type_mismatched_tuples": 72
+    },
+    "4_87": {
+      "reference_profile_exact": true,
+      "profile_entries": 2696,
+      "five_type_mismatched_tuples": 72
+    },
+    "5_218": {
+      "reference_profile_exact": true,
+      "profile_entries": 2656,
+      "five_type_mismatched_tuples": 88
+    },
+    "5_219": {
+      "reference_profile_exact": true,
+      "profile_entries": 2684,
+      "five_type_mismatched_tuples": 88
+    },
+    "5_230": {
+      "reference_profile_exact": true,
+      "profile_entries": 2866,
+      "five_type_mismatched_tuples": 216
+    },
+    "5_269": {
+      "reference_profile_exact": true,
+      "profile_entries": 2742,
+      "five_type_mismatched_tuples": 248
+    },
+    "5_279": {
+      "reference_profile_exact": true,
+      "profile_entries": 2664,
+      "five_type_mismatched_tuples": 72
+    },
+    "5_280": {
+      "reference_profile_exact": true,
+      "profile_entries": 2688,
+      "five_type_mismatched_tuples": 72
+    },
+    "5_412": {
+      "reference_profile_exact": true,
+      "profile_entries": 2776,
+      "five_type_mismatched_tuples": 256
+    },
+    "5_487": {
+      "reference_profile_exact": true,
+      "profile_entries": 2719,
+      "five_type_mismatched_tuples": 224
+    },
+    "5_488": {
+      "reference_profile_exact": true,
+      "profile_entries": 2702,
+      "five_type_mismatched_tuples": 224
+    },
+    "5_505": {
+      "reference_profile_exact": true,
+      "profile_entries": 2676,
+      "five_type_mismatched_tuples": 184
+    },
+    "5_506": {
+      "reference_profile_exact": true,
+      "profile_entries": 2654,
+      "five_type_mismatched_tuples": 160
+    },
+    "5_529": {
+      "reference_profile_exact": true,
+      "profile_entries": 2650,
+      "five_type_mismatched_tuples": 152
+    },
+    "5_530": {
+      "reference_profile_exact": true,
+      "profile_entries": 2596,
+      "five_type_mismatched_tuples": 152
+    },
+    "5_531": {
+      "reference_profile_exact": true,
+      "profile_entries": 2618,
+      "five_type_mismatched_tuples": 72
+    },
+    "5_532": {
+      "reference_profile_exact": true,
+      "profile_entries": 2636,
+      "five_type_mismatched_tuples": 152
+    },
+    "5_533": {
+      "reference_profile_exact": true,
+      "profile_entries": 2635,
+      "five_type_mismatched_tuples": 272
+    },
+    "5_534": {
+      "reference_profile_exact": true,
+      "profile_entries": 2630,
+      "five_type_mismatched_tuples": 304
+    },
+    "5_542": {
+      "reference_profile_exact": true,
+      "profile_entries": 2702,
+      "five_type_mismatched_tuples": 144
+    },
+    "5_562": {
+      "reference_profile_exact": true,
+      "profile_entries": 2758,
+      "five_type_mismatched_tuples": 288
+    },
+    "5_564": {
+      "reference_profile_exact": true,
+      "profile_entries": 2807,
+      "five_type_mismatched_tuples": 176
+    },
+    "5_594": {
+      "reference_profile_exact": true,
+      "profile_entries": 2825,
+      "five_type_mismatched_tuples": 192
+    },
+    "5_633": {
+      "reference_profile_exact": true,
+      "profile_entries": 2732,
+      "five_type_mismatched_tuples": 224
+    },
+    "5_634": {
+      "reference_profile_exact": true,
+      "profile_entries": 2692,
+      "five_type_mismatched_tuples": 224
+    },
+    "5_635": {
+      "reference_profile_exact": true,
+      "profile_entries": 2709,
+      "five_type_mismatched_tuples": 216
+    },
+    "5_655": {
+      "reference_profile_exact": true,
+      "profile_entries": 2740,
+      "five_type_mismatched_tuples": 152
+    },
+    "5_656": {
+      "reference_profile_exact": true,
+      "profile_entries": 2754,
+      "five_type_mismatched_tuples": 72
+    },
+    "5_657": {
+      "reference_profile_exact": true,
+      "profile_entries": 2772,
+      "five_type_mismatched_tuples": 88
+    },
+    "5_658": {
+      "reference_profile_exact": true,
+      "profile_entries": 2706,
+      "five_type_mismatched_tuples": 168
+    },
+    "5_662": {
+      "reference_profile_exact": true,
+      "profile_entries": 2696,
+      "five_type_mismatched_tuples": 280
+    },
+    "5_791": {
+      "reference_profile_exact": true,
+      "profile_entries": 2806,
+      "five_type_mismatched_tuples": 216
+    },
+    "5_854": {
+      "reference_profile_exact": true,
+      "profile_entries": 2732,
+      "five_type_mismatched_tuples": 144
+    },
+    "5_915": {
+      "reference_profile_exact": true,
+      "profile_entries": 2726,
+      "five_type_mismatched_tuples": 344
+    },
+    "5_930": {
+      "reference_profile_exact": true,
+      "profile_entries": 2696,
+      "five_type_mismatched_tuples": 256
+    }
+  },
+  "target_cases": {
+    "4_80": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2810
+    },
+    "4_86": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2678
+    },
+    "4_87": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2696
+    },
+    "5_218": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2656
+    },
+    "5_219": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2684
+    },
+    "5_230": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2866
+    },
+    "5_269": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2742
+    },
+    "5_279": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2664
+    },
+    "5_280": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2688
+    },
+    "5_412": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2776
+    },
+    "5_487": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2719
+    },
+    "5_488": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2702
+    },
+    "5_505": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2676
+    },
+    "5_506": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2654
+    },
+    "5_529": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2650
+    },
+    "5_530": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2596
+    },
+    "5_531": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2618
+    },
+    "5_532": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2636
+    },
+    "5_533": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2635
+    },
+    "5_534": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2630
+    },
+    "5_542": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2702
+    },
+    "5_562": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2758
+    },
+    "5_564": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2807
+    },
+    "5_594": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2825
+    },
+    "5_633": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2732
+    },
+    "5_634": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2692
+    },
+    "5_635": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2709
+    },
+    "5_655": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2740
+    },
+    "5_656": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2754
+    },
+    "5_657": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2772
+    },
+    "5_658": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2706
+    },
+    "5_662": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2696
+    },
+    "5_791": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2806
+    },
+    "5_854": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2732
+    },
+    "5_915": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2726
+    },
+    "5_930": {
+      "source_permutation_exact": true,
+      "saved_target_reference_exact": true,
+      "profile_entries": 2696
+    }
+  }
+}

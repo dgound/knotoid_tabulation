@@ -1,0 +1,53 @@
+{
+  "schema": "hcurve-construction-source-snapshots-v1",
+  "sources": [
+    {
+      "file": "hgraph_extraction_pilot.py",
+      "upstream_relative_path": "up_to_reversal/resolution_37/structure/hgraph_extraction_pilot.py",
+      "sha256": "362b6ae398da06c3fdd98502c38fc61aa23c1f05f6efd7476d490a6311cb7c62",
+      "bytes": 16507
+    },
+    {
+      "file": "hgraph_s3_batch.py",
+      "upstream_relative_path": "up_to_reversal/resolution_37/structure/hgraph_s3_batch.py",
+      "sha256": "6dbfa5a23f7d544c87512188ad3bb2d8b1c8f188846ef23ffdbf5cd4b34c494a",
+      "bytes": 9815
+    },
+    {
+      "file": "hgraph_s3_pilot.py",
+      "upstream_relative_path": "up_to_reversal/resolution_37/structure/hgraph_s3_pilot.py",
+      "sha256": "19b02abc3812d6f8f7d6241e61d584e21b619f1878eb78533a814650f47896c0",
+      "bytes": 9867
+    },
+    {
+      "file": "hgraph_rotation_diagnostic.py",
+      "upstream_relative_path": "up_to_reversal/resolution_37/structure/hgraph_rotation_diagnostic.py",
+      "sha256": "50473ad69fa2de98f8f3e93bc38c7bb05d0dc021bd73bd9b3afb49634f2b3462",
+      "bytes": 7263
+    },
+    {
+      "file": "prepare_inputs.py",
+      "upstream_relative_path": "up_to_reversal/planar_exterior_s5_20261201/s5/prepare_inputs.py",
+      "sha256": "4395fe45776b9e58ad6336f94ab01f2957cb5fa84676c0fd5f90d79944df97f0",
+      "bytes": 9760
+    },
+    {
+      "file": "prepare_and_run_targets.py",
+      "upstream_relative_path": "up_to_reversal/planar_exterior_s5_20261201/root_checks/prepare_and_run_targets.py",
+      "sha256": "8121faaa97cc7dd2035cb5d7d3332748431266faed3ca13efbff6bc8f8cfca15",
+      "bytes": 5830
+    },
+    {
+      "file": "conversion_audit.py",
+      "upstream_relative_path": "proof_repro_staging/four_pairs/biquandle_certificates/tools/conversion_audit.py",
+      "sha256": "fc40c6a38a4cedf7b95e851fdc76c607e951c7596c98d5cb43db96683d194e55",
+      "bytes": 9019
+    },
+    {
+      "file": "alternate_tietze_targets.py",
+      "upstream_relative_path": "up_to_reversal/planar_exterior_s5_20261201/root_checks/alternate_tietze_targets.py",
+      "sha256": "feb1824a62a1fba1e56bd803dc2457cd8c7dec6c13d79bf6cc45f3fe99508909",
+      "bytes": 7619
+    }
+  ]
+}

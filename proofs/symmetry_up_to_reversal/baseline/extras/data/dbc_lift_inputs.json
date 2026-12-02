@@ -1,0 +1,684 @@
+{
+  "schema": "spherical-dbc-lift-inputs-v1",
+  "scope": "construct and combinatorially audit inputs only; no knot identification or hyperbolicity claim",
+  "source": {
+    "spherical_catalogue": "/Users/dimos/Documents/GitHub/knotoid_tabulation/site/data/spherical-through-6.json",
+    "sha256": "bf78b445292e3c8f517327cab6bf29a1a1724893abd7ef4a217a29553ad6020d",
+    "planar_catalogue": "/Users/dimos/Documents/GitHub/knotoid_tabulation/site/data/planar-through-5.json",
+    "planar_sha256": "2ad0ee553caae73cb9993c040255c542f2d3f328c5b2579f0a112c0c73cbed7e",
+    "dbc_lift": "/Users/dimos/Documents/GitHub/knotoid_classification_code/biquandle_certificates/tools/dbc_lift.py",
+    "dbc_lift_sha256": "107cd6e6da3292d5c4d3539dabffadef9a107c6fb89958560bf6d02346f50283",
+    "conversion_audit": "/Users/dimos/Documents/GitHub/knotoid_classification_code/biquandle_certificates/tools/conversion_audit.py",
+    "conversion_audit_sha256": "fc40c6a38a4cedf7b95e851fdc76c607e951c7596c98d5cb43db96683d194e55"
+  },
+  "convention": "Auxiliary planar exterior is the tail-tip region; tail branch cut is empty; the head cut follows a simple dual path to the tail region. The source knot code remains unchanged.",
+  "cases": [
+    {
+      "id": "5_15",
+      "source_visits": [
+        -1,
+        2,
+        -3,
+        -4,
+        3,
+        -5,
+        1,
+        5,
+        -2,
+        4
+      ],
+      "source_signs": "-++-+",
+      "original_exterior": [
+        0,
+        6,
+        7
+      ],
+      "auxiliary_exterior": [
+        0,
+        6,
+        7
+      ],
+      "tail_face_index_independent": 1,
+      "tail_cut_edges": 0,
+      "head_to_tail_dual_path": [
+        {
+          "from_region": 5,
+          "to_region": 2,
+          "crossed_arc": 3,
+          "orientation": -1
+        },
+        {
+          "from_region": 2,
+          "to_region": 0,
+          "crossed_arc": 7,
+          "orientation": 1
+        }
+      ],
+      "b_counts_by_arc": {
+        "3": 1,
+        "7": 1
+      },
+      "generalized_gauss_code": [
+        -1,
+        2,
+        -3,
+        "b",
+        -4,
+        3,
+        -5,
+        1,
+        "b",
+        5,
+        -2,
+        4
+      ],
+      "lifted_closed_gauss_word": [
+        -1,
+        2,
+        -3,
+        -9,
+        8,
+        -10,
+        6,
+        5,
+        -2,
+        4,
+        9,
+        -7,
+        10,
+        1,
+        -5,
+        3,
+        -4,
+        -8,
+        7,
+        -6
+      ],
+      "lifted_crossing_signs": [
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "closed_gauss_euler_audit": {
+        "lifted_crossings": 10,
+        "visits": 20,
+        "crossing_visits_once_each_over_under": true,
+        "crossing_sign_count": 10,
+        "connected_projection": true,
+        "vertices": 10,
+        "edges": 20,
+        "faces": 12,
+        "euler_characteristic": 2,
+        "planar_sphere_rotation_system": true
+      }
+    },
+    {
+      "id": "5_17",
+      "source_visits": [
+        -1,
+        2,
+        -3,
+        -4,
+        5,
+        -2,
+        1,
+        3,
+        -5,
+        4
+      ],
+      "source_signs": "-----",
+      "original_exterior": [
+        0,
+        2,
+        6,
+        7
+      ],
+      "auxiliary_exterior": [
+        0,
+        2,
+        6,
+        7
+      ],
+      "tail_face_index_independent": 1,
+      "tail_cut_edges": 0,
+      "head_to_tail_dual_path": [
+        {
+          "from_region": 4,
+          "to_region": 2,
+          "crossed_arc": 3,
+          "orientation": -1
+        },
+        {
+          "from_region": 2,
+          "to_region": 0,
+          "crossed_arc": 7,
+          "orientation": 1
+        }
+      ],
+      "b_counts_by_arc": {
+        "3": 1,
+        "7": 1
+      },
+      "generalized_gauss_code": [
+        -1,
+        2,
+        -3,
+        "b",
+        -4,
+        5,
+        -2,
+        1,
+        "b",
+        3,
+        -5,
+        4
+      ],
+      "lifted_closed_gauss_word": [
+        -1,
+        2,
+        -3,
+        -9,
+        10,
+        -7,
+        6,
+        3,
+        -5,
+        4,
+        9,
+        -10,
+        8,
+        1,
+        -2,
+        5,
+        -4,
+        -8,
+        7,
+        -6
+      ],
+      "lifted_crossing_signs": [
+        1,
+        1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "closed_gauss_euler_audit": {
+        "lifted_crossings": 10,
+        "visits": 20,
+        "crossing_visits_once_each_over_under": true,
+        "crossing_sign_count": 10,
+        "connected_projection": true,
+        "vertices": 10,
+        "edges": 20,
+        "faces": 12,
+        "euler_characteristic": 2,
+        "planar_sphere_rotation_system": true
+      }
+    },
+    {
+      "id": "5_18",
+      "source_visits": [
+        -1,
+        2,
+        -3,
+        4,
+        3,
+        -2,
+        -5,
+        1,
+        5,
+        -4
+      ],
+      "source_signs": "-++++",
+      "original_exterior": [
+        0,
+        7,
+        8
+      ],
+      "auxiliary_exterior": [
+        0,
+        7,
+        8
+      ],
+      "tail_face_index_independent": 1,
+      "tail_cut_edges": 0,
+      "head_to_tail_dual_path": [
+        {
+          "from_region": 5,
+          "to_region": 1,
+          "crossed_arc": 3,
+          "orientation": -1
+        },
+        {
+          "from_region": 1,
+          "to_region": 0,
+          "crossed_arc": 7,
+          "orientation": 1
+        }
+      ],
+      "b_counts_by_arc": {
+        "3": 1,
+        "7": 1
+      },
+      "generalized_gauss_code": [
+        -1,
+        2,
+        -3,
+        "b",
+        4,
+        3,
+        -2,
+        -5,
+        "b",
+        1,
+        5,
+        -4
+      ],
+      "lifted_closed_gauss_word": [
+        -1,
+        2,
+        -3,
+        9,
+        8,
+        -7,
+        -10,
+        1,
+        5,
+        -4,
+        -9,
+        10,
+        6,
+        -5,
+        -2,
+        3,
+        4,
+        -8,
+        7,
+        -6
+      ],
+      "lifted_crossing_signs": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "closed_gauss_euler_audit": {
+        "lifted_crossings": 10,
+        "visits": 20,
+        "crossing_visits_once_each_over_under": true,
+        "crossing_sign_count": 10,
+        "connected_projection": true,
+        "vertices": 10,
+        "edges": 20,
+        "faces": 12,
+        "euler_characteristic": 2,
+        "planar_sphere_rotation_system": true
+      }
+    },
+    {
+      "id": "6_62",
+      "source_visits": [
+        -1,
+        2,
+        -3,
+        -4,
+        1,
+        4,
+        -5,
+        -6,
+        5,
+        3,
+        -2,
+        6
+      ],
+      "source_signs": "---++-",
+      "original_exterior": [
+        0,
+        4,
+        5
+      ],
+      "auxiliary_exterior": [
+        0,
+        4,
+        5
+      ],
+      "tail_face_index_independent": 1,
+      "tail_cut_edges": 0,
+      "head_to_tail_dual_path": [
+        {
+          "from_region": 6,
+          "to_region": 1,
+          "crossed_arc": 8,
+          "orientation": -1
+        },
+        {
+          "from_region": 1,
+          "to_region": 0,
+          "crossed_arc": 4,
+          "orientation": 1
+        }
+      ],
+      "b_counts_by_arc": {
+        "4": 1,
+        "8": 1
+      },
+      "generalized_gauss_code": [
+        -1,
+        2,
+        -3,
+        -4,
+        "b",
+        1,
+        4,
+        -5,
+        -6,
+        "b",
+        5,
+        3,
+        -2,
+        6
+      ],
+      "lifted_closed_gauss_word": [
+        -1,
+        2,
+        -3,
+        -4,
+        7,
+        10,
+        -11,
+        -12,
+        5,
+        3,
+        -2,
+        6,
+        12,
+        -8,
+        9,
+        11,
+        -6,
+        -5,
+        4,
+        1,
+        -10,
+        -9,
+        8,
+        -7
+      ],
+      "lifted_crossing_signs": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "closed_gauss_euler_audit": {
+        "lifted_crossings": 12,
+        "visits": 24,
+        "crossing_visits_once_each_over_under": true,
+        "crossing_sign_count": 12,
+        "connected_projection": true,
+        "vertices": 12,
+        "edges": 24,
+        "faces": 14,
+        "euler_characteristic": 2,
+        "planar_sphere_rotation_system": true
+      }
+    },
+    {
+      "id": "6_87",
+      "source_visits": [
+        -1,
+        2,
+        -3,
+        4,
+        1,
+        -5,
+        3,
+        -6,
+        -4,
+        5,
+        -2,
+        6
+      ],
+      "source_signs": "--+++-",
+      "original_exterior": [
+        0,
+        4,
+        5,
+        9
+      ],
+      "auxiliary_exterior": [
+        0,
+        4,
+        5,
+        9
+      ],
+      "tail_face_index_independent": 1,
+      "tail_cut_edges": 0,
+      "head_to_tail_dual_path": [
+        {
+          "from_region": 5,
+          "to_region": 1,
+          "crossed_arc": 8,
+          "orientation": -1
+        },
+        {
+          "from_region": 1,
+          "to_region": 0,
+          "crossed_arc": 4,
+          "orientation": 1
+        }
+      ],
+      "b_counts_by_arc": {
+        "4": 1,
+        "8": 1
+      },
+      "generalized_gauss_code": [
+        -1,
+        2,
+        -3,
+        4,
+        "b",
+        1,
+        -5,
+        3,
+        -6,
+        "b",
+        -4,
+        5,
+        -2,
+        6
+      ],
+      "lifted_closed_gauss_word": [
+        -1,
+        2,
+        -3,
+        4,
+        7,
+        -11,
+        9,
+        -12,
+        -4,
+        5,
+        -2,
+        6,
+        12,
+        -8,
+        11,
+        -10,
+        -6,
+        3,
+        -5,
+        1,
+        10,
+        -9,
+        8,
+        -7
+      ],
+      "lifted_crossing_signs": [
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "closed_gauss_euler_audit": {
+        "lifted_crossings": 12,
+        "visits": 24,
+        "crossing_visits_once_each_over_under": true,
+        "crossing_sign_count": 12,
+        "connected_projection": true,
+        "vertices": 12,
+        "edges": 24,
+        "faces": 14,
+        "euler_characteristic": 2,
+        "planar_sphere_rotation_system": true
+      }
+    }
+  ],
+  "trefoil_control": {
+    "id": "trefoil_3_1_knot_type_control",
+    "source_visits": [
+      -1,
+      2,
+      -3,
+      1,
+      -2,
+      3
+    ],
+    "source_signs": "---",
+    "original_exterior": [
+      0,
+      2,
+      3,
+      4,
+      6
+    ],
+    "auxiliary_exterior": [
+      0,
+      2,
+      3,
+      4,
+      6
+    ],
+    "tail_face_index_independent": 1,
+    "tail_cut_edges": 0,
+    "head_to_tail_dual_path": [],
+    "b_counts_by_arc": {},
+    "generalized_gauss_code": [
+      -1,
+      2,
+      -3,
+      1,
+      -2,
+      3
+    ],
+    "lifted_closed_gauss_word": [
+      -1,
+      2,
+      -3,
+      1,
+      -2,
+      3,
+      6,
+      -5,
+      4,
+      -6,
+      5,
+      -4
+    ],
+    "lifted_crossing_signs": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "closed_gauss_euler_audit": {
+      "lifted_crossings": 6,
+      "visits": 12,
+      "crossing_visits_once_each_over_under": true,
+      "crossing_sign_count": 6,
+      "connected_projection": true,
+      "vertices": 6,
+      "edges": 12,
+      "faces": 8,
+      "euler_characteristic": 2,
+      "planar_sphere_rotation_system": true
+    }
+  },
+  "paper_figure8_4_control": {
+    "gGC_entries": [
+      1,
+      -2,
+      "b",
+      -1,
+      2
+    ],
+    "input_signs": [
+      1,
+      1
+    ],
+    "lifted_closed_gauss_word": [
+      1,
+      -2,
+      -3,
+      4,
+      2,
+      -1,
+      -4,
+      3
+    ],
+    "lifted_crossing_signs": [
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "closed_gauss_euler_audit": {
+      "lifted_crossings": 4,
+      "visits": 8,
+      "crossing_visits_once_each_over_under": true,
+      "crossing_sign_count": 4,
+      "connected_projection": true,
+      "vertices": 4,
+      "edges": 8,
+      "faces": 6,
+      "euler_characteristic": 2,
+      "planar_sphere_rotation_system": true
+    }
+  }
+}

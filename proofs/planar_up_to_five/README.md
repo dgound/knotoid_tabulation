@@ -1,5 +1,9 @@
 # Portable proof verification
 
+## Related symmetry-table evidence
+
+The final symmetry-up-to-reversal table and its finite-data evidence are documented in [`../symmetry_up_to_reversal/README.md`](../symmetry_up_to_reversal/README.md). This is a separate catalogue-table update; it does not alter or extend the 23-stage proof runner.
+
 Run the complete suite or one package with:
 
 ```sh

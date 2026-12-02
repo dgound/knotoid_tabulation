@@ -1,0 +1,451 @@
+{
+  "schema": "up-to-reversal-symmetry-aggregation-v1",
+  "interpretation": {
+    "yes": "either member of the reversal pair is positively established (or exact transformed signed Gauss code equality proves the catalogue representative equal)",
+    "no": "both members are separately obstructed",
+    "unknown": "neither positive nor both negatives are established; unknown is not treated as no"
+  },
+  "combination_rules": {
+    "rotation": "bit 3 YES or bit 7 YES => YES; bit 3 NO and bit 7 NO => NO; otherwise UNKNOWN",
+    "mirror": "bit 1 YES or bit 5 YES => YES; bit 1 NO and bit 5 NO => NO; otherwise UNKNOWN"
+  },
+  "inputs": {
+    "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/remaining_analysis/columns/oriented_symmetry_columns.json": "158b751a48860437bdbe19a4bc7b4aeb6be2b74dcc3415e97bbd1a4a41e21270",
+    "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/results/planar_validated_per_diagram.jsonl": "db3268db8324302b5a0c4a5aa2ffb9c44348e9859c9c62fb998652920d3569c8",
+    "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/results/spherical_validated_per_diagram.jsonl": "ac0cb18a519191970154963ca965d9e15a77410a84faa0ac923d5f04c8fd4d1b",
+    "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/results/planar_per_diagram.jsonl": "22d234a484d8e33bba4588c99b275035c035be4f0cd5a83e09dd610d32cea9d0",
+    "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/results/spherical_per_diagram.jsonl": "62f43281e45af8b0870499551a9d8e705b9c833c3f12926e2299d00ef2c0f61e",
+    "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/results/planar_arrow_per_diagram.jsonl": "5a97436f814b06c013c3bf96ad6feb116e793b40c0195cc3a3e9944c076fffbf",
+    "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/invariants/results/spherical_arrow_per_diagram.jsonl": "ebbfbcd594d731787e8ed35c19f2c21846e4e516f0d057bb9d37d7289f1d95d2",
+    "/Users/dimos/Documents/GitHub/knotoid_tabulation/site/data/planar-through-5.json": "2ad0ee553caae73cb9993c040255c542f2d3f328c5b2579f0a112c0c73cbed7e",
+    "/Users/dimos/Documents/GitHub/knotoid_tabulation/site/data/spherical-through-6.json": "bf78b445292e3c8f517327cab6bf29a1a1724893abd7ef4a217a29553ad6020d",
+    "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/search/verified_search_positive_evidence.jsonl": "4b5975a2541f67f7819728e5cc878365382c676d2fe923ac18f9effd97e0d109",
+    "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/closure_checks/reviewed_negatives.jsonl": "c6e41a8a93a4f8034689fddac34590fd097bb2a17255e597066fc961b772e32d",
+    "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/linear_screen/reviewed_negatives.jsonl": "4242b7161addeaa447bd5360db8f5ba8be5e9458b486ba6eda6df8dac04dedfe"
+  },
+  "implementation_sha256": "19d6a20a48fd0d0276328513cc86670059ca5ebae5f1e8cbb3bf7b4450e74f83",
+  "record_count": 1293,
+  "summary_by_space_crossings": {
+    "planar_1": {
+      "record_count": 1,
+      "statuses": {
+        "mirror_up_to_reversal": {
+          "yes": 0,
+          "no": 1,
+          "unknown": 0
+        },
+        "rotation_up_to_reversal": {
+          "yes": 1,
+          "no": 0,
+          "unknown": 0
+        }
+      },
+      "both_property_status_counts": {
+        "yes": 0,
+        "no": 1,
+        "unknown": 0
+      },
+      "pair_grid": {
+        "mirror_yes_rotation_yes": 0,
+        "mirror_yes_rotation_no": 0,
+        "mirror_yes_rotation_unknown": 0,
+        "mirror_no_rotation_yes": 1,
+        "mirror_no_rotation_no": 0,
+        "mirror_no_rotation_unknown": 0,
+        "mirror_unknown_rotation_yes": 0,
+        "mirror_unknown_rotation_no": 0,
+        "mirror_unknown_rotation_unknown": 0
+      },
+      "exclusive_and_mixed_counts": {
+        "mirror_yes_rotation_no": 0,
+        "rotation_yes_mirror_no": 1,
+        "both_yes": 0,
+        "at_least_one_no": 1,
+        "neither_no_but_unknown": 0,
+        "mirror_yes_rotation_unknown": 0,
+        "rotation_yes_mirror_unknown": 0,
+        "both_unknown": 0
+      }
+    },
+    "planar_2": {
+      "record_count": 6,
+      "statuses": {
+        "mirror_up_to_reversal": {
+          "yes": 1,
+          "no": 5,
+          "unknown": 0
+        },
+        "rotation_up_to_reversal": {
+          "yes": 3,
+          "no": 3,
+          "unknown": 0
+        }
+      },
+      "both_property_status_counts": {
+        "yes": 0,
+        "no": 6,
+        "unknown": 0
+      },
+      "pair_grid": {
+        "mirror_yes_rotation_yes": 0,
+        "mirror_yes_rotation_no": 1,
+        "mirror_yes_rotation_unknown": 0,
+        "mirror_no_rotation_yes": 3,
+        "mirror_no_rotation_no": 2,
+        "mirror_no_rotation_unknown": 0,
+        "mirror_unknown_rotation_yes": 0,
+        "mirror_unknown_rotation_no": 0,
+        "mirror_unknown_rotation_unknown": 0
+      },
+      "exclusive_and_mixed_counts": {
+        "mirror_yes_rotation_no": 1,
+        "rotation_yes_mirror_no": 3,
+        "both_yes": 0,
+        "at_least_one_no": 6,
+        "neither_no_but_unknown": 0,
+        "mirror_yes_rotation_unknown": 0,
+        "rotation_yes_mirror_unknown": 0,
+        "both_unknown": 0
+      }
+    },
+    "planar_3": {
+      "record_count": 26,
+      "statuses": {
+        "mirror_up_to_reversal": {
+          "yes": 0,
+          "no": 26,
+          "unknown": 0
+        },
+        "rotation_up_to_reversal": {
+          "yes": 12,
+          "no": 14,
+          "unknown": 0
+        }
+      },
+      "both_property_status_counts": {
+        "yes": 0,
+        "no": 26,
+        "unknown": 0
+      },
+      "pair_grid": {
+        "mirror_yes_rotation_yes": 0,
+        "mirror_yes_rotation_no": 0,
+        "mirror_yes_rotation_unknown": 0,
+        "mirror_no_rotation_yes": 12,
+        "mirror_no_rotation_no": 14,
+        "mirror_no_rotation_unknown": 0,
+        "mirror_unknown_rotation_yes": 0,
+        "mirror_unknown_rotation_no": 0,
+        "mirror_unknown_rotation_unknown": 0
+      },
+      "exclusive_and_mixed_counts": {
+        "mirror_yes_rotation_no": 0,
+        "rotation_yes_mirror_no": 12,
+        "both_yes": 0,
+        "at_least_one_no": 26,
+        "neither_no_but_unknown": 0,
+        "mirror_yes_rotation_unknown": 0,
+        "rotation_yes_mirror_unknown": 0,
+        "both_unknown": 0
+      }
+    },
+    "planar_4": {
+      "record_count": 154,
+      "statuses": {
+        "mirror_up_to_reversal": {
+          "yes": 5,
+          "no": 149,
+          "unknown": 0
+        },
+        "rotation_up_to_reversal": {
+          "yes": 42,
+          "no": 109,
+          "unknown": 3
+        }
+      },
+      "both_property_status_counts": {
+        "yes": 1,
+        "no": 153,
+        "unknown": 0
+      },
+      "pair_grid": {
+        "mirror_yes_rotation_yes": 1,
+        "mirror_yes_rotation_no": 4,
+        "mirror_yes_rotation_unknown": 0,
+        "mirror_no_rotation_yes": 41,
+        "mirror_no_rotation_no": 105,
+        "mirror_no_rotation_unknown": 3,
+        "mirror_unknown_rotation_yes": 0,
+        "mirror_unknown_rotation_no": 0,
+        "mirror_unknown_rotation_unknown": 0
+      },
+      "exclusive_and_mixed_counts": {
+        "mirror_yes_rotation_no": 4,
+        "rotation_yes_mirror_no": 41,
+        "both_yes": 1,
+        "at_least_one_no": 153,
+        "neither_no_but_unknown": 0,
+        "mirror_yes_rotation_unknown": 0,
+        "rotation_yes_mirror_unknown": 0,
+        "both_unknown": 0
+      }
+    },
+    "planar_5": {
+      "record_count": 950,
+      "statuses": {
+        "mirror_up_to_reversal": {
+          "yes": 0,
+          "no": 950,
+          "unknown": 0
+        },
+        "rotation_up_to_reversal": {
+          "yes": 162,
+          "no": 754,
+          "unknown": 34
+        }
+      },
+      "both_property_status_counts": {
+        "yes": 0,
+        "no": 950,
+        "unknown": 0
+      },
+      "pair_grid": {
+        "mirror_yes_rotation_yes": 0,
+        "mirror_yes_rotation_no": 0,
+        "mirror_yes_rotation_unknown": 0,
+        "mirror_no_rotation_yes": 162,
+        "mirror_no_rotation_no": 754,
+        "mirror_no_rotation_unknown": 34,
+        "mirror_unknown_rotation_yes": 0,
+        "mirror_unknown_rotation_no": 0,
+        "mirror_unknown_rotation_unknown": 0
+      },
+      "exclusive_and_mixed_counts": {
+        "mirror_yes_rotation_no": 0,
+        "rotation_yes_mirror_no": 162,
+        "both_yes": 0,
+        "at_least_one_no": 950,
+        "neither_no_but_unknown": 0,
+        "mirror_yes_rotation_unknown": 0,
+        "rotation_yes_mirror_unknown": 0,
+        "both_unknown": 0
+      }
+    },
+    "spherical_2": {
+      "record_count": 1,
+      "statuses": {
+        "mirror_up_to_reversal": {
+          "yes": 0,
+          "no": 1,
+          "unknown": 0
+        },
+        "rotation_up_to_reversal": {
+          "yes": 0,
+          "no": 1,
+          "unknown": 0
+        }
+      },
+      "both_property_status_counts": {
+        "yes": 0,
+        "no": 1,
+        "unknown": 0
+      },
+      "pair_grid": {
+        "mirror_yes_rotation_yes": 0,
+        "mirror_yes_rotation_no": 0,
+        "mirror_yes_rotation_unknown": 0,
+        "mirror_no_rotation_yes": 0,
+        "mirror_no_rotation_no": 1,
+        "mirror_no_rotation_unknown": 0,
+        "mirror_unknown_rotation_yes": 0,
+        "mirror_unknown_rotation_no": 0,
+        "mirror_unknown_rotation_unknown": 0
+      },
+      "exclusive_and_mixed_counts": {
+        "mirror_yes_rotation_no": 0,
+        "rotation_yes_mirror_no": 0,
+        "both_yes": 0,
+        "at_least_one_no": 1,
+        "neither_no_but_unknown": 0,
+        "mirror_yes_rotation_unknown": 0,
+        "rotation_yes_mirror_unknown": 0,
+        "both_unknown": 0
+      }
+    },
+    "spherical_3": {
+      "record_count": 2,
+      "statuses": {
+        "mirror_up_to_reversal": {
+          "yes": 0,
+          "no": 2,
+          "unknown": 0
+        },
+        "rotation_up_to_reversal": {
+          "yes": 1,
+          "no": 1,
+          "unknown": 0
+        }
+      },
+      "both_property_status_counts": {
+        "yes": 0,
+        "no": 2,
+        "unknown": 0
+      },
+      "pair_grid": {
+        "mirror_yes_rotation_yes": 0,
+        "mirror_yes_rotation_no": 0,
+        "mirror_yes_rotation_unknown": 0,
+        "mirror_no_rotation_yes": 1,
+        "mirror_no_rotation_no": 1,
+        "mirror_no_rotation_unknown": 0,
+        "mirror_unknown_rotation_yes": 0,
+        "mirror_unknown_rotation_no": 0,
+        "mirror_unknown_rotation_unknown": 0
+      },
+      "exclusive_and_mixed_counts": {
+        "mirror_yes_rotation_no": 0,
+        "rotation_yes_mirror_no": 1,
+        "both_yes": 0,
+        "at_least_one_no": 2,
+        "neither_no_but_unknown": 0,
+        "mirror_yes_rotation_unknown": 0,
+        "rotation_yes_mirror_unknown": 0,
+        "both_unknown": 0
+      }
+    },
+    "spherical_4": {
+      "record_count": 8,
+      "statuses": {
+        "mirror_up_to_reversal": {
+          "yes": 1,
+          "no": 7,
+          "unknown": 0
+        },
+        "rotation_up_to_reversal": {
+          "yes": 1,
+          "no": 7,
+          "unknown": 0
+        }
+      },
+      "both_property_status_counts": {
+        "yes": 1,
+        "no": 7,
+        "unknown": 0
+      },
+      "pair_grid": {
+        "mirror_yes_rotation_yes": 1,
+        "mirror_yes_rotation_no": 0,
+        "mirror_yes_rotation_unknown": 0,
+        "mirror_no_rotation_yes": 0,
+        "mirror_no_rotation_no": 7,
+        "mirror_no_rotation_unknown": 0,
+        "mirror_unknown_rotation_yes": 0,
+        "mirror_unknown_rotation_no": 0,
+        "mirror_unknown_rotation_unknown": 0
+      },
+      "exclusive_and_mixed_counts": {
+        "mirror_yes_rotation_no": 0,
+        "rotation_yes_mirror_no": 0,
+        "both_yes": 1,
+        "at_least_one_no": 7,
+        "neither_no_but_unknown": 0,
+        "mirror_yes_rotation_unknown": 0,
+        "rotation_yes_mirror_unknown": 0,
+        "both_unknown": 0
+      }
+    },
+    "spherical_5": {
+      "record_count": 24,
+      "statuses": {
+        "mirror_up_to_reversal": {
+          "yes": 0,
+          "no": 24,
+          "unknown": 0
+        },
+        "rotation_up_to_reversal": {
+          "yes": 5,
+          "no": 19,
+          "unknown": 0
+        }
+      },
+      "both_property_status_counts": {
+        "yes": 0,
+        "no": 24,
+        "unknown": 0
+      },
+      "pair_grid": {
+        "mirror_yes_rotation_yes": 0,
+        "mirror_yes_rotation_no": 0,
+        "mirror_yes_rotation_unknown": 0,
+        "mirror_no_rotation_yes": 5,
+        "mirror_no_rotation_no": 19,
+        "mirror_no_rotation_unknown": 0,
+        "mirror_unknown_rotation_yes": 0,
+        "mirror_unknown_rotation_no": 0,
+        "mirror_unknown_rotation_unknown": 0
+      },
+      "exclusive_and_mixed_counts": {
+        "mirror_yes_rotation_no": 0,
+        "rotation_yes_mirror_no": 5,
+        "both_yes": 0,
+        "at_least_one_no": 24,
+        "neither_no_but_unknown": 0,
+        "mirror_yes_rotation_unknown": 0,
+        "rotation_yes_mirror_unknown": 0,
+        "both_unknown": 0
+      }
+    },
+    "spherical_6": {
+      "record_count": 121,
+      "statuses": {
+        "mirror_up_to_reversal": {
+          "yes": 4,
+          "no": 117,
+          "unknown": 0
+        },
+        "rotation_up_to_reversal": {
+          "yes": 8,
+          "no": 113,
+          "unknown": 0
+        }
+      },
+      "both_property_status_counts": {
+        "yes": 1,
+        "no": 120,
+        "unknown": 0
+      },
+      "pair_grid": {
+        "mirror_yes_rotation_yes": 1,
+        "mirror_yes_rotation_no": 3,
+        "mirror_yes_rotation_unknown": 0,
+        "mirror_no_rotation_yes": 7,
+        "mirror_no_rotation_no": 110,
+        "mirror_no_rotation_unknown": 0,
+        "mirror_unknown_rotation_yes": 0,
+        "mirror_unknown_rotation_no": 0,
+        "mirror_unknown_rotation_unknown": 0
+      },
+      "exclusive_and_mixed_counts": {
+        "mirror_yes_rotation_no": 3,
+        "rotation_yes_mirror_no": 7,
+        "both_yes": 1,
+        "at_least_one_no": 120,
+        "neither_no_but_unknown": 0,
+        "mirror_yes_rotation_unknown": 0,
+        "rotation_yes_mirror_unknown": 0,
+        "both_unknown": 0
+      }
+    }
+  },
+  "unresolved_count": 37,
+  "outputs": {
+    "per_diagram_jsonl": "up_to_reversal_per_diagram.jsonl",
+    "unresolved_jobs_jsonl": "unresolved_jobs.jsonl",
+    "summary_csv": "up_to_reversal_counts.csv"
+  },
+  "output_hashes": {
+    "up_to_reversal_per_diagram.jsonl": "2b50028659d25a7b0e9fa42b8a2ae9755a3baea4a8a8ebde611a4744bba48f09",
+    "unresolved_jobs.jsonl": "57dd5dc401f6f114bcd3ed4a0d533121a593442967052b2481bf818393c55406",
+    "up_to_reversal_counts.csv": "df22b3c3cafa8d5c753a6e39338f7c9681d56534928e7fb5669c712f4bf01ce1"
+  }
+}

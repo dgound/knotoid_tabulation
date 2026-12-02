@@ -1,0 +1,15 @@
+\paragraph{Counting and grouping details.}
+For a homomorphism $\phi$, write $z,a,b,c,d$ for the five ordered edge-meridian images and $\mathrm{ct}(g)$ for the cycle type of $g\in S_5$ (including fixed points). The profile coordinates used here are only
+\[
+(\mathrm{ct}(z),\mathrm{ct}(a),\mathrm{ct}(b),\mathrm{ct}(c),\mathrm{ct}(d)).
+\]
+Reverse rotation acts on the five coordinates by
+\[
+(\mathrm{ct}(z),\mathrm{ct}(a),\mathrm{ct}(b),\mathrm{ct}(c),\mathrm{ct}(d))\longmapsto
+(\mathrm{ct}(z),\mathrm{ct}(d),\mathrm{ct}(c),\mathrm{ct}(b),\mathrm{ct}(a)).
+\]
+For each prescribed tuple $P$, its source count is the sum of the TSV multiplicities over all full-profile keys whose first five coordinates equal $P$. Its reverse count is the corresponding sum for the transformed tuple. Multiplicities are raw homomorphism counts; the S$_5$ conjugacy-class weights are already included. They are not conjugacy-orbit counts.
+
+The grouped table uses four simple prescribed tuples, selected by a bounded greedy cover from conditions on at most five coordinates. It assigns each diagram to the first selected condition that separates it and groups by the same nonzero source-minus-reverse difference. The full ordered count pair for every case and the overlapping conditions are in \texttt{grouping.json}; the reader can reproduce the aggregation with \texttt{verify_profiles.py}. The disjoint table has 11 rows and covers the other 35 cases; the worked $4_{80}$ example is presented separately. The JSON mapping retains all 36 cases. The profile comparison is a necessary invariant only: matching counts do not imply equivalence.
+
+The portable verification bundle contains the 36 inputs in \texttt{verification/s5/inputs/}, completed profiles in \texttt{verification/s5/results/}, and pinned case membership in \texttt{verification/cases36.json}. This calculation directory adds no new group enumeration. The 4$_{80}$ presentation transcription is bound to \texttt{verification/s5/inputs/4\_80.txt} by the SHA-256 in \texttt{4\_80_verification.json}.

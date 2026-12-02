@@ -1,0 +1,24 @@
+{
+  "counts": {
+    "failed": 0,
+    "inconclusive": 0,
+    "verified": 1
+  },
+  "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/original_5_99_audit/checkpoint_states/fixed_point_depth59_reverse_replay.jsonl",
+  "input_sha256": "1a399a8609d8532563105369896eab1ad93eb885f3af4348dc4e91242109db30",
+  "interpretation": "Verified rows replay a concrete Reidemeister path and validate its final target. Inconclusive rows mean the configured finite search returned no trace; they do not prove non-equivalence.",
+  "rows": [
+    {
+      "input_crossings": 6,
+      "line": 1,
+      "schema": "gauss-move-trace-v1",
+      "status": "verified",
+      "steps": 59,
+      "target_crossings": 5,
+      "target_transform": "identity",
+      "terminal_crossings": 5
+    }
+  ],
+  "schema": "gauss-move-trace-verification-v1",
+  "status": "complete"
+}

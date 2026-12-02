@@ -1,0 +1,1631 @@
+{
+  "schema": "independent-input-binding-and-exterior-face-audit-v1",
+  "scope": "36 pinned residual source/bit7 pairs; independent catalog/input binding, reverse-rotation, planar rotation-system/exterior validation",
+  "input_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/saved_representatives_remaining36/root_input_verification.json",
+  "input_sha256": "dbd328f95fe6078ff667620137b3ffee3f8d10f266f4d906a281beb667aa0873",
+  "cases36_path": "/Users/dimos/.codex/.chatgpt-projects/g-p-6ad59083a8288191a3e0030be6ef8694/symmetry_recomputation_20261201/up_to_reversal/planar_exterior_s5_20261201/cases36.json",
+  "cases36_sha256": "9b0248b55acec78148d80cd8df423766f6be063746e01993b39ea4be444841df",
+  "catalogue_path": "/Users/dimos/Documents/GitHub/knotoid_classification_code/output/manuscript_integration_20261002/figures/plane/primes_5_crossings_plane.txt",
+  "catalogue_sha256": "4b71a6985dced62aec558ef7bc37c172c080e950fc86baaed8347683d33ad823",
+  "converter": "tools.knotoid_plot.model.Diagram (rotation system, Euler check, unique exterior_index)",
+  "checks_passed": 36,
+  "case_count": 36,
+  "error_count": 0,
+  "errors": [],
+  "records": [
+    {
+      "id": "4_80",
+      "source_code": "-1,2,-2,-3,4,1,3,-4|--++|2",
+      "target_code": "1,-2,-3,-1,2,4,-4,3|++--|6",
+      "recomputed_reverse_rotation": "1,-2,-3,-1,2,4,-4,3|++--|6",
+      "source_exterior": [
+        2
+      ],
+      "mapped_target_exterior": [
+        6
+      ],
+      "target_exterior": [
+        6
+      ],
+      "source_diagram": {
+        "faces": 5,
+        "euler_characteristic": 2,
+        "exterior_face_index": 3,
+        "exterior_boundary_arcs": [
+          2
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 5,
+        "euler_characteristic": 2,
+        "exterior_face_index": 4,
+        "exterior_boundary_arcs": [
+          6
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "4_86",
+      "source_code": "-1,2,-2,3,-4,1,-3,4|----|2",
+      "target_code": "-1,2,-3,1,-2,4,-4,3|----|6",
+      "recomputed_reverse_rotation": "-1,2,-3,1,-2,4,-4,3|----|6",
+      "source_exterior": [
+        2
+      ],
+      "mapped_target_exterior": [
+        6
+      ],
+      "target_exterior": [
+        6
+      ],
+      "source_diagram": {
+        "faces": 5,
+        "euler_characteristic": 2,
+        "exterior_face_index": 3,
+        "exterior_boundary_arcs": [
+          2
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 5,
+        "euler_characteristic": 2,
+        "exterior_face_index": 4,
+        "exterior_boundary_arcs": [
+          6
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "4_87",
+      "source_code": "-1,2,-2,3,-4,1,-3,4|-+--|2",
+      "target_code": "-1,2,-3,1,-2,4,-4,3|---+|6",
+      "recomputed_reverse_rotation": "-1,2,-3,1,-2,4,-4,3|---+|6",
+      "source_exterior": [
+        2
+      ],
+      "mapped_target_exterior": [
+        6
+      ],
+      "target_exterior": [
+        6
+      ],
+      "source_diagram": {
+        "faces": 5,
+        "euler_characteristic": 2,
+        "exterior_face_index": 3,
+        "exterior_boundary_arcs": [
+          2
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 5,
+        "euler_characteristic": 2,
+        "exterior_face_index": 4,
+        "exterior_boundary_arcs": [
+          6
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_218",
+      "source_code": "-1,-2,3,1,-4,-3,5,-5,2,4|-----|7",
+      "target_code": "-1,-2,3,-3,4,1,-5,-4,2,5|-----|3",
+      "recomputed_reverse_rotation": "-1,-2,3,-3,4,1,-5,-4,2,5|-----|3",
+      "source_exterior": [
+        7
+      ],
+      "mapped_target_exterior": [
+        3
+      ],
+      "target_exterior": [
+        3
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          7
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          3
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_219",
+      "source_code": "-1,-2,3,1,-4,-3,5,-5,2,4|----+|7",
+      "target_code": "-1,-2,3,-3,4,1,-5,-4,2,5|--+--|3",
+      "recomputed_reverse_rotation": "-1,-2,3,-3,4,1,-5,-4,2,5|--+--|3",
+      "source_exterior": [
+        7
+      ],
+      "mapped_target_exterior": [
+        3
+      ],
+      "target_exterior": [
+        3
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          7
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          3
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_230",
+      "source_code": "-1,-2,3,1,4,-3,-5,5,2,-4|---++|7",
+      "target_code": "1,-2,-3,3,4,-1,-5,-4,2,5|+-+--|3",
+      "recomputed_reverse_rotation": "1,-2,-3,3,4,-1,-5,-4,2,5|+-+--|3",
+      "source_exterior": [
+        7
+      ],
+      "mapped_target_exterior": [
+        3
+      ],
+      "target_exterior": [
+        3
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          7
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          3
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_269",
+      "source_code": "-1,-2,3,-3,2,-4,5,1,4,-5|-+-++|3",
+      "target_code": "1,-2,-3,-1,2,-4,5,-5,4,3|++-+-|7",
+      "recomputed_reverse_rotation": "1,-2,-3,-1,2,-4,5,-5,4,3|++-+-|7",
+      "source_exterior": [
+        3
+      ],
+      "mapped_target_exterior": [
+        7
+      ],
+      "target_exterior": [
+        7
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 4,
+        "exterior_boundary_arcs": [
+          3
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          7
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_279",
+      "source_code": "-1,-2,3,-3,2,4,-5,1,-4,5|-+---|3",
+      "target_code": "-1,2,-3,1,-2,-4,5,-5,4,3|---+-|7",
+      "recomputed_reverse_rotation": "-1,2,-3,1,-2,-4,5,-5,4,3|---+-|7",
+      "source_exterior": [
+        3
+      ],
+      "mapped_target_exterior": [
+        7
+      ],
+      "target_exterior": [
+        7
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 4,
+        "exterior_boundary_arcs": [
+          3
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          7
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_280",
+      "source_code": "-1,-2,3,-3,2,4,-5,1,-4,5|-++--|3",
+      "target_code": "-1,2,-3,1,-2,-4,5,-5,4,3|---++|7",
+      "recomputed_reverse_rotation": "-1,2,-3,1,-2,-4,5,-5,4,3|---++|7",
+      "source_exterior": [
+        3
+      ],
+      "mapped_target_exterior": [
+        7
+      ],
+      "target_exterior": [
+        7
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 4,
+        "exterior_boundary_arcs": [
+          3
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          7
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_412",
+      "source_code": "-1,-2,3,4,2,-3,-5,5,-4,1|-++--|7",
+      "target_code": "-1,2,-3,3,4,-5,-2,-4,5,1|---++|3",
+      "recomputed_reverse_rotation": "-1,2,-3,3,4,-5,-2,-4,5,1|---++|3",
+      "source_exterior": [
+        7
+      ],
+      "mapped_target_exterior": [
+        3
+      ],
+      "target_exterior": [
+        3
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          7
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 4,
+        "exterior_boundary_arcs": [
+          3
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_487",
+      "source_code": "-1,2,-2,-3,4,1,5,-4,3,-5|----+|2",
+      "target_code": "1,-2,3,-1,-4,-3,2,5,-5,4|+----|8",
+      "recomputed_reverse_rotation": "1,-2,3,-1,-4,-3,2,5,-5,4|+----|8",
+      "source_exterior": [
+        2
+      ],
+      "mapped_target_exterior": [
+        8
+      ],
+      "target_exterior": [
+        8
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 3,
+        "exterior_boundary_arcs": [
+          2
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          8
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_488",
+      "source_code": "-1,2,-2,-3,4,1,5,-4,3,-5|-+--+|2",
+      "target_code": "1,-2,3,-1,-4,-3,2,5,-5,4|+---+|8",
+      "recomputed_reverse_rotation": "1,-2,3,-1,-4,-3,2,5,-5,4|+---+|8",
+      "source_exterior": [
+        2
+      ],
+      "mapped_target_exterior": [
+        8
+      ],
+      "target_exterior": [
+        8
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 3,
+        "exterior_boundary_arcs": [
+          2
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          8
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_505",
+      "source_code": "-1,2,-2,3,-4,1,-5,4,-3,5|--++-|2",
+      "target_code": "-1,2,-3,1,-4,3,-2,5,-5,4|-++--|8",
+      "recomputed_reverse_rotation": "-1,2,-3,1,-4,3,-2,5,-5,4|-++--|8",
+      "source_exterior": [
+        2
+      ],
+      "mapped_target_exterior": [
+        8
+      ],
+      "target_exterior": [
+        8
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 3,
+        "exterior_boundary_arcs": [
+          2
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          8
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_506",
+      "source_code": "-1,2,-2,3,-4,1,-5,4,-3,5|-+++-|2",
+      "target_code": "-1,2,-3,1,-4,3,-2,5,-5,4|-++-+|8",
+      "recomputed_reverse_rotation": "-1,2,-3,1,-4,3,-2,5,-5,4|-++-+|8",
+      "source_exterior": [
+        2
+      ],
+      "mapped_target_exterior": [
+        8
+      ],
+      "target_exterior": [
+        8
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 3,
+        "exterior_boundary_arcs": [
+          2
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          8
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_529",
+      "source_code": "-1,2,-3,1,-2,4,-5,5,-4,3|-----|7",
+      "target_code": "-1,2,-3,3,-2,4,-5,1,-4,5|-----|3",
+      "recomputed_reverse_rotation": "-1,2,-3,3,-2,4,-5,1,-4,5|-----|3",
+      "source_exterior": [
+        7
+      ],
+      "mapped_target_exterior": [
+        3
+      ],
+      "target_exterior": [
+        3
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          7
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 4,
+        "exterior_boundary_arcs": [
+          3
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_530",
+      "source_code": "-1,2,-3,1,-2,4,-5,5,-4,3|----+|7",
+      "target_code": "-1,2,-3,3,-2,4,-5,1,-4,5|--+--|3",
+      "recomputed_reverse_rotation": "-1,2,-3,3,-2,4,-5,1,-4,5|--+--|3",
+      "source_exterior": [
+        7
+      ],
+      "mapped_target_exterior": [
+        3
+      ],
+      "target_exterior": [
+        3
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          7
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 4,
+        "exterior_boundary_arcs": [
+          3
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_531",
+      "source_code": "-1,2,-3,1,-2,4,-5,5,-4,3|---+-|7",
+      "target_code": "-1,2,-3,3,-2,4,-5,1,-4,5|-+---|3",
+      "recomputed_reverse_rotation": "-1,2,-3,3,-2,4,-5,1,-4,5|-+---|3",
+      "source_exterior": [
+        7
+      ],
+      "mapped_target_exterior": [
+        3
+      ],
+      "target_exterior": [
+        3
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          7
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 4,
+        "exterior_boundary_arcs": [
+          3
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_532",
+      "source_code": "-1,2,-3,1,-2,4,-5,5,-4,3|---++|7",
+      "target_code": "-1,2,-3,3,-2,4,-5,1,-4,5|-++--|3",
+      "recomputed_reverse_rotation": "-1,2,-3,3,-2,4,-5,1,-4,5|-++--|3",
+      "source_exterior": [
+        7
+      ],
+      "mapped_target_exterior": [
+        3
+      ],
+      "target_exterior": [
+        3
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          7
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 4,
+        "exterior_boundary_arcs": [
+          3
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_533",
+      "source_code": "-1,2,-3,1,-2,4,5,-5,-4,3|-----|7",
+      "target_code": "-1,2,3,-3,-2,4,-5,1,-4,5|-----|3",
+      "recomputed_reverse_rotation": "-1,2,3,-3,-2,4,-5,1,-4,5|-----|3",
+      "source_exterior": [
+        7
+      ],
+      "mapped_target_exterior": [
+        3
+      ],
+      "target_exterior": [
+        3
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          7
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 4,
+        "exterior_boundary_arcs": [
+          3
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_534",
+      "source_code": "-1,2,-3,1,-2,4,5,-5,-4,3|---++|7",
+      "target_code": "-1,2,3,-3,-2,4,-5,1,-4,5|-++--|3",
+      "recomputed_reverse_rotation": "-1,2,3,-3,-2,4,-5,1,-4,5|-++--|3",
+      "source_exterior": [
+        7
+      ],
+      "mapped_target_exterior": [
+        3
+      ],
+      "target_exterior": [
+        3
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          7
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 4,
+        "exterior_boundary_arcs": [
+          3
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_542",
+      "source_code": "-1,2,-3,1,-4,3,-5,5,-2,4|-++-+|7",
+      "target_code": "-1,2,-3,3,-4,1,-5,4,-2,5|-+++-|3",
+      "recomputed_reverse_rotation": "-1,2,-3,3,-4,1,-5,4,-2,5|-+++-|3",
+      "source_exterior": [
+        7
+      ],
+      "mapped_target_exterior": [
+        3
+      ],
+      "target_exterior": [
+        3
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          7
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          3
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_562",
+      "source_code": "-1,2,-3,1,-4,5,-2,3,-5,4|-----|2,7",
+      "target_code": "-1,2,-3,4,-2,1,-5,3,-4,5|-----|3,8",
+      "recomputed_reverse_rotation": "-1,2,-3,4,-2,1,-5,3,-4,5|-----|3,8",
+      "source_exterior": [
+        2,
+        7
+      ],
+      "mapped_target_exterior": [
+        3,
+        8
+      ],
+      "target_exterior": [
+        3,
+        8
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 4,
+        "exterior_boundary_arcs": [
+          2,
+          7
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 4,
+        "exterior_boundary_arcs": [
+          3,
+          8
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_564",
+      "source_code": "-1,2,-3,1,-4,5,-2,3,-5,4|-----|2,6,8",
+      "target_code": "-1,2,-3,4,-2,1,-5,3,-4,5|-----|2,4,8",
+      "recomputed_reverse_rotation": "-1,2,-3,4,-2,1,-5,3,-4,5|-----|2,4,8",
+      "source_exterior": [
+        2,
+        6,
+        8
+      ],
+      "mapped_target_exterior": [
+        2,
+        4,
+        8
+      ],
+      "target_exterior": [
+        2,
+        4,
+        8
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 3,
+        "exterior_boundary_arcs": [
+          2,
+          6,
+          8
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 3,
+        "exterior_boundary_arcs": [
+          2,
+          4,
+          8
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_594",
+      "source_code": "-1,2,-3,1,4,-5,-2,3,5,-4|---++|2,6,8",
+      "target_code": "1,-2,-3,4,2,-1,-5,3,-4,5|++---|2,4,8",
+      "recomputed_reverse_rotation": "1,-2,-3,4,2,-1,-5,3,-4,5|++---|2,4,8",
+      "source_exterior": [
+        2,
+        6,
+        8
+      ],
+      "mapped_target_exterior": [
+        2,
+        4,
+        8
+      ],
+      "target_exterior": [
+        2,
+        4,
+        8
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 3,
+        "exterior_boundary_arcs": [
+          2,
+          6,
+          8
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 3,
+        "exterior_boundary_arcs": [
+          2,
+          4,
+          8
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_633",
+      "source_code": "-1,2,-3,3,-2,-4,5,1,4,-5|---++|3",
+      "target_code": "1,-2,-3,-1,2,4,-5,5,-4,3|++---|7",
+      "recomputed_reverse_rotation": "1,-2,-3,-1,2,4,-5,5,-4,3|++---|7",
+      "source_exterior": [
+        3
+      ],
+      "mapped_target_exterior": [
+        7
+      ],
+      "target_exterior": [
+        7
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 4,
+        "exterior_boundary_arcs": [
+          3
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          7
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_634",
+      "source_code": "-1,2,-3,3,-2,-4,5,1,4,-5|--+++|3",
+      "target_code": "1,-2,-3,-1,2,4,-5,5,-4,3|++--+|7",
+      "recomputed_reverse_rotation": "1,-2,-3,-1,2,4,-5,5,-4,3|++--+|7",
+      "source_exterior": [
+        3
+      ],
+      "mapped_target_exterior": [
+        7
+      ],
+      "target_exterior": [
+        7
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 4,
+        "exterior_boundary_arcs": [
+          3
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          7
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_635",
+      "source_code": "-1,2,-3,3,-2,-4,5,1,4,-5|-+-++|3",
+      "target_code": "1,-2,-3,-1,2,4,-5,5,-4,3|++-+-|7",
+      "recomputed_reverse_rotation": "1,-2,-3,-1,2,4,-5,5,-4,3|++-+-|7",
+      "source_exterior": [
+        3
+      ],
+      "mapped_target_exterior": [
+        7
+      ],
+      "target_exterior": [
+        7
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 4,
+        "exterior_boundary_arcs": [
+          3
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          7
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_655",
+      "source_code": "-1,2,-3,3,-4,5,-2,4,-5,1|-----|3",
+      "target_code": "-1,2,-3,4,-2,3,-5,5,-4,1|-----|7",
+      "recomputed_reverse_rotation": "-1,2,-3,4,-2,3,-5,5,-4,1|-----|7",
+      "source_exterior": [
+        3
+      ],
+      "mapped_target_exterior": [
+        7
+      ],
+      "target_exterior": [
+        7
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 4,
+        "exterior_boundary_arcs": [
+          3
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          7
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_656",
+      "source_code": "-1,2,-3,3,-4,5,-2,4,-5,1|--+--|3",
+      "target_code": "-1,2,-3,4,-2,3,-5,5,-4,1|----+|7",
+      "recomputed_reverse_rotation": "-1,2,-3,4,-2,3,-5,5,-4,1|----+|7",
+      "source_exterior": [
+        3
+      ],
+      "mapped_target_exterior": [
+        7
+      ],
+      "target_exterior": [
+        7
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 4,
+        "exterior_boundary_arcs": [
+          3
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          7
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_657",
+      "source_code": "-1,2,-3,3,-4,5,-2,4,-5,1|-+-++|3",
+      "target_code": "-1,2,-3,4,-2,3,-5,5,-4,1|-+++-|7",
+      "recomputed_reverse_rotation": "-1,2,-3,4,-2,3,-5,5,-4,1|-+++-|7",
+      "source_exterior": [
+        3
+      ],
+      "mapped_target_exterior": [
+        7
+      ],
+      "target_exterior": [
+        7
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 4,
+        "exterior_boundary_arcs": [
+          3
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          7
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_658",
+      "source_code": "-1,2,-3,3,-4,5,-2,4,-5,1|-++++|3",
+      "target_code": "-1,2,-3,4,-2,3,-5,5,-4,1|-++++|7",
+      "recomputed_reverse_rotation": "-1,2,-3,4,-2,3,-5,5,-4,1|-++++|7",
+      "source_exterior": [
+        3
+      ],
+      "mapped_target_exterior": [
+        7
+      ],
+      "target_exterior": [
+        7
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 4,
+        "exterior_boundary_arcs": [
+          3
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          7
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_662",
+      "source_code": "-1,2,-3,3,4,1,-5,-4,-2,5|-+---|3",
+      "target_code": "-1,2,3,1,-4,-3,-5,5,-2,4|-+---|7",
+      "recomputed_reverse_rotation": "-1,2,3,1,-4,-3,-5,5,-2,4|-+---|7",
+      "source_exterior": [
+        3
+      ],
+      "mapped_target_exterior": [
+        7
+      ],
+      "target_exterior": [
+        7
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          3
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          7
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_791",
+      "source_code": "-1,2,-3,4,-5,1,-2,3,-4,5|-----|2,7",
+      "target_code": "-1,2,-3,4,-5,1,-2,3,-4,5|-----|3,8",
+      "recomputed_reverse_rotation": "-1,2,-3,4,-5,1,-2,3,-4,5|-----|3,8",
+      "source_exterior": [
+        2,
+        7
+      ],
+      "mapped_target_exterior": [
+        3,
+        8
+      ],
+      "target_exterior": [
+        3,
+        8
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 3,
+        "exterior_boundary_arcs": [
+          2,
+          7
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 4,
+        "exterior_boundary_arcs": [
+          3,
+          8
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_854",
+      "source_code": "-1,2,-3,4,-5,5,-2,1,-4,3|--++-|5",
+      "target_code": "-1,2,-3,4,-5,5,-2,1,-4,3|++---|5",
+      "recomputed_reverse_rotation": "-1,2,-3,4,-5,5,-2,1,-4,3|++---|5",
+      "source_exterior": [
+        5
+      ],
+      "mapped_target_exterior": [
+        5
+      ],
+      "target_exterior": [
+        5
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          5
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          5
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_915",
+      "source_code": "-1,2,3,1,-2,-4,-5,5,4,-3|--+++|7",
+      "target_code": "1,-2,-3,3,2,4,-5,-1,-4,5|+++--|3",
+      "recomputed_reverse_rotation": "1,-2,-3,3,2,4,-5,-1,-4,5|+++--|3",
+      "source_exterior": [
+        7
+      ],
+      "mapped_target_exterior": [
+        3
+      ],
+      "target_exterior": [
+        3
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          7
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 4,
+        "exterior_boundary_arcs": [
+          3
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    },
+    {
+      "id": "5_930",
+      "source_code": "-1,2,3,-4,-5,5,-2,1,4,-3|-----|5",
+      "target_code": "1,-2,-3,4,-5,5,2,-1,-4,3|-----|5",
+      "recomputed_reverse_rotation": "1,-2,-3,4,-5,5,2,-1,-4,3|-----|5",
+      "source_exterior": [
+        5
+      ],
+      "mapped_target_exterior": [
+        5
+      ],
+      "target_exterior": [
+        5
+      ],
+      "source_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          5
+        ],
+        "unique_face_match": true
+      },
+      "target_diagram": {
+        "faces": 6,
+        "euler_characteristic": 2,
+        "exterior_face_index": 5,
+        "exterior_boundary_arcs": [
+          5
+        ],
+        "unique_face_match": true
+      },
+      "checks": {
+        "case_manifest_source_equal_input": true,
+        "case_manifest_target_equal_input": true,
+        "source_catalogue_exact": true,
+        "independent_revrot_equals_target": true,
+        "source_ext_maps_to_target_ext": true,
+        "source_exterior_face_valid": true,
+        "target_exterior_face_valid": true,
+        "source_spherical_face_count_n_plus1": true,
+        "target_spherical_face_count_n_plus1": true
+      }
+    }
+  ]
+}
