@@ -1,0 +1,63 @@
+{
+  "schema": "focused-move-certificates-v1",
+  "jobs_sha256": "9c2edc75565a5a53f0728bc3a0c5b846c4407e7ba4ceca1d275319b16dbd5d4d",
+  "certificates": [
+    {
+      "job_id": "orbit_365_class637_to_388",
+      "certificate": "orbit_365_class637_to_388.tsv",
+      "sha256": "dd9ac121af87e30d48d1df61edbdd3819cd4517041d25a5be85ddb2761c41811",
+      "terminal_transform": "reverse",
+      "moves": 30
+    },
+    {
+      "job_id": "orbit_382_class439_to_405",
+      "certificate": "orbit_382_class439_to_405.tsv",
+      "sha256": "25b355344bef5431b22b414b32bb956f00f86550bbde8f826ebc459c6c8039bc",
+      "terminal_transform": "identity",
+      "moves": 199
+    },
+    {
+      "job_id": "orbit_840_class891_to_894",
+      "certificate": "orbit_840_class891_to_894.tsv",
+      "sha256": "17fa88dff4108e7037e58e92dcccd74c6798c1fa51bddc4f73cbadbf2d09b849",
+      "terminal_transform": "reverse",
+      "moves": 197
+    },
+    {
+      "job_id": "orbit_870_class1029_to_923",
+      "certificate": "orbit_870_class1029_to_923.tsv",
+      "sha256": "2ae77d7fcdb9bca3dccdfa5be9ac009266baec33ca4bbb5450e1d0fdaaa29f5e",
+      "terminal_transform": "identity",
+      "moves": 117
+    },
+    {
+      "job_id": "orbit_870_class928_to_923",
+      "certificate": "orbit_870_class928_to_923.tsv",
+      "sha256": "f17cdf832737919130e64c9903fedb6b9827e7ad4650919b4132fe4c56be6525",
+      "terminal_transform": "reverse",
+      "moves": 132
+    },
+    {
+      "job_id": "orbit_878_class932_to_934",
+      "certificate": "orbit_878_class932_to_934.tsv",
+      "sha256": "96141e20795eceadb80727c16dca3d884298cb628184b17b8b2ace47cb1931c8",
+      "terminal_transform": "reverse",
+      "moves": 187
+    },
+    {
+      "job_id": "orbit_887_class942_to_1096",
+      "certificate": "orbit_887_class942_to_1096.tsv",
+      "sha256": "62e74ba53c12d661408a0c74bccb6aaf98bfcc56b030368d59f7a0dc73c76b41",
+      "terminal_transform": "identity",
+      "moves": 186
+    },
+    {
+      "job_id": "orbit_888_class943_to_1102",
+      "certificate": "orbit_888_class943_to_1102.tsv",
+      "sha256": "9170ceb86b203630db3adffba6d102898a62108d3062c65163b69daac41e153b",
+      "terminal_transform": "change_sign",
+      "moves": 222
+    }
+  ],
+  "meaning": "Explicit planar Reidemeister connections up to the named permitted involution. These do not assert equivalence of the six exceptional pairs."
+}
