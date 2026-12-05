@@ -17,3 +17,5 @@ The verifier checks the pinned input and certificate bytes, then replays every
 certificate. All eight were also accepted by the retained pre-optimization
 verifier. The JSON manifest records the transformation and number of moves.
 Search exhaustion is never used as evidence of inequivalence.
+
+See [VALIDATION.md](VALIDATION.md) for the recorded 2026-12-05 build and replay.
