@@ -59,6 +59,18 @@
     "planar_raw_frontier": {
       "file": "planar_gauss_up_to_6_loop_arrow_and_dbc_frontier.tsv",
       "sha256": "c773cc1e714669c276bf74e06c71563b298df3716c672f7caa9ce2d68d3ca38a"
+    },
+    "planar_six_catalogue": {
+      "file": "planar_six_crossings.tsv",
+      "sha256": "89c98272e2fd14675b9b20424bf76e12f6fc873e7922d3757ecf54db781001dc"
+    },
+    "planar_six_proofs": {
+      "file": "proofs/primeness/data/planar.tsv",
+      "sha256": "e3ffefaf735f996befd14890021a893259681b70af84a5c9fc88c5c860a92302"
+    },
+    "planar_six_evaluations": {
+      "file": "evaluated.tsv",
+      "sha256": "8f1ca93605552b790a35a5de0185514a8f116f76a13afff5c0eb5d71c6971ca1"
     }
   },
   "methodNotes": [
@@ -66,7 +78,9 @@
     "The raw frontier has 16,568,416 data rows; all 1,137 named planar triples matched exactly once, with no unmatched triples or conflicting values.",
     "Preparation target and partition IDs are included only as classification context. prepare.rs reduces R1/R2 then canonicalizes among permitted symmetries; partitions.tsv may repeat a partition_id for multiple polynomial pairs, and targets.tsv does not retain a target-to-original-key mapping. Those partition strings are not used as per-record invariant values.",
     "Spherical values use the arrow polynomial, as specified in the classification article; no planar invariant was assigned to spherical records.",
-    "Polynomial strings are copied verbatim. Matching invariant values do not prove diagram equivalence."
+    "Polynomial strings are copied verbatim. Matching invariant values do not prove diagram equivalence.",
+    "All 6,385 six-crossing planar diagrams match the verified prime representatives and unique Knoto-ID 1.4.0 rows by full extended Gauss code.",
+    "The six-crossing planar SVGs use the prescribed outer region. The first 121 signed codes match the spherical catalogue."
   ],
   "catalogueReconciliation": {
     "planar_authoritative_and_repo_snapshot_byte_identical": true,
@@ -74,9 +88,14 @@
       "candidate_prime": 12,
       "prime": 1125
     },
-    "note": "The Switchdrive source and repository snapshot both contain 12 candidate_prime entries; do not promote them to prime.",
+    "note": "The historical five-crossing catalogue includes 12 candidates. The proof overlay resolves all 12.",
     "sphere_authoritative_and_repo_snapshot_byte_identical": true,
-    "all_four_planar_catalogue_copies_byte_identical": true
+    "all_four_planar_catalogue_copies_byte_identical": true,
+    "prime_planar_representatives": {
+      "through_five": 1137,
+      "six": 6385,
+      "total": 7522
+    }
   },
   "proofOverlay": {
     "file": "resolved-pairs.json",

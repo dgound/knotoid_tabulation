@@ -39,5 +39,37 @@
   },
   "unique_exact_oriented_codes": 1069,
   "resultsSha256": "68ab189118a7b1b2b714ff98883dbf9b1dd8ea366f577643ae24d2bd1819543c",
-  "scope": "Exact displayed orientation; reversal counts explicitly labelled. No classification statuses changed. Planar affine signatures are inapplicable to spherical records without an exterior choice. Height intervals are bounds, not exact invariants."
+  "scope": "Exact displayed orientation; reversal counts explicitly labelled. No classification statuses changed. Planar affine signatures are inapplicable to spherical records without an exterior choice. Height intervals are bounds, not exact invariants.",
+  "planarSix": {
+    "created_utc": "2026-12-25T23:31:18Z",
+    "record_count": 6385,
+    "schema": "knotoid-invariants-batch-v1",
+    "settings": {
+      "exact_word_sign_cache_only": true,
+      "limited_records": null,
+      "max_nodes": 2000000,
+      "partition": "sha256(canonical word/signs) modulo 4",
+      "seconds_per_group_count": 30.0,
+      "thread_caps": {
+        "MKL_NUM_THREADS": 1,
+        "NUMEXPR_NUM_THREADS": 1,
+        "OMP_NUM_THREADS": 1,
+        "OPENBLAS_NUM_THREADS": 1,
+        "VECLIB_MAXIMUM_THREADS": 1
+      },
+      "workers": 4
+    },
+    "sources": {
+      "catalogue": "planar_six_crossings.tsv",
+      "sha256": "89c98272e2fd14675b9b20424bf76e12f6fc873e7922d3757ecf54db781001dc",
+      "calculators": "Same adapter and calculator hashes as the original datasets."
+    },
+    "unique_exact_oriented_codes": 5306,
+    "resultsSha256": "b76d768f20f2f47228429d2d353bd7bf8890f0e16243794188a38040fcb39266",
+    "scope": "Planar six-crossing catalogue, both orientations for the restricted group counts. The shadow colorings use the exact outer region.",
+    "worker_seconds": 1087.6496796259307,
+    "record_file": "planar-six.json",
+    "dataset_sha256": "8b328f1ceac76a5b1621baf977c18be759c294265e0c7def7221fd8b6166500a"
+  },
+  "total_records": 7678
 }

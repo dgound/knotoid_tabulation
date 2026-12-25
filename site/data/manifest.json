@@ -22,6 +22,27 @@
       ]
     },
     {
+      "id": "planar-six",
+      "space": "planar",
+      "title": "Planar catalogue \u00b7 6 crossings",
+      "path": "planar-six.json",
+      "coverage": {
+        "minCrossings": 6,
+        "maxCrossings": 6,
+        "meaning": "Prime planar representatives with six crossings, up to all involutions"
+      },
+      "invariants": [
+        {
+          "key": "loop_arrow",
+          "label": "Loop arrow polynomial"
+        },
+        {
+          "key": "dbc",
+          "label": "Double-branched-cover Jones polynomial"
+        }
+      ]
+    },
+    {
       "id": "spherical-through-6",
       "space": "spherical",
       "title": "Spherical catalogue \u00b7 through 6 crossings",

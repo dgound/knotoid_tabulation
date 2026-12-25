@@ -38,7 +38,7 @@
   const writhe = r => [...String(r.gauss?.signs || '')].reduce((sum, c) => sum + (c === '+' ? 1 : c === '-' ? -1 : 0), 0);
   const signed = n => n > 0 ? `+${n}` : n < 0 ? `−${Math.abs(n)}` : '0';
   const invariantValue = (record, key) => { const item = record.invariants?.[key]; const v = item && typeof item === 'object' ? item.value : item; return v === null || v === undefined || v === '' ? null : String(v); };
-  const atlasHref = (space, id) => { const p = new URLSearchParams(); p.set('space', space); if (id) p.set('id', id); return `index.html#${p}`; };
+  const atlasHref = (space, id) => { const p = new URLSearchParams(); p.set('space', space); if (state.crossing) p.set('crossings', state.crossing); if (id) p.set('id', id); return `index.html#${p}`; };
   const labelClass = color => `label-${['black', 'red', 'blue'].includes(color) ? color : 'black'}`;
 
   function invariantKeys() {
@@ -113,8 +113,7 @@
   }
   function updateCoverage() {
     const all = spaceRecords(); const scoped = scopedRecords(); const max = Math.max(0, ...all.map(r => Number(r.crossings) || 0));
-    const titles = descriptorsForSpace(state.space).map(d => d.title).filter(Boolean);
-    els.coverageLine.textContent = all.length ? `${titleCase(state.space)} · ${plural(all.length, 'diagram')} · ${max} maximum crossings · ${titles.join(' · ') || plural(descriptorsForSpace(state.space).length, 'dataset')}` : `No ${state.space} records loaded`;
+    els.coverageLine.textContent = all.length ? `${titleCase(state.space)} · ${plural(all.length, 'diagram')} · through ${max} crossings` : `No ${state.space} records loaded`;
     els.footerCoverage.textContent = `${fmt(scoped.length)} in scope · ${fmt(all.length)} in ${state.space} catalogue`;
     els.scopeNote.textContent = state.crossing === '' ? `All ${fmt(all.length)} ${state.space} diagrams` : `${fmt(scoped.length)} of ${fmt(all.length)} ${state.space} diagrams · ${crossingLabel(state.crossing)}`;
     els.atlasLink.href = atlasHref(state.space);

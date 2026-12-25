@@ -35,23 +35,34 @@ The validator checks the manifest and dataset schemas, duplicate space/ID pairs,
 
 `.github/workflows/pages.yml` publishes `site/` only when manually dispatched. In the repository Pages settings, select GitHub Actions as the source, then run Publish Knotoid Atlas. The validation workflow checks catalogue changes on pushes and pull requests.
 
-Deployment has not been activated. A private repository does not generally make its Pages website private; choose the intended audience before enabling publication. Private-repository Pages also requires an eligible GitHub plan.
+A private repository does not generally make its Pages website private; choose the intended audience before enabling publication. Private-repository Pages also requires an eligible GitHub plan.
 
 ## Current catalogue and provenance
 
-The initial datasets contain 1,137 planar entries through five crossings and 156 spherical entries through six crossings. They omit the trivial diagram because it is not listed in the source catalogues. Planar values are the loop-arrow and double-branched-cover Jones polynomials; spherical values are the arrow polynomial. Values are preserved verbatim, including variable conventions.
+The Atlas lists 7,522 prime planar knotoids and 156 prime spherical knotoids through six crossings, up to all involutions. It omits the trivial diagram. Open [the planar six-crossing catalogue](index.html#space=planar&crossings=6) to see the 6,385 new entries. A record can be linked directly, for example [6_3953](index.html#space=planar&crossings=6&id=6_3953).
 
-The planar values were joined by the full Gauss code, crossing signs and exterior arcs to unique raw invariant rows. A partition identifier was not used as a substitute for a diagram-level match. Spherical identifiers and Gauss data were reconciled against the original catalogue and arrow-polynomial table. `data/provenance.json` records source hashes and methods; `assets/provenance.json` records original PDF and exported SVG hashes. The SVG files preserve the original published diagram geometry.
+Red labels denote knot-type knotoids. Blue labels identify the chosen planar representatives of proper spherical knotoids. The first 121 planar labels at six crossings agree with the spherical catalogue. The first three are red and the following 118 are blue. The other 6,264 labels are black.
 
-Statuses are transcribed from the named catalogues: 1,125 planar prime entries, 12 historical candidate entries, and 156 spherical prime entries. The separate exact-diagram proof overlay in `data/resolved-pairs.json` resolves all 12 historical candidates, so the dashboard now shows 1,137 planar prime entries. The source catalogue remains unchanged. Reapply with `python3 tools/apply_proof_overlay.py`; the catalogue builder also applies it automatically. Matching polynomial values never establish equivalence. Red labels denote knot-type entries; blue labels denote spherical representatives in the planar catalogue. Neither color encodes classification status.
+Planar loop arrow and double-branched-cover Jones polynomials are matched by the exact Gauss word, crossing signs and outer-region arcs. Spherical entries carry their arrow polynomial. Equal values alone do not establish equivalence. The original 1,137 planar records through five crossings retain the 12 decisions in `data/resolved-pairs.json`. The six-crossing entries come from the [verification package](https://doi.org/10.5281/zenodo.25616435). The site uses no external service when displaying the data.
 
-The checked-in JSON and SVG files suffice to run and extend the site. `tools/build_catalogue.py` and `tools/export_diagrams.py` are optional import utilities for source archives (the latter requires PyMuPDF); those archives are not required for viewing. Add future crossing ranges as separate datasets with distinct record IDs. No JavaScript change is needed.
+The source hashes are in `data/provenance.json`. For the original tables, `assets/provenance.json` records the source PDF and SVG hashes. For the six-crossing planar table, `assets/planar-six-provenance.json` records the extended Gauss code and SVG hashes. The plotter checks the crossing order, outer region and separation of nonincident segments before drawing the underpass gaps.
+
+### Rebuild the six-crossing dataset
+
+The checked-in JSON and SVG files suffice to view the catalogue. To rebuild the six-crossing data, run `bash reproduce.sh full` in the extracted verification package. This verifies the archive and generates `planar/evaluated.tsv` in the working directory reported by the script. Run the following from the repository root using Python 3.11 or later and a research checkout containing `tools.knotoid_plot` and its dependencies.
+
+```sh
+python3 tools/render_planar_catalogue.py /path/to/knotoid_verification/planar_six_crossings.tsv --research-root /path/to/knotoid_classification_code
+python3 tools/import_planar_six.py --verification /path/to/knotoid_verification --evaluated /path/to/planar/evaluated.tsv
+```
+
+Then run the additional calculations below. The legacy importers `tools/build_catalogue.py` and `tools/export_diagrams.py` regenerate only the original catalogues. If rebuilding those from their source archives, do so before importing the six-crossing planar data.
 
 ## Additional invariants and math typesetting
 
 KaTeX 0.16.22 is vendored locally (MIT license in `vendor/katex/LICENSE`). Only visible cards and opened details are typeset. Original values remain unchanged for search, copying and JSON export; every original and added formula is checked with `node tools/tests/test_math.cjs`. Additional fields deliberately do not change the manifest's original polynomial partition keys.
 
-The catalogue adds W1/W2 full tuple multisets for planar records; the spherical index polynomial; ordered over/under closure normalized brackets; certified signed heights or explicit bounds; certified minimal sign sequences when available; and restricted S5/S6 raw counts for both displayed and reversed orientations. All 1,069 distinct oriented Gauss codes completed both group computations in both orientations. See `invariants.html` for definitions and limitations. Spherical W1/W2 values are inapplicable without a planar exterior. There are 287 records where this calculation does not certify the full signed-height pair/minimal sign sequence; these are labelled rather than assigned invented values.
+The catalogue adds W1/W2 full tuple multisets for planar records; the spherical index polynomial; ordered over/under closure normalized brackets; certified signed heights or explicit bounds; certified minimal sign sequences when available; and restricted S5/S6 raw counts for both displayed and reversed orientations. Both group computations completed in both orientations for all 6,254 distinct signed Gauss codes across the three datasets. See `invariants.html` for definitions and limitations. Spherical W1/W2 values are inapplicable without a planar exterior. For 2,033 records, including 1,746 of the six-crossing planar entries, the calculation does not certify a minimal sign sequence. The Atlas displays the available bounds and marks the sequence as unavailable.
 
 To recompute using the separate research checkout:
 

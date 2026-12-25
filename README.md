@@ -107,7 +107,7 @@ identifies which planar-knotoid extension is supplied in the note itself.
 
 ## Catalogue dashboard
 
-The static dashboard in [site/](site/README.md) displays planar and spherical diagrams with their classification invariants. It includes 1,137 planar entries through five crossings and 156 spherical entries through six crossings, with the original catalogue statuses and diagram colors preserved. A second page, `site/overview.html`, summarises the same data: counts, crossing profiles, writhe, and diagrams whose stored invariant strings coincide, shown as candidate groupings only.
+The [Knotoid Atlas](site/README.md) displays 7,522 prime planar and 156 prime spherical knotoids through six crossings, with diagrams, Gauss codes and classification invariants. The overview gives counts, crossing profiles, writhe and groups of diagrams with identical stored invariant values. Equal values alone do not establish equivalence.
 
 Preview with `python3 -m http.server 8000 --directory site`, then open http://localhost:8000. Validate with `python3 tools/validate_catalogue.py` and `python3 -m unittest discover -s tools/tests`. New crossing ranges are added through `site/data/manifest.json`; see the site README for the schema and provenance conventions.
 

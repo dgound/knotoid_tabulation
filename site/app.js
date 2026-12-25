@@ -13,7 +13,8 @@
   const safeText = value => value === null || value === undefined || value === '' ? 'Not available' : String(value);
   const crossingLabel = value => `${safeText(value)} ${Number(value) === 1 ? 'crossing' : 'crossings'}`;
   const normalize = value => String(value ?? '').toLocaleLowerCase();
-  const keySort = (a,b) => String(a.id).localeCompare(String(b.id), undefined, {numeric:true,sensitivity:'base'});
+  const byId = new Intl.Collator(undefined, {numeric:true, sensitivity:'base'});
+  const keySort = (a,b) => byId.compare(a.id,b.id);
   const make = (tag, className, text) => { const el = document.createElement(tag); if (className) el.className = className; if (text !== undefined) el.textContent = text; return el; };
   const setNotice = (message, error=false) => { els.notice.textContent = message || ''; els.notice.hidden = !message; els.notice.classList.toggle('error', error); };
   const datasetUrl = descriptor => new URL(descriptor.path, manifestUrl);
@@ -86,6 +87,7 @@
       if (state.status && r.status !== state.status) return false;
       if (!q) return true;
       const gauss = r.gauss || {};
+      if (/^\d+_\d+$/.test(q)) return r.id === q;
       const invariantStrings = Object.values(r.invariants || {}).flatMap(item => item && typeof item === 'object' ? [item.value, item.source, item.match] : [item]);
       return [r.id,r.status,r.space, r.knotType === true ? 'knot' : '', JSON.stringify(gauss.visits ?? ''),gauss.signs,JSON.stringify(gauss.exterior ?? ''),...invariantStrings].some(v => normalize(v).includes(q));
     }).sort((a,b) => {
@@ -169,21 +171,41 @@
   function downloadRecord(record){downloadJson(`${record.space}-${record.id}.json`,stripInternal(record))}
   function stripInternal(record){const clean={...record};delete clean._datasetUrl;delete clean._descriptor;return clean}
   function downloadJson(name,data){const blob=new Blob([JSON.stringify(data,null,2)+'\n'],{type:'application/json'});const url=URL.createObjectURL(blob);const a=make('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}
-  function openRecord(record,trigger){state.selected=record;state.returnFocus=trigger;renderDetail(record);const params=new URLSearchParams();params.set('space',record.space);params.set('id',record.id);history.pushState({atlas:true},'',`#${params}`);if(!els.recordDialog.open)els.recordDialog.showModal()}
+  function openRecord(record,trigger){state.selected=record;state.returnFocus=trigger;renderDetail(record);const params=new URLSearchParams();params.set('space',record.space);if(state.crossing)params.set('crossings',state.crossing);params.set('id',record.id);history.pushState({atlas:true},'',`#${params}`);if(!els.recordDialog.open)els.recordDialog.showModal()}
   function removeIdFromHash(){const params=new URLSearchParams(location.hash.slice(1));params.delete('id');if(!params.has('space'))params.set('space',state.space);const url=new URL(location.href);url.hash=params.toString();history.replaceState(history.state,'',url)}
   function closeRecord(){if(els.recordDialog.open)els.recordDialog.close();state.selected=null;removeIdFromHash();state.returnFocus?.focus();state.returnFocus=null}
   function updateSpaceButtons(){document.querySelectorAll('[data-space]').forEach(button=>{const active=button.dataset.space===state.space;button.classList.toggle('is-active',active);button.setAttribute('aria-pressed',String(active))});const canSpherical=descriptorsForSpace('spherical').length>0;document.querySelector('[data-space="spherical"]').disabled=!canSpherical;document.querySelector('[data-planar-only]').hidden=state.space!=='planar'}
   function populateCrossingOptions(){const values=[...new Set(state.records.map(r=>Number(r.crossings)).filter(Number.isFinite))].sort((a,b)=>a-b);const select=els.crossingFilter;const selected=state.crossing;select.replaceChildren(new Option('All crossings',''));for(const n of values)select.append(new Option(`${n} crossing${n===1?'':'s'}`,String(n)));select.value=selected}
-  function updateCoverage(filteredCount){const spaces=descriptorsForSpace(state.space);const max=Math.max(0,...state.records.map(r=>Number(r.crossings)||0));const count=state.records.length;const descriptorNames=spaces.map(d=>d.title).filter(Boolean);const range=count?`${max} maximum crossings`:'No records loaded';const detail=descriptorNames.length?descriptorNames.join(' · '):`${count.toLocaleString()} records`;els.coverageLine.textContent=`${range} · ${detail}`;els.footerCoverage.textContent=`${filteredCount.toLocaleString()} shown · ${count.toLocaleString()} in ${state.space} catalogue`}
-  function resetFilters(){state.search='';state.crossing='';state.status='';state.sort='cross-asc';state.page=1;els.search.value='';els.crossingFilter.value='';els.statusFilter.value='';els.sortFilter.value='cross-asc';render()}
-  function syncControlsFromHash(){const params=new URLSearchParams(location.hash.slice(1));const space=params.get('space');if(space==='planar'||space==='spherical')state.space=space;const id=params.get('id');if(id){const record=state.records.find(r=>r.id===id);if(record){renderDetail(record);els.recordDialog.showModal()}}updateSpaceButtons();render()}
+  function updateCoverage(filteredCount) {
+    const count = state.records.length;
+    const max = Math.max(0, ...state.records.map(r => Number(r.crossings) || 0));
+    els.coverageLine.textContent = count
+      ? `${titleCase(state.space)} catalogue · ${count.toLocaleString()} diagrams · through ${max} crossings`
+      : 'No records loaded';
+    els.footerCoverage.textContent = `${filteredCount.toLocaleString()} shown · ${count.toLocaleString()} in ${state.space} catalogue`;
+  }
+  function writeCrossingFilter() {
+    const params = new URLSearchParams({space:state.space});
+    if (state.crossing) params.set('crossings',state.crossing);
+    history.replaceState(history.state,'','#'+params);
+  }
+  function readCrossingFilter(params) {
+    const value = params.get('crossings');
+    const crossing = state.records.some(r => String(r.crossings) === value) ? value : '';
+    if (state.crossing !== crossing) {
+      state.crossing = crossing;
+      state.page = 1;
+    }
+  }
+  function resetFilters(){state.search='';state.crossing='';state.status='';state.sort='cross-asc';state.page=1;els.search.value='';els.crossingFilter.value='';els.statusFilter.value='';els.sortFilter.value='cross-asc';writeCrossingFilter();render()}
+  function syncControlsFromHash(){const params=new URLSearchParams(location.hash.slice(1));const space=params.get('space');if(space==='planar'||space==='spherical')state.space=space;readCrossingFilter(params);const id=params.get('id');if(id){const record=state.records.find(r=>r.id===id);if(record){renderDetail(record);els.recordDialog.showModal()}}updateSpaceButtons();render()}
 
-  els.search.addEventListener('input',()=>{state.search=els.search.value;state.page=1;render()});els.crossingFilter.addEventListener('change',()=>{state.crossing=els.crossingFilter.value;state.page=1;render()});els.statusFilter.addEventListener('change',()=>{state.status=els.statusFilter.value;state.page=1;render()});els.sortFilter.addEventListener('change',()=>{state.sort=els.sortFilter.value;state.page=1;render()});els.resetFilters.addEventListener('click',resetFilters);document.querySelector('[data-reset]').addEventListener('click',resetFilters);
+  els.search.addEventListener('input',()=>{state.search=els.search.value;state.page=1;render()});els.crossingFilter.addEventListener('change',()=>{state.crossing=els.crossingFilter.value;state.page=1;writeCrossingFilter();render()});els.statusFilter.addEventListener('change',()=>{state.status=els.statusFilter.value;state.page=1;render()});els.sortFilter.addEventListener('change',()=>{state.sort=els.sortFilter.value;state.page=1;render()});els.resetFilters.addEventListener('click',resetFilters);document.querySelector('[data-reset]').addEventListener('click',resetFilters);
   els.previousPage.addEventListener('click',()=>{if(state.page>1){state.page--;render();document.getElementById('catalogue').scrollIntoView({block:'start'})}});els.nextPage.addEventListener('click',()=>{state.page++;render();document.getElementById('catalogue').scrollIntoView({block:'start'})});
   els.exportFiltered.addEventListener('click',()=>{const records=currentRecords().map(stripInternal);downloadJson(`${state.space}-filtered-records.json`,{schemaVersion:1,space:state.space,count:records.length,records})});
   document.querySelectorAll('[data-space]').forEach(button=>button.addEventListener('click',async()=>{const space=button.dataset.space;if(space===state.requestedSpace||button.disabled)return;state.search='';state.crossing='';state.status='';state.sort='cross-asc';els.search.value='';els.statusFilter.value='';els.sortFilter.value='cross-asc';await loadSpace(space);if(space===state.space)history.replaceState(history.state,'',`#space=${space}`)}));
   els.recordDialog.querySelector('.dialog-close').addEventListener('click',closeRecord);els.recordDialog.addEventListener('click',event=>{if(event.target===els.recordDialog)closeRecord()});els.recordDialog.addEventListener('close',()=>{if(ignoreNextDialogCloseHash)ignoreNextDialogCloseHash=false;else if(location.hash.includes('id='))removeIdFromHash();state.selected=null;state.returnFocus?.focus();state.returnFocus=null});
-  window.addEventListener('popstate',async()=>{const params=new URLSearchParams(location.hash.slice(1));const space=params.get('space')==='spherical'?'spherical':'planar';if(space!==state.space)await loadSpace(space);if(state.space!==space)return;if(els.recordDialog.open){ignoreNextDialogCloseHash=true;els.recordDialog.close()}state.selected=null;const id=params.get('id');if(id){const record=state.records.find(r=>r.id===id);if(record){renderDetail(record);els.recordDialog.showModal()}}});
+  window.addEventListener('popstate',async()=>{const params=new URLSearchParams(location.hash.slice(1));const space=params.get('space')==='spherical'?'spherical':'planar';if(space!==state.space)await loadSpace(space);if(state.space!==space)return;if(els.recordDialog.open){ignoreNextDialogCloseHash=true;els.recordDialog.close()}state.selected=null;const prior=state.crossing;readCrossingFilter(params);if(state.crossing!==prior)render();const id=params.get('id');if(id){const record=state.records.find(r=>r.id===id);if(record){renderDetail(record);els.recordDialog.showModal()}}});
   window.addEventListener('keydown',event=>{if(event.key==='/' && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName) && !els.recordDialog.open){event.preventDefault();els.search.focus()}});
   loadManifest().catch(error=>{state.loading=false;els.cardGrid.setAttribute('aria-busy','false');els.cardGrid.replaceChildren();els.resultCount.textContent='Catalogue unavailable';els.coverageLine.textContent='';setNotice(`${error.message} Check that the site is being served with its data/manifest.json file.`,true);els.emptyState.hidden=true;els.exportFiltered.disabled=true;});
 })();
