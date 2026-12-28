@@ -8,8 +8,11 @@ use knotoid::{
 };
 use std::collections::{HashMap, HashSet, VecDeque};
 use std::fs;
+use std::io::{BufRead, BufReader, Read, Write};
+use std::net::{SocketAddr, TcpStream};
 use std::path::PathBuf;
 use std::sync::OnceLock;
+use std::time::Duration;
 static SEARCH_SEED: OnceLock<u64> = OnceLock::new();
 fn search_seed() -> u64 {
     *SEARCH_SEED.get_or_init(|| 0)
@@ -99,6 +102,7 @@ impl Topology {
 #[derive(Clone)]
 struct Node {
     gc: GaussCode,
+    orbit: GaussCode,
     parent: Option<usize>,
     movement: Option<Move>,
     depth: usize,
@@ -115,8 +119,10 @@ struct Front {
 }
 impl Front {
     fn new(gc: GaussCode, topology: Topology) -> Self {
+        let orbit = topology.orbit_key(&gc);
         let node = Node {
             gc: gc.clone(),
+            orbit: orbit.clone(),
             parent: None,
             movement: None,
             depth: 0,
@@ -124,7 +130,7 @@ impl Front {
         };
         Self {
             nodes: vec![node],
-            seen: HashMap::from([(topology.orbit_key(&gc), 0)]),
+            seen: HashMap::from([(orbit, 0)]),
             queue: VecDeque::from([0]),
             expanded: HashSet::new(),
             stack: Vec::new(),
@@ -139,8 +145,9 @@ impl Front {
         }
         let id = self.nodes.len();
         let depth = self.nodes[parent].depth + 1;
-        self.seen.insert(key, id);
+        self.seen.insert(key.clone(), id);
         self.nodes.push(Node {
+            orbit: key.clone(),
             gc,
             parent: Some(parent),
             movement: Some(movement),
@@ -465,6 +472,324 @@ fn code_for(s: &str, topology: Topology) -> Result<GaussCode, String> {
     Ok(sphere::canonical(&gc))
 }
 
+fn catalogue_orbits(input: &str, output: &str) -> Result<(), String> {
+    let raw = fs::read_to_string(input).map_err(|e| format!("catalogue read: {e}"))?;
+    let mut lines = raw.lines();
+    if lines.next() != Some("partition\tcomponent\tdiagram_id\tgc") {
+        return Err(
+            "catalogue header must be partition<TAB>component<TAB>diagram_id<TAB>gc".into(),
+        );
+    }
+    let mut ids = HashSet::new();
+    let mut rows = Vec::new();
+    for (line_no, line) in lines.enumerate() {
+        let f: Vec<_> = line.split('\t').collect();
+        if f.len() != 4 || f[..3].iter().any(|x| x.is_empty()) {
+            return Err(format!("catalogue line {} has invalid fields", line_no + 2));
+        }
+        if !ids.insert(f[2].to_owned()) {
+            return Err(format!("duplicate catalogue diagram_id {:?}", f[2]));
+        }
+        let gc = code_for(f[3], Topology::Plane)?;
+        rows.push(format!(
+            "{}\t{}\t{}\t{}\t{}",
+            f[0],
+            f[1],
+            f[2],
+            enc(&gc),
+            enc(&orbit_key(&gc, Topology::Plane))
+        ));
+    }
+    let mut text = String::from("partition\tcomponent\tdiagram_id\tgc\torbit_gc\n");
+    for row in rows {
+        text.push_str(&row);
+        text.push('\n');
+    }
+    fs::write(output, text).map_err(|e| format!("catalogue write: {e}"))
+}
+
+#[derive(Clone)]
+struct SharedEndpoint {
+    address: String,
+    port: u16,
+    token: String,
+    configuration_sha256: String,
+}
+
+struct SharedClient {
+    reader: BufReader<TcpStream>,
+    writer: TcpStream,
+}
+
+struct SharedHit {
+    component: String,
+    root: GaussCode,
+    terminal: GaussCode,
+    query_node: usize,
+    path: Vec<(GaussCode, Move, GaussCode)>,
+}
+
+fn read_endpoint(path: &str) -> Result<SharedEndpoint, String> {
+    let text = fs::read_to_string(path).map_err(|e| format!("shared endpoint read: {e}"))?;
+    let mut fields = HashMap::new();
+    let mut lines = text.lines();
+    if lines.next() != Some("schema\tshared-partition-endpoint-v1") {
+        return Err("shared endpoint schema mismatch".into());
+    }
+    for (i, line) in lines.enumerate() {
+        let mut p = line.split('\t');
+        let k = p.next().unwrap_or("");
+        let v = p.next().unwrap_or("");
+        if k.is_empty() || v.is_empty() || p.next().is_some() || fields.insert(k, v).is_some() {
+            return Err(format!(
+                "invalid/duplicate endpoint field on line {}",
+                i + 2
+            ));
+        }
+    }
+    for required in [
+        "address",
+        "port",
+        "token",
+        "configuration_sha256",
+        "catalogue_sha256",
+    ] {
+        if !fields.contains_key(required) {
+            return Err(format!("endpoint missing {required}"));
+        }
+    }
+    let port = fields["port"]
+        .parse::<u16>()
+        .map_err(|_| "invalid endpoint port")?;
+    let token = fields["token"];
+    let config = fields["configuration_sha256"];
+    let catalogue = fields["catalogue_sha256"];
+    if token.len() < 32
+        || !token.bytes().all(|b| b.is_ascii_hexdigit())
+        || config.len() != 64
+        || !config.bytes().all(|b| b.is_ascii_hexdigit())
+        || catalogue.len() != 64
+        || !catalogue.bytes().all(|b| b.is_ascii_hexdigit())
+    {
+        return Err("endpoint token/configuration hash format invalid".into());
+    }
+    Ok(SharedEndpoint {
+        address: fields["address"].to_string(),
+        port,
+        token: token.to_string(),
+        configuration_sha256: config.to_string(),
+    })
+}
+
+impl SharedClient {
+    fn connect(
+        endpoint: &SharedEndpoint,
+        client_id: &str,
+        job_id: &str,
+        seed: u64,
+    ) -> Result<Self, String> {
+        let address: SocketAddr = format!("{}:{}", endpoint.address, endpoint.port)
+            .parse()
+            .map_err(|e| format!("invalid shared address: {e}"))?;
+        if !address.ip().is_loopback() || address.port() == 0 {
+            return Err("shared endpoint must use a nonzero loopback address/port".into());
+        }
+        let stream = TcpStream::connect_timeout(&address, Duration::from_secs(10))
+            .map_err(|e| format!("shared index connect: {e}"))?;
+        stream
+            .set_nodelay(true)
+            .map_err(|e| format!("shared TCP_NODELAY: {e}"))?;
+        stream
+            .set_read_timeout(Some(Duration::from_secs(120)))
+            .map_err(|e| e.to_string())?;
+        stream
+            .set_write_timeout(Some(Duration::from_secs(120)))
+            .map_err(|e| e.to_string())?;
+        let reader_stream = stream.try_clone().map_err(|e| e.to_string())?;
+        let mut client = Self {
+            reader: BufReader::new(reader_stream),
+            writer: stream,
+        };
+        client.send(&format!(
+            "HELLO\t{}\t{}\t{}\t{}\t{}\tplane",
+            endpoint.token, endpoint.configuration_sha256, client_id, job_id, seed
+        ))?;
+        match client.response()? {
+            Response::Ok(line)
+                if line == format!("OK\tshared-lookup-v1\t{}", endpoint.configuration_sha256) =>
+            {
+                Ok(client)
+            }
+            Response::Error(e) => Err(format!("shared index rejected HELLO: {e}")),
+            _ => Err("unexpected shared index HELLO response".into()),
+        }
+    }
+    fn send(&mut self, text: &str) -> Result<(), String> {
+        self.writer
+            .write_all(format!("{text}\n").as_bytes())
+            .and_then(|_| self.writer.flush())
+            .map_err(|e| format!("shared index write: {e}"))
+    }
+    fn line(&mut self) -> Result<String, String> {
+        let mut s = String::new();
+        let n = (&mut self.reader)
+            .take(1_000_001)
+            .read_line(&mut s)
+            .map_err(|e| format!("shared index read: {e}"))?;
+        if n == 0 {
+            return Err("shared index closed connection".into());
+        }
+        if n > 1_000_000 {
+            return Err("shared index response line exceeds limit".into());
+        }
+        if !s.ends_with('\n') {
+            return Err("truncated shared index response".into());
+        }
+        s.pop();
+        if s.ends_with('\r') {
+            s.pop();
+        }
+        Ok(s)
+    }
+    fn response(&mut self) -> Result<Response, String> {
+        let line = self.line()?;
+        if line.starts_with("ERR\t") {
+            return Ok(Response::Error(line[4..].to_string()));
+        }
+        if line == "OK" || line.starts_with("OK\t") {
+            return Ok(Response::Ok(line));
+        }
+        if !line.starts_with("HIT\t") {
+            return Err(format!("malformed shared response: {line}"));
+        }
+        let f: Vec<_> = line.split('\t').collect();
+        if f.len() != 6 {
+            return Err("malformed shared HIT header".into());
+        }
+        let root = code_for(f[2], Topology::Plane)?;
+        let terminal = code_for(f[3], Topology::Plane)?;
+        let query_node = f[4].parse().map_err(|_| "invalid shared query node")?;
+        let count: usize = f[5].parse().map_err(|_| "invalid shared trace length")?;
+        if count > 100_000 {
+            return Err("shared trace length exceeds limit".into());
+        }
+        let mut path = Vec::with_capacity(count);
+        for _ in 0..count {
+            let sf: Vec<_> = self.line()?.split('\t').map(str::to_owned).collect();
+            if sf.len() != 4 || sf[0] != "STEP" {
+                return Err("malformed shared STEP".into());
+            }
+            let movement = parse_move(&sf[2])?.ok_or("empty shared move")?;
+            if move_enc(&movement) != sf[2] {
+                return Err("noncanonical shared movement encoding".into());
+            }
+            path.push((
+                code_for(&sf[1], Topology::Plane)?,
+                movement,
+                code_for(&sf[3], Topology::Plane)?,
+            ));
+        }
+        if self.line()? != "END" {
+            return Err("shared HIT missing END".into());
+        }
+        Ok(Response::Hit(SharedHit {
+            component: f[1].to_string(),
+            root,
+            terminal,
+            query_node,
+            path,
+        }))
+    }
+    fn root(
+        &mut self,
+        side: usize,
+        partition: &str,
+        component: &str,
+        gc: &GaussCode,
+    ) -> Result<(), String> {
+        let label = if side == 0 { "L" } else { "R" };
+        self.send(&format!(
+            "ROOT\t{label}\t{partition}\t{component}\t{}",
+            enc(gc)
+        ))?;
+        match self.response()? {
+            Response::Ok(_) => Ok(()),
+            Response::Error(e) => Err(format!("shared ROOT rejected: {e}")),
+            _ => Err("unexpected shared ROOT response".into()),
+        }
+    }
+    fn node(
+        &mut self,
+        side: usize,
+        id: usize,
+        parent: Option<usize>,
+        movement: Option<&Move>,
+        gc: &GaussCode,
+        orbit: &GaussCode,
+    ) -> Result<Option<SharedHit>, String> {
+        let label = if side == 0 { "L" } else { "R" };
+        self.send(&format!(
+            "NODE\t{label}\t{id}\t{}\t{}\t{}\t{}",
+            parent.map(|x| x.to_string()).unwrap_or_else(|| "-".into()),
+            movement.map(move_enc).unwrap_or_else(|| "-".into()),
+            enc(gc),
+            enc(orbit)
+        ))?;
+        match self.response()? {
+            Response::Ok(_) => Ok(None),
+            Response::Hit(hit) if hit.query_node == id => Ok(Some(hit)),
+            Response::Hit(_) => Err("shared NODE hit references a different query node".into()),
+            Response::Error(e) => Err(format!("shared NODE rejected: {e}")),
+        }
+    }
+    fn batch(&mut self, side: usize, nodes: &[Node]) -> Result<Option<SharedHit>, String> {
+        let label = if side == 0 { "L" } else { "R" };
+        for (base, chunk) in nodes.chunks(512).enumerate() {
+            let mut request = format!("BATCH\t{label}\t{}\n", chunk.len());
+            for (offset, node) in chunk.iter().enumerate() {
+                let id = base * 512 + offset;
+                request.push_str(&format!(
+                    "N\t{id}\t{}\t{}\t{}\t{}\n",
+                    node.parent
+                        .map(|x| x.to_string())
+                        .unwrap_or_else(|| "-".into()),
+                    node.movement
+                        .as_ref()
+                        .map(move_enc)
+                        .unwrap_or_else(|| "-".into()),
+                    enc(&node.gc),
+                    enc(&node.orbit)
+                ));
+            }
+            self.writer
+                .write_all(request.as_bytes())
+                .and_then(|_| self.writer.flush())
+                .map_err(|e| format!("shared index batch write: {e}"))?;
+            match self.response()? {
+                Response::Ok(_) => {}
+                Response::Hit(hit)
+                    if (base * 512..base * 512 + chunk.len()).contains(&hit.query_node) =>
+                {
+                    return Ok(Some(hit))
+                }
+                Response::Hit(_) => {
+                    return Err(
+                        "shared BATCH hit references a node outside the submitted batch".into(),
+                    )
+                }
+                Response::Error(e) => return Err(format!("shared BATCH rejected: {e}")),
+            }
+        }
+        Ok(None)
+    }
+}
+
+enum Response {
+    Ok(String),
+    Hit(SharedHit),
+    Error(String),
+}
+
 fn strict_code(s: &str, topology: Topology) -> Result<GaussCode, String> {
     let gc = code_for(s, topology)?;
     if topology == Topology::Sphere && enc(&gc) != s {
@@ -763,17 +1088,39 @@ fn write_connection(
     if !replay(source, &l, &left, topology) || !replay(target, &r, &right, topology) || gi != l {
         return Err("internal certificate replay/intersection failed".into());
     }
+    write_connection_paths(id, source, target, &l, &r, &left, &right, g, out, topology)
+}
+
+fn write_connection_paths(
+    id: &str,
+    source: &GaussCode,
+    target: &GaussCode,
+    left_terminal: &GaussCode,
+    right_terminal: &GaussCode,
+    left: &[(GaussCode, Move, GaussCode)],
+    right: &[(GaussCode, Move, GaussCode)],
+    g: &'static str,
+    out: &PathBuf,
+    topology: Topology,
+) -> Result<(), String> {
+    let gi = transform(g, right_terminal, topology).ok_or("unknown symmetry")?;
+    if !replay(source, left_terminal, left, topology)
+        || !replay(target, right_terminal, right, topology)
+        || gi != *left_terminal
+    {
+        return Err("connection traces do not replay to an exact permitted-symmetry match".into());
+    }
     let header = match topology {
         Topology::Plane => format!(
             "connected\t{id}\t{g}\t{}\t{}\t{}\n",
-            enc(&l),
-            enc(&r),
+            enc(left_terminal),
+            enc(right_terminal),
             left.len() + right.len()
         ),
         Topology::Sphere => format!(
             "connected-sphere-v1\t{id}\t{g}\t{}\t{}\t{}\tsphere-v1\n",
-            enc(&l),
-            enc(&r),
+            enc(left_terminal),
+            enc(right_terminal),
             left.len() + right.len()
         ),
     };
@@ -790,6 +1137,61 @@ fn write_connection(
     }
     s.push_str(&format!("transform\t{g}\t{}\n", enc(&gi)));
     fs::write(out, s).map_err(|e| e.to_string())
+}
+
+fn emit_shared_hit(
+    id: &str,
+    query_front: &Front,
+    query_side: usize,
+    query_root: &GaussCode,
+    hit: &SharedHit,
+    out: &PathBuf,
+) -> Result<(), String> {
+    let node = query_front
+        .nodes
+        .get(hit.query_node)
+        .ok_or("shared hit references absent query node")?;
+    let query_trace = query_front.trace(hit.query_node);
+    if !replay(query_root, &node.gc, &query_trace, Topology::Plane)
+        || !replay(&hit.root, &hit.terminal, &hit.path, Topology::Plane)
+    {
+        return Err("shared hit trace replay failed".into());
+    }
+    let transform_name = images(&hit.terminal)
+        .into_iter()
+        .find(|(_, image)| image == &node.gc)
+        .map(|(name, _)| name)
+        .ok_or("shared orbit key did not yield an exact named transform")?;
+    let cert_id = format!("{id}_shared_{}", hit.query_node);
+    write_connection_paths(
+        &cert_id,
+        query_root,
+        &hit.root,
+        &node.gc,
+        &hit.terminal,
+        &query_trace,
+        &hit.path,
+        transform_name,
+        out,
+        Topology::Plane,
+    )?;
+    let jobs = out.with_extension("jobs.tsv");
+    fs::write(
+        &jobs,
+        format!(
+            "job_id\tsource_gc\ttarget_gc\n{cert_id}\t{}\t{}\n",
+            enc(query_root),
+            enc(&hit.root)
+        ),
+    )
+    .map_err(|e| format!("shared derived jobs write: {e}"))?;
+    let provenance = out.with_extension("shared.tsv");
+    fs::write(&provenance, format!(
+        "job_id\tquery_side\tquery_node\tmatched_component\tquery_root_gc\tmatched_root_gc\tquery_terminal_gc\tmatched_terminal_gc\n{cert_id}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\n",
+        if query_side == 0 { "L" } else { "R" }, hit.query_node, hit.component,
+        enc(query_root), enc(&hit.root), enc(&node.gc), enc(&hit.terminal)
+    )).map_err(|e| format!("shared provenance write: {e}"))?;
+    Ok(())
 }
 fn verify_cli(a: &[String], topology: Topology) -> Result<(), String> {
     if a.len() != 3 {
@@ -884,8 +1286,37 @@ fn verify_cli(a: &[String], topology: Topology) -> Result<(), String> {
     }
     Ok(())
 }
+
+fn unique_option<'a>(args: &'a [String], name: &str) -> Result<Option<&'a str>, String> {
+    let positions: Vec<_> = args
+        .iter()
+        .enumerate()
+        .filter(|(_, arg)| arg.as_str() == name)
+        .map(|(i, _)| i)
+        .collect();
+    if positions.len() > 1 {
+        return Err(format!("duplicate {name} option"));
+    }
+    let Some(&i) = positions.first() else {
+        return Ok(None);
+    };
+    let value = args
+        .get(i + 1)
+        .ok_or_else(|| format!("{name} missing value"))?;
+    if value.starts_with("--") {
+        return Err(format!("{name} missing value"));
+    }
+    Ok(Some(value))
+}
+
 fn main_run() -> Result<(), String> {
     let raw: Vec<String> = std::env::args().skip(1).collect();
+    if raw.first().is_some_and(|x| x == "--catalogue-orbits") {
+        if raw.len() != 3 {
+            return Err("usage: gauss_connect --catalogue-orbits INPUT.tsv OUTPUT.tsv".into());
+        }
+        return catalogue_orbits(&raw[1], &raw[2]);
+    }
     let topology = if raw.iter().any(|x| x == "--sphere") {
         Topology::Sphere
     } else {
@@ -917,6 +1348,14 @@ fn main_run() -> Result<(), String> {
         PathBuf::from(&a[4]),
         PathBuf::from(&a[5]),
     );
+    let shared_path = unique_option(&a, "--shared-index")?.map(str::to_owned);
+    let shared_client = unique_option(&a, "--shared-client")?.map(str::to_owned);
+    if shared_path.is_some() != shared_client.is_some() {
+        return Err("--shared-index and --shared-client must be supplied together".into());
+    }
+    if topology == Topology::Sphere && shared_path.is_some() {
+        return Err("shared catalogue lookup is planar-only".into());
+    }
     let resume = a.iter().any(|x| x == "--resume");
     let line = fs::read_to_string(&manifest)
         .map_err(|e| e.to_string())?
@@ -947,8 +1386,8 @@ fn main_run() -> Result<(), String> {
         )
     };
     let mut fronts = (left, right);
-    if max_cross < source.signs.len().max(target.signs.len()) || max_cross > 14 {
-        return Err("MAX_CROSSINGS must cover both inputs and be at most 14".into());
+    if max_cross < source.signs.len().max(target.signs.len()) || max_cross > 16 {
+        return Err("MAX_CROSSINGS must cover both inputs and be at most 16".into());
     }
     if limit < 2 {
         return Err("state budget must be at least two".into());
@@ -971,6 +1410,49 @@ fn main_run() -> Result<(), String> {
         }
     }
     let mut state_count = fronts.0.nodes.len() + fronts.1.nodes.len();
+    let mut shared = if let Some(endpoint_path) = shared_path {
+        let init = (|| -> Result<(SharedClient, Option<(usize, SharedHit)>), String> {
+            let endpoint = read_endpoint(&endpoint_path)?;
+            let client_id = shared_client.as_deref().expect("paired CLI option");
+            let mut shared = SharedClient::connect(&endpoint, client_id, id, seed)?;
+            // ROOT binds both endpoints; BATCH publishes every restored node
+            // and checks the initial roots before the state-budget gate.
+            shared.root(0, "-", "-", &source)?;
+            shared.root(1, "-", "-", &target)?;
+            if let Some(hit) = shared.batch(0, &fronts.0.nodes)? {
+                return Ok((shared, Some((0, hit))));
+            }
+            if let Some(hit) = shared.batch(1, &fronts.1.nodes)? {
+                return Ok((shared, Some((1, hit))));
+            }
+            Ok((shared, None))
+        })();
+        match init {
+            Ok((client, Some((side, hit)))) => {
+                save_state(
+                    &cp, id, &source, &target, max_cross, limit, &fronts.0, &fronts.1, turn,
+                    topology,
+                )?;
+                let (query_front, query_root) = if side == 0 {
+                    (&fronts.0, &source)
+                } else {
+                    (&fronts.1, &target)
+                };
+                let _ = client;
+                return emit_shared_hit(id, query_front, side, query_root, &hit, &out);
+            }
+            Ok((client, None)) => Some(client),
+            Err(error) => {
+                save_state(
+                    &cp, id, &source, &target, max_cross, limit, &fronts.0, &fronts.1, turn,
+                    topology,
+                )?;
+                return Err(error);
+            }
+        }
+    } else {
+        None
+    };
     let mut last_saved = state_count;
     if intersect(&fronts.0, &fronts.1).is_some() {
         return write_connection(id, &source, &target, &fronts, &out);
@@ -1002,34 +1484,67 @@ fn main_run() -> Result<(), String> {
             turn
         };
         turn = 1 - side;
-        let front = if side == 0 {
-            &mut fronts.0
-        } else {
-            &mut fronts.1
-        };
-        let parent = front.next_parent().ok_or("missing scheduled parent")?;
-        let gc = front.nodes[parent].gc.clone();
-        let (moves, regs, outside) = choices(&gc, max_cross, topology);
-        if front.nodes[parent].cursor > moves.len() {
-            return Err("checkpoint move cursor exceeds available choices".into());
-        }
-        let mut added = None;
-        while front.nodes[parent].cursor < moves.len() {
-            let mv = moves[front.nodes[parent].cursor].clone();
-            front.nodes[parent].cursor += 1;
-            let next = apply_choice(&gc, &mv, &regs, &outside, topology);
-            if let Some(id) = front.add(next, parent, mv) {
-                added = Some(id);
-                state_count += 1;
-                break; // Follow this continuation before materializing alternatives.
+        let added = {
+            let front = if side == 0 {
+                &mut fronts.0
+            } else {
+                &mut fronts.1
+            };
+            let parent = front.next_parent().ok_or("missing scheduled parent")?;
+            let gc = front.nodes[parent].gc.clone();
+            let (moves, regs, outside) = choices(&gc, max_cross, topology);
+            if front.nodes[parent].cursor > moves.len() {
+                return Err("checkpoint move cursor exceeds available choices".into());
             }
-        }
-        if front.nodes[parent].cursor < moves.len() {
-            front.queue.push_back(parent);
-        } else {
-            front.expanded.insert(parent);
-        }
+            let mut added = None;
+            while front.nodes[parent].cursor < moves.len() {
+                let mv = moves[front.nodes[parent].cursor].clone();
+                front.nodes[parent].cursor += 1;
+                let next = apply_choice(&gc, &mv, &regs, &outside, topology);
+                if let Some(node_id) = front.add(next, parent, mv) {
+                    added = Some(node_id);
+                    state_count += 1;
+                    break; // Follow this continuation before materializing alternatives.
+                }
+            }
+            if front.nodes[parent].cursor < moves.len() {
+                front.queue.push_back(parent);
+            } else {
+                front.expanded.insert(parent);
+            }
+            added
+        };
         if let Some(id) = added {
+            if let Some(index) = shared.as_mut() {
+                let front = if side == 0 { &fronts.0 } else { &fronts.1 };
+                let node = &front.nodes[id];
+                let response = index.node(
+                    side,
+                    id,
+                    node.parent,
+                    node.movement.as_ref(),
+                    &node.gc,
+                    &node.orbit,
+                );
+                let hit = match response {
+                    Ok(hit) => hit,
+                    Err(error) => {
+                        save_state(
+                            &cp, &a[1], &source, &target, max_cross, limit, &fronts.0, &fronts.1,
+                            turn, topology,
+                        )?;
+                        return Err(error);
+                    }
+                };
+                if let Some(hit) = hit {
+                    save_state(
+                        &cp, &a[1], &source, &target, max_cross, limit, &fronts.0, &fronts.1, turn,
+                        topology,
+                    )?;
+                    let query_root = if side == 0 { &source } else { &target };
+                    return emit_shared_hit(&a[1], front, side, query_root, &hit, &out);
+                }
+            }
             if meet_added(side, id, &fronts.0, &fronts.1).is_some() {
                 return write_connection(&a[1], &source, &target, &fronts, &out);
             }
@@ -1265,15 +1780,13 @@ fn load_state(
                 {
                     return Err("checkpoint root mismatch".into());
                 }
-                if fronts[side]
-                    .seen
-                    .insert(orbit_key(&g, topology), id)
-                    .is_some()
-                {
+                let orbit = orbit_key(&g, topology);
+                if fronts[side].seen.insert(orbit.clone(), id).is_some() {
                     return Err("duplicate checkpoint state".into());
                 }
                 fronts[side].nodes.push(Node {
                     gc: g,
+                    orbit,
                     parent,
                     movement,
                     depth,
@@ -1396,6 +1909,167 @@ mod tests {
                 }
             }
         }
+    }
+
+    #[test]
+    fn shared_hit_emits_replayable_original_root_to_nonrepresentative_diagram() {
+        let source = code("-1 1|-|0 1 2").unwrap();
+        let (moves, regs, outside) = choices(&source, 3, Topology::Plane);
+        let (movement, target) = moves
+            .into_iter()
+            .find_map(|movement| {
+                let next = apply_choice(&source, &movement, &regs, &outside, Topology::Plane);
+                (next != source).then_some((movement, next))
+            })
+            .expect("fixture has a legal diagram move");
+        let mut query = Front::new(source.clone(), Topology::Plane);
+        let node_id = query.add(target.clone(), 0, movement).unwrap();
+        let hit = SharedHit {
+            component: "catalogue-component-nonrepresentative".into(),
+            root: target.clone(),
+            terminal: target,
+            query_node: node_id,
+            path: Vec::new(),
+        };
+        let temp = std::env::temp_dir().join(format!(
+            "gauss-connect-shared-{}-{}",
+            std::process::id(),
+            node_id
+        ));
+        let _ = fs::remove_dir_all(&temp);
+        fs::create_dir_all(&temp).unwrap();
+        let cert = temp.join("hit.tsv");
+        emit_shared_hit("job", &query, 0, &source, &hit, &cert).unwrap();
+        let jobs = cert.with_extension("jobs.tsv");
+        let job_id = format!("job_shared_{node_id}");
+        verify_cli(
+            &[
+                jobs.display().to_string(),
+                job_id,
+                cert.display().to_string(),
+            ],
+            Topology::Plane,
+        )
+        .unwrap();
+        let provenance = fs::read_to_string(cert.with_extension("shared.tsv")).unwrap();
+        assert!(provenance.contains("catalogue-component-nonrepresentative"));
+        fs::remove_dir_all(temp).unwrap();
+    }
+
+    #[test]
+    fn shared_hit_uses_actual_right_query_root_and_all_eight_terminal_images() {
+        let query_root = code(A).unwrap();
+        let query = Front::new(query_root.clone(), Topology::Plane);
+        let temp = std::env::temp_dir().join(format!(
+            "gauss-connect-shared-images-{}",
+            std::process::id()
+        ));
+        let _ = fs::remove_dir_all(&temp);
+        fs::create_dir_all(&temp).unwrap();
+        for (i, (_, matched)) in images(&query_root).into_iter().enumerate() {
+            let hit = SharedHit {
+                component: format!("component-{i}"),
+                root: matched.clone(),
+                terminal: matched,
+                query_node: 0,
+                path: Vec::new(),
+            };
+            let cert = temp.join(format!("right-{i}.tsv"));
+            emit_shared_hit("right_job", &query, 1, &query_root, &hit, &cert).unwrap();
+            let jobs = cert.with_extension("jobs.tsv");
+            let fields: Vec<_> = fs::read_to_string(&jobs)
+                .unwrap()
+                .lines()
+                .nth(1)
+                .unwrap()
+                .split('\t')
+                .map(str::to_owned)
+                .collect();
+            assert_eq!(
+                fields[1],
+                enc(&query_root),
+                "side-R query must be the derived source"
+            );
+            assert_eq!(fields[2], enc(&hit.root));
+            verify_cli(
+                &[
+                    jobs.display().to_string(),
+                    fields[0].clone(),
+                    cert.display().to_string(),
+                ],
+                Topology::Plane,
+            )
+            .unwrap();
+        }
+        fs::remove_dir_all(temp).unwrap();
+    }
+
+    #[test]
+    fn shared_hit_rejects_wrong_terminal_transform_and_nonreplaying_catalogue_trace() {
+        let query_root = code(A).unwrap();
+        let query = Front::new(query_root.clone(), Topology::Plane);
+        let unrelated = code(B).unwrap();
+        let temp = std::env::temp_dir().join(format!(
+            "gauss-connect-shared-reject-{}",
+            std::process::id()
+        ));
+        let _ = fs::remove_dir_all(&temp);
+        fs::create_dir_all(&temp).unwrap();
+        let cert = temp.join("bad.tsv");
+        let bad_transform = SharedHit {
+            component: "wrong".into(),
+            root: unrelated.clone(),
+            terminal: unrelated.clone(),
+            query_node: 0,
+            path: Vec::new(),
+        };
+        assert!(emit_shared_hit("bad", &query, 0, &query_root, &bad_transform, &cert).is_err());
+        let nonreplay = SharedHit {
+            component: "wrong-path".into(),
+            root: unrelated.clone(),
+            terminal: query_root.clone(),
+            query_node: 0,
+            path: Vec::new(),
+        };
+        assert!(emit_shared_hit("bad", &query, 0, &query_root, &nonreplay, &cert).is_err());
+        fs::remove_dir_all(temp).unwrap();
+    }
+
+    #[test]
+    fn catalogue_orbit_export_preserves_partition_component_ids_and_rejects_duplicate_ids() {
+        let temp =
+            std::env::temp_dir().join(format!("gauss-connect-catalogue-{}", std::process::id()));
+        let _ = fs::remove_dir_all(&temp);
+        fs::create_dir_all(&temp).unwrap();
+        let input = temp.join("raw.tsv");
+        let output = temp.join("orbits.tsv");
+        fs::write(
+            &input,
+            format!(
+                "partition\tcomponent\tdiagram_id\tgc\np1\tc1\td1\t{}\np2\tc2\td2\t{}\n",
+                A, B
+            ),
+        )
+        .unwrap();
+        catalogue_orbits(input.to_str().unwrap(), output.to_str().unwrap()).unwrap();
+        let rows: Vec<_> = fs::read_to_string(&output)
+            .unwrap()
+            .lines()
+            .map(str::to_owned)
+            .collect();
+        assert_eq!(rows[0], "partition\tcomponent\tdiagram_id\tgc\torbit_gc");
+        assert!(rows[1].starts_with("p1\tc1\td1\t"));
+        assert!(rows[2].starts_with("p2\tc2\td2\t"));
+        fs::write(
+            &input,
+            format!(
+                "partition\tcomponent\tdiagram_id\tgc\np1\tc1\td1\t{}\np2\tc2\td1\t{}\n",
+                A, B
+            ),
+        )
+        .unwrap();
+        assert!(catalogue_orbits(input.to_str().unwrap(), output.to_str().unwrap()).is_err());
+        fs::remove_dir_all(temp).unwrap();
     }
 
     #[test]

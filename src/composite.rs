@@ -10,7 +10,7 @@ use std::fs::{self, File};
 use std::io::Read;
 use std::path::Path;
 
-const MAX_DATA_BYTES: u64 = 32 * 1024 * 1024;
+const MAX_DATA_BYTES: u64 = 256 * 1024 * 1024;
 
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct CompositeWitness {
@@ -35,7 +35,7 @@ impl FactorData {
             .map_err(|e| format!("cannot stat factor data: {e}"))?
             .len();
         if size > MAX_DATA_BYTES {
-            return Err("factor data exceeds 32 MiB limit".into());
+            return Err("factor data exceeds 256 MiB limit".into());
         }
         let mut file = File::open(path).map_err(|e| format!("cannot open factor data: {e}"))?;
         let mut bytes = Vec::with_capacity(size as usize);
@@ -43,7 +43,7 @@ impl FactorData {
             .read_to_end(&mut bytes)
             .map_err(|e| format!("cannot read factor data: {e}"))?;
         if bytes.len() as u64 > MAX_DATA_BYTES {
-            return Err("factor data exceeds 32 MiB limit".into());
+            return Err("factor data exceeds 256 MiB limit".into());
         }
         let text = String::from_utf8(bytes).map_err(|_| "factor data is not UTF-8".to_string())?;
         Self::parse(text)
@@ -51,7 +51,7 @@ impl FactorData {
 
     pub fn parse(bytes: String) -> Result<Self, String> {
         if bytes.len() as u64 > MAX_DATA_BYTES {
-            return Err("factor data exceeds 32 MiB limit".into());
+            return Err("factor data exceeds 256 MiB limit".into());
         }
         let mut lines = bytes.lines();
         if lines.next() != Some("#schema=knotoid-factor-invariants-v1") {

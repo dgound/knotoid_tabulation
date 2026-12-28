@@ -40,4 +40,11 @@ Remember this as a proposal; do not implement it unless the user asks to proceed
 
 ## Spherical reproduction workflow
 
-For spherical input preparation and classifier runs, follow [SPHERICAL_REPRODUCTION.md](SPHERICAL_REPRODUCTION.md). Keep auxiliary tail-region arcs distinct from spherical data, preserve the exact factor-sidecar bytes on resume, and treat missing factor evidence as inconclusive.
+For a fresh classification reproduction, follow [REPRODUCTION.md](REPRODUCTION.md)
+and the spherical notes in [SPHERICAL_REPRODUCTION.md](SPHERICAL_REPRODUCTION.md).
+Generate every diagram from the Rust source and evaluate it with the pinned
+Knoto-ID engine before classification. Keep raw inputs, evaluator outputs,
+source maps, factor sidecars, logs, and manifests with each run. Do not import
+catalogue labels or check in generated classification input tables, reports,
+or checkpoints. Preserve the exact factor-sidecar bytes when resuming; missing
+factor evidence is inconclusive.

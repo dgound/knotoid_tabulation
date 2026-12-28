@@ -891,6 +891,12 @@ fn consolidated_state_in(
                         .cloned()
                 })
                 .collect::<BTreeSet<_>>();
+            if class.representative.crossings.is_empty() && !names.is_empty() {
+                return Err(format!(
+                    "known-prime entry contradicts a reduction to the crossing-free diagram in component led by row {}",
+                    class.leader + 1
+                ));
+            }
             if names.len() > 1 {
                 return Err(format!(
                     "component led by row {} matches multiple distinct known prime catalog classes: {}",
@@ -939,7 +945,7 @@ fn consolidated_state_in(
             statuses[i] = "known_prime".into();
             continue;
         }
-        if topology == consolidation::Topology::Sphere && class.representative.crossings.is_empty() {
+        if class.representative.crossings.is_empty() {
             statuses[i] = "not_prime".into();
             continue;
         }
@@ -2271,6 +2277,45 @@ mod tests {
             reported_status(&negative.records[0].status),
             "candidate_prime"
         );
+    }
+
+    #[test]
+    fn empty_diagram_is_not_prime_in_plane_and_sphere_and_needs_no_search() {
+        for topology in [consolidation::Topology::Plane, consolidation::Topology::Sphere] {
+            let (mut snapshot, data, separations) =
+                consolidated_fixture(&["empty_diagram", "empty_diagram"]);
+            let mut state = consolidated_state_in(
+                &snapshot,
+                &data,
+                &separations,
+                true,
+                None,
+                topology,
+            )
+            .unwrap();
+
+            assert_eq!(state.statuses, ["not_prime"]);
+            assert_eq!(state.competitor_counts, [0]);
+            assert!(!class_needs_search(&state, 0, Some(6)));
+            let sphere = topology == consolidation::Topology::Sphere;
+            screen_consolidated_composites_in(&mut snapshot, &mut state, None, None, sphere)
+                .unwrap();
+            apply_consolidated_statuses_in(&mut snapshot, &state, Some(6), sphere);
+            assert!(snapshot
+                .records
+                .iter()
+                .all(|record| reported_status(&record.status) == "not_prime"));
+        }
+    }
+
+    #[test]
+    fn known_prime_cannot_override_a_reduction_to_the_empty_diagram() {
+        let code = "-1 1\t-\t0 1 2";
+        let (mut snapshot, data, separations) = consolidated_fixture(&[code]);
+        snapshot.records[0].target = "empty_diagram".into();
+        let known = known_data("invalid", code);
+        let result = consolidated_state(&snapshot, &data, &separations, true, Some(&known));
+        assert!(matches!(result, Err(msg) if msg.contains("crossing-free diagram")));
     }
 
     #[test]

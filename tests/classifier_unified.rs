@@ -117,6 +117,7 @@ fn run_ok(output: Output) -> String {
 }
 
 const EMPTY: &str = "\t\t0";
+const ONE: &str = "-1 1\t-\t1";
 const R1: &str = "-1 1\t-\t0 1 2";
 
 #[test]
@@ -131,8 +132,8 @@ fn mixed_empty_and_one_crossing_reduce_to_one_smallest_component() {
         "{report}"
     );
     let table = case.report("");
-    assert_eq!(table.matches("\tcandidate_prime\n").count(), 1, "{table}");
-    assert_eq!(table.matches("\tnot_prime\n").count(), 1, "{table}");
+    assert_eq!(table.matches("\tnot_prime\n").count(), 2, "{table}");
+    assert!(report.contains("\tnot_prime\t0\t"), "{report}");
 }
 
 #[test]
@@ -155,8 +156,24 @@ fn consolidate_targets_flag_is_an_alias_for_unified_classification() {
 }
 
 #[test]
-fn complete_inventory_promotes_zero_crossing_singleton_without_search() {
-    let case = Case::new(&[(EMPTY, "p")], Some(&[0]), &"cd".repeat(32));
+fn crossing_free_component_is_never_promoted_or_searched() {
+    for extra in [
+        vec!["--max-rounds", "2"],
+        vec!["--max-rounds", "2", "--complete-through", "1"],
+    ] {
+        let case = Case::new(&[(EMPTY, "p")], Some(&[0]), &"cd".repeat(32));
+        let stderr = run_ok(case.run("classify", "10", "1", &extra));
+        assert!(stderr.contains("completed_rounds=0"), "{stderr}");
+        assert!(case.report("").ends_with("\tnot_prime\n"));
+        assert!(case
+            .report(".consolidation.tsv")
+            .contains("\tnot_prime\t0\t"));
+    }
+}
+
+#[test]
+fn complete_inventory_promotes_nontrivial_singleton_without_search() {
+    let case = Case::new(&[(ONE, "p")], Some(&[0]), &"cd".repeat(32));
     let stderr = run_ok(case.run(
         "classify",
         "0",
@@ -172,8 +189,8 @@ fn complete_inventory_promotes_zero_crossing_singleton_without_search() {
 }
 
 #[test]
-fn incomplete_zero_crossing_singleton_remains_candidate_prime() {
-    let case = Case::new(&[(EMPTY, "p")], Some(&[0]), &"cd".repeat(32));
+fn incomplete_nontrivial_singleton_remains_candidate_prime() {
+    let case = Case::new(&[(ONE, "p")], Some(&[0]), &"cd".repeat(32));
     run_ok(case.run("classify", "0", "1", &["--max-rounds", "0"]));
     assert!(case.report("").ends_with("\tcandidate_prime\n"));
 }

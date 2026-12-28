@@ -22,6 +22,7 @@ polynomial_key_text = polynomials.polynomial_key_text
 GaussDiagram = polynomials.GaussDiagram
 
 HEADER = "gauss_code\tcrossing_signs\texterior_arcs\tloop_arrow_key\tdbc_key\n"
+MAX_SIDECAR_BYTES = 256 * 1024 * 1024
 
 
 def normalize(code: str, signs: str, exterior: str) -> tuple[str, str, str, int]:
@@ -105,8 +106,8 @@ def main() -> int:
               f"#max_crossings={args.max_crossings}\n").encode("ascii")
     body_size = os.path.getsize(body_name)
     size = len(prefix) + len(HEADER.encode()) + body_size
-    if size > 32 * 1024 * 1024:
-        raise SystemExit(f"sidecar budget exceeded: {size} bytes > 33554432")
+    if size > MAX_SIDECAR_BYTES:
+        raise SystemExit(f"sidecar budget exceeded: {size} bytes > {MAX_SIDECAR_BYTES}")
     fd, temp_name = tempfile.mkstemp(prefix=f".{output.name}.", suffix=".tmp", dir=output.parent)
     try:
         with os.fdopen(fd, "wb") as out:

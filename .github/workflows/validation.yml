@@ -12,6 +12,7 @@ on:
       - 'site/overview.js'
       - 'site/overview.css'
       - 'tools/**'
+      - 'proofs/h_curve/inputs.json'
       - '.github/workflows/validation.yml'
   push:
     paths:
@@ -24,6 +25,7 @@ on:
       - 'site/overview.js'
       - 'site/overview.css'
       - 'tools/**'
+      - 'proofs/h_curve/inputs.json'
       - '.github/workflows/validation.yml'
   workflow_dispatch:
 

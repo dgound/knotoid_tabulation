@@ -94,7 +94,6 @@ fn ok(o: Output) -> String {
     assert!(o.status.success(), "{}", String::from_utf8_lossy(&o.stderr));
     String::from_utf8(o.stderr).unwrap()
 }
-const ZERO: &str = "\t\t0\tp\tcandidate_prime\n";
 const R1: &str = "-1 1\t-\t0 1 2\tp\tcandidate_prime\n";
 const FIVE: &str = "-1 -2 3 4 -3 2 -5 1 5 -4\t---++\t0 7 8\tp\tcandidate_prime\n";
 const SIX: &str = "-1 2 3 4 5 6 -6 -5 -4 -3 -2 1\t------\t6\tp\tcandidate_prime\n";
@@ -130,9 +129,9 @@ fn write_sidecar(c: &Case, text: &str) {
 }
 #[test]
 fn input_unchanged_and_no_singleton_promotion() {
-    let c = Case::new(ZERO);
+    let c = Case::new(FIVE);
     ok(c.run(&["--max-rounds", "1"]));
-    assert_eq!(fs::read_to_string(&c.input).unwrap(), ZERO);
+    assert_eq!(fs::read_to_string(&c.input).unwrap(), FIVE);
     assert!(c.read("").ends_with("\tcandidate_prime\n"));
     assert!(c
         .read(".diagnostics.tsv")
@@ -140,8 +139,8 @@ fn input_unchanged_and_no_singleton_promotion() {
 }
 #[test]
 fn roundtrip_resume_matches_uninterrupted() {
-    let split = Case::new(ZERO);
-    let full = Case::new(ZERO);
+    let split = Case::new(FIVE);
+    let full = Case::new(FIVE);
     ok(split.run(&["--max-rounds", "1"]));
     let msg = ok(split.run(&["--resume", "--max-rounds", "2"]));
     assert!(msg.contains("completed_rounds=2"));
@@ -155,13 +154,13 @@ fn roundtrip_resume_matches_uninterrupted() {
 }
 #[test]
 fn altered_input_settings_and_truncated_checkpoints_rejected() {
-    let c = Case::new(ZERO);
+    let c = Case::new(FIVE);
     ok(c.run(&["--max-rounds", "0"]));
     let original = fs::read(&c.cp).unwrap();
     assert!(!c.run(&["--resume", "--involution"]).status.success());
-    fs::write(&c.input, format!("{ZERO}{ZERO}")).unwrap();
+    fs::write(&c.input, format!("{FIVE}{FIVE}")).unwrap();
     assert!(!c.run(&["--resume"]).status.success());
-    fs::write(&c.input, ZERO).unwrap();
+    fs::write(&c.input, FIVE).unwrap();
     fs::write(&c.cp, &original[..original.len() - 1]).unwrap();
     assert!(!c.run(&["--resume"]).status.success());
 }
@@ -169,35 +168,35 @@ fn altered_input_settings_and_truncated_checkpoints_rejected() {
 fn malformed_input_unknown_options_and_path_collisions_rejected() {
     let bad = Case::new("only\tthree\tcolumns\n");
     assert!(!bad.run(&[]).status.success());
-    let c = Case::new(ZERO);
+    let c = Case::new(FIVE);
     assert!(!c.run(&["--unknown-option"]).status.success());
     assert!(!c
         .run(&["--output", c.input.to_str().unwrap()])
         .status
         .success());
-    assert_eq!(fs::read_to_string(&c.input).unwrap(), ZERO);
+    assert_eq!(fs::read_to_string(&c.input).unwrap(), FIVE);
 }
 #[test]
 fn time_and_stall_limits_report_unresolved() {
-    let c = Case::new(ZERO);
+    let c = Case::new(FIVE);
     let msg = ok(c.run(&["--max-seconds", "0"]));
     assert!(msg.contains("Stopped: time_budget"));
     assert!(msg.contains("completed_rounds=0"));
     assert!(c.read(".diagnostics.tsv").contains("not_searched"));
-    let d = Case::new(ZERO);
+    let d = Case::new(FIVE);
     let msg = ok(d.run(&["--max-rounds", "100", "--stall-rounds", "2"]));
     assert!(msg.contains("Stopped: stall_budget"));
     assert!(msg.contains("completed_rounds=2"));
 }
 #[test]
 fn legacy_prime_is_unverified_and_flags_need_no_seed() {
-    let c = Case::new("\t\t0\tp\tprime\n");
+    let c = Case::new(&FIVE.replace("candidate_prime", "prime"));
     let x = Command::new(env!("CARGO_BIN_EXE_knotoid"))
         .args([
             "classify",
             c.input.to_str().unwrap(),
             "0",
-            "0",
+            "5",
             "--max-rounds=0",
             "--checkpoint",
             c.cp.to_str().unwrap(),
@@ -215,8 +214,8 @@ fn legacy_prime_is_unverified_and_flags_need_no_seed() {
 
 #[test]
 fn reports_use_four_public_labels_and_do_not_rewrite_checkpoint_on_resume() {
-    let input = "\t\t0\tp\tprime\n\t\t0\tp\tcandidate_prime\n\t\t0\tp\tnot_prime\n\t\t0\tp\tcomposite\n\t\t0\tp\treverse\n";
-    let c = Case::new(input);
+    let input = format!("{FIVE}\t\t0\tp\tprime\n\t\t0\tp\tcandidate_prime\n\t\t0\tp\tnot_prime\n\t\t0\tp\tcomposite\n\t\t0\tp\treverse\n");
+    let c = Case::new(&input);
     ok(c.run(&["--max-rounds", "0"]));
     let table = c.read("");
     let labels: Vec<_> = table
@@ -227,6 +226,7 @@ fn reports_use_four_public_labels_and_do_not_rewrite_checkpoint_on_resume() {
         labels,
         [
             "candidate_prime",
+            "not_prime",
             "not_prime",
             "not_prime",
             "not_prime",
@@ -248,7 +248,7 @@ fn rules_only_reduces_deterministically_without_advancing_round() {
     let c = Case::new(R1);
     let msg = ok(c.run_custom("0", "5", &["--rules-budget", "20", "--rules-only"]));
     assert!(msg.contains("Stopped: rule_pass_finished; completed_rounds=0"));
-    assert!(c.read("").ends_with("\tcandidate_prime\n"));
+    assert!(c.read("").ends_with("\tnot_prime\n"));
     let diagnostics = c.read(".diagnostics.tsv");
     assert!(diagnostics.contains("rules_reduction_found"));
     assert!(diagnostics.contains("applications="));
@@ -263,16 +263,17 @@ fn rule_search_keeps_the_smallest_representative_after_reduction() {
     let c = Case::new(positive_one_crossing);
     let msg = ok(c.run_custom("0", "5", &["--rules-budget", "20", "--rules-only"]));
     assert!(msg.contains("completed_rounds=0"));
-    assert!(c.read("").starts_with("empty_diagram\t"));
     let diagnostic = c.read(".diagnostics.tsv");
     assert!(diagnostic.contains("rules_reduction_found"));
     assert!(diagnostic.contains("template=remove_r1"));
     assert!(diagnostic.contains("applications=1"));
+    assert!(diagnostic.contains("representative=empty_diagram"));
+    assert!(c.read("").ends_with("\tnot_prime\n"));
 }
 
 #[test]
 fn rules_bounded_miss_stays_unresolved_and_random_fallback_runs() {
-    let c = Case::new(ZERO);
+    let c = Case::new(FIVE);
     let msg = ok(c.run_custom("0", "5", &["--rules-budget", "2", "--max-rounds", "1"]));
     assert!(msg.contains("completed_rounds=1"));
     assert!(c.read("").ends_with("\tcandidate_prime\n"));
@@ -282,7 +283,7 @@ fn rules_bounded_miss_stays_unresolved_and_random_fallback_runs() {
 
 #[test]
 fn rules_settings_are_opt_in_and_resume_bound() {
-    let default = Case::new(ZERO);
+    let default = Case::new(FIVE);
     ok(default.run(&["--max-rounds", "0"]));
     ok(default.run(&["--resume", "--max-rounds", "0"]));
     assert!(!default
@@ -290,7 +291,7 @@ fn rules_settings_are_opt_in_and_resume_bound() {
         .status
         .success());
 
-    let configured = Case::new(ZERO);
+    let configured = Case::new(FIVE);
     ok(configured.run(&["--max-rounds", "0", "--rules-budget", "3"]));
     assert!(!configured
         .run(&["--resume", "--max-rounds", "0", "--rules-budget", "4"])
@@ -298,7 +299,7 @@ fn rules_settings_are_opt_in_and_resume_bound() {
         .success());
     ok(configured.run(&["--resume", "--max-rounds", "0", "--rules-budget", "3"]));
 
-    let stop_mode = Case::new(ZERO);
+    let stop_mode = Case::new(FIVE);
     let stopped = ok(stop_mode.run(&["--rules-budget", "2", "--rules-only", "--max-rounds", "0"]));
     assert!(stopped.contains("rule_pass_finished; completed_rounds=0"));
     let resumed = ok(stop_mode.run(&["--resume", "--rules-budget", "2", "--max-rounds", "1"]));
@@ -307,7 +308,7 @@ fn rules_settings_are_opt_in_and_resume_bound() {
 
 #[test]
 fn rules_only_requires_opt_in_and_rejects_deterministic_command() {
-    let c = Case::new(ZERO);
+    let c = Case::new(FIVE);
     assert!(!c.run(&["--rules-only"]).status.success());
     let deterministic = Command::new(env!("CARGO_BIN_EXE_knotoid"))
         .args([
@@ -345,8 +346,8 @@ fn rules_only_requires_opt_in_and_rejects_deterministic_command() {
 }
 #[test]
 fn affine_separates_without_promoting_and_cache_survives_resume() {
-    let c = Case::new(&format!("{ZERO}{FIVE}"));
-    ok(c.run(&["--max-rounds", "0", "--involution"]));
+    let c = Case::new(&format!("{SIX}{FIVE}"));
+    ok(c.run_custom("0", "6", &["--max-rounds", "0", "--involution"]));
     let table = c.read(".affine.tsv");
     let rows: Vec<_> = table
         .lines()
@@ -356,7 +357,7 @@ fn affine_separates_without_promoting_and_cache_survives_resume() {
     assert_eq!(rows.len(), 2);
     assert_ne!(rows[0][2], rows[1][2]);
     assert_eq!(c.read("").matches("candidate_prime").count(), 2);
-    ok(c.run(&["--resume", "--max-rounds", "0", "--involution"]));
+    ok(c.run_custom("0", "6", &["--resume", "--max-rounds", "0", "--involution"]));
     assert_eq!(c.read(".affine.tsv"), table);
 }
 #[test]
@@ -379,7 +380,7 @@ fn equal_affine_values_do_not_merge() {
 }
 #[test]
 fn deterministic_budget_has_explicit_outcome() {
-    let c = Case::new(ZERO);
+    let c = Case::new(FIVE);
     let x = Command::new(env!("CARGO_BIN_EXE_knotoid"))
         .args([
             "classifydet",

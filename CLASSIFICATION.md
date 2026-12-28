@@ -6,7 +6,8 @@ complete classification.
 
 ## Input and commands
 
-Input is tab-separated: three extended Gauss-code fields (visits, signs,
+For the [spherical format](SPHERICAL_REPRODUCTION.md), use `--sphere`.
+Planar input is tab-separated with three extended Gauss-code fields (visits, signs,
 exterior-region arcs), one or two precomputed invariant/partition fields,
 and a status. Five- and six-column files are accepted. The generator's raw
 three-column output needs partition and status columns before classification.
@@ -238,13 +239,18 @@ invariants never imply equivalence. Each component keeps the smallest known
 representative under the original `compare_gc` ordering, and all other source
 rows in that component report `not_prime` under the operational representative
 convention. Lower-crossing source rows remain in the same partition and search.
+A component represented by the crossing-free diagram reports `not_prime`
+on either surface and needs no further search. The consolidation report
+retains the representative even when the row report shows the source code.
 
 `--complete-through N` records the user's assertion that the supplied input is
-the complete candidate inventory through N crossings. Without it, a singleton
-or separated component remains `candidate_prime`. With it, a non-screen-composite
-singleton or a component separated from every other supplied component in its
-input partition may report `prime`, provided its representative has at most N
-crossings. This is an operational label under the stated inventory scope, not a
+the complete candidate inventory through N crossings. In the absence of an
+imported proof, a nontrivial singleton or separated component remains
+`candidate_prime` without this flag. In the plane the flag enables promotion
+to `prime` for such a component if the representative has at most N crossings
+and the composite screen leaves no outstanding split. Spherical runs keep
+these representatives as `candidate_prime` pending the separate primeness
+argument in Section 6.1 of the manuscript. This is an operational label under the stated inventory scope, not a
 standalone proof of mathematical primeness. The legacy `is_composite` screen
 is advisory only. A positive result without factor evidence is not a composite
 classification; a negative result does not prove non-compositeness. The
@@ -253,7 +259,7 @@ invariant keys, and its bytes are pinned in checkpoint settings. Older
 checkpoints with the former heuristic composite marker cannot be resumed under
 the certificate-based classifier.
 
-`--factor-invariants` accepts UTF-8 TSV beginning with
+`--factor-invariants` accepts a UTF-8 TSV file of at most 256 MiB beginning with
 `#schema=knotoid-factor-invariants-v1`, a 64-hex `#source_sha256`,
 `#max_crossings=N`, and columns `gauss_code`, `crossing_signs`,
 `exterior_arcs`, `loop_arrow_key`, and `dbc_key`. A factor counts as

@@ -14,7 +14,7 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-MAX_INPUT = 64 * 1024 * 1024
+MAX_INPUT = 256 * 1024 * 1024
 MARKER = "certified_composite_v2=positive"
 TRIVIAL_LOOP = "1=1/1"
 TRIVIAL_DBC = "v^1=1/1"
@@ -22,7 +22,7 @@ TRIVIAL_DBC = "v^1=1/1"
 def bounded_read(path):
     p = Path(path)
     if p.stat().st_size > MAX_INPUT:
-        raise ValueError(f"{p} exceeds the 64 MiB audit input limit")
+        raise ValueError(f"{p} exceeds the 256 MiB audit input limit")
     return p.read_bytes()
 
 def load_verifiers(repo):
@@ -141,7 +141,7 @@ def history_sources(diagnostic):
 def iter_tsv(path):
     p = Path(path)
     if p.stat().st_size > MAX_INPUT:
-        raise ValueError(f"{p} exceeds the 64 MiB audit input limit")
+        raise ValueError(f"{p} exceeds the 256 MiB audit input limit")
     with p.open(encoding="utf-8", newline="") as f:
         yield from csv.reader(f, delimiter="\t")
 

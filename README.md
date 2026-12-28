@@ -1,118 +1,138 @@
-# Knotoid tabulation and bounded classification
+# A systematic classification of knotoids on the plane and on the sphere
 
-This repository contains the Rust knotoid diagram generator and bounded
-classification tools. The generator emits planar extended Gauss-code rows;
-the classifier searches for smaller representatives and separates some
-candidate pairs. A stopped or exhausted bounded search does not prove
-equivalence, inequivalence, mathematical primeness, or a complete
-classification.
+Dimos Goundaroulis, Julien Dorier and Andrzej Stasiak
 
-## Build and generate diagrams
+[Knotoid Atlas](https://dgound.github.io/knotoid_tabulation/) · [Verification package and catalogues on Zenodo](https://doi.org/10.5281/zenodo.25616435) · [Running the classifier](REPRODUCTION.md)
 
-Install Rust with Cargo, then run from the repository root:
+This repository contains the Rust generator and classifier used to tabulate
+prime knotoids with at most six crossings, up to all involutions. Appendices B
+and C of the manuscript give the complete planar and spherical tabulations,
+respectively. The catalogue numbers in the Atlas and on Zenodo agree with
+those in the manuscript.
+
+| Crossings | 1 | 2 | 3 | 4 | 5 | 6 | Total |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Plane | 1 | 6 | 26 | 154 | 950 | 6,385 | **7,522** |
+| Sphere | 0 | 1 | 2 | 8 | 24 | 121 | **156** |
+
+At each crossing number the first planar entries correspond to the spherical
+knotoids with the same catalogue numbers. For example, omitting the outer
+region from the extended oriented Gauss codes of the first 121 six-crossing
+planar entries gives the corresponding spherical codes.
+
+## How the classification works
+
+We consider all crossing numbers together. In the plane we use the loop
+arrow polynomial and the normalized bracket of the covering knot in the solid
+torus. On the sphere we use the arrow polynomial. We take into account
+reversion, mirror reflection, symmetry and their compositions, including
+rotation. Within each invariant class we look for sequences of
+Reidemeister moves and involutions connecting the diagrams. In the plane
+we keep track of the outer region throughout.
+
+The arrow polynomial distinguishes all 156 spherical representatives up to
+involutions. In the plane the two polynomials distinguish 7,308 representatives
+and leave 107 pairs, six with five crossings and 101 with six. The two
+members of each pair have the same spherical image up to involutions. The
+H-curve invariant of Section 5 distinguishes all 107 pairs by counting
+homomorphisms of the group of the complement of the H-curve into $S_6$.
+Sections 6 and 7 establish primeness and determine the symmetries up to
+reversion.
+
+## Verify the manuscript
+
+The Zenodo deposit (DOI [10.5281/zenodo.25616435](https://doi.org/10.5281/zenodo.25616435))
+contains `knotoid_verification.zip`, `planar_knotoids.tsv` and
+`spherical_knotoids.tsv`. The ZIP includes the programs, move certificates
+and proof data for both surfaces. The two tables give the oriented Gauss
+codes, the outer region in the planar case, and the symmetry results.
+
+Unpack the ZIP and run one of the following commands **inside the extracted
+`knotoid_verification` directory** on macOS or Linux.
+
+| Command | Scope |
+| --- | --- |
+| `bash reproduce.sh verify` | Compare the independent enumerations, replay the connections, check the polynomial classes, H-curve counts, decompositions, primeness and symmetries, and regenerate both tables. |
+| `bash reproduce.sh full` | Also generate all 16,568,416 planar and 2,388,060 spherical diagrams, evaluate their polynomials, prepare the inputs and replay the initial reductions. |
+| `python3.11 -B export_catalogues.py --check ..` | Check the two downloaded TSV files in the parent directory using only the Python standard library. |
+
+The two Bash commands replay the recorded moves. There is no need to
+repeat the random searches that found them. Use CPython 3.11, a C++17
+compiler and Rust with Cargo. See the archive README for the remaining
+build requirements and offline options. Full verification uses
+[Knoto-ID 1.4.0](https://github.com/dgound/Knoto-ID/tree/0c9779d156f8f04689edc33a47b49b4d1758ea24)
+as a separate dependency.
+
+For a standalone check of the 107 pairs, run the
+[H-curve verifier](proofs/h_curve/README.md) from this repository with Python 3 and
+a C++17 compiler. It recomputes all 1,712 counts, one for each of the eight
+images of each member of the 107 pairs.
+
+```sh
+python3 -B proofs/h_curve/verify.py
+```
+
+## Generate diagrams and run a new search
+
+From the root of this repository, with stable Rust and Cargo installed, try
+a small example on each surface.
 
 ```sh
 cargo build --release --locked
-target/release/knotoid_gen 5 plane > candidates.gc3.tsv
+target/release/knotoid_gen 3 plane > planar.tsv
+target/release/knotoid_gen 3 sphere > spherical.tsv
 ```
 
-The generator argument `N` emits the cumulative crossing levels 1 through
-`N`; it omits the zero-crossing diagram. `plane` emits visits, crossing signs,
-and one row for each exterior-region arc set. `sphere` (or `signs`) emits visits
-and signs without planar exterior data. `arr` emits the realizable signed
-over/under visit words without crossing-sign assignments. Add `unique` to retain only the lexicographically selected
-orientation representative before exterior-region fan-out; this only filters
-orientation reversal and does not quotient all eight permitted
-transformations. Generation is exhaustive for its implemented constraints,
-and output volume grows quickly with `N`.
+The generator emits diagrams with one through the specified number of
+crossings. Each row gives the visits and crossing signs. In the plane the
+third field lists the arcs incident to the outer region. The optional
+`--unique` flag identifies reversals only. Omit it to reproduce the raw
+enumerations in the paper.
 
-The generator writes raw three-column rows in `plane` mode. Classification needs a partition
-column containing precomputed invariant values or partition labels and a
-status column. This crate does not calculate the loop-arrow polynomial or DBC
-Jones invariant; prepare those fields separately. The classifier trusts the
-supplied partition values, so matching values are candidate grouping data and
-do not prove equivalence.
+The [reproduction guide](REPRODUCTION.md) explains how to use Knoto-ID to
+evaluate the polynomials and prepare classifier inputs for either surface.
+The driver uses all eight transformations. When calling the classifier
+directly, pass `--involution` to use the same convention.
 
-## Classify candidates
+- [Classification](CLASSIFICATION.md) describes the bounded random search
+  (`classify`), deterministic search (`classifydet`), checkpoints and reports.
+- [Focused search](FOCUSED_SEARCH.md) explains how to look for and replay
+  explicit connections between components.
+- [The spherical guide](SPHERICAL_REPRODUCTION.md) covers the spherical input
+  format and comparison with the catalogue.
 
-See [CLASSIFICATION.md](CLASSIFICATION.md) for the complete options, checkpoint
-format, sidecars, and report details. The main commands are `classify` for
-bounded random search and `classifydet` for bounded deterministic search.
-Both use one component classifier and accept the same row format.
+The four report labels are `prime`, `candidate_prime`, `not_prime` and
+`composite`. A component retains its smallest representative under
+`compare_gc`. The crossing-free diagram and discarded representatives receive
+`not_prime`. A certified decomposition marks the whole component
+`composite`. The classifier can report a planar representative as `prime`
+under the inventory assumption `--complete-through N` and the conditions in
+the classification guide. The mathematical proof of primeness is separate.
+Equal polynomials alone never establish equivalence, and exhausting a search
+budget never establishes inequivalence.
 
-The public report labels are `prime`, `candidate_prime`, `not_prime`, and
-`composite`. A reduction-selected-away row is `not_prime` in the operational
-representative sense; that label does not assert the diagram is composite.
-The legacy diagram screen can flag a possible split, but only an exact planar
-split with two nontrivial factor records from `--factor-invariants FILE` is
-reported as `composite`. Without a certificate the class remains searchable
-and cannot be promoted to `prime` from that screen alone. Bounded-search
-exhaustion does not certify primeness. To report `prime`, supply and document complete
-candidate inventory coverage with `--complete-through N`, and ensure all
-other classification conditions described in `CLASSIFICATION.md` hold.
-
-By default the search includes identity, mirror, reversal, and their
-composition. `--involution` includes all eight permitted transformations.
-Polynomial equality never connects rows: components are joined only by exact
-diagram matches under the selected transformations or saved connections.
-
-## Tests
-
-Run `cargo test --locked`. The affine regression fixture can be regenerated
-with `python3 tests/fixtures/build_affine_fixture.py`; its independent
-standard-library solver and published input records are in
-`tests/reference/affine_reference.py`.
-
-## Reproducible proof checks
-
-The portable proof packages and their verification record are in
-[`proofs/planar_up_to_five/README.md`](proofs/planar_up_to_five/README.md) and
-[`proofs/planar_up_to_five/VALIDATION.md`](proofs/planar_up_to_five/VALIDATION.md).
-
-Run the complete suite with:
+## Tests and local preview
 
 ```sh
-sh proofs/planar_up_to_five/run.sh all /absolute/new-output-directory
+cargo test --locked
+python3 -m unittest discover -s tools/tests
+python3 tools/validate_catalogue.py
+python3 -m http.server 8000 --directory site
 ```
 
-The bounded suite has passed all 23 stages, including the four planar
-five-crossing pair checks and reconciliation of the 1,137-entry planar
-catalogue through five crossings. Catalogue entries are not necessarily
-distinct isotopy classes. Each stage has a hard 256 MiB address-space limit;
-see the package validation record for the observed counts and the proof notes
-for claim boundaries. These finite computations are not machine-checked formal
-proofs.
+Open [the local Atlas](http://localhost:8000/) to browse the diagrams and
+invariants. The [Atlas guide](site/README.md) describes the data format and
+how to add further crossing ranges. Publishing to GitHub Pages is manual.
 
-The symmetry-table calculations are in [`proofs/symmetry_up_to_reversal/README.md`](proofs/symmetry_up_to_reversal/README.md). The package checks the earlier symmetry evidence, replays the move certificates, reconstructs the H-curve presentations and recomputes the finite permutation counts.
-
-Run the symmetry checks with Python, NumPy/SciPy and Knoto-ID 1.4.0:
-
-```sh
-python3 proofs/symmetry_up_to_reversal/verify.py --knotoid-binary /path/to/polynomial_invariant
-```
+The earlier [five-crossing checks](proofs/planar_up_to_five/README.md),
+[symmetry calculations](proofs/symmetry_up_to_reversal/README.md) and
+[eight focused planar certificates](verification/focused_connections/README.md)
+remain available for comparison. Use the Zenodo package for the complete
+six-crossing verification.
 
 ## Provenance and licensing
 
-The code was copied from the `rust/` crate in
-`dgound/knotoid_classification_code` at source commit
-`c1c870c57ecd3be4d52d019fadd886796e5c1d56`. The unrelated `src/bin/zd.rs`,
-build artifacts, research outputs, corpora, and checkpoints were excluded.
-The original crate had no license file or per-file license headers; this
-repository does not add a license grant. The generator's source comments
-describe its approach as replacing the permutation-and-filter approach used
-by Knoto-ID; this note records provenance and does not make a licensing claim.
-
-The affine proof note in `docs/` cites the public sources it invokes and
-identifies which planar-knotoid extension is supplied in the note itself.
-
-## Catalogue dashboard
-
-The [Knotoid Atlas](site/README.md) displays 7,522 prime planar and 156 prime spherical knotoids through six crossings, with diagrams, Gauss codes and classification invariants. The overview gives counts, crossing profiles, writhe and groups of diagrams with identical stored invariant values. Equal values alone do not establish equivalence.
-
-Preview with `python3 -m http.server 8000 --directory site`, then open http://localhost:8000. Validate with `python3 tools/validate_catalogue.py` and `python3 -m unittest discover -s tools/tests`. New crossing ranges are added through `site/data/manifest.json`; see the site README for the schema and provenance conventions.
-
-The Pages workflow is manual-only. No deployment is triggered by a push. Confirm the intended public audience and configure GitHub Pages before dispatching it.
-
-## Spherical classification reproduction
-
-The isolated spherical workflow uses a topology-specific classifier mode and byte-pinned spherical factor certificates. See [SPHERICAL_REPRODUCTION.md](SPHERICAL_REPRODUCTION.md) for input generation, run commands, expected crossing counts, and limits.
+The Rust crate originated in `dgound/knotoid_classification_code` at commit
+`c1c870c57ecd3be4d52d019fadd886796e5c1d56`. The unrelated `zd` binary was
+excluded. The original crate had no licence file or per-file licence headers.
+This repository adds no licence grant.

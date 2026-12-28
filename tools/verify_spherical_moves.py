@@ -10,12 +10,12 @@ import csv
 import hashlib
 import json
 import re
+import shutil
 import subprocess
 import tempfile
 from pathlib import Path
 
 
-DEFAULT_ENGINE = Path("/Users/dimos/Documents/GitHub/Knoto-ID/build-speed/src/polynomial_invariant")
 POLY_RE = re.compile(r"^Polynomial:\s*(.*?)\s*$", re.MULTILINE)
 FACTOR_RE = re.compile(r"^(A|L[0-9]+)(?:\^\((-?\d+)\)|\^(-?\d+))?$")
 AUDIT_HEADER = "source_visits\tsource_signs\tmove\ttarget_visits\ttarget_signs"
@@ -317,7 +317,7 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("audit", type=Path, nargs="?")
     parser.add_argument("out_dir", type=Path, nargs="?")
-    parser.add_argument("--engine", type=Path, default=DEFAULT_ENGINE)
+    parser.add_argument("--engine", type=Path, help="Knoto-ID polynomial_invariant (default: search PATH)")
     parser.add_argument("--workers", type=int, default=8)
     parser.add_argument("--summary-only", action="store_true", help="recompute hashes/counts from retained audit outputs without rerunning Knoto-ID")
     parser.add_argument("--self-test", action="store_true", help="run fail-closed parser and synthetic-mismatch checks")
@@ -327,6 +327,12 @@ def main() -> None:
         return
     if args.audit is None or args.out_dir is None:
         parser.error("audit and out_dir are required unless --self-test is used")
+    if args.engine is None:
+        found = shutil.which("polynomial_invariant")
+        if found is None:
+            parser.error("provide --engine /path/to/Knoto-ID/build/src/polynomial_invariant")
+        args.engine = Path(found)
+    args.engine = args.engine.resolve()
     args.out_dir.mkdir(parents=True, exist_ok=True)
     if args.summary_only:
         raw_diagrams, raw_edges = read_edges(args.audit)
