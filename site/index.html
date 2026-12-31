@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f4f3ed">
   <title>Knotoid Atlas</title>
-  <link rel="stylesheet" href="styles.css?v=20261019-invariants">
+  <link rel="stylesheet" href="styles.css?v=20261230-switch">
   <link rel="stylesheet" href="vendor/katex/katex.min.css">
   <script src="vendor/katex/katex.min.js" defer></script>
   <script src="math.js" defer></script>
-  <script src="app.js?v=20261225-planar-six" defer></script>
+  <script src="app.js?v=20261230-switch" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#catalogue">Skip to catalogue</a>
@@ -22,10 +22,6 @@
       <a href="index.html" aria-current="page">Atlas</a>
       <a href="overview.html">Overview</a>
     </nav>
-    <nav class="space-switch" aria-label="Diagram space">
-      <button class="space-option is-active" type="button" data-space="planar" aria-pressed="true">Planar</button>
-      <button class="space-option" type="button" data-space="spherical" aria-pressed="false">Spherical</button>
-    </nav>
   </header>
 
   <main id="catalogue">
@@ -33,6 +29,10 @@
       <p class="eyebrow">A working catalogue</p>
       <h1 id="page-title">Knotoid Atlas</h1>
       <p class="intro-copy">Browse diagrams and their classification invariants.</p>
+      <nav class="space-switch" aria-label="Diagram space">
+        <button class="space-option is-active" type="button" data-space="planar" aria-pressed="true">Planar knotoids</button>
+        <button class="space-option" type="button" data-space="spherical" aria-pressed="false">Spherical knotoids</button>
+      </nav>
       <div class="coverage-line" id="coverage-line" aria-live="polite">Loading catalogue…</div>
     </section>
 
@@ -46,13 +46,6 @@
         </label>
         <label class="select-wrap"><span class="sr-only">Filter by crossings</span>
           <select id="crossing-filter"><option value="">All crossings</option></select>
-        </label>
-        <label class="select-wrap"><span class="sr-only">Filter by classification status</span>
-          <select id="status-filter">
-            <option value="">All statuses</option>
-            <option value="prime">Prime</option>
-            <option value="composite">Composite</option>
-          </select>
         </label>
         <label class="select-wrap sort-wrap"><span class="sr-only">Sort diagrams</span>
           <select id="sort-filter">

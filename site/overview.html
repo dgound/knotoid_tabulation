@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f4f3ed">
   <title>Knotoid Atlas · Overview</title>
-  <link rel="stylesheet" href="styles.css?v=20261019-invariants">
+  <link rel="stylesheet" href="styles.css?v=20261230-switch">
   <link rel="stylesheet" href="overview.css">
   <link rel="stylesheet" href="vendor/katex/katex.min.css">
   <script src="vendor/katex/katex.min.js" defer></script>
   <script src="math.js" defer></script>
-  <script src="overview.js?v=20261225-planar-six" defer></script>
+  <script src="overview.js?v=20261230-switch" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#overview">Skip to overview</a>
@@ -23,10 +23,6 @@
       <a href="index.html">Atlas</a>
       <a href="overview.html" aria-current="page">Overview</a>
     </nav>
-    <nav class="space-switch" aria-label="Diagram space">
-      <button class="space-option is-active" type="button" data-space="planar" aria-pressed="true">Planar</button>
-      <button class="space-option" type="button" data-space="spherical" aria-pressed="false">Spherical</button>
-    </nav>
   </header>
 
   <main id="overview" class="dashboard is-loading" aria-busy="true">
@@ -34,6 +30,10 @@
       <p class="eyebrow">Catalogue overview</p>
       <h1 id="page-title">Overview</h1>
       <p class="intro-copy">Counts, crossing profiles, and shared invariant values across the loaded catalogue.</p>
+      <nav class="space-switch" aria-label="Diagram space">
+        <button class="space-option is-active" type="button" data-space="planar" aria-pressed="true">Planar knotoids</button>
+        <button class="space-option" type="button" data-space="spherical" aria-pressed="false">Spherical knotoids</button>
+      </nav>
       <div class="coverage-line" id="coverage-line" aria-live="polite">Loading catalogue…</div>
     </section>
 

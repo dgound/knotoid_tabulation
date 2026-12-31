@@ -7,12 +7,12 @@
   const JOINT = '*';
   const GROUP_PREVIEW = 20;
   const STATUSES = [
-    {key:'prime', label:'Prime', color:'var(--series-prime)'},
-    {key:'composite', label:'Composite', color:'var(--series-composite)'},
+    {key:'prime', label:'Diagrams', color:'var(--series-prime)'},
   ];
   const KINDS = [
-    {key:'proper', label:'Proper knotoid', color:'var(--series-proper)', test:r => r.knotType !== true},
-    {key:'knot', label:'Knot type', color:'var(--series-knot)', test:r => r.knotType === true},
+    {key:'proper', label:'Proper in S²', color:'var(--series-proper)', test:r => r.sphericalImage ? r.sphericalImage === 'proper' : r.knotType !== true},
+    {key:'knot', label:'Knot type in S²', color:'var(--series-knot)', test:r => r.sphericalImage ? r.sphericalImage === 'knot' : r.knotType === true},
+    {key:'trivial', label:'Trivial in S²', color:'var(--series-candidate)', test:r => r.sphericalImage === 'trivial'},
   ];
   const WRITHE_SERIES = [{key:'count', label:'Diagrams', color:'var(--series-prime)'}];
 
@@ -21,7 +21,6 @@
   const state = {descriptors:[], datasets:[], records:{planar:[], spherical:[]}, provenance:null, space:'planar', crossing:'', invariant:JOINT, showAllGroups:false, tables:new Set(), loading:true};
 
   const fmt = n => Number(n || 0).toLocaleString();
-  const pct = (part, whole) => whole ? `${(100 * part / whole).toFixed(part === whole ? 0 : 1)}%` : '0%';
   const titleCase = value => String(value || '').replaceAll('_', ' ').replace(/\b\w/g, c => c.toUpperCase());
   const plural = (n, word) => `${fmt(n)} ${word}${Number(n) === 1 ? '' : 's'}`;
   const crossingLabel = n => plural(n, 'crossing');
@@ -127,7 +126,6 @@
     const range = crossingValues(scoped);
     const tiles = [
       {label:'Diagrams', value:total, sub:state.crossing === '' ? `${state.space} catalogue · ${range.length ? `${range[0]}–${range[range.length - 1]} crossings` : 'no records'}` : `with ${crossingLabel(state.crossing)} · of ${fmt(spaceRecords().length)}`, hero:true},
-      ...STATUSES.map(s => ({label:s.label, value:count(r => r.status === s.key), sub:total ? `${pct(count(r => r.status === s.key), total)} of scope` : 'no records', mark:s.color})),
       {label:'Knot types', value:count(r => r.knotType === true), sub:'labelled red in the Atlas', dot:'red'},
       ...(state.space === 'planar' ? [{label:'Spherical representatives', value:count(r => r.sphericalRepresentative === true), sub:'labelled blue in the Atlas', dot:'blue'}] : []),
       {label:'Unavailable invariant values', value:missing, sub:`of ${fmt(storedValues)} stored values`},
@@ -145,8 +143,8 @@
 
   // Charts -------------------------------------------------------------------------
   const CHARTS = [
-    {id:'status', title:'Diagrams by crossing number', sub:'Stacked by classification status. Click a column to scope the page to that crossing number.', series:STATUSES, perCrossing:true, data:() => groupByCrossing(spaceRecords(), STATUSES.map(s => ({key:s.key, test:r => r.status === s.key})))},
-    {id:'kind', title:'Knot types by crossing number', sub:'Proper knotoids against knot-type entries. Click a column to scope the page.', series:KINDS, perCrossing:true, data:() => groupByCrossing(spaceRecords(), KINDS)},
+    {id:'status', title:'Diagrams by crossing number', sub:'Click a column to scope the page to that crossing number.', series:STATUSES, perCrossing:true, data:() => groupByCrossing(spaceRecords(), STATUSES.map(s => ({key:s.key, test:r => r.status === s.key})))},
+    {id:'kind', title:'Type in S² by crossing number', sub:'For planar entries, the type of the image in S². Click a column to scope the page.', series:KINDS, perCrossing:true, data:() => groupByCrossing(spaceRecords(), KINDS)},
     {id:'writhe', title:'Writhe of diagrams in scope', sub:'Sum of crossing signs per diagram. Follows the crossing filter above.', series:WRITHE_SERIES, perCrossing:false, data:() => groupByWrithe(scopedRecords())},
   ];
   function groupByCrossing(records, tests) {
@@ -301,7 +299,7 @@
     visible.forEach((group, i) => {
       const tr = make('tr'); tr.append(make('td', 'num', String(i + 1)), make('td', 'num', String(group.members.length)));
       const members = make('td'); const list = make('div', 'member-list');
-      for (const m of group.members) { const chip = make('a', `id-chip ${labelClass(m.labelColor)}`); chip.href = atlasHref(m.space, m.id); chip.title = `${m.id} · ${crossingLabel(m.crossings)} · ${titleCase(m.status)}`; const name=make('span','knotoid-name',prettyId(m.id));if(/^\d+_\d+$/.test(m.id)&&window.KnotoidMath)window.KnotoidMath.render(name,m.id,m.id.replace(/_(\d+)$/, '_{$1}'));chip.append(make('i', `label-mark ${['red', 'blue'].includes(m.labelColor) ? m.labelColor : ''}`),name); if (m.status !== 'prime') chip.append(make('small', '', titleCase(m.status))); list.append(chip); }
+      for (const m of group.members) { const chip = make('a', `id-chip ${labelClass(m.labelColor)}`); chip.href = atlasHref(m.space, m.id); chip.title = `${m.id} · ${crossingLabel(m.crossings)}`; const name=make('span','knotoid-name',prettyId(m.id));if(/^\d+_\d+$/.test(m.id)&&window.KnotoidMath)window.KnotoidMath.render(name,m.id,m.id.replace(/_(\d+)$/, '_{$1}'));chip.append(make('i', `label-mark ${['red', 'blue'].includes(m.labelColor) ? m.labelColor : ''}`),name); if (m.status !== 'prime') chip.append(make('small', '', titleCase(m.status))); list.append(chip); }
       members.append(list); tr.append(members);
       const valueCell = make('td', 'value-cell');
       group.values.forEach((v, vi) => { const line = make('div'); if (result.used.length > 1) line.append(make('span', 'value-key', `${result.used[vi].label}:`)); const math=make('span','',v.trim()); line.append(math); if(window.KnotoidMath)window.KnotoidMath.render(math,v); valueCell.append(line); });

@@ -4,7 +4,7 @@
   const PAGE_SIZE = 48;
   const manifestUrl = new URL('data/manifest.json', document.baseURI);
   const camelKey = id => id.replace(/-([a-z])/g, (_, letter) => letter.toUpperCase());
-  const els = Object.fromEntries(['search','crossing-filter','status-filter','sort-filter','reset-filters','export-filtered','result-count','coverage-line','footer-coverage','card-grid','empty-state','pagination','previous-page','next-page','page-label','notice','record-dialog','dialog-content'].map(id => [camelKey(id), document.getElementById(id)]));
+  const els = Object.fromEntries(['search','crossing-filter','sort-filter','reset-filters','export-filtered','result-count','coverage-line','footer-coverage','card-grid','empty-state','pagination','previous-page','next-page','page-label','notice','record-dialog','dialog-content'].map(id => [camelKey(id), document.getElementById(id)]));
   const state = { manifest:null, records:[], descriptors:[], space:'planar', requestedSpace:'planar', search:'', crossing:'', status:'', sort:'cross-asc', page:1, selected:null, returnFocus:null, loading:true };
   let latestLoad = 0;
   let ignoreNextDialogCloseHash = false;
@@ -30,7 +30,7 @@
     if (/^\d+_\d+$/.test(id) && window.KnotoidMath) window.KnotoidMath.render(node,id,id.replace(/_(\d+)$/, '_{$1}'));
     return node;
   };
-  const kindLabel = record => record.knotType ? 'Knot type' : 'Proper knotoid';
+  const kindLabel = record => record.space === 'planar' && record.sphericalImage ? ({trivial:'Trivial in S²', knot:'Knot type in S²', proper:'Proper in S²'})[record.sphericalImage] : record.knotType ? 'Knot type' : 'Proper knotoid';
   const descriptorsForSpace = space => state.descriptors.filter(d => d.space === space);
 
   async function loadManifest() {
@@ -126,12 +126,12 @@
   }
 
   function makeCard(record) {
-    const button=make('button','record-card'); button.type='button'; button.setAttribute('aria-label',`${record.id}, ${crossingLabel(record.crossings)}, ${titleCase(record.status)}. Open details.`);
+    const button=make('button','record-card'); button.type='button'; button.setAttribute('aria-label',`${record.id}, ${crossingLabel(record.crossings)}. Open details.`);
     const frame=make('span','diagram-frame');
     const src=recordImageUrl(record);
     if(src){const img=make('img');img.src=src;img.alt=`Diagram ${record.id}`;img.loading='lazy';img.decoding='async';img.addEventListener('error',()=>{img.remove();frame.append(make('span','diagram-placeholder','∿'));},{once:true});frame.append(img)} else frame.append(make('span','diagram-placeholder','∿'));
     const body=make('span','record-body'); const heading=make('span','record-heading');
-    heading.append(make('span',`label-mark ${record.labelColor || 'black'}`),coloredId(record.id,record.labelColor,'record-id'),make('span','record-label',titleCase(record.status)));
+    heading.append(make('span',`label-mark ${record.labelColor || 'black'}`),coloredId(record.id,record.labelColor,'record-id'));
     const meta=make('span','record-meta');meta.append(make('span','',crossingLabel(record.crossings)),make('strong','',kindLabel(record)));
     const inv=make('span','record-invariant'); const entries=Object.entries(record.invariants||{}); const first=entries.find(([,v])=>v && (typeof v !== 'object' || v.value !== null && v.value !== undefined)) || entries[0];
     const value=make('span','',first ? safeText(first[1] && typeof first[1]==='object' ? first[1].value : first[1]) : 'Not available');
@@ -144,7 +144,7 @@
     const root=els.dialogContent;root.replaceChildren();
     const top=make('div','detail-top');const titleBlock=make('div');titleBlock.append(make('p','detail-kicker',record.space==='planar'?'Planar diagram':'Spherical diagram'));
     const titleWrap=make('div','detail-id-wrap');const detailTitle=coloredId(record.id,record.labelColor,'detail-title','h2');detailTitle.id='dialog-title';titleWrap.append(make('span',`label-mark ${record.labelColor||'black'}`),detailTitle);titleBlock.append(titleWrap,make('p','detail-subtitle',`${crossingLabel(record.crossings)} · ${kindLabel(record)}`));
-    top.append(titleBlock,make('span',`detail-status status-${record.status||''}`,titleCase(record.status)));root.append(top);
+    top.append(titleBlock);root.append(top);
     const layout=make('div','detail-layout'); const left=make('div');const diagram=make('div','detail-diagram');const src=recordImageUrl(record);
     if(src){const img=make('img');img.src=src;img.alt=`Diagram ${record.id}`;img.addEventListener('error',()=>{img.remove();diagram.append(make('span','diagram-placeholder','∿'));},{once:true});diagram.append(img)}else diagram.append(make('span','diagram-placeholder','∿'));left.append(diagram);
     const actions=make('div','detail-actions');if(src){const full=make('a','button button-quiet','Open full-size SVG');full.href=src;full.target='_blank';full.rel='noopener';actions.append(full)}actions.append(actionButton('Copy invariant values',()=>copyInvariants(record)),actionButton('Copy Gauss code',()=>copyGauss(record)),actionButton('Download record JSON',()=>downloadRecord(record)));left.append(actions,make('p','copy-feedback',''));
@@ -196,13 +196,13 @@
       state.page = 1;
     }
   }
-  function resetFilters(){state.search='';state.crossing='';state.status='';state.sort='cross-asc';state.page=1;els.search.value='';els.crossingFilter.value='';els.statusFilter.value='';els.sortFilter.value='cross-asc';writeCrossingFilter();render()}
+  function resetFilters(){state.search='';state.crossing='';state.status='';state.sort='cross-asc';state.page=1;els.search.value='';els.crossingFilter.value='';els.sortFilter.value='cross-asc';writeCrossingFilter();render()}
   function syncControlsFromHash(){const params=new URLSearchParams(location.hash.slice(1));const space=params.get('space');if(space==='planar'||space==='spherical')state.space=space;readCrossingFilter(params);const id=params.get('id');if(id){const record=state.records.find(r=>r.id===id);if(record){renderDetail(record);els.recordDialog.showModal()}}updateSpaceButtons();render()}
 
-  els.search.addEventListener('input',()=>{state.search=els.search.value;state.page=1;render()});els.crossingFilter.addEventListener('change',()=>{state.crossing=els.crossingFilter.value;state.page=1;writeCrossingFilter();render()});els.statusFilter.addEventListener('change',()=>{state.status=els.statusFilter.value;state.page=1;render()});els.sortFilter.addEventListener('change',()=>{state.sort=els.sortFilter.value;state.page=1;render()});els.resetFilters.addEventListener('click',resetFilters);document.querySelector('[data-reset]').addEventListener('click',resetFilters);
+  els.search.addEventListener('input',()=>{state.search=els.search.value;state.page=1;render()});els.crossingFilter.addEventListener('change',()=>{state.crossing=els.crossingFilter.value;state.page=1;writeCrossingFilter();render()});els.sortFilter.addEventListener('change',()=>{state.sort=els.sortFilter.value;state.page=1;render()});els.resetFilters.addEventListener('click',resetFilters);document.querySelector('[data-reset]').addEventListener('click',resetFilters);
   els.previousPage.addEventListener('click',()=>{if(state.page>1){state.page--;render();document.getElementById('catalogue').scrollIntoView({block:'start'})}});els.nextPage.addEventListener('click',()=>{state.page++;render();document.getElementById('catalogue').scrollIntoView({block:'start'})});
   els.exportFiltered.addEventListener('click',()=>{const records=currentRecords().map(stripInternal);downloadJson(`${state.space}-filtered-records.json`,{schemaVersion:1,space:state.space,count:records.length,records})});
-  document.querySelectorAll('[data-space]').forEach(button=>button.addEventListener('click',async()=>{const space=button.dataset.space;if(space===state.requestedSpace||button.disabled)return;state.search='';state.crossing='';state.status='';state.sort='cross-asc';els.search.value='';els.statusFilter.value='';els.sortFilter.value='cross-asc';await loadSpace(space);if(space===state.space)history.replaceState(history.state,'',`#space=${space}`)}));
+  document.querySelectorAll('[data-space]').forEach(button=>button.addEventListener('click',async()=>{const space=button.dataset.space;if(space===state.requestedSpace||button.disabled)return;state.search='';state.crossing='';state.status='';state.sort='cross-asc';els.search.value='';els.sortFilter.value='cross-asc';await loadSpace(space);if(space===state.space)history.replaceState(history.state,'',`#space=${space}`)}));
   els.recordDialog.querySelector('.dialog-close').addEventListener('click',closeRecord);els.recordDialog.addEventListener('click',event=>{if(event.target===els.recordDialog)closeRecord()});els.recordDialog.addEventListener('close',()=>{if(ignoreNextDialogCloseHash)ignoreNextDialogCloseHash=false;else if(location.hash.includes('id='))removeIdFromHash();state.selected=null;state.returnFocus?.focus();state.returnFocus=null});
   window.addEventListener('popstate',async()=>{const params=new URLSearchParams(location.hash.slice(1));const space=params.get('space')==='spherical'?'spherical':'planar';if(space!==state.space)await loadSpace(space);if(state.space!==space)return;if(els.recordDialog.open){ignoreNextDialogCloseHash=true;els.recordDialog.close()}state.selected=null;const prior=state.crossing;readCrossingFilter(params);if(state.crossing!==prior)render();const id=params.get('id');if(id){const record=state.records.find(r=>r.id===id);if(record){renderDetail(record);els.recordDialog.showModal()}}});
   window.addEventListener('keydown',event=>{if(event.key==='/' && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName) && !els.recordDialog.open){event.preventDefault();els.search.focus()}});
