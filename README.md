@@ -135,4 +135,5 @@ six-crossing verification.
 The Rust crate originated in `dgound/knotoid_classification_code` at commit
 `c1c870c57ecd3be4d52d019fadd886796e5c1d56`. The unrelated `zd` binary was
 excluded. The original crate had no licence file or per-file licence headers.
-This repository adds no licence grant.
+This repository is released under the [MIT licence](LICENSE). KaTeX in
+`site/vendor/katex` keeps its own MIT licence.
